@@ -960,58 +960,6 @@
    "archived_at_utc": "2026-10-28T06:11:03Z"
   },
   {
-   "id": "europe-protests-spread",
-   "title": "Europe Protests Spread",
-   "description": "France's unrest spreads: student protests in Tirana, barricades in Brussels, shops boarding up across Italy, 500 soldiers deployed in Milan.",
-   "location": "Europe (Tirana / Brussels / Milan)",
-   "status": "map-only",
-   "map_only": true,
-   "update_mode": "none",
-   "map_points": [
-    {
-     "latitude": 41.33,
-     "longitude": 19.82,
-     "label": "Tirana, Albania"
-    },
-    {
-     "latitude": 50.85,
-     "longitude": 4.35,
-     "label": "Brussels, Belgium"
-    },
-    {
-     "latitude": 45.46,
-     "longitude": 9.19,
-     "label": "Milan, Italy"
-    }
-   ],
-   "current_summary": "Oct 24: unrest gripping France spread to neighbours. In Tirana, students rallied outside the Education Ministry demanding lower tuition and PM Rama's resignation; 2,500+ police used water cannons as crowds set fire to dumpsters. In Brussels, police used water cannons and tear gas on student barricades while luxury shops boarded up fearing a repeat of looting. Across Italy, stores in Naples, Rome, Turin, Bologna, Florence and Milan boarded windows; Milan is on high alert with 500 soldiers, drone surveillance and station checks.",
-   "trend": "hot",
-   "trend_updated_at_utc": "2026-10-25T03:24:01Z",
-   "started_at_utc": "2026-10-25T03:24:01Z",
-   "curation_updated_at_utc": "2026-10-25T03:24:01Z"
-  },
-  {
-   "id": "west-bank-crackdown-israel-election",
-   "title": "Israel Election Deadlock & West Bank Crackdown",
-   "description": "Israel votes Oct 27 in its first election since the Oct 7 attacks; exit polls show a deadlock with neither bloc near a majority, while West Bank demolitions and protests continue.",
-   "location": "Hebron / West Bank",
-   "status": "map-only",
-   "map_only": true,
-   "update_mode": "none",
-   "map_points": [
-    {
-     "latitude": 31.53,
-     "longitude": 35.1,
-     "label": "Hebron"
-    }
-   ],
-   "current_summary": "Oct 23-27: two Palestinian gunmen attacked a checkpoint outside a West Bank city, killing two Israeli soldiers and wounding five; Israel then began demolitions in Hebron, raided towns detaining dozens, and ordered a West Bank shutdown ahead of the general election. On Oct 27, Palestinians protested the demolitions in Hebron as Israelis voted; Israeli troops fired a stun grenade to disperse them, and the UN said over 3,000 Palestinians had been displaced by the operation. Exit polls showed a deadlock: neither Netanyahu's bloc nor Gadi Eisenkot's opposition bloc was projected to reach the 61 seats needed for a majority, with Arab parties surging to a projected 17-19 seats and turnout at its highest since 1999.",
-   "trend": "hot",
-   "trend_updated_at_utc": "2026-10-28T06:14:00Z",
-   "started_at_utc": "2026-10-25T03:24:01Z",
-   "curation_updated_at_utc": "2026-10-28T06:14:00Z"
-  },
-  {
    "id": "storm-boelo-uk",
    "title": "Storm Boelo — United Kingdom",
    "description": "Storm Boelo hits the UK with amber warnings, gusts to 80mph, travel disruption and thousands without power.",
@@ -1037,42 +985,6 @@
    "started_at_utc": "2026-10-25T03:24:01Z",
    "curation_updated_at_utc": "2026-10-25T03:24:01Z",
    "archived_at_utc": "2026-10-28T06:11:03Z"
-  },
-  {
-   "id": "us-embassy-staffing-middle-east",
-   "title": "US Embassy Staffing Cuts — Middle East",
-   "description": "Washington reduces embassy staffing in Jordan, Lebanon, Qatar and the UAE over increased threats; all four embassies remain open.",
-   "location": "Amman / Beirut / Doha / Abu Dhabi",
-   "status": "map-only",
-   "map_only": true,
-   "update_mode": "none",
-   "map_points": [
-    {
-     "latitude": 31.95,
-     "longitude": 35.93,
-     "label": "Amman, Jordan"
-    },
-    {
-     "latitude": 33.89,
-     "longitude": 35.5,
-     "label": "Beirut, Lebanon"
-    },
-    {
-     "latitude": 25.29,
-     "longitude": 51.53,
-     "label": "Doha, Qatar"
-    },
-    {
-     "latitude": 24.45,
-     "longitude": 54.38,
-     "label": "Abu Dhabi, UAE"
-    }
-   ],
-   "current_summary": "Oct 24: the US is reducing staffing at embassies in Jordan, Lebanon, Qatar and the UAE, citing intelligence about increased threats against Americans. All four embassies remain open; the reported intelligence has not been independently verified publicly.",
-   "trend": "hot",
-   "trend_updated_at_utc": "2026-10-25T03:24:01Z",
-   "started_at_utc": "2026-10-25T03:24:01Z",
-   "curation_updated_at_utc": "2026-10-25T03:24:01Z"
   },
   {
    "id": "quebec-election-pq-win",
@@ -1168,89 +1080,173 @@
    "archived_at_utc": "2026-11-12T17:30:00Z"
   },
   {
-   "id": "spain-urda-train-crash",
-   "title": "Spain High-Speed Train Crash — Urda",
-   "description": "High-speed train collision near Urda, Toledo province, Spain: Renfe train struck a stationary Iryo train, killing at least 68; second major Spanish rail disaster of 2026.",
-   "location": "Urda, Toledo, Spain",
+   "id": "ukraine-holiday-ceasefires",
+   "title": "Ukraine Holiday Ceasefires & Prisoner Exchange",
+   "description": "Trump says Putin agreed to holiday ceasefires Dec 31-Jan 2 and Jan 6-8 and a 3,404-prisoner exchange, even as Russian strikes killed 29 across Ukraine on Dec 11.",
+   "location": "Kyiv, Ukraine",
    "status": "map-only",
    "map_only": true,
    "update_mode": "none",
    "map_points": [
     {
-     "latitude": 39.42,
-     "longitude": -3.72,
-     "label": "Urda"
+     "latitude": 50.4501,
+     "longitude": 30.5234,
+     "label": "Kyiv"
     }
    ],
-   "current_summary": "Oct 28: a Renfe high-speed train carrying ~397 passengers rear-ended a stationary Iryo train (~147 passengers) near Urda, Toledo, at about 8:53 AM, derailing carriages down an embankment. At least 68 people were killed and dozens injured; the government announced three days of national mourning and an investigation. Madrid–Andalusia high-speed services were suspended, and protests followed in Madrid over rail safety — the second major Renfe/Iryo disaster of 2026 after the Jan 18 Adamuz crash (46 dead).",
+   "current_summary": "Trump says Putin agreed to holiday ceasefires Dec 31-Jan 2 and Jan 6-8 and a 3,404-prisoner exchange, even as Russian strikes killed 29 across Ukraine on Dec 11.",
    "trend": "hot",
-   "trend_updated_at_utc": "2026-11-03T08:20:00Z",
-   "started_at_utc": "2026-10-28T08:53:00Z",
-   "curation_updated_at_utc": "2026-11-03T08:20:00Z"
+   "trend_updated_at_utc": "2026-12-12T03:20:30Z",
+   "started_at_utc": "2026-12-12T03:20:30Z",
+   "curation_updated_at_utc": "2026-12-12T03:20:30Z"
   },
   {
-   "id": "florida-learjet-crash-palm-beach",
-   "title": "Florida Learjet Crash — Palm Beach County",
-   "description": "Learjet 60 crashed near Greenacres, Palm Beach County, Florida, killing all 9 aboard; NTSB investigation underway.",
-   "location": "Greenacres, Palm Beach County, Florida, USA",
+   "id": "israel-eisenkot-netanyahu",
+   "title": "Israel — Eisenkot Replaces Netanyahu",
+   "description": "Knesset approved Gadi Eisenkot's government 58-50, ending Netanyahu's tenure; Eisenkot's first day as PM Dec 11 as Gaza/West Bank strikes continued.",
+   "location": "Jerusalem, Israel",
    "status": "map-only",
    "map_only": true,
    "update_mode": "none",
    "map_points": [
     {
-     "latitude": 26.63,
-     "longitude": -80.14,
-     "label": "Greenacres"
+     "latitude": 31.7683,
+     "longitude": 35.2137,
+     "label": "Jerusalem"
     }
    ],
-   "current_summary": "Nov 1, ~12:50 PM ET: a Learjet 60 flying Austin to North Eleuthera, Bahamas, crashed near Military Trail and 10th Avenue North, between Greenacres and Palm Springs, killing all 9 aboard (7 passengers, 2 crew) and displacing ~600 nearby residents. The NTSB found evidence the aircraft began breaking apart before impact; the crew had reported icing, turbulence and precipitation. Cause remains undetermined.",
+   "current_summary": "Knesset approved Gadi Eisenkot's government 58-50, ending Netanyahu's tenure; Eisenkot's first day as PM Dec 11 as Gaza/West Bank strikes continued.",
    "trend": "hot",
-   "trend_updated_at_utc": "2026-11-03T08:20:00Z",
-   "started_at_utc": "2026-11-01T17:50:00Z",
-   "curation_updated_at_utc": "2026-11-03T08:20:00Z"
+   "trend_updated_at_utc": "2026-12-12T03:20:30Z",
+   "started_at_utc": "2026-12-12T03:20:30Z",
+   "curation_updated_at_utc": "2026-12-12T03:20:30Z"
   },
   {
-   "id": "us-strikes-qeshm-island",
-   "title": "US Strikes on Iran's Qeshm Island",
-   "description": "US limited strikes on Qeshm Island in the Strait of Hormuz, described by US officials as defensive; Iran claimed US drones downed.",
-   "location": "Qeshm Island, Strait of Hormuz, Iran",
+   "id": "houthi-saudi-escalation-saada",
+   "title": "Houthi-Saudi Escalation — Saada Strike",
+   "description": "Houthis say a Saudi-led coalition strike on a Saada detention centre killed at least 32 on Dec 11, warning of retaliation against Jeddah port and Riyadh.",
+   "location": "Saada, Yemen",
    "status": "map-only",
    "map_only": true,
    "update_mode": "none",
    "map_points": [
     {
-     "latitude": 26.95,
-     "longitude": 56.27,
-     "label": "Qeshm Island"
+     "latitude": 16.9402,
+     "longitude": 43.7638,
+     "label": "Saada"
     }
    ],
-   "current_summary": "Nov 2: the US carried out limited strikes on Qeshm Island, first reported by the Wall Street Journal and confirmed by US officials to Reuters/CNN as a defensive measure against Iranian surface-to-air missile activity threatening US assets, after Iran reportedly fired at a US aircraft. CENTCOM did not publicly announce the strikes. Iran's IRGC claimed it shot down US drones south of the island — a claim CENTCOM disputed and which remains unverified. Targets, damage and casualties are unconfirmed.",
+   "current_summary": "Houthis say a Saudi-led coalition strike on a Saada detention centre killed at least 32 on Dec 11, warning of retaliation against Jeddah port and Riyadh.",
    "trend": "hot",
-   "trend_updated_at_utc": "2026-11-03T08:20:00Z",
-   "started_at_utc": "2026-11-02T12:00:00Z",
-   "curation_updated_at_utc": "2026-11-03T08:20:00Z"
+   "trend_updated_at_utc": "2026-12-12T03:20:30Z",
+   "started_at_utc": "2026-12-12T03:20:30Z",
+   "curation_updated_at_utc": "2026-12-12T03:20:30Z"
   },
   {
-   "id": "nvidia-ceo-crisis-jensen-huang",
-   "title": "Nvidia CEO Crisis — Jensen Huang",
-   "description": "Nvidia board weighs removing CEO Jensen Huang after reports of two extramarital affairs, a shareholder lawsuit, and a steep stock slide ahead of Nov 17 earnings.",
-   "location": "Santa Clara, California, USA",
+   "id": "cyclone-kaani-maldives",
+   "title": "Cyclone Kaani — Maldives Landfall",
+   "description": "Cyclone Kaani made landfall near Kadhdhoo, Laamu Atoll early Dec 11 with 110-120 km/h winds — first Maldives landfall since 1878; 4,240+ relocated, no casualties reported.",
+   "location": "Kadhdhoo, Maldives",
    "status": "map-only",
    "map_only": true,
    "update_mode": "none",
    "map_points": [
     {
-     "latitude": 37.3707,
-     "longitude": -121.9765,
-     "label": "Santa Clara — Nvidia HQ"
+     "latitude": 1.8594,
+     "longitude": 73.5167,
+     "label": "Kadhdhoo"
     }
    ],
-   "current_summary": "Nov 11-12: Nvidia's board met late Wed Nov 11 to weigh removing co-founder and CEO Jensen Huang, per WSJ/Reuters, and has engaged an outside executive-search firm; Bloomberg reports an interim CEO is being considered while a permanent search runs. The trigger was a second reported relationship — NYT, citing five current/former employees, reported Huang had a relationship with Kimberly Powell, Nvidia VP of healthcare, who reports directly to him. That followed his Nov 8 staff memo acknowledging infidelity tied to Alice Huang, a former Megaspeed executive US officials identified as a suspected Chinese intelligence asset; the board opened an independent investigation (Wachtell Lipton, led by Joon Kim) on Nov 8. A proposed shareholder class action was filed Mon Nov 9 in San Jose federal court. Shares fell ~8% in after-hours trading Wed Nov 11 (close $173.73) and were down further in Thu premarket; Nvidia has shed roughly $600B in market value since the start of the week. As of Thu morning Nov 12, no decision has been announced, no successor named, and Huang remains CEO. Next fixed date: Q3 earnings Tue Nov 17.",
+   "current_summary": "Cyclone Kaani made landfall near Kadhdhoo, Laamu Atoll early Dec 11 with 110-120 km/h winds — first Maldives landfall since 1878; 4,240+ relocated, no casualties reported.",
    "trend": "hot",
-   "trend_updated_at_utc": "2026-11-12T17:30:00Z",
-   "started_at_utc": "2026-11-12T17:30:00Z",
-   "curation_updated_at_utc": "2026-11-12T17:30:00Z"
+   "trend_updated_at_utc": "2026-12-12T03:20:30Z",
+   "started_at_utc": "2026-12-12T03:20:30Z",
+   "curation_updated_at_utc": "2026-12-12T03:20:30Z"
+  },
+  {
+   "id": "milwaukee-mosque-shooting",
+   "title": "Milwaukee Mosque Shooting",
+   "description": "A 19-year-old gunman killed one worshipper and wounded another at the Islamic Dawah Center during Friday prayers Dec 11 before being shot dead by an armed guard.",
+   "location": "Milwaukee, Wisconsin, USA",
+   "status": "map-only",
+   "map_only": true,
+   "update_mode": "none",
+   "map_points": [
+    {
+     "latitude": 43.0389,
+     "longitude": -87.9065,
+     "label": "Milwaukee"
+    }
+   ],
+   "current_summary": "A 19-year-old gunman killed one worshipper and wounded another at the Islamic Dawah Center during Friday prayers Dec 11 before being shot dead by an armed guard.",
+   "trend": "hot",
+   "trend_updated_at_utc": "2026-12-12T03:20:30Z",
+   "started_at_utc": "2026-12-12T03:20:30Z",
+   "curation_updated_at_utc": "2026-12-12T03:20:30Z"
+  },
+  {
+   "id": "north-korea-missile-launches",
+   "title": "North Korea Missile Launches",
+   "description": "North Korea fired short-range ballistic missiles Dec 10 for a second straight day, flying over 560 miles per Seoul.",
+   "location": "Pyongyang, North Korea",
+   "status": "map-only",
+   "map_only": true,
+   "update_mode": "none",
+   "map_points": [
+    {
+     "latitude": 39.0392,
+     "longitude": 125.7625,
+     "label": "Pyongyang"
+    }
+   ],
+   "current_summary": "North Korea fired short-range ballistic missiles Dec 10 for a second straight day, flying over 560 miles per Seoul.",
+   "trend": "hot",
+   "trend_updated_at_utc": "2026-12-12T03:20:30Z",
+   "started_at_utc": "2026-12-12T03:20:30Z",
+   "curation_updated_at_utc": "2026-12-12T03:20:30Z"
+  },
+  {
+   "id": "ebola-dr-congo",
+   "title": "Ebola Outbreak — DR Congo",
+   "description": "Ebola deaths in eastern DR Congo pass 6,300; WHO chief Tedros asked the UN Security Council for a six-month humanitarian truce.",
+   "location": "Goma, DR Congo",
+   "status": "map-only",
+   "map_only": true,
+   "update_mode": "none",
+   "map_points": [
+    {
+     "latitude": -1.6792,
+     "longitude": 29.2218,
+     "label": "Goma"
+    }
+   ],
+   "current_summary": "Ebola deaths in eastern DR Congo pass 6,300; WHO chief Tedros asked the UN Security Council for a six-month humanitarian truce.",
+   "trend": "hot",
+   "trend_updated_at_utc": "2026-12-12T03:20:30Z",
+   "started_at_utc": "2026-12-12T03:20:30Z",
+   "curation_updated_at_utc": "2026-12-12T03:20:30Z"
+  },
+  {
+   "id": "us-fed-hike-market-selloff",
+   "title": "US Fed Hike & Market Selloff",
+   "description": "Fed raised rates for the second time in three months Dec 9; Wall Street had its worst week since November amid AI-financing worries and 3.7% November inflation.",
+   "location": "New York, USA",
+   "status": "map-only",
+   "map_only": true,
+   "update_mode": "none",
+   "map_points": [
+    {
+     "latitude": 40.7128,
+     "longitude": -74.006,
+     "label": "New York"
+    }
+   ],
+   "current_summary": "Fed raised rates for the second time in three months Dec 9; Wall Street had its worst week since November amid AI-financing worries and 3.7% November inflation.",
+   "trend": "hot",
+   "trend_updated_at_utc": "2026-12-12T03:20:30Z",
+   "started_at_utc": "2026-12-12T03:20:30Z",
+   "curation_updated_at_utc": "2026-12-12T03:20:30Z"
   }
  ],
- "updated_at_utc": "2026-10-28T06:14:00Z"
+ "updated_at_utc": "2026-12-12T03:20:30Z"
 }

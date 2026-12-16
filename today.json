@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-16T18:41:24.180Z",
+  "generated_at": "2026-12-16T21:41:18.545Z",
   "edition_date": "2026-12-16",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-16T18:41:18.986Z",
+  "edition_as_of": "2026-12-16T21:41:16.237Z",
   "story_count": 36,
-  "lead_story_id": "top-1-justices-to-hear-appeal-of-verdict-against-trump",
+  "lead_story_id": "top-1-toxic-gases-and-diesel-leaks-under-trump-polluters",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-supreme-court-will-review-bans-on-high-capacity",
-        "top-3-man-who-plotted-terror-attacks-jailed-for-20",
-        "top-4-what-can-a-democrat-controlled-congress-do-with",
-        "top-5-new-york-s-attorney-general-opens-investigation-into",
-        "top-6-two-un-peacekeepers-killed-by-israeli-artillery-in"
+        "top-2-new-bbc-licence-fee-plan-for-every-household",
+        "top-3-justices-to-hear-appeal-of-verdict-against-trump",
+        "top-4-morning-edition-hosts-revisit-their-favorite-interviews-of",
+        "top-5-supreme-court-will-review-bans-on-high-capacity",
+        "top-6-man-who-plotted-terror-attacks-jailed-for-20"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-us-states-sue-openai-anthropic-and-google-to",
-        "us-2-justice-department-sues-houston-over-limits-on-ice",
-        "us-3-two-us-air-traffic-controllers-fired-for-leaving",
-        "us-4-charges-in-pretti-killing-signal-democrats-new-fight",
-        "us-5-us-supreme-court-agrees-to-hear-trump-s",
-        "us-6-mike-johnson-never-promised-you-it-would-be"
+        "us-1-minnesota-seeks-arrest-of-immigration-agent-charged-over",
+        "us-2-no-trump-official-has-faced-the-grilling-lutnick",
+        "us-3-google-to-pay-record-1bn-over-pushing-ai",
+        "us-4-6-fatal-shootings-by-immigration-agents-where-the",
+        "us-5-two-us-air-traffic-controllers-fired-for-leaving",
+        "us-6-alaska-says-democrats-broke-no-laws-by-recruiting"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-us-envoys-kushner-and-witkoff-attend-largest-ukraine",
+        "world-1-four-un-peacekeepers-killed-by-israeli-artillery-in",
         "world-2-uk-diplomats-call-for-release-of-un-report",
-        "world-3-france-s-national-rally-criticised-over-plan-to",
-        "world-4-florida-couple-charged-after-pet-raccoon-kills-baby",
-        "world-5-survivors-struggle-to-find-help-as-sexual-violence",
-        "world-6-cuba-says-it-is-releasing-more-than-700"
+        "world-3-us-envoys-kushner-and-witkoff-attend-largest-ukraine",
+        "world-4-us-supreme-court-agrees-to-hear-trump-s",
+        "world-5-france-s-national-rally-criticised-over-plan-to",
+        "world-6-survivors-struggle-to-find-help-as-sexual-violence"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-welsh-clubs-not-a-serious-option-to-join",
+        "sports-1-welsh-teams-not-a-serious-option-to-join",
         "sports-2-after-slow-revolution-england-run-the-bullring",
-        "sports-3-espn-fc-women-s-rank-the-top-50",
+        "sports-3-what-we-re-hearing-on-the-coaching-carousel",
         "sports-4-fifa-to-revamp-peace-prize-after-trump-controversy",
-        "sports-5-sources-texas-tech-could-forfeit-cfp-game-if",
-        "sports-6-newcastle-united-announce-plan-to-build-new-stadium"
+        "sports-5-power-rankings-best-worst-teams-through-14-weeks",
+        "sports-6-shock-exit-for-rock-but-doets-survives-double"
       ]
     },
     {
@@ -107,11 +107,11 @@
       "story_count": 6,
       "story_ids": [
         "tech-1-cut-off-from-nvidia-china-s-a-i",
-        "tech-2-google-s-hard-stance-on-ai-search-in",
-        "tech-3-the-key-questions-us-commerce-secretary-lutnick-could",
-        "tech-4-china-says-donald-trump-and-xi-jinping-agreed",
-        "tech-5-jensen-huang-nvidia-ceo-admitted-sex-with-more",
-        "tech-6-states-sue-a-i-companies-over-ultrahazardous-activity"
+        "tech-2-lg-tv-firmware-suggests-performance-tuned-for-reviews",
+        "tech-3-us-states-sue-openai-anthropic-and-google-to",
+        "tech-4-russia-lured-foreigners-to-fight-in-ukraine-using",
+        "tech-5-states-sue-a-i-companies-over-ultrahazardous-activity",
+        "tech-6-jensen-huang-nvidia-ceo-admitted-sex-with-more"
       ]
     },
     {
@@ -119,22 +119,56 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-toxic-gases-and-diesel-leaks-under-trump-polluters",
-        "business-2-google-agrees-to-pay-1-billion-and-let",
+        "business-1-jpmorgan-closed-trump-s-accounts-over-jan-6",
+        "business-2-abc-extends-jimmy-kimmel-live-for-another-year",
         "business-3-uk-inflation-rate-holds-steady-as-cheaper-fuel",
         "business-4-what-is-happening-to-uk-prices",
-        "business-5-federal-prosecutors-narrow-investigation-into-dodgers-owner-mark",
-        "business-6-new-bbc-licence-fee-plan-for-every-household"
+        "business-5-google-agrees-to-pay-1-billion-and-let",
+        "business-6-travelodge-criticised-for-ending-bookings-for-rough-sleepers"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-justices-to-hear-appeal-of-verdict-against-trump",
+      "id": "top-1-toxic-gases-and-diesel-leaks-under-trump-polluters",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
+      "headline": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "published_at": "2026-12-16T17:32:12.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/00cli-pollution-enforcement-stillpromo/00cli-pollution-enforcement-stillpromo-mediumSquareAt3X.jpg",
+        "alt": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "top-2-new-bbc-licence-fee-plan-for-every-household",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 1,
+      "role": "card",
+      "headline": "New BBC licence fee plan for every household set out by culture secretary",
+      "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T21:27:42.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
+        "alt": "New BBC licence fee plan for every household set out by culture secretary",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "top-3-justices-to-hear-appeal-of-verdict-against-trump",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
       "headline": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
       "summary": "The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.",
       "source": "The New York Times",
@@ -147,16 +181,29 @@
       }
     },
     {
-      "id": "top-2-supreme-court-will-review-bans-on-high-capacity",
+      "id": "top-4-morning-edition-hosts-revisit-their-favorite-interviews-of",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 1,
+      "rank": 3,
+      "role": "card",
+      "headline": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+      "summary": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+      "published_at": "2026-12-16T20:51:51.000Z",
+      "image": null
+    },
+    {
+      "id": "top-5-supreme-court-will-review-bans-on-high-capacity",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
       "role": "card",
       "headline": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
       "summary": "The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.",
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
-      "published_at": "2026-12-16T17:13:28.000Z",
+      "published_at": "2026-12-16T17:13:29.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-scotus-magazines-tjbq/16dc-scotus-magazines-tjbq-mediumSquareAt3X.jpg",
         "alt": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
@@ -164,16 +211,16 @@
       }
     },
     {
-      "id": "top-3-man-who-plotted-terror-attacks-jailed-for-20",
+      "id": "top-6-man-who-plotted-terror-attacks-jailed-for-20",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 2,
+      "rank": 5,
       "role": "card",
       "headline": "Man who plotted terror attacks jailed for 20 years",
       "summary": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T16:58:39.000Z",
+      "published_at": "2026-12-16T18:44:57.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/871e/live/df66ba40-f8fa-11f1-adb8-0dd6a3164cbe.jpg",
         "alt": "Man who plotted terror attacks jailed for 20 years",
@@ -181,91 +228,78 @@
       }
     },
     {
-      "id": "top-4-what-can-a-democrat-controlled-congress-do-with",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "What can a Democrat-controlled Congress do with Trump in the White House?",
-      "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-      "published_at": "2026-12-16T16:45:02.000Z",
-      "image": null
-    },
-    {
-      "id": "top-5-new-york-s-attorney-general-opens-investigation-into",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "New York’s Attorney General Opens Investigation Into Nvidia",
-      "summary": "The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
-      "published_at": "2026-12-16T15:20:40.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nvidia-lbvm/16met-nvidia-lbvm-mediumSquareAt3X.jpg",
-        "alt": "New York’s Attorney General Opens Investigation Into Nvidia",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-6-two-un-peacekeepers-killed-by-israeli-artillery-in",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T18:08:21.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
-        "alt": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-1-us-states-sue-openai-anthropic-and-google-to",
+      "id": "us-1-minnesota-seeks-arrest-of-immigration-agent-charged-over",
       "category": "us",
       "category_label": "US",
       "rank": 0,
       "role": "card",
-      "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "headline": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T18:25:15.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T19:26:16.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-        "alt": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
+        "alt": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
         "credit": "BBC News"
       }
     },
     {
-      "id": "us-2-justice-department-sues-houston-over-limits-on-ice",
+      "id": "us-2-no-trump-official-has-faced-the-grilling-lutnick",
       "category": "us",
       "category_label": "US",
       "rank": 1,
       "role": "card",
-      "headline": "Justice Department Sues Houston Over Limits on ICE Cooperation",
-      "summary": "The suit suggested that the Trump administration would try to prevent changes to immigration enforcement as Democrats take power in Texas.",
+      "headline": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+      "summary": "The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/us/doj-lawsuit-houston-ice-cooperation-restrictions.html",
-      "published_at": "2026-12-16T18:30:24.000Z",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+      "published_at": "2026-12-16T21:10:11.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-TX-houston-1-kpwf/16nat-TX-houston-1-kpwf-mediumSquareAt3X.jpg",
-        "alt": "Justice Department Sues Houston Over Limits on ICE Cooperation",
+        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-lutnick-cbhz/16dc-lutnick-cbhz-mediumSquareAt3X.jpg",
+        "alt": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-3-two-us-air-traffic-controllers-fired-for-leaving",
+      "id": "us-3-google-to-pay-record-1bn-over-pushing-ai",
       "category": "us",
       "category_label": "US",
       "rank": 2,
+      "role": "card",
+      "headline": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T21:15:58.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+        "alt": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-4-6-fatal-shootings-by-immigration-agents-where-the",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
+      "summary": "Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other high-profile shootings.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html",
+      "published_at": "2026-12-16T20:58:32.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-ice-cases-list-lvzf/16nat-ice-cases-list-lvzf-mediumSquareAt3X.jpg",
+        "alt": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-5-two-us-air-traffic-controllers-fired-for-leaving",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
       "role": "card",
       "headline": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
       "summary": "The US transportation department said that they had left work early on the night an Air Canada flight collided with a firefighting truck, killing the two pilots.",
@@ -279,70 +313,36 @@
       }
     },
     {
-      "id": "us-4-charges-in-pretti-killing-signal-democrats-new-fight",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Charges in Pretti Killing Signal Democrats’ New Fight on Immigration",
-      "summary": "Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html",
-      "published_at": "2026-12-16T18:23:49.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-pretti-accountability-1-hcvm/16nat-pretti-accountability-1-hcvm-mediumSquareAt3X.jpg",
-        "alt": "Charges in Pretti Killing Signal Democrats’ New Fight on Immigration",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-5-us-supreme-court-agrees-to-hear-trump-s",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T16:54:50.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-        "alt": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-6-mike-johnson-never-promised-you-it-would-be",
+      "id": "us-6-alaska-says-democrats-broke-no-laws-by-recruiting",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Mike Johnson Never Promised You It Would Be Pretty",
-      "summary": "The outgoing House speaker, whose tenure has been marked by dysfunction, division, and ceding of congressional power, presided over chaos in his chamber right until the bitter end.",
+      "headline": "Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan",
+      "summary": "A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html",
-      "published_at": "2026-12-16T18:19:43.000Z",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html",
+      "published_at": "2026-12-16T20:52:12.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-johnson-lkpf/16dc-johnson-lkpf-mediumSquareAt3X.jpg",
-        "alt": "Mike Johnson Never Promised You It Would Be Pretty",
+        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-peltola-campaign-1-cthp/16nat-peltola-campaign-1-cthp-mediumSquareAt3X.jpg",
+        "alt": "Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "world-1-us-envoys-kushner-and-witkoff-attend-largest-ukraine",
+      "id": "world-1-four-un-peacekeepers-killed-by-israeli-artillery-in",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T14:22:58.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T20:46:34.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-        "alt": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+        "alt": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
         "credit": "BBC News"
       }
     },
@@ -364,10 +364,44 @@
       }
     },
     {
-      "id": "world-3-france-s-national-rally-criticised-over-plan-to",
+      "id": "world-3-us-envoys-kushner-and-witkoff-attend-largest-ukraine",
       "category": "world",
       "category_label": "International",
       "rank": 2,
+      "role": "card",
+      "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T14:22:58.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+        "alt": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-4-us-supreme-court-agrees-to-hear-trump-s",
+      "category": "world",
+      "category_label": "International",
+      "rank": 3,
+      "role": "card",
+      "headline": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T21:25:11.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+        "alt": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-5-france-s-national-rally-criticised-over-plan-to",
+      "category": "world",
+      "category_label": "International",
+      "rank": 4,
       "role": "card",
       "headline": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
       "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
@@ -381,27 +415,10 @@
       }
     },
     {
-      "id": "world-4-florida-couple-charged-after-pet-raccoon-kills-baby",
+      "id": "world-6-survivors-struggle-to-find-help-as-sexual-violence",
       "category": "world",
       "category_label": "International",
-      "rank": 3,
-      "role": "card",
-      "headline": "Florida couple charged after pet raccoon kills baby at nursery",
-      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T17:46:06.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg",
-        "alt": "Florida couple charged after pet raccoon kills baby at nursery",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-5-survivors-struggle-to-find-help-as-sexual-violence",
-      "category": "world",
-      "category_label": "International",
-      "rank": 4,
+      "rank": 5,
       "role": "card",
       "headline": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
       "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of…",
@@ -415,36 +432,19 @@
       }
     },
     {
-      "id": "world-6-cuba-says-it-is-releasing-more-than-700",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T17:45:34.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
-        "alt": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "sports-1-welsh-clubs-not-a-serious-option-to-join",
+      "id": "sports-1-welsh-teams-not-a-serious-option-to-join",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Welsh clubs 'not a serious option' to join Prem",
-      "summary": "Welsh clubs joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+      "headline": "Welsh teams 'not a serious option' to join Prem",
+      "summary": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T18:28:51.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6f1d/live/795e8210-f976-11f1-be5f-ddde268a644a.jpg",
-        "alt": "Welsh clubs 'not a serious option' to join Prem",
+        "alt": "Welsh teams 'not a serious option' to join Prem",
         "credit": "BBC Sport"
       }
     },
@@ -466,16 +466,16 @@
       }
     },
     {
-      "id": "sports-3-espn-fc-women-s-rank-the-top-50",
+      "id": "sports-3-what-we-re-hearing-on-the-coaching-carousel",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "ESPN FC Women's Rank: The top 50 soccer players in the world",
-      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
+      "headline": "What we're hearing on the coaching carousel, the NFC East, more: Fowler and Graziano share NFL buzz",
+      "summary": "Will the Eagles really move on from Nick Sirianni? Which coordinators could get head coach interest? And could the Commanders jump the Giants?",
       "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-      "published_at": "2026-12-16T16:33:55.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026",
+      "published_at": "2026-12-16T19:47:37.000Z",
       "image": null
     },
     {
@@ -496,32 +496,32 @@
       }
     },
     {
-      "id": "sports-5-sources-texas-tech-could-forfeit-cfp-game-if",
+      "id": "sports-5-power-rankings-best-worst-teams-through-14-weeks",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
-      "summary": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while he is ruled ineligible by the NCAA, per sources.",
+      "headline": "Power Rankings: Best, worst teams through 14 weeks, plus shocking statistical rankings",
+      "summary": "How does every NFL team stack up? We made our 1-32 list.",
       "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50800050/sources-texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
-      "published_at": "2026-12-16T18:19:52.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats",
+      "published_at": "2026-12-16T19:47:36.000Z",
       "image": null
     },
     {
-      "id": "sports-6-newcastle-united-announce-plan-to-build-new-stadium",
+      "id": "sports-6-shock-exit-for-rock-but-doets-survives-double",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Newcastle United announce plan to build new stadium",
-      "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+      "headline": "Shock exit for Rock but Doets survives double trouble",
+      "summary": "Josh Rock suffers shock exit in the first round of the World Darts Championship as Kevin Doets survives some big trouble on his doubles to go through.",
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T13:03:29.000Z",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T17:06:55.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/49ac/live/975b3870-f94a-11f1-91f0-89536d3253f4.jpg",
-        "alt": "Newcastle United announce plan to build new stadium",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b3d2/live/893980a0-f96b-11f1-bfa6-13e94cc62d08.jpg",
+        "alt": "Shock exit for Rock but Doets survives double trouble",
         "credit": "BBC Sport"
       }
     },
@@ -543,61 +543,78 @@
       }
     },
     {
-      "id": "tech-2-google-s-hard-stance-on-ai-search-in",
+      "id": "tech-2-lg-tv-firmware-suggests-performance-tuned-for-reviews",
       "category": "tech",
       "category_label": "Tech",
       "rank": 1,
       "role": "card",
-      "headline": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "headline": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "published_at": "2026-12-16T17:49:10.000Z",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "published_at": "2026-12-16T19:46:55.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-        "alt": "Google’s hard stance on AI search in schools just cost it $1 billion",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
+        "alt": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-3-the-key-questions-us-commerce-secretary-lutnick-could",
+      "id": "tech-3-us-states-sue-openai-anthropic-and-google-to",
       "category": "tech",
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T14:30:12.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T19:05:16.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-        "alt": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+        "alt": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
         "credit": "BBC News"
       }
     },
     {
-      "id": "tech-4-china-says-donald-trump-and-xi-jinping-agreed",
+      "id": "tech-4-russia-lured-foreigners-to-fight-in-ukraine-using",
       "category": "tech",
       "category_label": "Tech",
       "rank": 3,
       "role": "card",
-      "headline": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "headline": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "published_at": "2026-12-16T15:14:56.000Z",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "published_at": "2026-12-16T18:47:34.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
-        "alt": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
+        "alt": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-5-jensen-huang-nvidia-ceo-admitted-sex-with-more",
+      "id": "tech-5-states-sue-a-i-companies-over-ultrahazardous-activity",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
+      "role": "card",
+      "headline": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+      "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "published_at": "2026-12-16T21:10:09.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
+        "alt": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "tech-6-jensen-huang-nvidia-ceo-admitted-sex-with-more",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 5,
       "role": "card",
       "headline": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
       "summary": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
@@ -611,53 +628,36 @@
       }
     },
     {
-      "id": "tech-6-states-sue-a-i-companies-over-ultrahazardous-activity",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 5,
-      "role": "card",
-      "headline": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
-      "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
-      "published_at": "2026-12-16T16:58:15.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
-        "alt": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-1-toxic-gases-and-diesel-leaks-under-trump-polluters",
+      "id": "business-1-jpmorgan-closed-trump-s-accounts-over-jan-6",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-      "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "headline": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
+      "summary": "Federal prosecutors released new details of bank’s 2021 decision to shutter Mr. Trump’s accounts, which they say did not break federal law.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "published_at": "2026-12-16T17:32:12.000Z",
+      "url": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
+      "published_at": "2026-12-16T21:27:10.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/00cli-pollution-enforcement-stillpromo/00cli-pollution-enforcement-stillpromo-mediumSquareAt3X.jpg",
-        "alt": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-jpmorgan-trump-wvcf/16biz-jpmorgan-trump-wvcf-mediumSquareAt3X.jpg",
+        "alt": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-2-google-agrees-to-pay-1-billion-and-let",
+      "id": "business-2-abc-extends-jimmy-kimmel-live-for-another-year",
       "category": "business",
       "category_label": "Business",
       "rank": 1,
       "role": "card",
-      "headline": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-      "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+      "headline": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
+      "summary": "The late-night host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-      "published_at": "2026-12-16T17:57:16.000Z",
+      "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+      "published_at": "2026-12-16T20:13:49.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
-        "alt": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+        "url": "https://static01.nyt.com/images/2026/12/14/multimedia/00biz-kimmel-hfo-02-mbjz/00biz-kimmel-hfo-02-mbjz-mediumSquareAt3X.jpg",
+        "alt": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
         "credit": "The New York Times"
       }
     },
@@ -696,36 +696,36 @@
       }
     },
     {
-      "id": "business-5-federal-prosecutors-narrow-investigation-into-dodgers-owner-mark",
+      "id": "business-5-google-agrees-to-pay-1-billion-and-let",
       "category": "business",
       "category_label": "Business",
       "rank": 4,
       "role": "card",
-      "headline": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
-      "summary": "Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not appear to have been sent a similar letter.",
+      "headline": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
-      "published_at": "2026-12-16T17:08:50.000Z",
+      "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "published_at": "2026-12-16T20:56:02.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-Walter-DOJ-kbfp/16biz-Walter-DOJ-kbfp-mediumSquareAt3X.jpg",
-        "alt": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
+        "url": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
+        "alt": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-6-new-bbc-licence-fee-plan-for-every-household",
+      "id": "business-6-travelodge-criticised-for-ending-bookings-for-rough-sleepers",
       "category": "business",
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "New BBC licence fee plan for every household set out by Nandy",
-      "summary": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
+      "headline": "Travelodge criticised for ending bookings for rough sleepers",
+      "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T18:20:26.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T14:12:01.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/38ce/live/459dd750-f953-11f1-a11e-7d1d67700488.jpg",
-        "alt": "New BBC licence fee plan for every household set out by Nandy",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
+        "alt": "Travelodge criticised for ending bookings for rough sleepers",
         "credit": "BBC News"
       }
     }

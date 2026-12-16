@@ -1,16 +1,5 @@
 {
-  "schema": "today/v1",
-  "generated_at": "2026-12-16T09:41:12.097Z",
-  "edition_date": "2026-12-16",
-  "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-16T09:41:10.788Z",
-  "story_count": 36,
-  "lead_story_id": "top-1-trump-brings-the-g20-into-his-world-on",
-  "refresh": {
-    "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
-    "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
-    "github_url": "https://github.com/prashanthkondedath/live-feed/blob/main/today.json"
-  },
+  "attribution": "Headlines, summaries, timestamps and photos come from the publishers' public RSS feeds listed in sources[]; each item links to the original story at item.url. Photos remain the publishers' copyright — credit item.source wherever a photo is shown.",
   "categories": [
     {
       "id": "top",
@@ -49,17 +38,621 @@
       "story_count": 6
     }
   ],
+  "edition_as_of": "2026-12-16T12:41:19.495Z",
+  "edition_date": "2026-12-16",
+  "generated_at": "2026-12-16T12:41:21.548Z",
+  "items": [
+    {
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "headline": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+      "id": "top-1-katie-razzall-the-new-150-fee-for-the",
+      "image": {
+        "alt": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg"
+      },
+      "published_at": "2026-12-16T10:24:10.000Z",
+      "rank": 0,
+      "role": "lead",
+      "source": "BBC News",
+      "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "headline": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+      "id": "top-2-the-nvidia-scandal-and-a-i-are-disrupting",
+      "image": {
+        "alt": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+        "credit": "The New York Times",
+        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-china-zftk/15dc-g20-china-zftk-mediumSquareAt3X.jpg"
+      },
+      "published_at": "2026-12-16T03:09:35.000Z",
+      "rank": 1,
+      "role": "card",
+      "source": "The New York Times",
+      "summary": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html"
+    },
+    {
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "headline": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+      "id": "top-3-trump-brings-the-g20-into-his-world-on",
+      "image": {
+        "alt": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+        "credit": "The New York Times",
+        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-trump-top-bpjz/15dc-trump-top-bpjz-mediumSquareAt3X.jpg"
+      },
+      "published_at": "2026-12-16T02:47:48.000Z",
+      "rank": 2,
+      "role": "card",
+      "source": "The New York Times",
+      "summary": "President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html"
+    },
+    {
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "headline": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "id": "top-4-officer-charged-with-murder-in-death-of-alex",
+      "image": null,
+      "published_at": "2026-12-16T12:21:39.000Z",
+      "rank": 3,
+      "role": "card",
+      "source": "NPR",
+      "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
+    },
+    {
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "headline": "On Trump’s G20 Stage, Europe Remained in the Wings",
+      "id": "top-5-on-trump-s-g20-stage-europe-remained-in",
+      "image": {
+        "alt": "On Trump’s G20 Stage, Europe Remained in the Wings",
+        "credit": "The New York Times",
+        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-G20-Europe-01-bwkf/16int-G20-Europe-01-bwkf-mediumSquareAt3X.jpg"
+      },
+      "published_at": "2026-12-16T10:11:10.000Z",
+      "rank": 4,
+      "role": "card",
+      "source": "The New York Times",
+      "summary": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html"
+    },
+    {
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "headline": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+      "id": "top-6-west-ham-co-owner-david-sullivan-faces-new",
+      "image": {
+        "alt": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg"
+      },
+      "published_at": "2026-12-15T22:00:03.000Z",
+      "rank": 5,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "us",
+      "category_label": "US",
+      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "id": "us-1-trump-closes-g20-summit-saying-putin-wants-a",
+      "image": {
+        "alt": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"
+      },
+      "published_at": "2026-12-16T10:02:36.000Z",
+      "rank": 0,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "us",
+      "category_label": "US",
+      "headline": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
+      "id": "us-2-diane-rehm-former-npr-host-on-choosing-medically",
+      "image": {
+        "alt": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
+        "credit": "The New York Times",
+        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/00nat-rehm-promo-cwfk/00nat-rehm-promo-cwfk-mediumSquareAt3X.jpg"
+      },
+      "published_at": "2026-12-16T11:45:27.000Z",
+      "rank": 1,
+      "role": "card",
+      "source": "The New York Times",
+      "summary": "The former NPR talk-show host still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.",
+      "url": "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html"
+    },
+    {
+      "category": "us",
+      "category_label": "US",
+      "headline": "Is Turning Point USA at Its Own Turning Point?",
+      "id": "us-3-is-turning-point-usa-at-its-own-turning",
+      "image": {
+        "alt": "Is Turning Point USA at Its Own Turning Point?",
+        "credit": "The New York Times",
+        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-turningpoint-pckm/16nat-turningpoint-pckm-mediumSquareAt3X.jpg"
+      },
+      "published_at": "2026-12-16T10:03:36.000Z",
+      "rank": 2,
+      "role": "card",
+      "source": "The New York Times",
+      "summary": "As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html"
+    },
+    {
+      "category": "us",
+      "category_label": "US",
+      "headline": "Divisions over Ukraine overshadow Trump's G20 summit",
+      "id": "us-4-divisions-over-ukraine-overshadow-trump-s-g20-summit",
+      "image": {
+        "alt": "Divisions over Ukraine overshadow Trump's G20 summit",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0f81/live/268b4690-f8ef-11f1-8a7e-61ae51f7b93a.jpg"
+      },
+      "published_at": "2026-12-16T02:02:13.000Z",
+      "rank": 3,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "us",
+      "category_label": "US",
+      "headline": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
+      "id": "us-5-china-s-glowing-review-of-the-trump-xi",
+      "image": {
+        "alt": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
+        "credit": "The New York Times",
+        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-china-readout-lpkz/15g20-live-china-readout-lpkz-mediumSquareAt3X.jpg"
+      },
+      "published_at": "2026-12-16T09:01:49.000Z",
+      "rank": 4,
+      "role": "card",
+      "source": "The New York Times",
+      "summary": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.",
+      "url": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html"
+    },
+    {
+      "category": "us",
+      "category_label": "US",
+      "headline": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+      "id": "us-6-screwed-up-situation-firm-tied-to-lutnick-has",
+      "image": null,
+      "published_at": "2026-12-16T10:00:00.000Z",
+      "rank": 5,
+      "role": "card",
+      "source": "NPR",
+      "summary": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine"
+    },
+    {
+      "category": "world",
+      "category_label": "International",
+      "headline": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+      "id": "world-1-us-envoys-kushner-and-witkoff-attend-russia-ukraine",
+      "image": {
+        "alt": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6f6d/live/a586e1b0-f931-11f1-a6e4-e9bb739c70df.jpg"
+      },
+      "published_at": "2026-12-16T11:36:02.000Z",
+      "rank": 0,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "world",
+      "category_label": "International",
+      "headline": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "id": "world-2-survivors-struggle-to-find-help-as-sexual-violence",
+      "image": {
+        "alt": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+        "credit": "The Guardian",
+        "url": "https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=700&quality=85&auto=format&fit=max&s=a34449f589258005fe0917ee19c64944"
+      },
+      "published_at": "2026-12-15T05:00:12.000Z",
+      "rank": 1,
+      "role": "card",
+      "source": "The Guardian",
+      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of…",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report"
+    },
+    {
+      "category": "world",
+      "category_label": "International",
+      "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "id": "world-3-russia-and-ukraine-begin-largest-prisoner-exchange-of",
+      "image": {
+        "alt": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
+      },
+      "published_at": "2026-12-15T21:32:38.000Z",
+      "rank": 2,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "world",
+      "category_label": "International",
+      "headline": "Morocco appoints first ambassador to Israel to deepen ties",
+      "id": "world-4-morocco-appoints-first-ambassador-to-israel-to-deepen",
+      "image": {
+        "alt": "Morocco appoints first ambassador to Israel to deepen ties",
+        "credit": "The Guardian",
+        "url": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=700&quality=85&auto=format&fit=max&s=eff19b18f841120057b8ca8cbd326a34"
+      },
+      "published_at": "2026-12-14T22:54:23.000Z",
+      "rank": 3,
+      "role": "card",
+      "source": "The Guardian",
+      "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after…",
+      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+    },
+    {
+      "category": "world",
+      "category_label": "International",
+      "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "id": "world-5-point-at-which-humans-can-no-longer-keep",
+      "image": {
+        "alt": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg"
+      },
+      "published_at": "2026-12-15T18:02:43.000Z",
+      "rank": 4,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "world",
+      "category_label": "International",
+      "headline": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "id": "world-6-seeing-leonardo-da-vinci-s-last-supper-to",
+      "image": {
+        "alt": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6bde/live/fe0f1160-f8b7-11f1-906a-7134ca70d12f.jpg"
+      },
+      "published_at": "2026-12-15T19:32:53.000Z",
+      "rank": 5,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "sports",
+      "category_label": "Sports",
+      "headline": "Newcastle United announce plan to build new stadium",
+      "id": "sports-1-newcastle-united-announce-plan-to-build-new-stadium",
+      "image": {
+        "alt": "Newcastle United announce plan to build new stadium",
+        "credit": "BBC Sport",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/49ac/live/975b3870-f94a-11f1-91f0-89536d3253f4.jpg"
+      },
+      "published_at": "2026-12-16T12:24:05.000Z",
+      "rank": 0,
+      "role": "card",
+      "source": "BBC Sport",
+      "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "sports",
+      "category_label": "Sports",
+      "headline": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+      "id": "sports-2-nonsense-clubs-frustrated-by-potential-man-city-january",
+      "image": {
+        "alt": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+        "credit": "BBC Sport",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg"
+      },
+      "published_at": "2026-12-16T11:31:58.000Z",
+      "rank": 1,
+      "role": "card",
+      "source": "BBC Sport",
+      "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "sports",
+      "category_label": "Sports",
+      "headline": "Baker becomes IPL's most expensive England player & Stokes returns",
+      "id": "sports-3-baker-becomes-ipl-s-most-expensive-england-player",
+      "image": {
+        "alt": "Baker becomes IPL's most expensive England player & Stokes returns",
+        "credit": "BBC Sport",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7c4c/live/99976670-f942-11f1-a177-cdd300155b36.jpg"
+      },
+      "published_at": "2026-12-16T09:14:47.000Z",
+      "rank": 2,
+      "role": "card",
+      "source": "BBC Sport",
+      "summary": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "sports",
+      "category_label": "Sports",
+      "headline": "House passes amended Protect College Sports Act in bid to 'restore stability'",
+      "id": "sports-4-house-passes-amended-protect-college-sports-act-in",
+      "image": null,
+      "published_at": "2026-12-16T07:29:06.000Z",
+      "rank": 3,
+      "role": "card",
+      "source": "ESPN",
+      "summary": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law.",
+      "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability"
+    },
+    {
+      "category": "sports",
+      "category_label": "Sports",
+      "headline": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
+      "id": "sports-5-cfp-status-of-texas-tech-qb-castellanos-in",
+      "image": null,
+      "published_at": "2026-12-16T07:29:07.000Z",
+      "rank": 4,
+      "role": "card",
+      "source": "ESPN",
+      "summary": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 college athletes to be eligible.",
+      "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question"
+    },
+    {
+      "category": "sports",
+      "category_label": "Sports",
+      "headline": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "id": "sports-6-from-man-utd-exit-to-a-good-moment",
+      "image": {
+        "alt": "From Man Utd exit to a 'good moment' - what Amorim did next",
+        "credit": "BBC Sport",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png"
+      },
+      "published_at": "2026-12-16T07:28:27.000Z",
+      "rank": 5,
+      "role": "card",
+      "source": "BBC Sport",
+      "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "tech",
+      "category_label": "Tech",
+      "headline": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "id": "tech-1-australian-retail-giant-woolworths-says-hacked-websites-will",
+      "image": {
+        "alt": "Australian retail giant Woolworths says hacked websites will be down until next year",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg"
+      },
+      "published_at": "2026-12-16T07:42:40.000Z",
+      "rank": 0,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "tech",
+      "category_label": "Tech",
+      "headline": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "id": "tech-2-chatgpt-helped-a-man-fight-airbnb-but-his",
+      "image": {
+        "alt": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+        "credit": "Ars Technica",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
+      },
+      "published_at": "2026-12-16T12:15:53.000Z",
+      "rank": 1,
+      "role": "card",
+      "source": "Ars Technica",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+    },
+    {
+      "category": "tech",
+      "category_label": "Tech",
+      "headline": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "id": "tech-3-deepfake-among-100-new-ai-terms-developed-for",
+      "image": {
+        "alt": "'Deepfake' among 100 new AI terms developed for BSL users",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg"
+      },
+      "published_at": "2026-12-16T06:21:05.000Z",
+      "rank": 2,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "tech",
+      "category_label": "Tech",
+      "headline": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "id": "tech-4-2-white-house-aides-played-role-in-helping",
+      "image": {
+        "alt": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+        "credit": "The New York Times",
+        "url": "https://static01.nyt.com/images/2026/12/11/multimedia/00biz-nvidia-board1-vwzl/00biz-nvidia-board1-vwzl-mediumSquareAt3X-v3.jpg"
+      },
+      "published_at": "2026-12-15T02:29:27.000Z",
+      "rank": 3,
+      "role": "card",
+      "source": "The New York Times",
+      "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
+      "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+    },
+    {
+      "category": "tech",
+      "category_label": "Tech",
+      "headline": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "id": "tech-5-fda-approves-unproven-blood-test-for-multiple-cancers",
+      "image": {
+        "alt": "FDA approves unproven blood test for multiple cancers; experts wary",
+        "credit": "Ars Technica",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg"
+      },
+      "published_at": "2026-12-15T23:33:33.000Z",
+      "rank": 4,
+      "role": "card",
+      "source": "Ars Technica",
+      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+    },
+    {
+      "category": "tech",
+      "category_label": "Tech",
+      "headline": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+      "id": "tech-6-privately-held-start-ups-like-openai-are-making",
+      "image": {
+        "alt": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+        "credit": "The New York Times",
+        "url": "https://static01.nyt.com/images/2026/12/04/business/00private-markets/00private-markets-mediumSquareAt3X.png"
+      },
+      "published_at": "2026-12-15T11:03:14.000Z",
+      "rank": 5,
+      "role": "card",
+      "source": "The New York Times",
+      "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+      "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html"
+    },
+    {
+      "category": "business",
+      "category_label": "Business",
+      "headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "id": "business-1-uk-inflation-rate-holds-steady-as-cheaper-fuel",
+      "image": {
+        "alt": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg"
+      },
+      "published_at": "2026-12-16T09:11:30.000Z",
+      "rank": 0,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "business",
+      "category_label": "Business",
+      "headline": "How to Protect Your Private Information From Hackers",
+      "id": "business-2-how-to-protect-your-private-information-from-hackers",
+      "image": {
+        "alt": "How to Protect Your Private Information From Hackers",
+        "credit": "The New York Times",
+        "url": "https://static01.nyt.com/images/2026/12/14/multimedia/00inv-ransomware-service2-qlmk/00inv-ransomware-service2-qlmk-mediumSquareAt3X.jpg"
+      },
+      "published_at": "2026-12-16T10:04:28.000Z",
+      "rank": 1,
+      "role": "card",
+      "source": "The New York Times",
+      "summary": "You can’t prevent data breaches, but you can try to limit your exposure.",
+      "url": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html"
+    },
+    {
+      "category": "business",
+      "category_label": "Business",
+      "headline": "What is happening to UK prices?",
+      "id": "business-3-what-is-happening-to-uk-prices",
+      "image": {
+        "alt": "What is happening to UK prices?",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg"
+      },
+      "published_at": "2026-12-16T12:28:25.000Z",
+      "rank": 2,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "business",
+      "category_label": "Business",
+      "headline": "How Nvidia’s Chips Transformed A.I. Technology",
+      "id": "business-4-how-nvidia-s-chips-transformed-a-i-technology",
+      "image": null,
+      "published_at": "2026-12-16T10:06:29.000Z",
+      "rank": 3,
+      "role": "card",
+      "source": "The New York Times",
+      "summary": "Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.",
+      "url": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html"
+    },
+    {
+      "category": "business",
+      "category_label": "Business",
+      "headline": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
+      "id": "business-5-families-of-sailors-killed-in-the-strait-of",
+      "image": {
+        "alt": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
+        "credit": "The New York Times",
+        "url": "https://static01.nyt.com/images/2026/12/14/multimedia/00biz-hormuz-deaths-accountability-20-tcwg/00biz-hormuz-deaths-accountability-20-tcwg-mediumSquareAt3X.jpg"
+      },
+      "published_at": "2026-12-16T11:42:17.000Z",
+      "rank": 4,
+      "role": "card",
+      "source": "The New York Times",
+      "summary": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
+      "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html"
+    },
+    {
+      "category": "business",
+      "category_label": "Business",
+      "headline": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "id": "business-6-the-range-wilko-and-homebase-warn-customer-data",
+      "image": {
+        "alt": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+        "credit": "BBC News",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg"
+      },
+      "published_at": "2026-12-16T12:01:59.000Z",
+      "rank": 5,
+      "role": "card",
+      "source": "BBC News",
+      "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "lead_story_id": "top-1-katie-razzall-the-new-150-fee-for-the",
+  "refresh": {
+    "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
+    "github_url": "https://github.com/prashanthkondedath/live-feed/blob/main/today.json",
+    "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json"
+  },
+  "schema": "today/v1",
   "sections": [
     {
       "id": "top",
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-some-clarity-over-licence-fee-but-questions-remain",
-        "top-3-morning-news-brief",
-        "top-4-tech-titans-billionaires-and-shakira-miami-embraces-its",
-        "top-5-west-ham-co-owner-david-sullivan-faces-new",
-        "top-6-pretti-case-will-be-a-battle-over-state"
+        "top-2-the-nvidia-scandal-and-a-i-are-disrupting",
+        "top-3-trump-brings-the-g20-into-his-world-on",
+        "top-4-officer-charged-with-murder-in-death-of-alex",
+        "top-5-on-trump-s-g20-stage-europe-remained-in",
+        "top-6-west-ham-co-owner-david-sullivan-faces-new"
       ]
     },
     {
@@ -68,11 +661,11 @@
       "story_count": 6,
       "story_ids": [
         "us-1-trump-closes-g20-summit-saying-putin-wants-a",
-        "us-2-china-s-glowing-review-of-the-trump-xi",
-        "us-3-stolen-nvidia-chips-worth-200-million-are-recovered",
-        "us-4-us-immigration-agent-charged-with-murder-over-alex",
-        "us-5-mackenzie-scott-gives-record-1-billion-to-feeding",
-        "us-6-russia-and-ukraine-say-they-ve-exchanged-500"
+        "us-2-diane-rehm-former-npr-host-on-choosing-medically",
+        "us-3-is-turning-point-usa-at-its-own-turning",
+        "us-4-divisions-over-ukraine-overshadow-trump-s-g20-summit",
+        "us-5-china-s-glowing-review-of-the-trump-xi",
+        "us-6-screwed-up-situation-firm-tied-to-lutnick-has"
       ]
     },
     {
@@ -80,11 +673,11 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-russia-and-ukraine-begin-largest-prisoner-exchange-of",
+        "world-1-us-envoys-kushner-and-witkoff-attend-russia-ukraine",
         "world-2-survivors-struggle-to-find-help-as-sexual-violence",
-        "world-3-point-at-which-humans-can-no-longer-keep",
+        "world-3-russia-and-ukraine-begin-largest-prisoner-exchange-of",
         "world-4-morocco-appoints-first-ambassador-to-israel-to-deepen",
-        "world-5-afd-premier-plans-office-to-organise-remigration-from",
+        "world-5-point-at-which-humans-can-no-longer-keep",
         "world-6-seeing-leonardo-da-vinci-s-last-supper-to"
       ]
     },
@@ -93,12 +686,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-from-man-utd-exit-to-a-good-moment",
-        "sports-2-cherki-s-perfect-response-serves-as-reminder-of",
-        "sports-3-stokes-signed-pathirana-breaks-ipl-auction-record",
+        "sports-1-newcastle-united-announce-plan-to-build-new-stadium",
+        "sports-2-nonsense-clubs-frustrated-by-potential-man-city-january",
+        "sports-3-baker-becomes-ipl-s-most-expensive-england-player",
         "sports-4-house-passes-amended-protect-college-sports-act-in",
         "sports-5-cfp-status-of-texas-tech-qb-castellanos-in",
-        "sports-6-the-visually-impaired-climbing-nerd-with-new-summit"
+        "sports-6-from-man-utd-exit-to-a-good-moment"
       ]
     },
     {
@@ -107,11 +700,11 @@
       "story_count": 6,
       "story_ids": [
         "tech-1-australian-retail-giant-woolworths-says-hacked-websites-will",
-        "tech-2-fda-approves-unproven-blood-test-for-multiple-cancers",
+        "tech-2-chatgpt-helped-a-man-fight-airbnb-but-his",
         "tech-3-deepfake-among-100-new-ai-terms-developed-for",
         "tech-4-2-white-house-aides-played-role-in-helping",
-        "tech-5-privately-held-start-ups-like-openai-are-making",
-        "tech-6-texas-lawmakers-beg-trump-for-operation-warp-speed"
+        "tech-5-fda-approves-unproven-blood-test-for-multiple-cancers",
+        "tech-6-privately-held-start-ups-like-openai-are-making"
       ]
     },
     {
@@ -119,642 +712,45 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-government-to-propose-150-fee-on-all-households",
-        "business-2-the-key-questions-us-commerce-secretary-lutnick-could",
-        "business-3-jensen-huang-nvidia-ceo-admitted-sex-with-more",
-        "business-4-tesco-plans-grocery-deliveries-by-drone",
-        "business-5-trump-to-be-deposed-in-bbc-case-in",
-        "business-6-kourtney-kardashian-barker-s-lemme-supplement-brand-sold"
+        "business-1-uk-inflation-rate-holds-steady-as-cheaper-fuel",
+        "business-2-how-to-protect-your-private-information-from-hackers",
+        "business-3-what-is-happening-to-uk-prices",
+        "business-4-how-nvidia-s-chips-transformed-a-i-technology",
+        "business-5-families-of-sailors-killed-in-the-strait-of",
+        "business-6-the-range-wilko-and-homebase-warn-customer-data"
       ]
-    }
-  ],
-  "items": [
-    {
-      "id": "top-1-trump-brings-the-g20-into-his-world-on",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 0,
-      "role": "lead",
-      "headline": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
-      "summary": "President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
-      "published_at": "2026-12-16T02:47:48.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-trump-top-bpjz/15dc-trump-top-bpjz-mediumSquareAt3X.jpg",
-        "alt": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-2-some-clarity-over-licence-fee-but-questions-remain",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 1,
-      "role": "card",
-      "headline": "Some clarity over licence fee but questions remain for BBC and Burnham",
-      "summary": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T08:18:35.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/81fe/live/2b2a8f10-f92d-11f1-8195-9b194497d3ab.jpg",
-        "alt": "Some clarity over licence fee but questions remain for BBC and Burnham",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "top-3-morning-news-brief",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "Morning news brief",
-      "summary": "Border Patrol agent charged with murder in killing of Alex Pretti, Trump-hosted G20 summit wraps up, Ukraine and Russia to swap over a thousand prisoners.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
-      "published_at": "2026-12-16T09:03:06.000Z",
-      "image": null
-    },
-    {
-      "id": "top-4-tech-titans-billionaires-and-shakira-miami-embraces-its",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight",
-      "summary": "As world leaders meet, power players in finance and other fields are packing parallel events that showcase Miami as a growing center of gravity for the ultrarich.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html",
-      "published_at": "2026-12-15T17:52:22.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-miami-scene-SWAP-01-gzhv/15nat-miami-scene-SWAP-01-gzhv-mediumSquareAt3X.jpg",
-        "alt": "Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-5-west-ham-co-owner-david-sullivan-faces-new",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
-      "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T22:00:03.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
-        "alt": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "top-6-pretti-case-will-be-a-battle-over-state",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
-      "summary": "The criminal case against an agent who fatally shot Alex Pretti confronts one of the toughest challenges for a prosecutor.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html",
-      "published_at": "2026-12-16T03:16:51.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-pretti-legal-mvgz/15nat-pretti-legal-mvgz-mediumSquareAt3X.jpg",
-        "alt": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-1-trump-closes-g20-summit-saying-putin-wants-a",
-      "category": "us",
-      "category_label": "US",
-      "rank": 0,
-      "role": "card",
-      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T05:53:15.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
-        "alt": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-2-china-s-glowing-review-of-the-trump-xi",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
-      "summary": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html",
-      "published_at": "2026-12-16T09:01:49.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-china-readout-lpkz/15g20-live-china-readout-lpkz-mediumSquareAt3X.jpg",
-        "alt": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-stolen-nvidia-chips-worth-200-million-are-recovered",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
-      "summary": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
-      "published_at": "2026-12-16T07:15:03.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-chips-theft-ljzq/16xp-chips-theft-ljzq-mediumSquareAt3X.jpg",
-        "alt": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-4-us-immigration-agent-charged-with-murder-over-alex",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "US immigration agent charged with murder over Alex Pretti shooting",
-      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T00:07:01.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
-        "alt": "US immigration agent charged with murder over Alex Pretti shooting",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-5-mackenzie-scott-gives-record-1-billion-to-feeding",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
-      "summary": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
-      "published_at": "2026-12-16T03:48:29.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-donation-vhwj/15xp-donation-vhwj-mediumSquareAt3X.jpg",
-        "alt": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-6-russia-and-ukraine-say-they-ve-exchanged-500",
-      "category": "us",
-      "category_label": "US",
-      "rank": 5,
-      "role": "card",
-      "headline": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-      "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-      "published_at": "2026-12-16T06:48:18.000Z",
-      "image": null
-    },
-    {
-      "id": "world-1-russia-and-ukraine-begin-largest-prisoner-exchange-of",
-      "category": "world",
-      "category_label": "International",
-      "rank": 0,
-      "role": "card",
-      "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T21:32:38.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
-        "alt": "Russia and Ukraine begin largest prisoner exchange of the war",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-2-survivors-struggle-to-find-help-as-sexual-violence",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
-      "role": "card",
-      "headline": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of…",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "published_at": "2026-12-15T05:00:12.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=700&quality=85&auto=format&fit=max&s=a34449f589258005fe0917ee19c64944",
-        "alt": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-        "credit": "The Guardian"
-      }
-    },
-    {
-      "id": "world-3-point-at-which-humans-can-no-longer-keep",
-      "category": "world",
-      "category_label": "International",
-      "rank": 2,
-      "role": "card",
-      "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T18:02:43.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
-        "alt": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-4-morocco-appoints-first-ambassador-to-israel-to-deepen",
-      "category": "world",
-      "category_label": "International",
-      "rank": 3,
-      "role": "card",
-      "headline": "Morocco appoints first ambassador to Israel to deepen ties",
-      "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after…",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-      "published_at": "2026-12-14T22:54:23.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=700&quality=85&auto=format&fit=max&s=eff19b18f841120057b8ca8cbd326a34",
-        "alt": "Morocco appoints first ambassador to Israel to deepen ties",
-        "credit": "The Guardian"
-      }
-    },
-    {
-      "id": "world-5-afd-premier-plans-office-to-organise-remigration-from",
-      "category": "world",
-      "category_label": "International",
-      "rank": 4,
-      "role": "card",
-      "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T17:02:38.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
-        "alt": "AfD premier plans office to organise 'remigration' from eastern German state",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-6-seeing-leonardo-da-vinci-s-last-supper-to",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T19:32:53.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6bde/live/fe0f1160-f8b7-11f1-906a-7134ca70d12f.jpg",
-        "alt": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "sports-1-from-man-utd-exit-to-a-good-moment",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 0,
-      "role": "card",
-      "headline": "From Man Utd exit to a 'good moment' - what Amorim did next",
-      "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T07:28:27.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png",
-        "alt": "From Man Utd exit to a 'good moment' - what Amorim did next",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-2-cherki-s-perfect-response-serves-as-reminder-of",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 1,
-      "role": "card",
-      "headline": "Cherki's perfect response serves as reminder of magical talent",
-      "summary": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T23:20:06.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3add/live/243f5cc0-f8d9-11f1-8709-8773894d26e4.jpg",
-        "alt": "Cherki's perfect response serves as reminder of magical talent",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-3-stokes-signed-pathirana-breaks-ipl-auction-record",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "Stokes signed & Pathirana breaks IPL auction record",
-      "summary": "Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes the record signing in an Indian Premier League auction.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T09:14:47.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d5ac/live/b651a530-f92b-11f1-93c6-db28be1b7370.jpg",
-        "alt": "Stokes signed & Pathirana breaks IPL auction record",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-4-house-passes-amended-protect-college-sports-act-in",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 3,
-      "role": "card",
-      "headline": "House passes amended Protect College Sports Act in bid to 'restore stability'",
-      "summary": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
-      "published_at": "2026-12-16T07:29:06.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-5-cfp-status-of-texas-tech-qb-castellanos-in",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
-      "summary": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 college athletes to be eligible.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
-      "published_at": "2026-12-16T07:29:07.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-6-the-visually-impaired-climbing-nerd-with-new-summit",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "The visually impaired 'climbing nerd' with new summit to scale",
-      "summary": "Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T06:44:15.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ab6e/live/fa6a8b50-f873-11f1-a11e-7d1d67700488.jpg",
-        "alt": "The visually impaired 'climbing nerd' with new summit to scale",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "tech-1-australian-retail-giant-woolworths-says-hacked-websites-will",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 0,
-      "role": "card",
-      "headline": "Australian retail giant Woolworths says hacked websites will be down until next year",
-      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T07:42:40.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
-        "alt": "Australian retail giant Woolworths says hacked websites will be down until next year",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "tech-2-fda-approves-unproven-blood-test-for-multiple-cancers",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 1,
-      "role": "card",
-      "headline": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "published_at": "2026-12-15T23:33:33.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
-        "alt": "FDA approves unproven blood test for multiple cancers; experts wary",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "tech-3-deepfake-among-100-new-ai-terms-developed-for",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 2,
-      "role": "card",
-      "headline": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T06:21:05.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
-        "alt": "'Deepfake' among 100 new AI terms developed for BSL users",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "tech-4-2-white-house-aides-played-role-in-helping",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 3,
-      "role": "card",
-      "headline": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-      "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-      "published_at": "2026-12-15T02:29:27.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/11/multimedia/00biz-nvidia-board1-vwzl/00biz-nvidia-board1-vwzl-mediumSquareAt3X-v3.jpg",
-        "alt": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "tech-5-privately-held-start-ups-like-openai-are-making",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 4,
-      "role": "card",
-      "headline": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-      "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-      "published_at": "2026-12-15T11:03:14.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/04/business/00private-markets/00private-markets-mediumSquareAt3X.png",
-        "alt": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "tech-6-texas-lawmakers-beg-trump-for-operation-warp-speed",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 5,
-      "role": "card",
-      "headline": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-      "summary": "Cases of the parasitic flies have tripled since the start of November.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-      "published_at": "2026-12-15T19:44:38.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png",
-        "alt": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "business-1-government-to-propose-150-fee-on-all-households",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 0,
-      "role": "card",
-      "headline": "Government to propose £150 fee on all households to fund BBC",
-      "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T09:09:25.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
-        "alt": "Government to propose £150 fee on all households to fund BBC",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-2-the-key-questions-us-commerce-secretary-lutnick-could",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 1,
-      "role": "card",
-      "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T05:55:59.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-        "alt": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-3-jensen-huang-nvidia-ceo-admitted-sex-with-more",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 2,
-      "role": "card",
-      "headline": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-      "summary": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-      "published_at": "2026-12-16T00:12:24.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-intel-nvidia-kbfg/15dc-intel-nvidia-kbfg-mediumSquareAt3X.jpg",
-        "alt": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-4-tesco-plans-grocery-deliveries-by-drone",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 3,
-      "role": "card",
-      "headline": "Tesco plans grocery deliveries by drone",
-      "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T07:44:32.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8a48/live/92822700-f927-11f1-8195-9b194497d3ab.jpg",
-        "alt": "Tesco plans grocery deliveries by drone",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-5-trump-to-be-deposed-in-bbc-case-in",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
-      "role": "card",
-      "headline": "Trump to Be Deposed in BBC Case in January",
-      "summary": "The plan for the president to give deposition testimony on Jan. 19 and 20 resolved a monthslong fight over scheduling.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html",
-      "published_at": "2026-12-15T22:52:17.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-trump-deposition-cmtp/15biz-trump-deposition-cmtp-mediumSquareAt3X.jpg",
-        "alt": "Trump to Be Deposed in BBC Case in January",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-6-kourtney-kardashian-barker-s-lemme-supplement-brand-sold",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 5,
-      "role": "card",
-      "headline": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T03:00:46.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c0b2/live/a351f390-f921-11f1-8195-9b194497d3ab.jpg",
-        "alt": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-        "credit": "BBC News"
-      }
     }
   ],
   "sources": [
     {
-      "name": "The New York Times",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+      "name": "The New York Times"
     },
     {
-      "name": "BBC News",
-      "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+      "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "name": "BBC News"
     },
     {
-      "name": "NPR",
-      "feed_url": "https://feeds.npr.org/1001/rss.xml"
+      "feed_url": "https://feeds.npr.org/1001/rss.xml",
+      "name": "NPR"
     },
     {
-      "name": "The Guardian",
-      "feed_url": "https://www.theguardian.com/world/rss"
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "name": "The Guardian"
     },
     {
-      "name": "BBC Sport",
-      "feed_url": "https://feeds.bbci.co.uk/sport/rss.xml"
+      "feed_url": "https://feeds.bbci.co.uk/sport/rss.xml",
+      "name": "BBC Sport"
     },
     {
-      "name": "ESPN",
-      "feed_url": "https://www.espn.com/espn/rss/news"
+      "feed_url": "https://www.espn.com/espn/rss/news",
+      "name": "ESPN"
     },
     {
-      "name": "Ars Technica",
-      "feed_url": "https://feeds.arstechnica.com/arstechnica/index"
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "name": "Ars Technica"
     }
   ],
-  "attribution": "Headlines, summaries, timestamps and photos come from the publishers' public RSS feeds listed in sources[]; each item links to the original story at item.url. Photos remain the publishers' copyright — credit item.source wherever a photo is shown."
+  "story_count": 36,
+  "timezone": "America/Los_Angeles"
 }

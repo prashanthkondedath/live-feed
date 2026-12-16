@@ -1,9 +1,9 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-16T08:01:50.092Z",
+  "generated_at": "2026-12-16T09:41:12.097Z",
   "edition_date": "2026-12-16",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-16T08:01:49.501Z",
+  "edition_as_of": "2026-12-16T09:41:10.788Z",
   "story_count": 36,
   "lead_story_id": "top-1-trump-brings-the-g20-into-his-world-on",
   "refresh": {
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-russia-and-ukraine-say-they-ve-exchanged-500",
-        "top-3-tech-titans-billionaires-and-shakira-miami-embraces-its",
-        "top-4-west-ham-co-owner-david-sullivan-faces-new",
-        "top-5-pretti-case-will-be-a-battle-over-state",
-        "top-6-no-10-launches-inquiry-after-leak-of-uk"
+        "top-2-some-clarity-over-licence-fee-but-questions-remain",
+        "top-3-morning-news-brief",
+        "top-4-tech-titans-billionaires-and-shakira-miami-embraces-its",
+        "top-5-west-ham-co-owner-david-sullivan-faces-new",
+        "top-6-pretti-case-will-be-a-battle-over-state"
       ]
     },
     {
@@ -68,11 +68,11 @@
       "story_count": 6,
       "story_ids": [
         "us-1-trump-closes-g20-summit-saying-putin-wants-a",
-        "us-2-stolen-nvidia-chips-worth-200-million-are-recovered",
-        "us-3-mackenzie-scott-gives-record-1-billion-to-feeding",
+        "us-2-china-s-glowing-review-of-the-trump-xi",
+        "us-3-stolen-nvidia-chips-worth-200-million-are-recovered",
         "us-4-us-immigration-agent-charged-with-murder-over-alex",
-        "us-5-5-takeaways-on-the-charges-in-alex-pretti",
-        "us-6-supreme-court-denies-washington-teen-s-request-to"
+        "us-5-mackenzie-scott-gives-record-1-billion-to-feeding",
+        "us-6-russia-and-ukraine-say-they-ve-exchanged-500"
       ]
     },
     {
@@ -95,10 +95,10 @@
       "story_ids": [
         "sports-1-from-man-utd-exit-to-a-good-moment",
         "sports-2-cherki-s-perfect-response-serves-as-reminder-of",
-        "sports-3-house-passes-amended-protect-college-sports-act-in",
-        "sports-4-the-visually-impaired-climbing-nerd-whose-summit-keeps",
-        "sports-5-i-suffered-a-lot-khelif-wins-on-boxing",
-        "sports-6-cfp-status-of-texas-tech-qb-castellanos-in"
+        "sports-3-stokes-signed-pathirana-breaks-ipl-auction-record",
+        "sports-4-house-passes-amended-protect-college-sports-act-in",
+        "sports-5-cfp-status-of-texas-tech-qb-castellanos-in",
+        "sports-6-the-visually-impaired-climbing-nerd-with-new-summit"
       ]
     },
     {
@@ -147,23 +147,40 @@
       }
     },
     {
-      "id": "top-2-russia-and-ukraine-say-they-ve-exchanged-500",
+      "id": "top-2-some-clarity-over-licence-fee-but-questions-remain",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-      "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-      "published_at": "2026-12-16T06:48:18.000Z",
-      "image": null
+      "headline": "Some clarity over licence fee but questions remain for BBC and Burnham",
+      "summary": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T08:18:35.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/81fe/live/2b2a8f10-f92d-11f1-8195-9b194497d3ab.jpg",
+        "alt": "Some clarity over licence fee but questions remain for BBC and Burnham",
+        "credit": "BBC News"
+      }
     },
     {
-      "id": "top-3-tech-titans-billionaires-and-shakira-miami-embraces-its",
+      "id": "top-3-morning-news-brief",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
+      "role": "card",
+      "headline": "Morning news brief",
+      "summary": "Border Patrol agent charged with murder in killing of Alex Pretti, Trump-hosted G20 summit wraps up, Ukraine and Russia to swap over a thousand prisoners.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
+      "published_at": "2026-12-16T09:03:06.000Z",
+      "image": null
+    },
+    {
+      "id": "top-4-tech-titans-billionaires-and-shakira-miami-embraces-its",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
       "role": "card",
       "headline": "Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight",
       "summary": "As world leaders meet, power players in finance and other fields are packing parallel events that showcase Miami as a growing center of gravity for the ultrarich.",
@@ -177,10 +194,10 @@
       }
     },
     {
-      "id": "top-4-west-ham-co-owner-david-sullivan-faces-new",
+      "id": "top-5-west-ham-co-owner-david-sullivan-faces-new",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 3,
+      "rank": 4,
       "role": "card",
       "headline": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
       "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
@@ -194,10 +211,10 @@
       }
     },
     {
-      "id": "top-5-pretti-case-will-be-a-battle-over-state",
+      "id": "top-6-pretti-case-will-be-a-battle-over-state",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 4,
+      "rank": 5,
       "role": "card",
       "headline": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
       "summary": "The criminal case against an agent who fatally shot Alex Pretti confronts one of the toughest challenges for a prosecutor.",
@@ -208,23 +225,6 @@
         "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-pretti-legal-mvgz/15nat-pretti-legal-mvgz-mediumSquareAt3X.jpg",
         "alt": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
         "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-6-no-10-launches-inquiry-after-leak-of-uk",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-      "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T22:17:57.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg",
-        "alt": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-        "credit": "BBC News"
       }
     },
     {
@@ -245,36 +245,36 @@
       }
     },
     {
-      "id": "us-2-stolen-nvidia-chips-worth-200-million-are-recovered",
+      "id": "us-2-china-s-glowing-review-of-the-trump-xi",
       "category": "us",
       "category_label": "US",
       "rank": 1,
+      "role": "card",
+      "headline": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
+      "summary": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html",
+      "published_at": "2026-12-16T09:01:49.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-china-readout-lpkz/15g20-live-china-readout-lpkz-mediumSquareAt3X.jpg",
+        "alt": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-3-stolen-nvidia-chips-worth-200-million-are-recovered",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
       "role": "card",
       "headline": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
       "summary": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
-      "published_at": "2026-12-16T07:15:02.000Z",
+      "published_at": "2026-12-16T07:15:03.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-chips-theft-ljzq/16xp-chips-theft-ljzq-mediumSquareAt3X.jpg",
         "alt": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-mackenzie-scott-gives-record-1-billion-to-feeding",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
-      "summary": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
-      "published_at": "2026-12-16T03:48:29.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-donation-vhwj/15xp-donation-vhwj-mediumSquareAt3X.jpg",
-        "alt": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
         "credit": "The New York Times"
       }
     },
@@ -296,33 +296,33 @@
       }
     },
     {
-      "id": "us-5-5-takeaways-on-the-charges-in-alex-pretti",
+      "id": "us-5-mackenzie-scott-gives-record-1-billion-to-feeding",
       "category": "us",
       "category_label": "US",
       "rank": 4,
       "role": "card",
-      "headline": "5 Takeaways on the Charges in Alex Pretti’s Death",
-      "summary": "Minnesota prosecutors charged a Border Patrol agent with second-degree murder in the fatal January shooting of Mr. Pretti, a nurse and U.S. citizen.",
+      "headline": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
+      "summary": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html",
-      "published_at": "2026-12-16T03:30:53.000Z",
+      "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+      "published_at": "2026-12-16T03:48:29.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-pretti-takeaways-1-qfhm/15nat-pretti-takeaways-1-qfhm-mediumSquareAt3X.jpg",
-        "alt": "5 Takeaways on the Charges in Alex Pretti’s Death",
+        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-donation-vhwj/15xp-donation-vhwj-mediumSquareAt3X.jpg",
+        "alt": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-6-supreme-court-denies-washington-teen-s-request-to",
+      "id": "us-6-russia-and-ukraine-say-they-ve-exchanged-500",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
-      "summary": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
+      "headline": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-      "published_at": "2026-12-16T02:03:40.000Z",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "published_at": "2026-12-16T06:48:18.000Z",
       "image": null
     },
     {
@@ -462,10 +462,27 @@
       }
     },
     {
-      "id": "sports-3-house-passes-amended-protect-college-sports-act-in",
+      "id": "sports-3-stokes-signed-pathirana-breaks-ipl-auction-record",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
+      "role": "card",
+      "headline": "Stokes signed & Pathirana breaks IPL auction record",
+      "summary": "Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes the record signing in an Indian Premier League auction.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T09:14:47.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d5ac/live/b651a530-f92b-11f1-93c6-db28be1b7370.jpg",
+        "alt": "Stokes signed & Pathirana breaks IPL auction record",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-4-house-passes-amended-protect-college-sports-act-in",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
       "role": "card",
       "headline": "House passes amended Protect College Sports Act in bid to 'restore stability'",
       "summary": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law.",
@@ -475,44 +492,10 @@
       "image": null
     },
     {
-      "id": "sports-4-the-visually-impaired-climbing-nerd-whose-summit-keeps",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 3,
-      "role": "card",
-      "headline": "The visually impaired 'climbing nerd' whose summit keeps getting higher",
-      "summary": "Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T06:44:15.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ab6e/live/fa6a8b50-f873-11f1-a11e-7d1d67700488.jpg",
-        "alt": "The visually impaired 'climbing nerd' whose summit keeps getting higher",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-5-i-suffered-a-lot-khelif-wins-on-boxing",
+      "id": "sports-5-cfp-status-of-texas-tech-qb-castellanos-in",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
-      "role": "card",
-      "headline": "'I suffered a lot' - Khelif wins on boxing return",
-      "summary": "Imane Khelif says she is \"only looking at the positive\" after winning her first professional bout since claiming Olympic gold in 2024.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T07:29:09.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bea7/live/bb10b1b0-f91c-11f1-82c0-4df17a7fd7e0.jpg",
-        "alt": "'I suffered a lot' - Khelif wins on boxing return",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-6-cfp-status-of-texas-tech-qb-castellanos-in",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
       "role": "card",
       "headline": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
       "summary": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 college athletes to be eligible.",
@@ -520,6 +503,23 @@
       "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
       "published_at": "2026-12-16T07:29:07.000Z",
       "image": null
+    },
+    {
+      "id": "sports-6-the-visually-impaired-climbing-nerd-with-new-summit",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 5,
+      "role": "card",
+      "headline": "The visually impaired 'climbing nerd' with new summit to scale",
+      "summary": "Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T06:44:15.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ab6e/live/fa6a8b50-f873-11f1-a11e-7d1d67700488.jpg",
+        "alt": "The visually impaired 'climbing nerd' with new summit to scale",
+        "credit": "BBC Sport"
+      }
     },
     {
       "id": "tech-1-australian-retail-giant-woolworths-says-hacked-websites-will",
@@ -633,7 +633,7 @@
       "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T07:59:26.000Z",
+      "published_at": "2026-12-16T09:09:25.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
         "alt": "Government to propose £150 fee on all households to fund BBC",
@@ -686,7 +686,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T07:44:32.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5967/live/8a206530-f91e-11f1-8195-9b194497d3ab.jpg",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8a48/live/92822700-f927-11f1-8195-9b194497d3ab.jpg",
         "alt": "Tesco plans grocery deliveries by drone",
         "credit": "BBC News"
       }

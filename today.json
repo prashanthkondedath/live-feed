@@ -1,11 +1,5 @@
 {
   "schema": "today/v1",
-  "app": {
-    "id": "today",
-    "name": "Today",
-    "tagline": "The day, in pictures",
-    "description": "A pictorial daily news front page: one full-bleed lead story, then poster-card sections for Top & Breaking, US, International, Sports, Tech and Business. Tap any card for its summary and a link to read it at the source."
-  },
   "generated_at": "2026-12-16T08:01:50.092Z",
   "edition_date": "2026-12-16",
   "timezone": "America/Los_Angeles",
@@ -13,174 +7,45 @@
   "story_count": 36,
   "lead_story_id": "top-1-trump-brings-the-g20-into-his-world-on",
   "refresh": {
-    "cadence": "New edition every morning around 07:00 America/Los_Angeles; manual refresh any time in the source dashboard.",
+    "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
-    "github_url": "https://github.com/prashanthkondedath/live-feed/blob/main/today.json",
-    "fetch_advice": "Fetch published_url on page load with cache: 'no-cache' (or append ?v=<edition_date>) so a new morning edition is never masked by CDN cache. If the fetch fails, show the last good edition with its edition_date, or an empty state with a retry button — never invent stories.",
-    "staleness": "If edition_date is not today in America/Los_Angeles, label the page with the edition date instead of 'Today'."
-  },
-  "render": {
-    "instructions": [
-      "Build a single-page, phone-first front page from this file alone; no backend or API key is needed.",
-      "Render in order: header (live dot + 'Today's edition', headline 'The day, in pictures', edition date), sticky filter rail + search, lead_story, then one category_section per entry in sections[], in array order.",
-      "Items are already deduped, ranked and grouped: render items in array order within their section (story_ids gives the exact order); do not re-sort by published_at.",
-      "The lead item (role: 'lead', lead_story_id) renders once as lead_story and is excluded from its section's story_ids — never show it twice.",
-      "Category filter chips (All news + one per category) filter items by category; search matches headline, summary and source, case-insensitive. When a filter or search is active, hide the lead story and section grouping and show a single results grid headed by the category label or 'N results'.",
-      "Tapping a card or the lead opens story_detail for that item; its primary button links out to item.url in a new tab ('Read at <source>').",
-      "Show relative publish times ('12m ago', '3h ago', 'yesterday') computed client-side from published_at; fall back to 'today' when published_at is null.",
-      "Photos are publisher CDN URLs: use referrerPolicy='no-referrer', object-fit cover, and the per-item aspect_ratio. If an image fails to load or image is null, render the fallback tile (dark block, newspaper icon, source name) at the same aspect ratio so the grid never shifts.",
-      "Support light and dark via prefers-color-scheme using theme tokens below; keep the red accent in both."
-    ],
-    "layout": {
-      "page": "max-width 72rem (1152px), centered, horizontal padding 1rem (1.5rem ≥640px), bottom padding 4rem",
-      "header": "Left: kicker with pulsing live dot, serif headline, date line. Right (wraps below on phone): refresh/reload button if the app refetches today.json.",
-      "filter_rail": "Sticky at top (z-20) with page-background blur; wrapping row of filter chips, then a full-width pill search input below.",
-      "sections_gap": "2.5rem between sections; 1rem grid gap",
-      "grid": {
-        "base": "1 column",
-        "sm": "2 columns (≥640px); first card of a section spans 2 (item.render.wide)",
-        "lg": "3 columns (≥1024px); wide cards return to span 1"
-      },
-      "footer": "Small muted line crediting the sources and the morning refresh cadence; top border."
-    },
-    "theme": {
-      "light": {
-        "bg": "#f4f1ea",
-        "surface": "#fffdf8",
-        "surface_2": "#ece7db",
-        "text": "#161410",
-        "dim": "#6f6a5e",
-        "border": "#ddd6c7",
-        "accent": "#c8102e",
-        "on_accent": "#ffffff",
-        "radius": "14px"
-      },
-      "dark": {
-        "bg": "#0c0c0e",
-        "surface": "#17171a",
-        "surface_2": "#1f1f23",
-        "text": "#f4f1ea",
-        "dim": "#a8a29a",
-        "border": "#2b2b30",
-        "accent": "#e10600",
-        "on_accent": "#ffffff",
-        "radius": "14px"
-      },
-      "notes": "Warm paper background in light mode, near-black in dark; red is the single primary accent (live dot, active chip, kicker, badges, primary buttons). Per-category accents in categories[]/sections[] are optional tints for section icons and kickers."
-    },
-    "typography": {
-      "headline_font": "Georgia, 'Times New Roman', Times, serif (bold)",
-      "body_font": "system sans (ui-sans-serif)",
-      "page_headline": "30px phone / 36px ≥640px, bold serif, tight leading",
-      "lead_headline": "26px phone / 48px ≥640px, bold serif, white on photo",
-      "section_title": "24px bold serif",
-      "card_headline": "20px bold serif, max 3 lines, ellipsis",
-      "kicker": "11px bold uppercase, letter-spacing 0.14em, accent color; source + relative time appended in muted normal-case",
-      "summary": "14px muted, max 2 lines on cards; 16px full text in story_detail"
-    },
-    "components": {
-      "lead_story": {
-        "description": "Full-width photo hero with bottom gradient scrim (black 90% → transparent) and text overlaid bottom-left.",
-        "image_aspect": "4/3 on phone, 21/9 ≥640px",
-        "badge": "Red 'LEAD STORY' chip, then '<source> · <relative time>' in white uppercase 12px bold",
-        "headline": "Serif, white, max-width 48rem",
-        "summary": "White 85% opacity, max 2 lines, max-width 42rem",
-        "interaction": "Whole hero is a button opening story_detail"
-      },
-      "category_section": {
-        "description": "Section header (accent circle with category icon, serif label, muted 'N stories') above the card grid. Tapping the header applies that category filter.",
-        "icon_set": "Lucide icon names given per category (flame, landmark, globe-2, trophy, cpu, briefcase); 'newspaper' for All news"
-      },
-      "story_card": {
-        "description": "Poster card: photo on top (16/10; wide first card 16/7 on sm), then kicker, serif headline, 2-line summary. Surface background, 1px border, radius 14px, subtle shadow.",
-        "fallback_image": "Dark tile (text color as background, bg color as foreground) with newspaper icon and source name in serif",
-        "interaction": "Whole card is a button opening story_detail"
-      },
-      "story_detail": {
-        "description": "Modal sheet: bottom sheet on phone (rounded top 24px, max-height 92dvh, scrollable), centered dialog ≥640px (max-width 42rem). Dimmed backdrop; tap backdrop or Escape closes.",
-        "contents": "16/9 photo with close button top-right and category badge bottom-left; serif headline 30px; muted '<source> · <weekday, date, time> (<relative>)'; full summary; primary red pill button 'Read at <source>' linking item.url target=_blank rel=noreferrer; secondary outline 'Back to headlines' button."
-      },
-      "filter_chip": {
-        "description": "Pill button with icon + label; active = accent background/white text, inactive = surface background with border. aria-pressed reflects state."
-      },
-      "search_input": {
-        "description": "Pill input with search icon, placeholder 'Search headlines, topics, sources…', clear (×) button when non-empty."
-      },
-      "empty_state": {
-        "description": "Centered bordered panel: newspaper icon in accent, serif title, muted explanation, accent pill action (retry / clear search). Used for no edition, fetch failure, and no search matches."
-      },
-      "loading_state": {
-        "description": "Pulsing skeleton: hero block at lead aspect ratio + six card skeletons (photo block, kicker line, two headline lines)."
-      }
-    },
-    "interactions": [
-      "filter by category (chips + section headers)",
-      "live headline/summary/source search",
-      "tap card or lead → story_detail sheet",
-      "read full story at publisher (external link)",
-      "refetch today.json (refresh button) with a spinning icon while loading"
-    ],
-    "accessibility": [
-      "Every card/hero is a real <button> with an aria-label naming headline and source",
-      "story_detail is role=dialog aria-modal, closes on Escape and backdrop tap, close button labelled",
-      "Images carry alt text from item.image.alt; decorative overlays aria-hidden",
-      "Live-dot pulse respects prefers-reduced-motion",
-      "Touch targets at least 32px tall; bottom sheet respects safe-area inset"
-    ]
+    "github_url": "https://github.com/prashanthkondedath/live-feed/blob/main/today.json"
   },
   "categories": [
     {
       "id": "top",
       "label": "Top & Breaking",
       "order": 0,
-      "icon": "flame",
-      "accent": "#c8102e",
-      "blurb": "The day's most important stories across every desk.",
       "story_count": 6
     },
     {
       "id": "us",
       "label": "US",
       "order": 1,
-      "icon": "landmark",
-      "accent": "#1d4ed8",
-      "blurb": "United States news and politics.",
       "story_count": 6
     },
     {
       "id": "world",
       "label": "International",
       "order": 2,
-      "icon": "globe-2",
-      "accent": "#0e7490",
-      "blurb": "World news beyond the US.",
       "story_count": 6
     },
     {
       "id": "sports",
       "label": "Sports",
       "order": 3,
-      "icon": "trophy",
-      "accent": "#15803d",
-      "blurb": "Scores, results and the stories behind them.",
       "story_count": 6
     },
     {
       "id": "tech",
       "label": "Tech",
       "order": 4,
-      "icon": "cpu",
-      "accent": "#7c3aed",
-      "blurb": "Technology, science and the internet.",
       "story_count": 6
     },
     {
       "id": "business",
       "label": "Business",
       "order": 5,
-      "icon": "briefcase",
-      "accent": "#b45309",
-      "blurb": "Markets, companies and the economy.",
       "story_count": 6
     }
   ],
@@ -188,9 +53,6 @@
     {
       "id": "top",
       "label": "Top & Breaking",
-      "icon": "flame",
-      "accent": "#c8102e",
-      "blurb": "The day's most important stories across every desk.",
       "story_count": 5,
       "story_ids": [
         "top-2-russia-and-ukraine-say-they-ve-exchanged-500",
@@ -203,9 +65,6 @@
     {
       "id": "us",
       "label": "US",
-      "icon": "landmark",
-      "accent": "#1d4ed8",
-      "blurb": "United States news and politics.",
       "story_count": 6,
       "story_ids": [
         "us-1-trump-closes-g20-summit-saying-putin-wants-a",
@@ -219,9 +78,6 @@
     {
       "id": "world",
       "label": "International",
-      "icon": "globe-2",
-      "accent": "#0e7490",
-      "blurb": "World news beyond the US.",
       "story_count": 6,
       "story_ids": [
         "world-1-russia-and-ukraine-begin-largest-prisoner-exchange-of",
@@ -235,9 +91,6 @@
     {
       "id": "sports",
       "label": "Sports",
-      "icon": "trophy",
-      "accent": "#15803d",
-      "blurb": "Scores, results and the stories behind them.",
       "story_count": 6,
       "story_ids": [
         "sports-1-from-man-utd-exit-to-a-good-moment",
@@ -251,9 +104,6 @@
     {
       "id": "tech",
       "label": "Tech",
-      "icon": "cpu",
-      "accent": "#7c3aed",
-      "blurb": "Technology, science and the internet.",
       "story_count": 6,
       "story_ids": [
         "tech-1-australian-retail-giant-woolworths-says-hacked-websites-will",
@@ -267,9 +117,6 @@
     {
       "id": "business",
       "label": "Business",
-      "icon": "briefcase",
-      "accent": "#b45309",
-      "blurb": "Markets, companies and the economy.",
       "story_count": 6,
       "story_ids": [
         "business-1-government-to-propose-150-fee-on-all-households",
@@ -287,7 +134,6 @@
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
-      "position_in_section": 0,
       "role": "lead",
       "headline": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
       "summary": "President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”",
@@ -297,26 +143,7 @@
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-trump-top-bpjz/15dc-trump-top-bpjz-mediumSquareAt3X.jpg",
         "alt": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
-        "credit": "The New York Times",
-        "aspect_ratio": "21/9",
-        "object_fit": "cover",
-        "loading": "eager",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "lead_story",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Top & Breaking · The New York Times",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#c8102e",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The New York Times"
       }
     },
     {
@@ -324,36 +151,19 @@
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
-      "position_in_section": 1,
       "role": "card",
       "headline": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
       "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
       "published_at": "2026-12-16T06:48:18.000Z",
-      "image": null,
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Top & Breaking · NPR",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#c8102e",
-        "on_click": "open story_detail sheet for this item"
-      }
+      "image": null
     },
     {
       "id": "top-3-tech-titans-billionaires-and-shakira-miami-embraces-its",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
-      "position_in_section": 2,
       "role": "card",
       "headline": "Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight",
       "summary": "As world leaders meet, power players in finance and other fields are packing parallel events that showcase Miami as a growing center of gravity for the ultrarich.",
@@ -363,26 +173,7 @@
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-miami-scene-SWAP-01-gzhv/15nat-miami-scene-SWAP-01-gzhv-mediumSquareAt3X.jpg",
         "alt": "Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight",
-        "credit": "The New York Times",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Top & Breaking · The New York Times",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#c8102e",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The New York Times"
       }
     },
     {
@@ -390,7 +181,6 @@
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
-      "position_in_section": 3,
       "role": "card",
       "headline": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
       "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
@@ -400,26 +190,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
         "alt": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Top & Breaking · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#c8102e",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -427,7 +198,6 @@
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
-      "position_in_section": 4,
       "role": "card",
       "headline": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
       "summary": "The criminal case against an agent who fatally shot Alex Pretti confronts one of the toughest challenges for a prosecutor.",
@@ -437,26 +207,7 @@
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-pretti-legal-mvgz/15nat-pretti-legal-mvgz-mediumSquareAt3X.jpg",
         "alt": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
-        "credit": "The New York Times",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Top & Breaking · The New York Times",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#c8102e",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The New York Times"
       }
     },
     {
@@ -464,7 +215,6 @@
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 5,
-      "position_in_section": 5,
       "role": "card",
       "headline": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
       "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
@@ -474,26 +224,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg",
         "alt": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Top & Breaking · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#c8102e",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -501,7 +232,6 @@
       "category": "us",
       "category_label": "US",
       "rank": 0,
-      "position_in_section": 0,
       "role": "card",
       "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
@@ -511,26 +241,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
         "alt": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": true,
-        "grid_span": {
-          "base": 1,
-          "sm": 2,
-          "lg": 1
-        },
-        "kicker": "US · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#1d4ed8",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -538,7 +249,6 @@
       "category": "us",
       "category_label": "US",
       "rank": 1,
-      "position_in_section": 1,
       "role": "card",
       "headline": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
       "summary": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
@@ -548,26 +258,7 @@
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-chips-theft-ljzq/16xp-chips-theft-ljzq-mediumSquareAt3X.jpg",
         "alt": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
-        "credit": "The New York Times",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "US · The New York Times",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#1d4ed8",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The New York Times"
       }
     },
     {
@@ -575,7 +266,6 @@
       "category": "us",
       "category_label": "US",
       "rank": 2,
-      "position_in_section": 2,
       "role": "card",
       "headline": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
       "summary": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
@@ -585,26 +275,7 @@
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-donation-vhwj/15xp-donation-vhwj-mediumSquareAt3X.jpg",
         "alt": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
-        "credit": "The New York Times",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "US · The New York Times",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#1d4ed8",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The New York Times"
       }
     },
     {
@@ -612,7 +283,6 @@
       "category": "us",
       "category_label": "US",
       "rank": 3,
-      "position_in_section": 3,
       "role": "card",
       "headline": "US immigration agent charged with murder over Alex Pretti shooting",
       "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
@@ -622,26 +292,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
         "alt": "US immigration agent charged with murder over Alex Pretti shooting",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "US · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#1d4ed8",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -649,7 +300,6 @@
       "category": "us",
       "category_label": "US",
       "rank": 4,
-      "position_in_section": 4,
       "role": "card",
       "headline": "5 Takeaways on the Charges in Alex Pretti’s Death",
       "summary": "Minnesota prosecutors charged a Border Patrol agent with second-degree murder in the fatal January shooting of Mr. Pretti, a nurse and U.S. citizen.",
@@ -659,26 +309,7 @@
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-pretti-takeaways-1-qfhm/15nat-pretti-takeaways-1-qfhm-mediumSquareAt3X.jpg",
         "alt": "5 Takeaways on the Charges in Alex Pretti’s Death",
-        "credit": "The New York Times",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "US · The New York Times",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#1d4ed8",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The New York Times"
       }
     },
     {
@@ -686,36 +317,19 @@
       "category": "us",
       "category_label": "US",
       "rank": 5,
-      "position_in_section": 5,
       "role": "card",
       "headline": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
       "summary": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
       "published_at": "2026-12-16T02:03:40.000Z",
-      "image": null,
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "US · NPR",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#1d4ed8",
-        "on_click": "open story_detail sheet for this item"
-      }
+      "image": null
     },
     {
       "id": "world-1-russia-and-ukraine-begin-largest-prisoner-exchange-of",
       "category": "world",
       "category_label": "International",
       "rank": 0,
-      "position_in_section": 0,
       "role": "card",
       "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
       "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
@@ -725,26 +339,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
         "alt": "Russia and Ukraine begin largest prisoner exchange of the war",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": true,
-        "grid_span": {
-          "base": 1,
-          "sm": 2,
-          "lg": 1
-        },
-        "kicker": "International · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#0e7490",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -752,7 +347,6 @@
       "category": "world",
       "category_label": "International",
       "rank": 1,
-      "position_in_section": 1,
       "role": "card",
       "headline": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
       "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of…",
@@ -762,26 +356,7 @@
       "image": {
         "url": "https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=700&quality=85&auto=format&fit=max&s=a34449f589258005fe0917ee19c64944",
         "alt": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-        "credit": "The Guardian",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "International · The Guardian",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#0e7490",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The Guardian"
       }
     },
     {
@@ -789,7 +364,6 @@
       "category": "world",
       "category_label": "International",
       "rank": 2,
-      "position_in_section": 2,
       "role": "card",
       "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
       "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
@@ -799,26 +373,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
         "alt": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "International · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#0e7490",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -826,7 +381,6 @@
       "category": "world",
       "category_label": "International",
       "rank": 3,
-      "position_in_section": 3,
       "role": "card",
       "headline": "Morocco appoints first ambassador to Israel to deepen ties",
       "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after…",
@@ -836,26 +390,7 @@
       "image": {
         "url": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=700&quality=85&auto=format&fit=max&s=eff19b18f841120057b8ca8cbd326a34",
         "alt": "Morocco appoints first ambassador to Israel to deepen ties",
-        "credit": "The Guardian",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "International · The Guardian",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#0e7490",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The Guardian"
       }
     },
     {
@@ -863,7 +398,6 @@
       "category": "world",
       "category_label": "International",
       "rank": 4,
-      "position_in_section": 4,
       "role": "card",
       "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
       "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
@@ -873,26 +407,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
         "alt": "AfD premier plans office to organise 'remigration' from eastern German state",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "International · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#0e7490",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -900,7 +415,6 @@
       "category": "world",
       "category_label": "International",
       "rank": 5,
-      "position_in_section": 5,
       "role": "card",
       "headline": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
       "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
@@ -910,26 +424,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6bde/live/fe0f1160-f8b7-11f1-906a-7134ca70d12f.jpg",
         "alt": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "International · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#0e7490",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -937,7 +432,6 @@
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
-      "position_in_section": 0,
       "role": "card",
       "headline": "From Man Utd exit to a 'good moment' - what Amorim did next",
       "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
@@ -947,26 +441,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png",
         "alt": "From Man Utd exit to a 'good moment' - what Amorim did next",
-        "credit": "BBC Sport",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": true,
-        "grid_span": {
-          "base": 1,
-          "sm": 2,
-          "lg": 1
-        },
-        "kicker": "Sports · BBC Sport",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#15803d",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC Sport"
       }
     },
     {
@@ -974,7 +449,6 @@
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
-      "position_in_section": 1,
       "role": "card",
       "headline": "Cherki's perfect response serves as reminder of magical talent",
       "summary": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
@@ -984,26 +458,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3add/live/243f5cc0-f8d9-11f1-8709-8773894d26e4.jpg",
         "alt": "Cherki's perfect response serves as reminder of magical talent",
-        "credit": "BBC Sport",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Sports · BBC Sport",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#15803d",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC Sport"
       }
     },
     {
@@ -1011,36 +466,19 @@
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
-      "position_in_section": 2,
       "role": "card",
       "headline": "House passes amended Protect College Sports Act in bid to 'restore stability'",
       "summary": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law.",
       "source": "ESPN",
       "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
       "published_at": "2026-12-16T07:29:06.000Z",
-      "image": null,
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Sports · ESPN",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#15803d",
-        "on_click": "open story_detail sheet for this item"
-      }
+      "image": null
     },
     {
       "id": "sports-4-the-visually-impaired-climbing-nerd-whose-summit-keeps",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
-      "position_in_section": 3,
       "role": "card",
       "headline": "The visually impaired 'climbing nerd' whose summit keeps getting higher",
       "summary": "Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.",
@@ -1050,26 +488,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ab6e/live/fa6a8b50-f873-11f1-a11e-7d1d67700488.jpg",
         "alt": "The visually impaired 'climbing nerd' whose summit keeps getting higher",
-        "credit": "BBC Sport",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Sports · BBC Sport",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#15803d",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC Sport"
       }
     },
     {
@@ -1077,7 +496,6 @@
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
-      "position_in_section": 4,
       "role": "card",
       "headline": "'I suffered a lot' - Khelif wins on boxing return",
       "summary": "Imane Khelif says she is \"only looking at the positive\" after winning her first professional bout since claiming Olympic gold in 2024.",
@@ -1087,26 +505,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bea7/live/bb10b1b0-f91c-11f1-82c0-4df17a7fd7e0.jpg",
         "alt": "'I suffered a lot' - Khelif wins on boxing return",
-        "credit": "BBC Sport",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Sports · BBC Sport",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#15803d",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC Sport"
       }
     },
     {
@@ -1114,36 +513,19 @@
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
-      "position_in_section": 5,
       "role": "card",
       "headline": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
       "summary": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 college athletes to be eligible.",
       "source": "ESPN",
       "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
       "published_at": "2026-12-16T07:29:07.000Z",
-      "image": null,
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Sports · ESPN",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#15803d",
-        "on_click": "open story_detail sheet for this item"
-      }
+      "image": null
     },
     {
       "id": "tech-1-australian-retail-giant-woolworths-says-hacked-websites-will",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
-      "position_in_section": 0,
       "role": "card",
       "headline": "Australian retail giant Woolworths says hacked websites will be down until next year",
       "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
@@ -1153,26 +535,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
         "alt": "Australian retail giant Woolworths says hacked websites will be down until next year",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": true,
-        "grid_span": {
-          "base": 1,
-          "sm": 2,
-          "lg": 1
-        },
-        "kicker": "Tech · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#7c3aed",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -1180,7 +543,6 @@
       "category": "tech",
       "category_label": "Tech",
       "rank": 1,
-      "position_in_section": 1,
       "role": "card",
       "headline": "FDA approves unproven blood test for multiple cancers; experts wary",
       "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
@@ -1190,26 +552,7 @@
       "image": {
         "url": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
         "alt": "FDA approves unproven blood test for multiple cancers; experts wary",
-        "credit": "Ars Technica",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Tech · Ars Technica",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#7c3aed",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "Ars Technica"
       }
     },
     {
@@ -1217,7 +560,6 @@
       "category": "tech",
       "category_label": "Tech",
       "rank": 2,
-      "position_in_section": 2,
       "role": "card",
       "headline": "'Deepfake' among 100 new AI terms developed for BSL users",
       "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
@@ -1227,26 +569,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
         "alt": "'Deepfake' among 100 new AI terms developed for BSL users",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Tech · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#7c3aed",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -1254,7 +577,6 @@
       "category": "tech",
       "category_label": "Tech",
       "rank": 3,
-      "position_in_section": 3,
       "role": "card",
       "headline": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
       "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
@@ -1264,26 +586,7 @@
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/11/multimedia/00biz-nvidia-board1-vwzl/00biz-nvidia-board1-vwzl-mediumSquareAt3X-v3.jpg",
         "alt": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-        "credit": "The New York Times",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Tech · The New York Times",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#7c3aed",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The New York Times"
       }
     },
     {
@@ -1291,7 +594,6 @@
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
-      "position_in_section": 4,
       "role": "card",
       "headline": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
       "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
@@ -1301,26 +603,7 @@
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/04/business/00private-markets/00private-markets-mediumSquareAt3X.png",
         "alt": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-        "credit": "The New York Times",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Tech · The New York Times",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#7c3aed",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The New York Times"
       }
     },
     {
@@ -1328,7 +611,6 @@
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
-      "position_in_section": 5,
       "role": "card",
       "headline": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
       "summary": "Cases of the parasitic flies have tripled since the start of November.",
@@ -1338,26 +620,7 @@
       "image": {
         "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png",
         "alt": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-        "credit": "Ars Technica",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Tech · Ars Technica",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#7c3aed",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "Ars Technica"
       }
     },
     {
@@ -1365,7 +628,6 @@
       "category": "business",
       "category_label": "Business",
       "rank": 0,
-      "position_in_section": 0,
       "role": "card",
       "headline": "Government to propose £150 fee on all households to fund BBC",
       "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
@@ -1375,26 +637,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
         "alt": "Government to propose £150 fee on all households to fund BBC",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": true,
-        "grid_span": {
-          "base": 1,
-          "sm": 2,
-          "lg": 1
-        },
-        "kicker": "Business · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#b45309",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -1402,7 +645,6 @@
       "category": "business",
       "category_label": "Business",
       "rank": 1,
-      "position_in_section": 1,
       "role": "card",
       "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
@@ -1412,26 +654,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
         "alt": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Business · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#b45309",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -1439,7 +662,6 @@
       "category": "business",
       "category_label": "Business",
       "rank": 2,
-      "position_in_section": 2,
       "role": "card",
       "headline": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
       "summary": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
@@ -1449,26 +671,7 @@
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-intel-nvidia-kbfg/15dc-intel-nvidia-kbfg-mediumSquareAt3X.jpg",
         "alt": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-        "credit": "The New York Times",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Business · The New York Times",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#b45309",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The New York Times"
       }
     },
     {
@@ -1476,7 +679,6 @@
       "category": "business",
       "category_label": "Business",
       "rank": 3,
-      "position_in_section": 3,
       "role": "card",
       "headline": "Tesco plans grocery deliveries by drone",
       "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
@@ -1486,26 +688,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5967/live/8a206530-f91e-11f1-8195-9b194497d3ab.jpg",
         "alt": "Tesco plans grocery deliveries by drone",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Business · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#b45309",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     },
     {
@@ -1513,7 +696,6 @@
       "category": "business",
       "category_label": "Business",
       "rank": 4,
-      "position_in_section": 4,
       "role": "card",
       "headline": "Trump to Be Deposed in BBC Case in January",
       "summary": "The plan for the president to give deposition testimony on Jan. 19 and 20 resolved a monthslong fight over scheduling.",
@@ -1523,26 +705,7 @@
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-trump-deposition-cmtp/15biz-trump-deposition-cmtp-mediumSquareAt3X.jpg",
         "alt": "Trump to Be Deposed in BBC Case in January",
-        "credit": "The New York Times",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Business · The New York Times",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#b45309",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "The New York Times"
       }
     },
     {
@@ -1550,7 +713,6 @@
       "category": "business",
       "category_label": "Business",
       "rank": 5,
-      "position_in_section": 5,
       "role": "card",
       "headline": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
       "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
@@ -1560,26 +722,7 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c0b2/live/a351f390-f921-11f1-8195-9b194497d3ab.jpg",
         "alt": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-        "credit": "BBC News",
-        "aspect_ratio": "16/10",
-        "object_fit": "cover",
-        "loading": "lazy",
-        "referrer_policy": "no-referrer"
-      },
-      "render": {
-        "component": "story_card",
-        "wide": false,
-        "grid_span": {
-          "base": 1,
-          "sm": 1,
-          "lg": 1
-        },
-        "kicker": "Business · BBC News",
-        "show_summary": true,
-        "headline_max_lines": 3,
-        "summary_max_lines": 2,
-        "accent": "#b45309",
-        "on_click": "open story_detail sheet for this item"
+        "credit": "BBC News"
       }
     }
   ],

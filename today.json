@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-17T03:41:26.580Z",
+  "generated_at": "2026-12-17T06:41:41.920Z",
   "edition_date": "2026-12-16",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-17T03:41:22.945Z",
+  "edition_as_of": "2026-12-17T06:41:35.117Z",
   "story_count": 36,
-  "lead_story_id": "top-1-no-trump-official-has-faced-the-grilling-lutnick",
+  "lead_story_id": "top-1-trump-announces-veto-of-epstein-files-bill-minutes",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-burnham-to-unveil-10-year-plan-to-put",
-        "top-3-letitia-james-ny-attorney-general-opens-nvidia-investigation",
-        "top-4-new-bbc-licence-fee-plan-for-every-household",
-        "top-5-a-trump-order-led-to-an-english-only",
-        "top-6-world-leaders-push-back-on-trump-policies-at"
+        "top-2-uk-to-have-warmest-year-ever-in-2026",
+        "top-3-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+        "top-4-trump-vetoes-second-epstein-transparency-bill",
+        "top-5-world-leaders-push-back-on-trump-policies-at",
+        "top-6-britain-s-tap-water-is-overwhelmingly-safe-so"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-nvidia-boss-huang-admitted-more-sexual-encounters-with",
-        "us-2-national-park-service-allows-visitors-to-bring-guns",
+        "us-1-trump-s-veto-of-epstein-files-bill-draws",
+        "us-2-nvidia-boss-huang-admitted-more-sexual-encounters-with",
         "us-3-the-key-questions-us-commerce-secretary-lutnick-could",
-        "us-4-newsom-vows-to-commute-166-death-sentences-after",
-        "us-5-trump-administration-change-allows-guns-inside-us-national",
-        "us-6-senate-bids-farewell-to-mitch-mcconnell-after-historic"
+        "us-4-trump-administration-change-allows-guns-inside-us-national",
+        "us-5-congress-clears-veterans-bill-after-bitter-funding-fight",
+        "us-6-a-trump-order-led-to-an-english-only"
       ]
     },
     {
@@ -85,7 +85,7 @@
         "world-3-us-envoys-kushner-and-witkoff-attend-largest-ukraine",
         "world-4-blair-was-keen-to-build-relationship-with-putin",
         "world-5-us-supreme-court-to-review-e-jean-carroll",
-        "world-6-france-s-national-rally-criticised-over-plan-to"
+        "world-6-peruvians-living-with-flood-risk-begin-latest-climate"
       ]
     },
     {
@@ -94,11 +94,11 @@
       "story_count": 6,
       "story_ids": [
         "sports-1-special-nyoni-impresses-as-youngsters-bring-excitement-back",
-        "sports-2-after-slow-revolution-england-run-the-bullring",
-        "sports-3-sources-nuggets-trading-gordon-to-clippers-for-hachimura",
-        "sports-4-why-arsenal-man-city-enter-play-offs-without",
+        "sports-2-why-arsenal-man-city-enter-play-offs-without",
+        "sports-3-i-ve-always-been-called-slow-now-i",
+        "sports-4-sources-nuggets-trading-gordon-to-clippers-for-hachimura",
         "sports-5-sources-nba-to-award-vegas-seattle-franchises-to",
-        "sports-6-hearn-considering-offers-for-matchroom-sport"
+        "sports-6-after-slow-revolution-england-run-the-bullring"
       ]
     },
     {
@@ -119,102 +119,85 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-trump-media-explores-truth-social-spinoff-after-closing",
+        "business-1-iran-war-pushed-global-coal-use-to-a",
         "business-2-interest-rate-vote-on-knife-edge-ahead-of",
-        "business-3-restaurants-and-diners-in-limbo-as-online-reservation",
-        "business-4-jpmorgan-closed-trump-s-accounts-over-jan-6",
-        "business-5-my-83-a-year-pension-forecast-was-a",
-        "business-6-abc-extends-jimmy-kimmel-live-for-another-year"
+        "business-3-chipotle-abandons-nonstick-sheets-on-its-grills-after",
+        "business-4-burnham-to-unveil-10-year-plan-to-put",
+        "business-5-trump-media-explores-truth-social-spinoff-after-closing",
+        "business-6-my-83-a-year-pension-forecast-was-a"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-no-trump-official-has-faced-the-grilling-lutnick",
+      "id": "top-1-trump-announces-veto-of-epstein-files-bill-minutes",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
-      "summary": "The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.",
+      "headline": "Trump Announces Veto of Epstein Files Bill, Minutes Before It Was to Become Law",
+      "summary": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Congressional leaders vowed to immediately override the veto.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
-      "published_at": "2026-12-16T21:10:11.000Z",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+      "published_at": "2026-12-17T06:38:49.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-lutnick-cbhz/16dc-lutnick-cbhz-mediumSquareAt3X.jpg",
-        "alt": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-epstein-hfo-qzgw/00dc-epstein-hfo-qzgw-mediumSquareAt3X-v3.jpg",
+        "alt": "Trump Announces Veto of Epstein Files Bill, Minutes Before It Was to Become Law",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-burnham-to-unveil-10-year-plan-to-put",
+      "id": "top-2-uk-to-have-warmest-year-ever-in-2026",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-      "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "headline": "UK to have warmest year ever in 2026, Met Office says",
+      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T22:31:12.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:51:09.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
-        "alt": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ddd2/live/bed283f0-f985-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "UK to have warmest year ever in 2026, Met Office says",
         "credit": "BBC News"
       }
     },
     {
-      "id": "top-3-letitia-james-ny-attorney-general-opens-nvidia-investigation",
+      "id": "top-3-trump-vetoes-epstein-files-bill-minutes-before-deadline",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
-      "summary": "The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
-      "published_at": "2026-12-16T21:30:46.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nvidia-lbvm/16met-nvidia-lbvm-mediumSquareAt3X.jpg",
-        "alt": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-4-new-bbc-licence-fee-plan-for-every-household",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "New BBC licence fee plan for every household set out by culture secretary",
-      "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "headline": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T21:27:42.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T06:10:50.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
-        "alt": "New BBC licence fee plan for every household set out by culture secretary",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+        "alt": "Trump vetoes Epstein files bill minutes before deadline",
         "credit": "BBC News"
       }
     },
     {
-      "id": "top-5-a-trump-order-led-to-an-english-only",
+      "id": "top-4-trump-vetoes-second-epstein-transparency-bill",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 4,
+      "rank": 3,
       "role": "card",
-      "headline": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-      "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
+      "headline": "Trump vetoes second Epstein transparency bill",
+      "summary": "The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-      "published_at": "2026-12-16T22:57:06.000Z",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+      "published_at": "2026-12-17T05:26:09.000Z",
       "image": null
     },
     {
-      "id": "top-6-world-leaders-push-back-on-trump-policies-at",
+      "id": "top-5-world-leaders-push-back-on-trump-policies-at",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 5,
+      "rank": 4,
       "role": "card",
       "headline": "World Leaders Push Back on Trump Policies at G20 Summit",
       "summary": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
@@ -228,10 +211,44 @@
       }
     },
     {
-      "id": "us-1-nvidia-boss-huang-admitted-more-sexual-encounters-with",
+      "id": "top-6-britain-s-tap-water-is-overwhelmingly-safe-so",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
+      "summary": "Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T01:02:16.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a9f0/live/bd551e70-f953-11f1-a11e-7d1d67700488.jpg",
+        "alt": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-1-trump-s-veto-of-epstein-files-bill-draws",
       "category": "us",
       "category_label": "US",
       "rank": 0,
+      "role": "card",
+      "headline": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
+      "summary": "The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
+      "published_at": "2026-12-17T06:38:15.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-veto-reaction-cgqk/17xp-veto-reaction-cgqk-mediumSquareAt3X.jpg",
+        "alt": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-2-nvidia-boss-huang-admitted-more-sexual-encounters-with",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
       "role": "card",
       "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
       "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
@@ -242,23 +259,6 @@
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
         "alt": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
         "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-2-national-park-service-allows-visitors-to-bring-guns",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "National Park Service Allows Visitors to Bring Guns Into Public Facilities",
-      "summary": "The new rules, effective Wednesday, apply to spaces such as visitor centers and exhibit halls. Their application will depend on federal, state and local laws, the service said.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
-      "published_at": "2026-12-17T03:35:06.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-parkguns-cgpl/16xp-parkguns-cgpl-mediumSquareAt3X.jpg",
-        "alt": "National Park Service Allows Visitors to Bring Guns Into Public Facilities",
-        "credit": "The New York Times"
       }
     },
     {
@@ -279,30 +279,13 @@
       }
     },
     {
-      "id": "us-4-newsom-vows-to-commute-166-death-sentences-after",
+      "id": "us-4-trump-administration-change-allows-guns-inside-us-national",
       "category": "us",
       "category_label": "US",
       "rank": 3,
       "role": "card",
-      "headline": "Newsom Vows to Commute 166 Death Sentences After Court Setback",
-      "summary": "The governor wants to clear all death row sentences in California, which set off an unprecedented legal battle. He said he would move ahead with commutations that don’t require court approval.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/us/newsom-death-row-commutations.html",
-      "published_at": "2026-12-17T00:47:27.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-newsom-commutations-kvlj/16nat-newsom-commutations-kvlj-mediumSquareAt3X.jpg",
-        "alt": "Newsom Vows to Commute 166 Death Sentences After Court Setback",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-5-trump-administration-change-allows-guns-inside-us-national",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
       "headline": "Trump administration change allows guns inside US national parks facilities",
-      "summary": "Parkgoers still cannot use or discharge a firearm in a national park unless specifically authorized by law.",
+      "summary": "Visitors still cannot use or discharge a firearm in a national park unless specifically authorised by law.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T02:20:44.000Z",
@@ -313,21 +296,34 @@
       }
     },
     {
-      "id": "us-6-senate-bids-farewell-to-mitch-mcconnell-after-historic",
+      "id": "us-5-congress-clears-veterans-bill-after-bitter-funding-fight",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Congress Clears Veterans Bill After Bitter Funding Fight",
+      "summary": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+      "published_at": "2026-12-17T04:31:15.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-veterans-mvhq/16dc-veterans-mvhq-mediumSquareAt3X.jpg",
+        "alt": "Congress Clears Veterans Bill After Bitter Funding Fight",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-6-a-trump-order-led-to-an-english-only",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Senate Bids Farewell to Mitch McConnell After Historic Tenure",
-      "summary": "The longest-serving leader drove a reshaping of the Supreme Court and used arcane rules to partisan advantage, crafting a disputed legacy in an institution he revered.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html",
-      "published_at": "2026-12-16T23:37:16.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-mcconnell-kwvq/16dc-mcconnell-kwvq-mediumSquareAt3X.jpg",
-        "alt": "Senate Bids Farewell to Mitch McConnell After Historic Tenure",
-        "credit": "The New York Times"
-      }
+      "headline": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+      "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+      "published_at": "2026-12-16T22:57:06.000Z",
+      "image": null
     },
     {
       "id": "world-1-four-un-peacekeepers-killed-by-israeli-artillery-in",
@@ -339,7 +335,7 @@
       "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T01:00:52.000Z",
+      "published_at": "2026-12-17T04:43:02.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
         "alt": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
@@ -415,20 +411,20 @@
       }
     },
     {
-      "id": "world-6-france-s-national-rally-criticised-over-plan-to",
+      "id": "world-6-peruvians-living-with-flood-risk-begin-latest-climate",
       "category": "world",
       "category_label": "International",
       "rank": 5,
       "role": "card",
-      "headline": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T14:21:56.000Z",
+      "headline": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+      "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are…",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+      "published_at": "2026-12-17T05:00:05.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
-        "alt": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-        "credit": "BBC News"
+        "url": "https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=700&quality=85&auto=format&fit=max&s=f8391fd10c527d6f54e36202d0f34143",
+        "alt": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+        "credit": "The Guardian"
       }
     },
     {
@@ -449,40 +445,10 @@
       }
     },
     {
-      "id": "sports-2-after-slow-revolution-england-run-the-bullring",
+      "id": "sports-2-why-arsenal-man-city-enter-play-offs-without",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
-      "role": "card",
-      "headline": "After slow revolution, England run the Bullring",
-      "summary": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T17:30:54.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c104/live/38b25cf0-f971-11f1-bfa6-13e94cc62d08.jpg",
-        "alt": "After slow revolution, England run the Bullring",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-3-sources-nuggets-trading-gordon-to-clippers-for-hachimura",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
-      "summary": "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
-      "published_at": "2026-12-17T03:31:58.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-4-why-arsenal-man-city-enter-play-offs-without",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 3,
       "role": "card",
       "headline": "Why Arsenal & Man City enter play-offs without fear",
       "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
@@ -496,6 +462,36 @@
       }
     },
     {
+      "id": "sports-3-i-ve-always-been-called-slow-now-i",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
+      "headline": "I've always been called slow & now I know why - Joyce",
+      "summary": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T06:20:18.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7953/live/c38b72a0-f889-11f1-9640-53a78e398cb4.jpg",
+        "alt": "I've always been called slow & now I know why - Joyce",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-4-sources-nuggets-trading-gordon-to-clippers-for-hachimura",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
+      "role": "card",
+      "headline": "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
+      "summary": "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
+      "published_at": "2026-12-17T04:30:53.000Z",
+      "image": null
+    },
+    {
       "id": "sports-5-sources-nba-to-award-vegas-seattle-franchises-to",
       "category": "sports",
       "category_label": "Sports",
@@ -505,23 +501,23 @@
       "summary": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
       "source": "ESPN",
       "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
-      "published_at": "2026-12-17T02:59:32.000Z",
+      "published_at": "2026-12-17T04:30:53.000Z",
       "image": null
     },
     {
-      "id": "sports-6-hearn-considering-offers-for-matchroom-sport",
+      "id": "sports-6-after-slow-revolution-england-run-the-bullring",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Hearn considering offers for Matchroom Sport",
-      "summary": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
+      "headline": "After slow revolution, England run the Bullring",
+      "summary": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T22:52:08.000Z",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T17:30:54.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8021/live/8a1b0200-f9a2-11f1-94ce-3539d1d2b8f1.jpg",
-        "alt": "Hearn considering offers for Matchroom Sport",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c104/live/38b25cf0-f971-11f1-bfa6-13e94cc62d08.jpg",
+        "alt": "After slow revolution, England run the Bullring",
         "credit": "BBC Sport"
       }
     },
@@ -549,7 +545,7 @@
       "rank": 1,
       "role": "card",
       "headline": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T03:28:01.000Z",
@@ -628,19 +624,19 @@
       }
     },
     {
-      "id": "business-1-trump-media-explores-truth-social-spinoff-after-closing",
+      "id": "business-1-iran-war-pushed-global-coal-use-to-a",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
-      "summary": "Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.",
+      "headline": "Iran War Pushed Global Coal Use to a Record High",
+      "summary": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
-      "published_at": "2026-12-16T23:30:06.000Z",
+      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+      "published_at": "2026-12-17T06:00:06.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-trumpmedia-spinoff-mjlt/16biz-trumpmedia-spinoff-mjlt-mediumSquareAt3X.jpg",
-        "alt": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X.jpg",
+        "alt": "Iran War Pushed Global Coal Use to a Record High",
         "credit": "The New York Times"
       }
     },
@@ -662,44 +658,61 @@
       }
     },
     {
-      "id": "business-3-restaurants-and-diners-in-limbo-as-online-reservation",
+      "id": "business-3-chipotle-abandons-nonstick-sheets-on-its-grills-after",
       "category": "business",
       "category_label": "Business",
       "rank": 2,
       "role": "card",
-      "headline": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
-      "summary": "The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
+      "headline": "Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash",
+      "summary": "The company said that third-party testing had found no safety issues with the material, but it was heeding customer concerns.",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-      "published_at": "2026-12-17T02:29:31.000Z",
+      "url": "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html",
+      "published_at": "2026-12-17T04:18:08.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png",
-        "alt": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
+        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-chipotle-twbp/16xp-chipotle-twbp-mediumSquareAt3X.jpg",
+        "alt": "Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-4-jpmorgan-closed-trump-s-accounts-over-jan-6",
+      "id": "business-4-burnham-to-unveil-10-year-plan-to-put",
       "category": "business",
       "category_label": "Business",
       "rank": 3,
       "role": "card",
-      "headline": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
-      "summary": "Federal prosecutors released new details of bank’s 2021 decision to shutter Mr. Trump’s accounts, which they say did not break federal law.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
-      "published_at": "2026-12-16T21:27:10.000Z",
+      "headline": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T22:31:12.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-jpmorgan-trump-wvcf/16biz-jpmorgan-trump-wvcf-mediumSquareAt3X.jpg",
-        "alt": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
+        "alt": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "business-5-trump-media-explores-truth-social-spinoff-after-closing",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 4,
+      "role": "card",
+      "headline": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
+      "summary": "Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
+      "published_at": "2026-12-16T23:30:06.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-trumpmedia-spinoff-mjlt/16biz-trumpmedia-spinoff-mjlt-mediumSquareAt3X.jpg",
+        "alt": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-5-my-83-a-year-pension-forecast-was-a",
+      "id": "business-6-my-83-a-year-pension-forecast-was-a",
       "category": "business",
       "category_label": "Business",
-      "rank": 4,
+      "rank": 5,
       "role": "card",
       "headline": "My £83 a year pension forecast was a shock - it's never too late to start saving",
       "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
@@ -710,23 +723,6 @@
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
         "alt": "My £83 a year pension forecast was a shock - it's never too late to start saving",
         "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-6-abc-extends-jimmy-kimmel-live-for-another-year",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 5,
-      "role": "card",
-      "headline": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
-      "summary": "The host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
-      "published_at": "2026-12-16T22:42:16.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/14/multimedia/00biz-kimmel-hfo-02-mbjz/00biz-kimmel-hfo-02-mbjz-mediumSquareAt3X.jpg",
-        "alt": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
-        "credit": "The New York Times"
       }
     }
   ],

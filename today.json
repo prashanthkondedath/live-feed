@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-17T18:44:03.847Z",
+  "generated_at": "2026-12-17T21:46:57.358Z",
   "edition_date": "2026-12-17",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-17T18:42:50.900Z",
+  "edition_as_of": "2026-12-17T21:46:49.268Z",
   "story_count": 36,
-  "lead_story_id": "top-1-immigration-in-outright-decline-for-first-time-since",
+  "lead_story_id": "top-1-republicans-override-epstein-bill-veto-and-question-lutnick",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-narnia-fans-launch-petitions-to-replace-meryl-streep",
-        "top-3-shaq-recalls-hulk-hogan-slamming-andre-the-giant",
-        "top-4-lutnick-defends-his-approach-to-nvidia-in-senate",
-        "top-5-uk-leader-burnham-vows-to-abolish-house-of",
-        "top-6-housing-health-and-welfare-what-the-pm-s"
+        "top-2-house-of-lords-to-be-scrapped-in-burnham",
+        "top-3-congress-sends-bill-boosting-national-parks-funding-to",
+        "top-4-retro-kitchen-gadget-and-other-tools-for-cooks",
+        "top-5-congress-overrides-trump-veto-and-passes-second-epstein",
+        "top-6-inside-the-prime-minister-s-10-year-plan"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-trump-faces-republican-criticism-over-veto-of-epstein",
-        "us-2-assisted-living-home-owner-charged-with-manslaughter-after",
-        "us-3-zelensky-ready-to-step-down-if-russia-agrees",
-        "us-4-trump-advocates-for-an-epstein-victims-bill-of",
-        "us-5-activist-group-accuses-dsa-backed-rep-elect-avila",
-        "us-6-trump-said-he-would-keep-vetoing-the-epstein"
+        "us-1-trump-faces-republican-criticism-as-epstein-veto-is",
+        "us-2-arkansas-supreme-court-suspends-chief-justice-for-irreparable",
+        "us-3-republican-led-congress-overrides-trump-veto-in-first",
+        "us-4-trump-says-he-doesn-t-think-lutnick-needs",
+        "us-5-ossoff-and-desantis-exchange-criticism-on-immigration-in",
+        "us-6-learjet-hit-turbulence-and-dove-50-000-feet"
       ]
     },
     {
@@ -81,11 +81,11 @@
       "story_count": 6,
       "story_ids": [
         "world-1-sara-duterte-ousted-as-philippines-vice-president-and",
-        "world-2-us-warns-mali-burkina-faso-and-niger-of",
+        "world-2-russia-loads-nuclear-capable-icbm-into-silo-and",
         "world-3-museveni-s-son-calls-for-repeal-of-uganda",
-        "world-4-israel-s-new-government-criticised-over-plans-for",
-        "world-5-andy-burnham-proposes-replacing-house-of-lords-with",
-        "world-6-zelensky-calls-trump-s-suggestion-ukraine-does-not"
+        "world-4-palestinians-and-israeli-peace-groups-criticise-israel-s",
+        "world-5-us-warns-mali-burkina-faso-and-niger-of",
+        "world-6-lutnick-faces-calls-to-resign-as-he-rejects"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-nortje-derails-england-s-start-to-fleming-era",
-        "sports-2-mcilroy-goes-close-to-hole-in-one-with",
-        "sports-3-barnwell-plays-out-12-scenarios-for-how-the",
-        "sports-4-lazio-top-serie-a-despite-fan-protests-at",
-        "sports-5-cj-carr-to-the-falcons-in-yates-s",
-        "sports-6-bunting-beats-sakai-to-reach-second-round-of"
+        "sports-1-asa-tribe-scores-56-on-test-debut-for",
+        "sports-2-british-equestrian-riders-concerned-by-brisbane-2032-decision",
+        "sports-3-top-50-players-in-the-2026-27-college",
+        "sports-4-former-england-captain-paul-ince-charged-with-assaulting",
+        "sports-5-miami-receiver-malachi-toney-s-quick-recovery-from",
+        "sports-6-olympic-gold-medallist-robin-dixon-dies-aged-91"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-tiktok-fined-1-91bn-and-told-to-stop",
-        "tech-2-gazelle-s-ultimate-c380-a-eurobike-meets-class",
-        "tech-3-cut-off-from-nvidia-china-s-a-i",
-        "tech-4-england-s-esports-team-crowned-champions-of-europe",
-        "tech-5-typeface-choice-could-affect-driving-white-paper-suggests",
-        "tech-6-california-police-arrest-cargo-thieves-accused-of-stealing"
+        "tech-1-physicists-create-nanoscale-christmas-tree-from-39-carbon",
+        "tech-2-china-s-a-i-companies-concerned-after-being",
+        "tech-3-apple-and-micron-announce-8-5-billion-deal",
+        "tech-4-tiktok-fined-1-9bn-and-told-to-remove",
+        "tech-5-lg-announces-ai-sidekick-software-for-its-2027",
+        "tech-6-england-s-esports-team-crowned-champions-of-europe"
       ]
     },
     {
@@ -119,226 +119,226 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-inside-google-s-decision-to-roll-out-a",
-        "business-2-interest-rates-held-at-4-in-5-4",
-        "business-3-tillis-presses-lutnick-over-chinese-companies-blacklist-lutnick",
-        "business-4-senators-ask-nvidia-s-board-and-others-to",
-        "business-5-poundland-bought-in-deal-expected-to-save-more",
-        "business-6-senate-banking-panel-seeks-testimony-from-nvidia-executives"
+        "business-1-michigan-passes-bill-requiring-politicians-to-disclose-payments",
+        "business-2-bank-of-england-holds-interest-rates-at-4",
+        "business-3-insulin-cost-cap-bill-left-out-of-end",
+        "business-4-pallone-plans-hearing-with-ai-ceos-once-democrats",
+        "business-5-poundland-bought-in-last-minute-deal-that-will",
+        "business-6-stocks-rally-after-weeks-of-steep-losses"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-immigration-in-outright-decline-for-first-time-since",
+      "id": "top-1-republicans-override-epstein-bill-veto-and-question-lutnick",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Immigration in Outright Decline for First Time Since 1930s",
-      "summary": "More people left the country than arrived in the last year, according to the U.S. Census Bureau. That represents an outright decline in immigration for the first time since the 1930s.",
+      "headline": "Republicans Override Epstein Bill Veto and Question Lutnick as Trump's Grip on G.O.P. Appears to Weaken",
+      "summary": "Lawmakers overrode President Trump's veto of an Epstein bill, questioned Commerce Secretary Lutnick, and derailed his nominee for a key post. Few Republicans expressed concern about angering the president.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
-      "published_at": "2026-12-17T18:18:23.000Z",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
+      "published_at": "2026-12-17T20:51:26.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-census-zcfh/17nat-census-zcfh-mediumSquareAt3X.jpg",
-        "alt": "Immigration in Outright Decline for First Time Since 1930s",
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-trump-epstein-bvqg/17dc-trump-epstein-bvqg-mediumSquareAt3X.jpg",
+        "alt": "Republicans Override Epstein Bill Veto and Question Lutnick as Trump's Grip on G.O.P. Appears to Weaken",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-narnia-fans-launch-petitions-to-replace-meryl-streep",
+      "id": "top-2-house-of-lords-to-be-scrapped-in-burnham",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "'Narnia' Fans Launch Petitions to Replace Meryl Streep as the Lion Aslan",
-      "summary": "Greta Gerwig's \"Narnia: The Magician's Nephew\" is due in theaters on Feb. 12, 2027, and streaming on April 2, and its second trailer was released Wednesday. The trailer features Meryl Streep voicing Aslan, a casting some praised and others opposed. Culture and media critic Erik Kain launched a petition at Savenarnia.org calling on Netflix to recast Aslan and asking readers to boycott the film, saying the casting misses the character's essence.",
-      "source": "The Hill",
-      "lean": "center",
-      "url": "https://thehill.com/blogs/in-the-know/6288166-meryl-streep-narnia-fan-backlash-new-movie/",
-      "published_at": "2026-12-17T18:17:11.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2024/09/streepmeryl_092424_AP.jpg?w=900",
-        "alt": "'Narnia' Fans Launch Petitions to Replace Meryl Streep as the Lion Aslan",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "top-3-shaq-recalls-hulk-hogan-slamming-andre-the-giant",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "Shaq Recalls Hulk Hogan Slamming Andre the Giant, Pinch-Me Moment With WWE Legends and AEW Revolution",
-      "summary": "Shaquille O'Neal recalled in an OutKick Dropkick interview watching Hulk Hogan body-slam Andre the Giant at WrestleMania III, saying he had supported Andre. O'Neal, who has performed in WCW, WWE, TNA and AEW, said he had to pinch himself when WWF held an event with wrestling legends in his Orlando living room while he played for the Orlando Magic. Asked about AEW Revolution in Inglewood, California, on April 10, he said he might \"jump in the ring and just smack somebody.\"",
-      "source": "Fox News",
-      "lean": "right",
-      "url": "https://www.foxnews.com/outkick-sports/shaq-recalls-hulk-hogan-slamming-andre-giant-pinch-me-moment-wwe-legends-aew-revolution",
-      "published_at": "2026-12-17T18:32:04.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Shaq-Wrestlemania-moment-121726-1-1.jpg?ve=1&tl=1",
-        "alt": "Shaq Recalls Hulk Hogan Slamming Andre the Giant, Pinch-Me Moment With WWE Legends and AEW Revolution",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-4-lutnick-defends-his-approach-to-nvidia-in-senate",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "Lutnick Defends His Approach to Nvidia in Senate Banking Committee Hearing",
-      "summary": "Commerce Secretary Howard Lutnick faced bipartisan questioning Thursday at a Senate Banking Committee hearing about oversight of advanced AI chip exports to China. Lawmakers asked why Megaspeed, a Singapore-based company under investigation for diverting Nvidia chips to China, was not blacklisted until last month; Megaspeed has denied wrongdoing. Sen. Elizabeth Warren said China's military had obtained billions of dollars in advanced chips. Lutnick blamed other officials for the delay and said blacklisting was unnecessary because Nvidia placed Megaspeed on an internal sales block list in June 2025.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-      "published_at": "2026-12-17T18:25:13.000Z",
-      "image": null
-    },
-    {
-      "id": "top-5-uk-leader-burnham-vows-to-abolish-house-of",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "UK Leader Burnham Vows to Abolish House of Lords and Replace It With Elected Senate",
-      "summary": "Prime Minister Andy Burnham has unveiled a proposal to abolish the House of Lords, the centuries-old unelected chamber, and replace it with an elected Senate. The proposal is part of his 10-year plan for the country.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-      "published_at": "2026-12-17T17:53:11.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg",
-        "alt": "UK Leader Burnham Vows to Abolish House of Lords and Replace It With Elected Senate",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-6-housing-health-and-welfare-what-the-pm-s",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "Housing, Health and Welfare: What the PM's Plan Means for You",
-      "summary": "Andy Burnham's 10-year plan includes £60bn for council homes over a decade, as more than 1.25 million households in England wait for a council house. More than 16,500 homes for social rent were built in 2025/26, up 35% and the highest since 2012/13, but the plan does not state how many will be built. The National Housing Federation estimates England needs 90,000 social homes a year for a decade, and JLL calculated in 2024 that clearing the waiting list would cost £205bn.",
+      "headline": "House of Lords to Be Scrapped in Burnham's 10-Year Plan as Palace Seeks Assurances on Details",
+      "summary": "Prime Minister Andy Burnham has promised to abolish the House of Lords and replace it with an indirectly elected senate of nations and regions under a 10-year plan. He said he wants legislation in this parliament so the senate can be voted in at the next election. Buckingham Palace said it was seeking assurances that the Upper Chamber's experience and legislative scrutiny would be safeguarded, and Burnham said he was confident he could address its concerns.",
       "source": "BBC News",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T17:26:57.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T20:47:12.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
-        "alt": "Housing, Health and Welfare: What the PM's Plan Means for You",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+        "alt": "House of Lords to Be Scrapped in Burnham's 10-Year Plan as Palace Seeks Assurances on Details",
         "credit": "BBC News"
       }
     },
     {
-      "id": "us-1-trump-faces-republican-criticism-over-veto-of-epstein",
+      "id": "top-3-congress-sends-bill-boosting-national-parks-funding-to",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "Congress Sends Bill Boosting National Parks Funding to Trump's Desk",
+      "summary": "Congress has sent President Trump a bipartisan bill providing an additional $3.6 billion for national parks and public lands. The Senate passed it by unanimous consent on Thursday after the House approved it 408-15 on Wednesday night. The America the Beautiful Act would extend the National Parks and Public Land Legacy Restoration Fund for fiscal 2027 and 2028, using energy-development revenues to address maintenance backlogs, including repairs to buildings, roads, campgrounds, trails and water systems.",
+      "source": "The Hill",
+      "lean": "center",
+      "url": "https://thehill.com/policy/energy-environment/6289241-america-the-beautiful-nps-fws-national-parks-funding/",
+      "published_at": "2026-12-17T21:26:37.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2022/06/47c2563a807248d6aa49ce257c0fa9c3.jpg?w=900",
+        "alt": "Congress Sends Bill Boosting National Parks Funding to Trump's Desk",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-4-retro-kitchen-gadget-and-other-tools-for-cooks",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "Retro Kitchen Gadget and Other Tools for Cooks Who Already Have Everything",
+      "summary": "The suggestions include Caraway's wind-up retro kitchen timer, which needs no batteries and is described as easy to use with wet or sticky hands and simple to clean. A smart thermometer lets cooks monitor internal and ambient temperatures through an app from afar. An 11-piece Ninja knife set is said to stay sharp for 10 years, while a refrigerator crisper pouch is said to keep vegetables fresh for up to three times longer.",
+      "source": "Fox News",
+      "lean": "right",
+      "url": "https://www.foxnews.com/food-drink/retro-kitchen-gadget-other-cool-tools-cooks-who-already-have-everything",
+      "published_at": "2026-12-17T21:28:50.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Caraway-retro-kitchen-timer-split.png?ve=1&tl=1",
+        "alt": "Retro Kitchen Gadget and Other Tools for Cooks Who Already Have Everything",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "top-5-congress-overrides-trump-veto-and-passes-second-epstein",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "Congress Overrides Trump Veto and Passes Second Epstein Bill Into Law",
+      "summary": "A second Jeffrey Epstein transparency bill became law on Thursday after Congress overrode President Trump's late-night veto from Wednesday. The House voted 415 to 5 and the Senate 98 to 1, easily exceeding the two-thirds majorities required in both chambers. The bill is designed to compel the release of more Justice Department documents related to Epstein, a convicted sex offender. Kentucky Representative Thomas Massie, a Republican co-sponsor, said he would not be satisfied until survivors were satisfied.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+      "published_at": "2026-12-17T19:04:18.000Z",
+      "image": null
+    },
+    {
+      "id": "top-6-inside-the-prime-minister-s-10-year-plan",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "Inside the Prime Minister's 10-Year Plan",
+      "summary": "Prime Minister Andy Burnham has unveiled a 200-page, 10-year plan that he says will give the UK a vision and refocus power in regions and communities. It includes mandatory sex education for all 16- to 18-year-olds in further education in England. Hospices would receive an extra £100 million a year for five years, funded by an increase in the Immigration Health Surcharge. Ministers hope technology on buses and trains will allow threatening passengers to be banned from public transport.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:24:29.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6220/live/fe74ac80-fa21-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "Inside the Prime Minister's 10-Year Plan",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-1-trump-faces-republican-criticism-as-epstein-veto-is",
       "category": "us",
       "category_label": "US",
       "rank": 0,
       "role": "card",
-      "headline": "Trump Faces Republican Criticism Over Veto of Epstein Files Bill",
-      "summary": "The House voted overwhelmingly to override President Donald Trump's veto of a bill that would compel his administration to release more files connected to Jeffrey Epstein. Trump blocked the legislation on Wednesday, 20 minutes before it would have become law without his signature after passing both chambers by overwhelming majorities. Republican Nancy Mace called the veto \"cowardly\" and said lawmakers were acting for Epstein's victims, while Democrat Jamie Raskin said the Justice Department is withholding three million Epstein-related files.",
+      "headline": "Trump Faces Republican Criticism as Epstein Veto Is Overridden",
+      "summary": "The House voted overwhelmingly to override President Donald Trump's late-night veto of a bill to compel the release of more files connected to Jeffrey Epstein. Trump blocked the legislation on Wednesday, 20 minutes before it would have become law without his signature. Republican Nancy Mace criticized the move and said Trump was receiving bad advice, while Democrat Jamie Raskin accused him of being on the side of immunity and impunity. Raskin said the Justice Department is withholding three million Epstein-related files.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T18:26:09.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-        "alt": "Trump Faces Republican Criticism Over Veto of Epstein Files Bill",
+        "alt": "Trump Faces Republican Criticism as Epstein Veto Is Overridden",
         "credit": "BBC News"
       }
     },
     {
-      "id": "us-2-assisted-living-home-owner-charged-with-manslaughter-after",
+      "id": "us-2-arkansas-supreme-court-suspends-chief-justice-for-irreparable",
       "category": "us",
       "category_label": "US",
       "rank": 1,
       "role": "card",
-      "headline": "Assisted Living Home Owner Charged With Manslaughter After Deadly Fire",
-      "summary": "The owner of Gabriel House, an assisted living home in Fall River, Mass., has been charged with manslaughter after a fire there last year killed 10 people. His lawyer said he plans to plead not guilty.",
+      "headline": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’",
+      "summary": "The Arkansas Supreme Court has suspended Chief Justice Karen R. Baker for ‘irreparable harm.’ Her son had potentially benefited in a bar exam rigging scheme that has affected the state's legal system.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/us/assisted-living-home-fire-manslaughter-charges.html",
-      "published_at": "2026-12-17T17:39:11.000Z",
+      "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
+      "published_at": "2026-12-17T21:31:16.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-mass-fire-bplv/17nat-mass-fire-bplv-mediumSquareAt3X.jpg",
-        "alt": "Assisted Living Home Owner Charged With Manslaughter After Deadly Fire",
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-arkansas-gjkt/00nat-arkansas-gjkt-mediumSquareAt3X.jpg",
+        "alt": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-3-zelensky-ready-to-step-down-if-russia-agrees",
+      "id": "us-3-republican-led-congress-overrides-trump-veto-in-first",
       "category": "us",
       "category_label": "US",
       "rank": 2,
       "role": "card",
-      "headline": "Zelensky Ready to Step Down if Russia Agrees to End Ukraine War",
-      "summary": "Ukrainian President Volodymyr Zelensky has confirmed he is willing to step down if Russian President Vladimir Putin agrees to end the war, though Ukraine's constitution prevents elections during wartime. The writer argues that Zelensky is also willing to accept a ceasefire freezing the current battlelines despite Russian occupation, and criticizes President Trump for presenting Zelensky as the main obstacle. The writer cites Giorgia Meloni saying, \"It takes two to tango, but Vladimir Putin isn't dancing,\" and argues Russia needs to signal willingness for peace talks.",
-      "source": "The Hill",
-      "lean": "center",
-      "url": "https://thehill.com/opinion/robbys-radar/6288548-putin-refuses-peace-dance/",
-      "published_at": "2026-12-17T18:36:49.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/A-THUMB-121726.jpg?w=900",
-        "alt": "Zelensky Ready to Step Down if Russia Agrees to End Ukraine War",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "us-4-trump-advocates-for-an-epstein-victims-bill-of",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Trump Advocates for an Epstein Victims Bill of Rights After Veto",
-      "summary": "After vetoing the Epstein Files Transparency Act II on Wednesday, President Trump urged Congress to pass an Epstein Victims Bill of Rights. The White House said the vetoed bill was unconstitutional and would weaken victim protections, while the proposal would let qualifying victims and one attorney view unredacted materials about themselves in a Justice Department reading room. The House voted Thursday to override the veto, and Rep. Thomas Massie, who championed the vetoed bill, said he had not heard about the proposal.",
+      "headline": "Republican-Led Congress Overrides Trump Veto in First Such Case Since Carter Presidency",
+      "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act II on Thursday, 415-5 in the House and 98-1 in the Senate. It was the first override by a Congress controlled by the president's party since the Carter administration. The law allows lawmakers, state attorneys general, other authorized officials and victims to sue the attorney general over alleged noncompliance with the original act. White House spokesperson Lauren Bis called it unconstitutional and said it would weaken victim protections.",
       "source": "Fox News",
       "lean": "right",
-      "url": "https://www.foxnews.com/politics/trump-advocates-epstein-victims-bill-rights-controversial-veto",
-      "published_at": "2026-12-17T18:17:38.000Z",
+      "url": "https://www.foxnews.com/politics/gop-led-congress-deals-trump-defeat-not-seen-since-carter-presidency",
+      "published_at": "2026-12-17T21:22:30.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/president-trump-december-14-2026-1.png?ve=1&tl=1",
-        "alt": "Trump Advocates for an Epstein Victims Bill of Rights After Veto",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/05/931/523/jimmy-carter-donald-trump-split.jpg?ve=1&tl=1",
+        "alt": "Republican-Led Congress Overrides Trump Veto in First Such Case Since Carter Presidency",
         "credit": "Fox News"
       }
     },
     {
-      "id": "us-5-activist-group-accuses-dsa-backed-rep-elect-avila",
+      "id": "us-4-trump-says-he-doesn-t-think-lutnick-needs",
       "category": "us",
       "category_label": "US",
-      "rank": 4,
+      "rank": 3,
       "role": "card",
-      "headline": "Activist Group Accuses DSA-Backed Rep.-elect Avila Chevalier of Exaggerating Encampment Role",
-      "summary": "Columbia University Apartheid Divest has accused Rep.-elect Darializa Avila Chevalier of exaggerating her role in Columbia University's 2024 encampment, saying her claim to have been a lead organizer was false. The group, an earlier version of which Avila Chevalier co-founded in 2016, said she was present but played no role in strategy or tactics and accused her of \"political careerism and grifting.\" Avila Chevalier, who was arrested at the encampment, did not respond through her campaign to a request for comment.",
+      "headline": "Trump Says He Doesn't Think Lutnick Needs a Pardon Over Nvidia",
+      "summary": "President Donald Trump said on Thursday that he did not think Commerce Secretary Howard Lutnick would need a pardon after Lutnick's testimony about how Nvidia computer chips ended up in China. Trump told Maria Bartiromo he had not watched much of the Senate committee hearing but had been told Lutnick was knowledgeable and answered questions properly. He also criticized some congressional Republicans for not standing up for Lutnick.",
       "source": "Washington Examiner",
       "lean": "lean-right",
-      "url": "https://www.washingtonexaminer.com/news/house/4837589/darializa-avila-chevalier-dsa-columbia-grifting-allegations/",
-      "published_at": "2026-12-17T18:31:14.000Z",
+      "url": "https://www.washingtonexaminer.com/news/white-house/4838588/trump-does-not-think-howard-lutnick-needs-pardon-nvidia/",
+      "published_at": "2026-12-17T21:42:06.000Z",
       "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26170036475612-e1797532222891.jpg?w=1024",
-        "alt": "Activist Group Accuses DSA-Backed Rep.-elect Avila Chevalier of Exaggerating Encampment Role",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26351695205075.jpg?w=1024",
+        "alt": "Trump Says He Doesn't Think Lutnick Needs a Pardon Over Nvidia",
         "credit": "Washington Examiner"
       }
     },
     {
-      "id": "us-6-trump-said-he-would-keep-vetoing-the-epstein",
+      "id": "us-5-ossoff-and-desantis-exchange-criticism-on-immigration-in",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Ossoff and DeSantis Exchange Criticism on Immigration in Potential 2028 Preview",
+      "summary": "Ossoff and DeSantis, both prospective presidential candidates, traded criticism this week over an immigration detention center in Florida in an exchange described as a potential 2028 preview.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html",
+      "published_at": "2026-12-17T20:46:14.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/17/us/17pol-ossoff-desantis/17pol-ossoff-desantis-mediumSquareAt3X.jpg",
+        "alt": "Ossoff and DeSantis Exchange Criticism on Immigration in Potential 2028 Preview",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-6-learjet-hit-turbulence-and-dove-50-000-feet",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Trump Said He Would Keep Vetoing the Epstein Bill as House Voted to Override",
-      "summary": "President Trump said he would keep vetoing the Epstein bill. Lawmakers offered a civics lesson as the House voted to override the president.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html",
-      "published_at": "2026-12-17T17:36:25.000Z",
+      "headline": "Learjet Hit Turbulence and Dove 50,000 Feet per Minute in Fatal Crash, NTSB Says",
+      "summary": "A Learjet that crashed in Florida last month, killing nine people, encountered turbulence and icy conditions before diving about 50,000 feet per minute, according to the NTSB report. The plane had departed Austin, Texas, for the Bahamas, carrying the pilot, co-pilot, a businessman, his wife and two children, two family friends and a nanny. Minutes before the crash, the co-pilot reported light ice and moderate turbulence, then requested clearance to climb to 37,000 feet after encountering precipitation.",
+      "source": "The Hill",
+      "lean": "center",
+      "url": "https://thehill.com/policy/transportation/6289177-learnerjet-crash-florida-nitsb/",
+      "published_at": "2026-12-17T21:19:01.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17epstein-live-schoolhouse-rock-topart-tzpj/17epstein-live-schoolhouse-rock-topart-tzpj-mediumSquareAt3X.jpg",
-        "alt": "Trump Said He Would Keep Vetoing the Epstein Bill as House Voted to Override",
-        "credit": "The New York Times"
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26308560809999.jpg?w=900",
+        "alt": "Learjet Hit Turbulence and Dove 50,000 Feet per Minute in Fatal Crash, NTSB Says",
+        "credit": "The Hill"
       }
     },
     {
@@ -347,33 +347,33 @@
       "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "Sara Duterte ousted as Philippines vice-president and banned from holding public office",
-      "summary": "The Philippine Senate impeachment court has voted to oust Vice-President Sara Duterte, 48, and ban her from holding public office after finding her guilty of amassing unexplained wealth. Thursday's decision affects her plans to run for president in 2028, where she was described as the clear frontrunner, and makes her the first vice-president ousted after an impeachment conviction. Duterte did not attend the hearing, and her lawyer said next steps had not yet been discussed. A presidential nominee from Congress, confirmed by both chambers, usually fills such a vacancy.",
+      "headline": "Sara Duterte ousted as Philippines vice-president and banned from public office",
+      "summary": "The Philippine Senate impeachment court has convicted Vice-President Sara Duterte, 48, of amassing unexplained wealth, voting to oust her and ban her from public office. The Thursday decision affects her plans to run for president in 2028, where she is the clear frontrunner, and makes her the first vice-president ousted after an impeachment conviction. Her lawyer said next steps had not been discussed; a replacement is normally nominated by the president and confirmed by both chambers of Congress.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T11:20:14.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
-        "alt": "Sara Duterte ousted as Philippines vice-president and banned from holding public office",
+        "alt": "Sara Duterte ousted as Philippines vice-president and banned from public office",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-2-us-warns-mali-burkina-faso-and-niger-of",
+      "id": "world-2-russia-loads-nuclear-capable-icbm-into-silo-and",
       "category": "world",
       "category_label": "International",
       "rank": 1,
       "role": "card",
-      "headline": "US warns Mali, Burkina Faso and Niger of sanctions over agreement with Iran",
-      "summary": "The Trump administration has warned Mali, Burkina Faso and Niger that they face major sanctions after signing an agreement with Iran's foreign minister earlier this week enabling Tehran to join the Confederation of Sahel States. Iran's Seyed Abbas Araghchi said the strategic partnership would deepen cooperation on security, counterterrorism, trade, energy and technology. The State Department said the countries should expect to share in Iran's isolation and urged nations to support sanctions aimed at compelling Tehran to abandon its nuclear program and support for terrorist groups.",
+      "headline": "Russia loads nuclear-capable ICBM into silo and increases military flights to Kaliningrad",
+      "summary": "Russia has loaded an RS-24 Yars nuclear-capable intercontinental ballistic missile into a silo outside Moscow and increased military cargo flights into Kaliningrad since Dec. 9, according to reports and the Institute for the Study of War. Kremlin spokesman Dmitry Peskov said Russia was responding to what he described as hostile activities by European countries around Kaliningrad. President Vladimir Putin said the deployments were defensive and that Russia was forced to deploy troops in threatened directions. The Defense Ministry also said mobile Yars launchers had left facilities in Siberia for combat patrol routes.",
       "source": "Fox News",
       "lean": "right",
-      "url": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
-      "published_at": "2026-12-17T16:18:16.000Z",
+      "url": "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-silo-kremlin-warns-kaliningrad-troops-deployed",
+      "published_at": "2026-12-17T20:58:16.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/mali-military_001.jpg?ve=1&tl=1",
-        "alt": "US warns Mali, Burkina Faso and Niger of sanctions over agreement with Iran",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/russian-yars-ballistic.jpg?ve=1&tl=1",
+        "alt": "Russia loads nuclear-capable ICBM into silo and increases military flights to Kaliningrad",
         "credit": "Fox News"
       }
     },
@@ -384,7 +384,7 @@
       "rank": 2,
       "role": "card",
       "headline": "Museveni's son calls for repeal of Uganda's anti-gay laws",
-      "summary": "Gen Muhoozi Kainerugaba, Uganda's army chief and son of President Yoweri Museveni, has called on X this week for repeal of the Anti-Homosexuality Act, describing it as impractical. He wrote that what people do in their bedrooms cannot be legislated and said Jesus Christ had told him to remove it, after consulting religious leaders. Signed in 2023, the law prescribes the death penalty for 'aggravated homosexuality' and remains in force. Critics said the comments reflect his presidential ambitions.",
+      "summary": "Gen Muhoozi Kainerugaba, Uganda's army chief and the 52-year-old son of President Yoweri Museveni, has called in posts on X for repeal of the Anti-Homosexuality Act, describing it as impractical. He wrote that people cannot legislate what others do in their bedrooms and said Jesus Christ had told him to remove the legislation, after consulting religious leaders. Critics said the comments reflected presidential ambitions. The law, signed in 2023 and still in force, prescribes the death penalty for 'aggravated homosexuality'.",
       "source": "The Guardian",
       "lean": "left",
       "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
@@ -396,221 +396,257 @@
       }
     },
     {
-      "id": "world-4-israel-s-new-government-criticised-over-plans-for",
+      "id": "world-4-palestinians-and-israeli-peace-groups-criticise-israel-s",
       "category": "world",
       "category_label": "International",
       "rank": 3,
       "role": "card",
-      "headline": "Israel's new government criticised over plans for more than 3,000 settler homes",
-      "summary": "Palestinians and Israeli peace groups have condemned Israel's new government for allowing plans for more than 3,000 settler homes in the occupied West Bank to advance. Defence Minister Avigdor Lieberman welcomed the Higher Planning Council's steps on Wednesday, saying the government was committed to strengthening settlements and meeting residents' housing needs. Prime Minister Gadi Eisenkot's government took office last week and faces pressure to change West Bank policies while mending alliances. Settlements are illegal under international law and widely seen as a major obstacle to peace.",
+      "headline": "Palestinians and Israeli peace groups criticise Israel's new government over plans for more than 3,000 settler homes",
+      "summary": "Palestinians and Israeli peace groups have criticised Israel's new government for allowing construction plans for more than 3,000 settler homes in the occupied West Bank to advance. Defence Minister Avigdor Lieberman welcomed the Higher Planning Council's steps on Wednesday, saying the government was committed to strengthening settlements and meeting residents' housing needs. Prime Minister Gadi Eisenkot's government, which took office last week, faces pressure to change West Bank policies. Settlements are illegal under international law and are widely seen as a major obstacle to peace.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T15:55:52.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
-        "alt": "Israel's new government criticised over plans for more than 3,000 settler homes",
+        "alt": "Palestinians and Israeli peace groups criticise Israel's new government over plans for more than 3,000 settler homes",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-5-andy-burnham-proposes-replacing-house-of-lords-with",
+      "id": "world-5-us-warns-mali-burkina-faso-and-niger-of",
       "category": "world",
       "category_label": "International",
       "rank": 4,
       "role": "card",
-      "headline": "Andy Burnham proposes replacing House of Lords with elected senate",
-      "summary": "Prime Minister Andy Burnham has announced plans to abolish the House of Lords, replacing the unelected 800-member chamber with a senate of the nations and regions chosen by voters at the next general election. The proposal is part of his 10-year 'Hope for Britain' plan, and he said he would introduce a law next year, ahead of an election due by 2029. The House of Commons would remain the primary legislative body, while the senate would revise and amend bills.",
+      "headline": "US warns Mali, Burkina Faso and Niger of sanctions over deal with Iran",
+      "summary": "The United States has warned Mali, Burkina Faso and Niger that they face major sanctions after signing a strategic agreement with Iran earlier this week. The agreement, signed with Iranian Foreign Minister Seyed Abbas Araghchi in Niamey, enables Tehran to join the Confederation of Sahel States and deepen cooperation on security, trade, energy and technology, Araghchi said. The State Department said the countries should expect to share in Iran's isolation and urged nations to support sanctions aimed at ending Iran's nuclear program and support for terrorist groups.",
       "source": "Fox News",
       "lean": "right",
-      "url": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
-      "published_at": "2026-12-17T16:10:37.000Z",
+      "url": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
+      "published_at": "2026-12-17T16:18:16.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/andy-burnham-12-17-1.jpg?ve=1&tl=1",
-        "alt": "Andy Burnham proposes replacing House of Lords with elected senate",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/mali-military_001.jpg?ve=1&tl=1",
+        "alt": "US warns Mali, Burkina Faso and Niger of sanctions over deal with Iran",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-6-zelensky-calls-trump-s-suggestion-ukraine-does-not",
+      "id": "world-6-lutnick-faces-calls-to-resign-as-he-rejects",
       "category": "world",
       "category_label": "International",
       "rank": 5,
       "role": "card",
-      "headline": "Zelensky calls Trump's suggestion Ukraine does not want peace deal 'nonsense'",
-      "summary": "Volodymyr Zelensky has called 'nonsense' Donald Trump's suggestion that he does not want an end to the war with Russia while Moscow does. Trump said at the G20 summit in Miami earlier this week that Vladimir Putin 'wants to make a deal' and defended his 'positive' relationship with him. Zelensky said the remarks showed Trump was 'taking Russia's side' and, in Brussels on Thursday, said he wished for peace in 2027. European allies stressed that Russia was the aggressor.",
+      "headline": "Lutnick faces calls to resign as he rejects blame for Nvidia chip smuggling",
+      "summary": "US Commerce Secretary Howard Lutnick rejected blame for the smuggling of advanced AI chips to China during a Senate Banking Committee hearing of over three hours, where he faced calls to resign. He denied being weak on national security, said he had worked to close loopholes, and dismissed as 'fake news' reports that he delayed export controls to benefit family-linked business interests. Lutnick also said Alice Huang, an alleged Chinese spy, was expected to be indicted soon, while Attorney General Todd Blanche gave no indication of pending charges.",
       "source": "BBC News",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T14:55:05.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T21:20:29.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Zelensky calls Trump's suggestion Ukraine does not want peace deal 'nonsense'",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+        "alt": "Lutnick faces calls to resign as he rejects blame for Nvidia chip smuggling",
         "credit": "BBC News"
       }
     },
     {
-      "id": "sports-1-nortje-derails-england-s-start-to-fleming-era",
+      "id": "sports-1-asa-tribe-scores-56-on-test-debut-for",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Nortje derails England's start to Fleming era",
-      "summary": "England reached 342-9 on the first day of the first Test against South Africa in Johannesburg, as their start under coach Stephen Fleming was disrupted by Anrich Nortje's 6-75. Openers Ben Duckett and Emilio Gay added 173 for the first wicket, but collapses of 7-87 and 3-7 followed, with Simon Harmer taking 3-80. Nortje, bowling at more than 90mph, removed Joe Root and Harry Brook in successive deliveries. Debutant Asa Tribe, called up on Wednesday to replace ill wicketkeeper Jamie Smith, scored 56.",
+      "headline": "Asa Tribe scores 56 on Test debut for England against South Africa",
+      "summary": "Asa Tribe scored 56 on his Test debut for England against South Africa in Johannesburg, little more than 24 hours after being outside the squad. The 22-year-old was a late call-up for the injured Ben McKinney and was then selected to replace the ill Jamie Smith. England reached 342-9 after an opening stand of 173. Tribe was hit on the shoulder by his first delivery from Anrich Nortje and said he was loving every minute.",
       "source": "BBC Sport",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T15:43:03.000Z",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T19:32:40.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/36c2/live/4969ffd0-fa2a-11f1-89f2-4ff09550d950.jpg",
-        "alt": "Nortje derails England's start to Fleming era",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/16c2/live/10ef85a0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
+        "alt": "Asa Tribe scores 56 on Test debut for England against South Africa",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-mcilroy-goes-close-to-hole-in-one-with",
+      "id": "sports-2-british-equestrian-riders-concerned-by-brisbane-2032-decision",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "McIlroy goes close to hole-in-one with putter",
-      "summary": "Rory McIlroy came close to a hole-in-one from 150 yards using a putter at the Optum Golf Channel Games in Jupiter, Florida, on Wednesday. The 37-year-old world number two was left with the putter in the '14-Club Challenge', a closest-to-the-pin competition in which players draw clubs and all 14 must be used without repetition. His shot reached the middle of the green, ran a foot past the hole and settled about four feet from the pin.",
+      "headline": "British equestrian riders concerned by Brisbane 2032 decision",
+      "summary": "Leading British riders have said they are worried after the International Olympic Committee did not automatically include equestrian sports in the Brisbane 2032 programme. Dressage, showjumping and eventing are among nine incumbent disciplines to be evaluated against nine candidate disciplines, including futsal, skateboarding and T20 cricket, from a proposed list of 38. Seven-time Olympian Carl Hester said riders felt blindsided and noted equestrian sport allows men and women to compete equally with no age limit.",
       "source": "BBC Sport",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T10:44:15.000Z",
+      "url": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T19:25:59.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7c5b/live/48571af0-fa03-11f1-8fa1-a54610e984de.jpg",
-        "alt": "McIlroy goes close to hole-in-one with putter",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b206/live/5a1590d0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
+        "alt": "British equestrian riders concerned by Brisbane 2032 decision",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-3-barnwell-plays-out-12-scenarios-for-how-the",
+      "id": "sports-3-top-50-players-in-the-2026-27-college",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "Barnwell plays out 12 scenarios for how the top five NFL draft picks fall",
-      "summary": "Nine teams have a legitimate chance of picking in the top five of the NFL draft next April, with four weeks of the season left to affect the order. The Dolphins are the only one-win team entering Week 15 after December victories by the Chargers and Titans, who had also held the bottom spot. Quarterback needs, possible trades and interest in Ohio State receiver Jeremiah Smith could shape the top five. The 2027 draft begins on April 29.",
+      "headline": "Top 50 players in the 2026-27 College Football Playoff ranked",
+      "summary": "Experts have ranked the top 50 players in the 2026-27 College Football Playoff, a field that does not include Heisman Trophy winner Jeremiah Smith of Ohio State. The ranking considers quarterbacks including Gio Lopez, Devon Dampier, Darian Mensah and Gunner Stockton, defenders including Colin Simmons, Chris Cole, Xavier Gilliam and Leonard Moore, and receivers including Malachi Toney, Carlos Hernandez, Charlie Becker and Braden Pegan. Smith is listed alongside Caleb Williams, Jayden Daniels and Travis Hunter among those outside the playoff.",
       "source": "ESPN",
       "lean": "center",
-      "url": "https://www.espn.com/nfl/story/_/id/50789931/early-2027-draft-top-five-picks-race-dolphins-chargers-titans",
-      "published_at": "2026-12-17T18:05:14.000Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50746106/2026-college-football-playoff-top-50-player-rank",
+      "published_at": "2026-12-17T20:47:04.000Z",
       "image": null
     },
     {
-      "id": "sports-4-lazio-top-serie-a-despite-fan-protests-at",
+      "id": "sports-4-former-england-captain-paul-ince-charged-with-assaulting",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "Lazio top Serie A despite fan protests at start of season",
-      "summary": "Lazio are unbeaten in Serie A and guaranteed to be top at Christmas, four months after starting the season with fans boycotting home matches and a cup exit. They have won 12 and drawn three of 15 league matches, putting them five points clear of reigning champions Inter Milan as they chase a first Italian title since 2000. Their position has drawn comparisons in Italy with Leicester City, who won the English title in 2015-16 after pre-season odds of 5,000-1.",
+      "headline": "Former England captain Paul Ince charged with assaulting police officer",
+      "summary": "Former England captain Paul Ince, 59, has been charged with assaulting a police constable, resisting arrest and several motoring offences. Merseyside Police said he was allegedly seen driving above the speed limit on Chester High Road in Neston, Cheshire, just after 02:30 GMT on Wednesday and failed to stop when indicated. The charges also include failing to provide a specimen and exceeding a 30mph speed limit. Ince won 53 England caps and most recently managed Reading between 2022 and 2023.",
       "source": "BBC Sport",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T16:29:22.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T15:31:35.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
-        "alt": "Lazio top Serie A despite fan protests at start of season",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ea23/live/70483a10-fa2d-11f1-89f2-4ff09550d950.jpg",
+        "alt": "Former England captain Paul Ince charged with assaulting police officer",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-5-cj-carr-to-the-falcons-in-yates-s",
+      "id": "sports-5-miami-receiver-malachi-toney-s-quick-recovery-from",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "CJ Carr to the Falcons in Yates's 2027 NFL mock draft predictions for Round 1",
-      "summary": "Field Yates's first 2027 NFL mock draft for Round 1 includes four quarterbacks in the top 10 and is based on the order if the season ended today. Six trades have affected Round 1, leaving the Bears, Colts, Jaguars, Packers and Rams without first-round picks. Yates projects Miami would pass on Ohio State receiver Jeremiah Smith for quarterback Drew Mestemaker with the first pick, and Smith would go to the Chargers. The draft starts on April 29.",
+      "headline": "Miami receiver Malachi Toney's quick recovery from ankle injury",
+      "summary": "Miami receiver Malachi Toney recovered more quickly than doctors initially expected after suffering a high ankle sprain during practice on a Wednesday in November. Doctors said TightRope surgery the following day offered the fastest route back, compared with an eight-week recovery without surgery, and Miami had four weeks to get him back for the ACC championship. Toney, who arrived last spring as a 17-year-old freshman after skipping his senior year of high school, was praised by coaches for his work ethic.",
       "source": "ESPN",
       "lean": "center",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
-      "published_at": "2026-12-17T18:05:15.000Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50798923/malachi-toney-miami-cfp",
+      "published_at": "2026-12-17T20:39:58.000Z",
       "image": null
     },
     {
-      "id": "sports-6-bunting-beats-sakai-to-reach-second-round-of",
+      "id": "sports-6-olympic-gold-medallist-robin-dixon-dies-aged-91",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Bunting beats Sakai to reach second round of PDC World Championship",
-      "summary": "Stephen Bunting beat Japan's Motomu Sakai 3-0 to reach the PDC World Championship second round, where he will meet Germany's Lukas Wenig. The 10th seed hit only nine of 30 double attempts, at 30%, and missed seven darts to finish the second leg of the first set. Sakai also had checkout problems, and Bunting improved his average by 20 points in the second set. He completed the win in the third despite missing seven more darts at a double.",
+      "headline": "Olympic gold medallist Robin Dixon dies aged 91",
+      "summary": "Robin Dixon, known as Lord Glentoran, has died aged 91. The three-time Olympian won gold with Tony Nash for Great Britain and Northern Ireland in the two-man bobsleigh at the 1964 Winter Olympics in Innsbruck, Great Britain's first Winter Olympic gold in any sport for 12 years. It remains the country's only Olympic bobsleigh title. Dixon and Nash also won the world title in St Moritz in 1965, and Dixon retired from the Army in 1966 as a major.",
       "source": "BBC Sport",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T16:58:12.000Z",
+      "url": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T18:56:31.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/241c/live/1152abb0-fa34-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Bunting beats Sakai to reach second round of PDC World Championship",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/aa05/live/44a65710-fa47-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "Olympic gold medallist Robin Dixon dies aged 91",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "tech-1-tiktok-fined-1-91bn-and-told-to-stop",
+      "id": "tech-1-physicists-create-nanoscale-christmas-tree-from-39-carbon",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
-      "headline": "TikTok fined €1.91bn and told to stop 'addictive features' in EU",
-      "summary": "The European Commission fined TikTok €1.91 billion (£1.6 billion) and told it to remove 'addictive features' such as infinite scroll in the European Union, its biggest fine to date under its tech laws. The Commission said the Chinese-owned company had failed to address risks of harm to users, and Commissioner Henna Virkkunen compared the platform to a slot machine accessible to minors. TikTok said it disagreed and would appeal, saying its proposals were disregarded and the decision was not based on objective evidence.",
-      "source": "BBC News",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T14:03:48.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "TikTok fined €1.91bn and told to stop 'addictive features' in EU",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "tech-2-gazelle-s-ultimate-c380-a-eurobike-meets-class",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 1,
-      "role": "card",
-      "headline": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-      "summary": "Gazelle, a Dutch manufacturer, offers the Ultimate C380+ as a Class 3 e-bike with a Bosch mid-motor and a maximum speed of 28 mph (45 km/h), above the 20 mph limit typical of European Class 1 models. Priced just under $5,000, it has a step-over frame, belt drive and Enviolo continuously variable transmission, a combination presented as low-maintenance for commuting and errands. The belt lasts longer than a chain and needs no lubrication, while the Enviolo system allows shifting while stopped.",
+      "headline": "Physicists create nanoscale Christmas tree from 39 carbon atoms",
+      "summary": "Physicists have created a Christmas tree-shaped molecule from 39 carbon atoms, naming it 'Christmascene.' The idea began a year ago when Joao Henriques and Joaquín Fernández-Rossier, researchers in Portugal, designed a Christmas card inspired by nanographenes. Collaborators at TU Dresden, the Max Planck Institute of Microstructure Physics and Empa synthesized a precursor, deposited it on a metallic nano-surface and heated it in an ultra-high vacuum, triggering reactions that formed the final molecule.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-      "published_at": "2026-12-17T17:57:09.000Z",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "published_at": "2026-12-17T20:51:14.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-1152x648.jpeg",
-        "alt": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
+        "alt": "Physicists create nanoscale Christmas tree from 39 carbon atoms",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-3-cut-off-from-nvidia-china-s-a-i",
+      "id": "tech-2-china-s-a-i-companies-concerned-after-being",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 2,
+      "rank": 1,
       "role": "card",
-      "headline": "Cut off from Nvidia, China's A.I. companies express concern over U.S. chip restrictions",
-      "summary": "Businesspeople in China say domestic chip design and manufacture are falling short as they respond to new U.S. restrictions on exporting chips. China's A.I. companies, cut off from Nvidia, have expressed concern about their position under the restrictions.",
+      "headline": "China's A.I. companies concerned after being cut off from Nvidia",
+      "summary": "China's A.I. companies have been cut off from Nvidia following new U.S. restrictions on exporting chips, a development businesspeople in China have expressed concern about. Domestic chip design and manufacture are falling short.",
       "source": "The New York Times",
       "lean": "lean-left",
       "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
       "published_at": "2026-12-17T02:54:58.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg",
-        "alt": "Cut off from Nvidia, China's A.I. companies express concern over U.S. chip restrictions",
+        "alt": "China's A.I. companies concerned after being cut off from Nvidia",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "tech-4-england-s-esports-team-crowned-champions-of-europe",
+      "id": "tech-3-apple-and-micron-announce-8-5-billion-deal",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 2,
+      "role": "card",
+      "headline": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "summary": "Apple and Micron have expanded their partnership to bring domestically produced LPDDR5X memory to Apple's cellular modems, with production expected to begin in 2028. Micron will commit more than $1 billion to expand its Manassas, Virginia, facility, taking its total commitment there to more than $3.5 billion. Micron described the partnership as representing $8.5 billion in 'direct financial commitments' tied to memory purchases, although neither company provided a breakdown of that figure.",
+      "source": "Ars Technica",
+      "lean": "lean-left",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "published_at": "2026-12-17T19:51:27.000Z",
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
+        "alt": "Apple and Micron announce $8.5 billion deal for American-made memory",
+        "credit": "Ars Technica"
+      }
+    },
+    {
+      "id": "tech-4-tiktok-fined-1-9bn-and-told-to-remove",
       "category": "tech",
       "category_label": "Tech",
       "rank": 3,
       "role": "card",
+      "headline": "TikTok fined €1.9bn and told to remove 'addictive features'",
+      "summary": "TikTok has been fined €1.91bn (£1.6bn) in the European Union and told to remove 'addictive features' such as infinite scroll. The European Commission, which said this was its biggest fine to date under its tech regulation laws, said the company had failed to address risks of harm to users. TikTok said it strongly disagreed and would appeal, arguing that the Commission disregarded its proposals and that the decision was not based on objective evidence.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:03:48.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+        "alt": "TikTok fined €1.9bn and told to remove 'addictive features'",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "tech-5-lg-announces-ai-sidekick-software-for-its-2027",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 4,
+      "role": "card",
+      "headline": "LG announces 'AI sidekick' software for its 2027 monitors",
+      "summary": "LG has announced AIbyME for Windows 11, software that lets users view responses from OpenAI's ChatGPT or Google's Gemini in a dedicated SideStage section of a supported monitor. The app analyzes content on the main screen to provide context for responses, with six modes and built-in Quick Action prompts. LG said possible uses include gaming tips, spreadsheet help and document summaries. It will be available next year on three gaming monitors, including the UltraGear evo GX9.",
+      "source": "Ars Technica",
+      "lean": "lean-left",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "published_at": "2026-12-17T19:18:22.000Z",
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+        "alt": "LG announces 'AI sidekick' software for its 2027 monitors",
+        "credit": "Ars Technica"
+      }
+    },
+    {
+      "id": "tech-6-england-s-esports-team-crowned-champions-of-europe",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 5,
+      "role": "card",
       "headline": "England's esports team crowned champions of Europe",
-      "summary": "England's eLions won the UEFA eEuropean Championships after Donovan 'Tekkz' Hunt beat Portugal's João 'Jafonso' Vasconcelos 3-1 in the grand final in London. Tekkz, 25, won alongside Kylem 'Lyricz' Edwards, Nick Den Hamer, Jordan Denman and Saahib Singh Reehal, securing his first individual title in six years. Earlier, he beat Romania's RVPLegend 6-5 and then overcame Netherlands player Emre Yilmaz in the semi-final after a comeback by Yilmaz.",
+      "summary": "England's eLions have won the UEFA eEuropean Championships after lead player Donovan 'Tekkz' Hunt beat Portugal's João 'Jafonso' Vasconcelos 3-1 in the grand final in London. Hunt, 25, won alongside Kylem 'Lyricz' Edwards, Nick Den Hamer, Jordan Denman and Saahib Singh Reehal. The victory was Hunt's first individual title in six years. Earlier, he beat Romania's RVPLegend 6-5 to reach a semi-final against the Netherlands' Emre Yilmaz.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
@@ -622,148 +658,108 @@
       }
     },
     {
-      "id": "tech-5-typeface-choice-could-affect-driving-white-paper-suggests",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 4,
-      "role": "card",
-      "headline": "Typeface choice could affect driving, white paper suggests",
-      "summary": "A white paper from The Readability Consortium at the University of Central Florida and Monotype suggests car infotainment designers should consider the effects of typeface choices on drivers. In simulator tests at 65 mph, drivers using gaze-tracking glasses reported when a six-letter word changed on displays. Researchers tested Eurostile, Roboto and Neue Frutiger, all meeting the relevant international standard, noting differences in letter openness, widths and distinctness of similar characters.",
-      "source": "Ars Technica",
-      "lean": "lean-left",
-      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-      "published_at": "2026-12-17T17:03:13.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg",
-        "alt": "Typeface choice could affect driving, white paper suggests",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "tech-6-california-police-arrest-cargo-thieves-accused-of-stealing",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 5,
-      "role": "card",
-      "headline": "California police arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-      "summary": "Fontana police said they recovered Nvidia chips valued at around $200 million and formed a task force to return them to the company. Two suspects, Amrinder Singh, 25, and Partap Rana Bhanu, 36, have been charged with grand theft, according to public records cited in reporting. Police said they intercepted an allegedly stolen tractor-trailer on December 9 as Singh fled on a freeway, and identified a second stolen trailer and two vehicles suspected of following it.",
-      "source": "Ars Technica",
-      "lean": "lean-left",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-      "published_at": "2026-12-17T16:51:38.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg",
-        "alt": "California police arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "business-1-inside-google-s-decision-to-roll-out-a",
+      "id": "business-1-michigan-passes-bill-requiring-politicians-to-disclose-payments",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Inside Google’s Decision to Roll Out A.I. for Kids",
-      "summary": "A 49-page Federal Trade Commission complaint set out details from internal company documents about Google's decision to roll out A.I. for children. The documents showed how Google promoted its Gemini chatbot for children, according to the complaint.",
+      "headline": "Michigan passes bill requiring politicians to disclose payments to influencers",
+      "summary": "Michigan has passed a bill that would require politicians to disclose payments to influencers. Michigan would join a growing list of states seeking to increase transparency in campaign finance practices on social media.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
-      "published_at": "2026-12-17T18:03:34.000Z",
+      "url": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
+      "published_at": "2026-12-17T21:25:22.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg",
-        "alt": "Inside Google’s Decision to Roll Out A.I. for Kids",
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-paid-influence-1-qfvz/17biz-paid-influence-1-qfvz-mediumSquareAt3X.jpg",
+        "alt": "Michigan passes bill requiring politicians to disclose payments to influencers",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-2-interest-rates-held-at-4-in-5-4",
+      "id": "business-2-bank-of-england-holds-interest-rates-at-4",
       "category": "business",
       "category_label": "Business",
       "rank": 1,
       "role": "card",
-      "headline": "Interest rates held at 4% in 5-4 vote but February rise possible",
-      "summary": "The Bank of England held interest rates at 4% in a 5-4 vote, despite many analysts expecting a rise to 4.25% to curb rising prices. Governor Andrew Bailey said the current level was appropriate for the moment but did not rule out a further rise, with an increase as soon as February described as possible. Inflation was 3.6% in the year to November, unchanged from the previous month, partly because petrol and diesel prices fell.",
+      "headline": "Bank of England holds interest rates at 4% in 5-4 vote, with February rise possible",
+      "summary": "The Bank of England has held interest rates at 4% after rate-setters voted 5-4, despite many analysts expecting a rise to 4.25% to curb rising prices. Governor Andrew Bailey, who backed the hold, said the current level was appropriate for the moment but did not rule out a further increase, with policymakers warning a rise as soon as February is possible. Inflation was 3.6% in the year to November, unchanged from the previous month.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T15:34:08.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "Interest rates held at 4% in 5-4 vote but February rise possible",
+        "alt": "Bank of England holds interest rates at 4% in 5-4 vote, with February rise possible",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-3-tillis-presses-lutnick-over-chinese-companies-blacklist-lutnick",
+      "id": "business-3-insulin-cost-cap-bill-left-out-of-end",
       "category": "business",
       "category_label": "Business",
       "rank": 2,
       "role": "card",
-      "headline": "Tillis presses Lutnick over Chinese companies blacklist; Lutnick names Bessent and Greer",
-      "summary": "Senator Thom Tillis pressed Commerce Secretary Lutnick at a Senate Banking Committee hearing over why certain Chinese companies were not placed on a trade blacklist for firms posing national security concerns. Lutnick named Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer, saying Commerce wanted many companies on its entity list but the trade team decided to wait. A Commerce rule on subsidiaries of Chinese firms was suspended for a year under a November 2025 trade truce.",
+      "headline": "Insulin cost cap bill left out of end-of-year health package",
+      "summary": "A bipartisan bill capping monthly insulin costs at $35 for privately insured patients has been excluded from an end-of-year health package that passed the House and awaits a Senate vote. The Insulin Act would also create a pilot program for uninsured patients, while public insurance patients already have that cap under the Inflation Reduction Act of 2022. Senator Raphael Warnock said he was hopeful it could advance next year, when Democrats control both chambers of Congress.",
       "source": "The Hill",
       "lean": "center",
-      "url": "https://thehill.com/homenews/senate/6287852-howard-lutnick-testimony-senate-hearing-nvidia-bessent/",
-      "published_at": "2026-12-17T16:11:02.000Z",
+      "url": "https://thehill.com/policy/healthcare/6289000-bipartisan-senate-insulin-cap-stalls/",
+      "published_at": "2026-12-17T20:40:19.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337615486126-e1796651070474.jpg?w=900",
-        "alt": "Tillis presses Lutnick over Chinese companies blacklist; Lutnick names Bessent and Greer",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/Collins_ShaheenSplit1.jpg?w=900",
+        "alt": "Insulin cost cap bill left out of end-of-year health package",
         "credit": "The Hill"
       }
     },
     {
-      "id": "business-4-senators-ask-nvidia-s-board-and-others-to",
+      "id": "business-4-pallone-plans-hearing-with-ai-ceos-once-democrats",
       "category": "business",
       "category_label": "Business",
       "rank": 3,
       "role": "card",
-      "headline": "Senators Ask Nvidia’s Board and Others to Testify",
-      "summary": "Senators have asked Nvidia's board and others to testify, with some requests for closed-door interviews. The Senate Banking Committee also requested that Nvidia's general counsel and a Commerce Department official appear at a public hearing.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-      "published_at": "2026-12-17T17:41:16.000Z",
+      "headline": "Pallone plans hearing with AI CEOs once Democrats control House",
+      "summary": "Representative Frank Pallone Jr. said the House will bring in chief executives of top artificial intelligence companies for a hearing when Democrats take control of the chamber next month. Pallone, the incoming chair of the House Energy and Commerce Committee, said questions for leaders of frontier AI companies should come early next year and called for legislation placing guardrails on AI. He opposed creating a joint select committee on AI, saying it would waste time that could be used legislating.",
+      "source": "The Hill",
+      "lean": "center",
+      "url": "https://thehill.com/homenews/house/6288799-frank-pallone-ai-ceos-hearing-120th-congress/",
+      "published_at": "2026-12-17T20:12:00.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/11/20/multimedia/17lutnick-live-Nvidia-testify/20biz-Nvidia-SEC-kblz-mediumSquareAt3X.jpg",
-        "alt": "Senators Ask Nvidia’s Board and Others to Testify",
-        "credit": "The New York Times"
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26022616690553-e1797540104736.jpg?w=900",
+        "alt": "Pallone plans hearing with AI CEOs once Democrats control House",
+        "credit": "The Hill"
       }
     },
     {
-      "id": "business-5-poundland-bought-in-deal-expected-to-save-more",
+      "id": "business-5-poundland-bought-in-last-minute-deal-that-will",
       "category": "business",
       "category_label": "Business",
       "rank": 4,
       "role": "card",
-      "headline": "Poundland bought in deal expected to save more than 10,000 jobs",
-      "summary": "Poundland has been bought out of administration by property investor Salim Patel in a deal expected to save more than 10,000 jobs. The discount retailer has about 600 stores in the UK and Ireland and entered administration at the end of last month. Patel set up a separate investment vehicle to buy Poundland's UK business and assets and the Dealz stores in Ireland. The UK sale is complete, while the Republic of Ireland sale is expected in about six weeks.",
+      "headline": "Poundland bought in last-minute deal that will save more than 10,000 jobs",
+      "summary": "Poundland has been bought out of administration by property investor Salim Patel in a deal that will save more than 10,000 jobs. The retailer, which has about 600 stores in the UK and Ireland, collapsed into administration at the end of last month. Patel, whose Adhan Group is a landlord to some Poundland stores, set up a new investment vehicle for the purchase. The UK sale is complete, while the Irish Dealz sale is expected in about six weeks.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T14:04:59.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg",
-        "alt": "Poundland bought in deal expected to save more than 10,000 jobs",
+        "alt": "Poundland bought in last-minute deal that will save more than 10,000 jobs",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-6-senate-banking-panel-seeks-testimony-from-nvidia-executives",
+      "id": "business-6-stocks-rally-after-weeks-of-steep-losses",
       "category": "business",
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "Senate Banking panel seeks testimony from Nvidia executives, Commerce official",
-      "summary": "The Senate Banking Committee is requesting testimony from Nvidia's board, general counsel Tim Teter and Commerce Under Secretary Jeffrey Kessler, with Chair Tim Scott saying attendance will be compelled if they do not appear voluntarily. This follows chief executive Jensen Huang's appearance two weeks earlier over his affair with former Megaspeed executive Alice Huang. Megaspeed is under investigation over alleged smuggling of Nvidia A.I. chips into China, amid concerns Huang did not do enough to prevent restricted chips reaching China.",
-      "source": "The Hill",
-      "lean": "center",
-      "url": "https://thehill.com/policy/technology/6287582-senate-requests-nvidia-testimony/",
-      "published_at": "2026-12-17T16:03:38.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337006499237_a4ef6c-e1796262620382.jpg?w=900",
-        "alt": "Senate Banking panel seeks testimony from Nvidia executives, Commerce official",
-        "credit": "The Hill"
-      }
+      "headline": "Stocks rally after weeks of steep losses",
+      "summary": "Stocks have rallied after weeks of steep losses. The rebound came as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
+      "published_at": "2026-12-17T21:13:52.000Z",
+      "image": null
     }
   ],
   "sources": [

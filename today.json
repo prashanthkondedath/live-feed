@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-17T12:45:09.653Z",
+  "generated_at": "2026-12-17T15:43:04.577Z",
   "edition_date": "2026-12-17",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-17T12:44:23.231Z",
+  "edition_as_of": "2026-12-17T15:43:02.658Z",
   "story_count": 36,
-  "lead_story_id": "top-1-nvidia-lobbying-campaign-linked-to-shifts-in-a",
+  "lead_story_id": "top-1-u-s-population-grows-at-slowest-rate-in",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-andy-burnham-unveils-10-year-plan-for-the",
-        "top-3-commentary-criticizes-trump-chip-policy-over-national-security",
-        "top-4-house-approves-short-term-extension-of-fisa-section",
-        "top-5-trump-vetoes-epstein-bill-supreme-court-to-hear",
-        "top-6-questions-over-lutnick-s-earlier-approach-to-chip"
+        "top-2-fetterman-says-dnc-should-have-chosen-texas-for",
+        "top-3-trump-official-tammy-bruce-announces-exit-after-reported",
+        "top-4-how-nvidia-s-influence-campaign-reshaped-a-i",
+        "top-5-trump-vetoes-epstein-bill-and-supreme-court-to",
+        "top-6-analysis-burnham-s-plan-felt-like-the-launch"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-congress-to-vote-on-overriding-trump-after-he",
-        "us-2-trump-s-epstein-files-veto-and-planned-house",
-        "us-3-nvidia-faces-proposed-chip-export-restrictions-despite-lobbying",
-        "us-4-trump-s-justice-department-continues-seeking-sensitive-voter",
-        "us-5-trump-says-it-takes-two-to-tango-on",
-        "us-6-former-texas-congresswoman-comments-on-immigration-after-video"
+        "us-1-vance-described-as-a-realist-not-a-socialist",
+        "us-2-pjm-may-cut-power-to-data-centers-to",
+        "us-3-us-population-sees-sharp-decline-in-growth-census",
+        "us-4-russia-steps-up-sabotage-in-europe-amid-setbacks",
+        "us-5-lutnick-says-alice-huang-who-had-affair-with",
+        "us-6-kamala-harris-says-she-is-actively-considering-a"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-museveni-s-son-calls-for-repeal-of-uganda",
-        "world-2-christmas-markets-on-high-security-alert-amid-terror",
-        "world-3-congress-seeks-to-override-trump-s-veto-of",
-        "world-4-sara-duterte-ousted-as-philippines-vice-president-and",
-        "world-5-ukrainian-lawmaker-responds-to-trump-s-wartime-election",
-        "world-6-uk-diplomats-call-for-release-of-un-report"
+        "world-1-sara-duterte-ousted-as-philippines-vice-president-and",
+        "world-2-museveni-s-son-calls-for-repeal-of-uganda",
+        "world-3-christmas-markets-on-high-security-alert-amid-terror",
+        "world-4-trump-saying-ukraine-doesn-t-want-peace-deal",
+        "world-5-israel-s-new-government-condemned-for-advancing-plans",
+        "world-6-kyiv-says-ukraine-ready-for-elections-after-three"
       ]
     },
     {
@@ -94,11 +94,11 @@
       "story_count": 6,
       "story_ids": [
         "sports-1-mcilroy-goes-close-to-hole-in-one-with",
-        "sports-2-belgian-fa-considers-legal-action-against-fifa-over",
-        "sports-3-nuggets-trading-gordon-to-clippers-for-hachimura-jones",
-        "sports-4-i-ve-always-been-called-slow-and-now",
-        "sports-5-crump-led-duke-ends-ucla-s-41-game",
-        "sports-6-ferrari-want-confident-humility-from-new-team-boss"
+        "sports-2-talksport-apologises-for-nicholas-suicide-remark",
+        "sports-3-nba-deal-with-kawhi-leonard-affected-steve-ballmer",
+        "sports-4-belgian-fa-considers-legal-action-against-fifa-over",
+        "sports-5-nuggets-trading-gordon-to-clippers-for-hachimura-jones",
+        "sports-6-i-ve-always-been-called-slow-and-now"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-england-s-esports-team-crowned-champions-of-europe",
-        "tech-2-china-s-ai-companies-concerned-after-being-cut",
-        "tech-3-esa-member-states-approve-1-of-funding-required",
-        "tech-4-tiktok-fined-1-9bn-and-told-to-stop",
-        "tech-5-open-ai-models-gained-wider-use-in-2026",
-        "tech-6-protecting-yourself-after-a-company-data-breach"
+        "tech-1-tiktok-fined-1-9bn-and-told-to-remove",
+        "tech-2-china-s-a-i-companies-express-concern-over",
+        "tech-3-hands-on-with-microsoft-s-faster-lighter-rust",
+        "tech-4-england-s-esports-team-crowned-champions-of-europe",
+        "tech-5-science-corp-is-making-a-living-brain-implant",
+        "tech-6-what-to-do-if-a-company-holding-your"
       ]
     },
     {
@@ -119,96 +119,96 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-an-mrna-vaccine-shows-promise-for-bladder-cancer",
-        "business-2-poundland-bought-in-last-minute-deal-that-will",
-        "business-3-ai-concerns-fuel-market-volatility-with-outlook-uncertain",
-        "business-4-tiktok-fined-a-record-2-billion-in-europe",
-        "business-5-interest-rates-held-at-4-but-february-rise",
-        "business-6-raskin-launches-probe-into-fbi-handling-of-huang"
+        "business-1-european-central-bank-raises-rates-for-third-time",
+        "business-2-interest-rates-held-at-4-in-close-vote",
+        "business-3-lutnick-says-bessent-was-wrong-to-blame-commerce",
+        "business-4-commerce-secretary-howard-lutnick-expected-to-face-bipartisan",
+        "business-5-poundland-rescued-in-last-minute-deal-that-will",
+        "business-6-lutnick-commerce-augmented-and-enhanced-chip-export-rules"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-nvidia-lobbying-campaign-linked-to-shifts-in-a",
+      "id": "top-1-u-s-population-grows-at-slowest-rate-in",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Nvidia lobbying campaign linked to shifts in A.I. export rules",
-      "summary": "Jensen Huang's affair with a woman linked to Chinese intelligence is described as only part of the story. An intense lobbying campaign by Nvidia is said to have led to major shifts in the Trump administration's export control policies.",
+      "headline": "U.S. Population Grows at Slowest Rate in History, Census Numbers Show",
+      "summary": "Census numbers show the U.S. population grew at its slowest rate in history. The low number was fueled by a plunge in immigration, and for the first time since the 1930s, more people left the country than arrived.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
-      "published_at": "2026-12-17T10:03:14.000Z",
+      "url": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
+      "published_at": "2026-12-17T15:36:06.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/00dc-nvidia-lobbying-1-mpzj/00dc-nvidia-lobbying-1-mpzj-mediumSquareAt3X.jpg",
-        "alt": "Nvidia lobbying campaign linked to shifts in A.I. export rules",
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-census-zcfh/17nat-census-zcfh-mediumSquareAt3X.jpg",
+        "alt": "U.S. Population Grows at Slowest Rate in History, Census Numbers Show",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-andy-burnham-unveils-10-year-plan-for-the",
+      "id": "top-2-fetterman-says-dnc-should-have-chosen-texas-for",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "Andy Burnham unveils 10-year plan for the UK",
-      "summary": "Prime Minister Andy Burnham has unveiled a 200-page, 10-year plan he says will create a clear vision for the UK and refocus power in regions and communities. It includes announcements on housing, transport and water, and mandatory sex education for 16- to 18-year-olds in further education in England. Hospices would get an extra £100 million a year for five years, funded by a higher Immigration Health Surcharge. Ministers also hope technology on buses and trains will allow threatening passengers to be banned.",
-      "source": "BBC News",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:38:34.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5f40/live/d0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Andy Burnham unveils 10-year plan for the UK",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "top-3-commentary-criticizes-trump-chip-policy-over-national-security",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "Commentary criticizes Trump chip policy over national security",
-      "summary": "The author argues the Trump administration has prioritized short-term economic gain over national security in the AI race with China, noting reports that Chinese military companies obtained Nvidia Blackwell chips. Members of Congress are questioning Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick amid allegations that Commerce impeded investigations and declined to place Megaspeed on its entity list. Lutnick has called the reports fake news and said Commerce was executing a China policy crafted by Treasury Secretary Scott Bessent.",
+      "headline": "Fetterman says DNC should have chosen Texas for 2028 convention",
+      "summary": "Sen. John Fetterman (D-Pa.) said the Democratic National Committee should have chosen Texas, rather than his home state, for its 2028 convention, arguing Texas has shifted and a blue Texas would effectively end national GOP ambitions. The DNC announced Philadelphia's Xfinity Mobile Arena will host the convention Aug. 7-10, 2028, with Chair Ken Martin saying he was thrilled. Fetterman acknowledged it would help local businesses. His comment followed Democrats flipping a Texas Senate seat and the governor's mansion in the November midterms.",
       "source": "The Hill",
       "lean": "center",
-      "url": "https://thehill.com/opinion/technology/6285679-trump-lutnick-ai-race-failure/",
-      "published_at": "2026-12-17T12:30:00.000Z",
+      "url": "https://thehill.com/homenews/campaign/6287368-john-fetterman-dnc-2028-convention-texas-pennsylvania/",
+      "published_at": "2026-12-17T15:13:47.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26339322542773_9f025b.jpg?w=900",
-        "alt": "Commentary criticizes Trump chip policy over national security",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/05/fettermanjohn_031826gn02_w_d94c13.jpg?w=900",
+        "alt": "Fetterman says DNC should have chosen Texas for 2028 convention",
         "credit": "The Hill"
       }
     },
     {
-      "id": "top-4-house-approves-short-term-extension-of-fisa-section",
+      "id": "top-3-trump-official-tammy-bruce-announces-exit-after-reported",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 3,
+      "rank": 2,
       "role": "card",
-      "headline": "House approves short-term extension of FISA Section 702 surveillance powers",
-      "summary": "The House passed legislation on Wednesday by 333–88 to extend Section 702 of the Foreign Intelligence Surveillance Act through June 17, 2027. The provision allows intelligence agencies to collect communications from non-Americans reasonably believed to be overseas without individualized warrants. Supporters argue renewal is needed to identify foreign threats, while critics, including civil libertarians and conservative Republicans, raise Fourth Amendment concerns about access to Americans' communications. The bill now faces an uncertain path in the Senate.",
+      "headline": "Trump official Tammy Bruce announces exit after reported clashes with Mike Waltz, says she will tell her story",
+      "summary": "Bruce said Tuesday was her last day as deputy U.S. ambassador to the United Nations after nearly two years, adding she would tell her story on her own terms. An administration official confirmed she was fired Wednesday night following reported clashes with outgoing Ambassador Mike Waltz. Senior officials raised concerns about her working relationships, while Bruce maintained she faced retaliation after raising concerns about other appointees. Waltz departs at the end of December, leaving President Donald Trump to fill both U.N. roles.",
       "source": "Fox News",
       "lean": "right",
-      "url": "https://www.foxnews.com/politics/standalone-fisa-reauthorization-bill-clears-house-representatives-despite-bipartisan-opposition",
-      "published_at": "2026-12-17T12:34:33.000Z",
+      "url": "https://www.foxnews.com/politics/top-trump-official-announces-exit-after-months-clashes-mike-waltz-vows-tell-her-story",
+      "published_at": "2026-12-17T15:25:30.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/931/523/fbi-agents.jpg?ve=1&tl=1",
-        "alt": "House approves short-term extension of FISA Section 702 surveillance powers",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/931/523/tammy-bruce-speaking.jpg?ve=1&tl=1",
+        "alt": "Trump official Tammy Bruce announces exit after reported clashes with Mike Waltz, says she will tell her story",
         "credit": "Fox News"
       }
     },
     {
-      "id": "top-5-trump-vetoes-epstein-bill-supreme-court-to-hear",
+      "id": "top-4-how-nvidia-s-influence-campaign-reshaped-a-i",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "How Nvidia's Influence Campaign Reshaped A.I. Rules",
+      "summary": "An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies. Jensen Huang's affair with a woman linked to Chinese intelligence is described as only part of the story.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+      "published_at": "2026-12-17T13:34:55.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/15/multimedia/00dc-nvidia-lobbying-1-mpzj/00dc-nvidia-lobbying-1-mpzj-mediumSquareAt3X.jpg",
+        "alt": "How Nvidia's Influence Campaign Reshaped A.I. Rules",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "top-5-trump-vetoes-epstein-bill-and-supreme-court-to",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
-      "headline": "Trump vetoes Epstein bill; Supreme Court to hear appeal in E. Jean Carroll case",
-      "summary": "President Trump vetoed a transparency bill late last night that would have compelled the release of more Justice Department records related to Jeffrey Epstein, returning it to Congress, where two-thirds majorities in both chambers are needed to override. The Supreme Court will review Trump's appeal against an $83.3 million verdict for defaming writer E. Jean Carroll. Trump argues he made the statements as president, so the United States should replace him as defendant. Commerce Secretary Howard Lutnick also faces Senate questioning over Nvidia chips and China.",
+      "headline": "Trump vetoes Epstein bill, and Supreme Court to hear appeal in E. Jean Carroll case",
+      "summary": "President Trump vetoed a transparency bill compelling release of more Justice Department records related to Jeffrey Epstein, before it would have become law without his signature. Congress would need two-thirds majorities in both chambers to override the veto. The Supreme Court will review Trump's appeal of an $83.3 million verdict for defaming E. Jean Carroll; he argues he acted as president, so the United States should replace him as defendant. Commerce Secretary Howard Lutnick is set to testify under oath at a Senate Banking Committee hearing on Nvidia.",
       "source": "NPR",
       "lean": "lean-left",
       "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
@@ -216,139 +216,157 @@
       "image": null
     },
     {
-      "id": "top-6-questions-over-lutnick-s-earlier-approach-to-chip",
+      "id": "top-6-analysis-burnham-s-plan-felt-like-the-launch",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 5,
       "role": "card",
-      "headline": "Questions over Lutnick's earlier approach to chip smuggling crackdowns",
-      "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-      "published_at": "2026-12-17T10:04:18.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-commerce--01-tkqf/17dc-lutnick-commerce--01-tkqf-mediumSquareAt3X.jpg",
-        "alt": "Questions over Lutnick's earlier approach to chip smuggling crackdowns",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-1-congress-to-vote-on-overriding-trump-after-he",
-      "category": "us",
-      "category_label": "US",
-      "rank": 0,
-      "role": "card",
-      "headline": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "summary": "The House will vote on Thursday on whether to override President Donald Trump's veto of a bill compelling his administration to release more Jeffrey Epstein files. Trump vetoed it on Wednesday, 20 minutes before the deadline, arguing it risked survivors' privacy protections and could expose officials to legal action. The bill had overwhelming bipartisan support, but an override requires two-thirds of both chambers, and Senate timing is unclear. It would allow victims, members of Congress and states to sue the Justice Department over documents believed unlawfully withheld or redacted.",
+      "headline": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
+      "summary": "Andy Burnham's plan includes a pledge to abolish the Lords but little detail on how powers will be devolved from Westminster, according to the analysis. It describes his east London presentation, delivered without an autocue before cabinet members, as feeling like a manifesto launch with an autobiographical element. Burnham said he poured everything learned in his 25-year journey through British politics into the plan. He corrected himself from 'my plan' to 'our plan' while gesturing toward senior ministers.",
       "source": "BBC News",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:13:04.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T13:23:16.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a233/live/f5728f30-fa1c-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
         "credit": "BBC News"
       }
     },
     {
-      "id": "us-2-trump-s-epstein-files-veto-and-planned-house",
+      "id": "us-1-vance-described-as-a-realist-not-a-socialist",
       "category": "us",
       "category_label": "US",
-      "rank": 1,
+      "rank": 0,
       "role": "card",
-      "headline": "Trump's Epstein files veto and planned House override vote",
-      "summary": "President Trump's move to block the release of more files on Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote on Thursday morning on overriding the veto.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
-      "published_at": "2026-12-17T12:09:34.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-epstein-veto-jhzg/17xp-epstein-veto-jhzg-mediumSquareAt3X.jpg",
-        "alt": "Trump's Epstein files veto and planned House override vote",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-nvidia-faces-proposed-chip-export-restrictions-despite-lobbying",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Nvidia faces proposed chip export restrictions despite lobbying efforts",
-      "summary": "Lawmakers from both parties, including all four congressional leaders, support adding at least some proposed Nvidia chip-export restrictions to Congress's annual defense bill, despite the company's 34 lobbyists and millions spent opposing new rules. A trio of bills would make it harder to sell advanced processors to American adversaries. CEO Jensen Huang has appeared before the House and Senate three times since November reports of an affair with an alleged Chinese spy, and has softened his opposition to controls.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "url": "https://www.washingtonexaminer.com/news/senate/4830701/jensen-huang-scandal-nvidia-lobbying-dominance-washington/",
-      "published_at": "2026-12-17T12:00:00.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26344795198328-e1796945916257.jpg?w=1024",
-        "alt": "Nvidia faces proposed chip export restrictions despite lobbying efforts",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-4-trump-s-justice-department-continues-seeking-sensitive-voter",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Trump's Justice Department continues seeking sensitive voter data from states",
-      "summary": "President Trump's Justice Department is still seeking sensitive voter data from states. The push is described as reflecting his focus on voter fraud, stemming from his false claims that noncitizen voting is widespread and that the 2020 election was rigged against him.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
-      "published_at": "2026-12-17T10:04:24.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-doj-voter-fraud-hunt-zvgb/17pol-doj-voter-fraud-hunt-zvgb-mediumSquareAt3X.jpg",
-        "alt": "Trump's Justice Department continues seeking sensitive voter data from states",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-5-trump-says-it-takes-two-to-tango-on",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Trump says 'it takes two to tango' on ending Ukraine war",
-      "summary": "The author criticizes President Trump for saying 'It takes two to tango' about ending the Ukraine war, referring to Vladimir Putin and Volodymyr Zelensky, and argues Trump is pressuring Zelensky to accept Russia's demands. Canada and Europe, by contrast, are described as supporting Ukraine and placing blame on Putin. The piece also cites a reported $14 trillion portfolio of potential U.S.-Russia projects and an Axios report that a Trump-Zelensky call was 'not easy.'",
+      "headline": "Vance described as a realist, not a socialist, on corporate profit sharing",
+      "summary": "The article argues Vice President JD Vance is a realist, not a socialist, for warning business leaders that socialism could follow if corporations do not increase profit sharing and employee stock ownership. It says midterm voters were unhappy with their share of the economy and increasingly favor a more prominent government role. It warns limiting returns on innovation could reduce innovation and wealth. Vance conceded at Samford University that Republicans appeared tone deaf on affordability and wealth inequality in the midterms.",
       "source": "The Hill",
       "lean": "center",
-      "url": "https://thehill.com/opinion/national-security/6285219-putin-invitation-g20-summit-florida/",
-      "published_at": "2026-12-17T12:00:00.000Z",
+      "url": "https://thehill.com/opinion/finance/6285801-us-wealth-inequality-midterms/",
+      "published_at": "2026-12-17T15:30:00.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26348612437968_d9ee39.jpg?w=900",
-        "alt": "Trump says 'it takes two to tango' on ending Ukraine war",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/vance_jd_g20_12122026_AP26346802405413-2.jpg?w=900",
+        "alt": "Vance described as a realist, not a socialist, on corporate profit sharing",
         "credit": "The Hill"
       }
     },
     {
-      "id": "us-6-former-texas-congresswoman-comments-on-immigration-after-video",
+      "id": "us-2-pjm-may-cut-power-to-data-centers-to",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "PJM may cut power to data centers to prevent summer blackouts in DC area",
+      "summary": "PJM Interconnection, the largest U.S. grid operator, said Wednesday it may need to cut power to data centers to prevent rolling blackouts in the Washington, D.C., area next summer. Data centers have continued to expand from northern Virginia to western Maryland, and would rely on backup diesel generators if disconnected. PJM said stopgap measures may not be enough, though it would first try buying emergency power, canceling off-grid sales, or seeking voluntary reductions. The grid serves over 67 million people across 13 states and Washington, D.C.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "url": "https://www.washingtonexaminer.com/policy/energy/4837515/pjm-cut-power-data-center-prevent-summer-blackout-dc-area/",
+      "published_at": "2026-12-17T15:37:27.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26350788032742.jpg?w=1024",
+        "alt": "PJM may cut power to data centers to prevent summer blackouts in DC area",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-3-us-population-sees-sharp-decline-in-growth-census",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
+      "role": "card",
+      "headline": "US population sees sharp decline in growth, Census Bureau data estimates",
+      "summary": "The U.S. population grew by about 500,000 people between July 2025 and July 2026, according to Census Bureau estimates released Thursday. The sharp decline in growth indicates the population could begin to shrink as soon as next year. If the trend continues, it could decline for the first time since annual records began in 1900. Net international migration turned negative for the first time in decades, with a net loss of 28,344 migrants.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T15:20:33.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
+        "alt": "US population sees sharp decline in growth, Census Bureau data estimates",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-4-russia-steps-up-sabotage-in-europe-amid-setbacks",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+      "summary": "Russia has stepped up sabotage in Europe amid setbacks in Ukraine, according to a new report. The report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
+      "published_at": "2026-12-17T15:00:04.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-sabotage-pcjm/17dc-sabotage-pcjm-mediumSquareAt3X.jpg",
+        "alt": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-5-lutnick-says-alice-huang-who-had-affair-with",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Lutnick says Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted",
+      "summary": "Commerce Secretary Howard Lutnick told senators Thursday he expects the Justice Department to indict Alice Huang, a former Megaspeed executive accused of contacts with a Chinese spy agency, very soon. Jensen Huang admitted during Banking Committee testimony to an extramarital affair with Alice Huang. Media reports said U.S. intelligence found she had contacts with a Chinese spy agency, and Secretary of State Marco Rubio briefed President Trump on national security risks. Alice Huang has disappeared from public view since the affair became public.",
+      "source": "The Hill",
+      "lean": "center",
+      "url": "https://thehill.com/homenews/administration/6287604-lutnick-expects-alice-huang-indictment/",
+      "published_at": "2026-12-17T15:28:15.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26113645054141-e1797512860589.jpg?w=900",
+        "alt": "Lutnick says Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "us-6-kamala-harris-says-she-is-actively-considering-a",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Former Texas congresswoman comments on immigration after video of singing detainee",
-      "summary": "Former Republican Representative Mayra Flores shared an Instagram video of a detained man singing in a Border Patrol vehicle, saying he did not resist arrest and is now back in Nicaragua with his family. Flores said federal agents are enforcing laws passed by Congress and are not racist or hateful. She noted that half her family are Border Patrol or ICE agents whose parents were born in Mexico, and accused Democrats of encouraging resistance to arrest.",
+      "headline": "Kamala Harris says she is 'actively' considering a 2028 White House bid",
+      "summary": "Former Vice President Kamala Harris said she is actively considering a 2028 presidential bid but has not made a decision. Harris told Aaron Parnas that whoever becomes president must focus on delivering for Americans on affordability, accountability and AI. She lost the 2024 election to Donald Trump and had previously said in April that she might run again. A 2028 campaign would be her third White House bid, after she dropped out of the 2020 Democratic primary before voting began.",
       "source": "Fox News",
       "lean": "right",
-      "url": "https://www.foxnews.com/politics/former-texas-congresswoman-candid-take-immigration-video-singing-detainees-goes-viral",
-      "published_at": "2026-12-17T11:02:08.000Z",
+      "url": "https://www.foxnews.com/politics/kamala-harris-actively-mulling-2028-white-house-bid",
+      "published_at": "2026-12-17T15:23:14.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/nicaragua-illegal-immigrant-border-patrol-agent-singing.jpg?ve=1&tl=1",
-        "alt": "Former Texas congresswoman comments on immigration after video of singing detainee",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/kamala-harris-october-2026.png?ve=1&tl=1",
+        "alt": "Kamala Harris says she is 'actively' considering a 2028 White House bid",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-1-museveni-s-son-calls-for-repeal-of-uganda",
+      "id": "world-1-sara-duterte-ousted-as-philippines-vice-president-and",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
+      "headline": "Sara Duterte ousted as Philippines vice-president and banned from public office",
+      "summary": "The Philippine Senate, sitting as an impeachment court, voted on Thursday to oust Vice-President Sara Duterte and ban her from public office after finding her guilty of amassing unexplained wealth. Duterte, 48, is the first vice-president ousted after an impeachment conviction, affecting her plans to run for president in 2028, where she was the frontrunner. Her lawyer said next steps had not yet been discussed, and she did not attend the verdict hearing.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T11:20:14.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
+        "alt": "Sara Duterte ousted as Philippines vice-president and banned from public office",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-2-museveni-s-son-calls-for-repeal-of-uganda",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
+      "role": "card",
       "headline": "Museveni's son calls for repeal of Uganda's anti-gay laws",
-      "summary": "Gen Muhoozi Kainerugaba, Uganda's army chief and son of President Yoweri Museveni, has called on X this week for repeal of the Anti-Homosexuality Act, describing it as impractical. He wrote, 'You cannot legislate what people do in their bedrooms,' said Jesus Christ had told him to remove the law, and said he would first consult religious leaders. Signed in 2023 and upheld in 2024, the law prescribes the death penalty for 'aggravated homosexuality' and remains in force. Critics said the call reflects presidential ambitions.",
+      "summary": "Gen Muhoozi Kainerugaba, Uganda's army chief and the 52-year-old son of President Yoweri Museveni, has called on X for repeal of the Anti-Homosexuality Act, describing it as impractical. He said Jesus Christ had told him to remove the legislation, although he would first consult religious leaders, while critics said the comments reflected presidential ambitions. The law, signed in 2023, prescribes the death penalty for 'aggravated homosexuality' and remains in force after a constitutional court ruling in 2024 upheld it.",
       "source": "The Guardian",
       "lean": "left",
       "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
@@ -360,93 +378,75 @@
       }
     },
     {
-      "id": "world-2-christmas-markets-on-high-security-alert-amid-terror",
+      "id": "world-3-christmas-markets-on-high-security-alert-amid-terror",
       "category": "world",
       "category_label": "International",
-      "rank": 1,
+      "rank": 2,
       "role": "card",
-      "headline": "Christmas markets on high security alert amid terror warnings",
-      "summary": "The United States and United Kingdom have warned that Christmas markets in Europe could be targets for terrorist attacks, advising people to stay aware and follow local authorities. German police detained a Jordanian student over suspicious social media activity after Thanksgiving, prompting a temporary shutdown in Trier, and reportedly detained a 38-year-old Iraqi man believed to have Islamic State ties over a possible Cologne attack. In Coventry, the Earlsdon Christmas Market was cancelled after police advised approved vehicle barriers were needed.",
+      "headline": "Christmas markets on high security alert amid terror fears",
+      "summary": "The United States and United Kingdom have warned that Europe's Christmas markets could be targets for terrorist attacks. In Germany, police detained a Jordanian student over suspicious social media activity, prompting a temporary shutdown of the Trier market, and reportedly detained a 38-year-old Iraqi man believed to have ties to Islamic State after a tip about a potential attack in Cologne. Coventry's Earlsdon Christmas Market was cancelled over security concerns, including a requirement for protective barriers against vehicles.",
       "source": "Fox News",
       "lean": "right",
       "url": "https://www.foxnews.com/world/beloved-christmas-markets-high-security-alert-amid-terror-fears",
       "published_at": "2026-12-17T12:05:14.000Z",
       "image": {
         "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/christmas-market-frankfurt-germany.jpg?ve=1&tl=1",
-        "alt": "Christmas markets on high security alert amid terror warnings",
+        "alt": "Christmas markets on high security alert amid terror fears",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-3-congress-seeks-to-override-trump-s-veto-of",
-      "category": "world",
-      "category_label": "International",
-      "rank": 2,
-      "role": "card",
-      "headline": "Congress seeks to override Trump's veto of new Epstein files bill",
-      "summary": "President Donald Trump vetoed on Wednesday a bill aimed at compelling release of more files on late convicted sex offender Jeffrey Epstein, and Congress plans to try to override him. The bill would enforce the first transparency act, passed in late 2025 with Trump's signature, which campaigners said did not deliver the results sought. It would allow survivors, members of Congress and states to sue the Department of Justice over perceived failures to comply. Republican Thomas Massie and Democrat Ro Khanna have championed it.",
-      "source": "BBC News",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T10:59:20.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "Congress seeks to override Trump's veto of new Epstein files bill",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-4-sara-duterte-ousted-as-philippines-vice-president-and",
+      "id": "world-4-trump-saying-ukraine-doesn-t-want-peace-deal",
       "category": "world",
       "category_label": "International",
       "rank": 3,
       "role": "card",
-      "headline": "Sara Duterte ousted as Philippines vice-president and banned from holding public office",
-      "summary": "The Philippine Senate impeachment court voted on Thursday to oust Vice-President Sara Duterte, 48, and ban her from public office after finding her guilty of amassing unexplained wealth. She is the first vice-president ousted after conviction in an impeachment trial, affecting her plans to run for president in 2028, where she was the clear frontrunner. She did not attend the hearing, and her lawyer said next steps had not been discussed. The president usually nominates a replacement from Congress, confirmed by both chambers.",
+      "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "summary": "Ukrainian President Volodymyr Zelensky described as 'nonsense' Donald Trump's suggestion that he does not want an end to the war with Russia while Moscow does, saying Trump's remarks at the G20 summit in Miami showed he was 'taking Russia's side'. Trump told a news conference that Vladimir Putin 'wants to make a deal' and defended his 'positive' relationship with the Russian leader. Zelensky met European Commission President Ursula von der Leyen in Brussels on Thursday and said he wished for peace in 2027.",
       "source": "BBC News",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T11:20:14.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:55:05.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/409a/live/1c8687d0-fa12-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Sara Duterte ousted as Philippines vice-president and banned from holding public office",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+        "alt": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-5-ukrainian-lawmaker-responds-to-trump-s-wartime-election",
+      "id": "world-5-israel-s-new-government-condemned-for-advancing-plans",
       "category": "world",
       "category_label": "International",
       "rank": 4,
       "role": "card",
-      "headline": "Ukrainian lawmaker responds to Trump's wartime election call, says vote needs three-month ceasefire",
-      "summary": "Ukrainian lawmaker Kira Rudik said Ukraine is ready to hold elections after at least a three-month ceasefire, responding to President Donald Trump's renewed call for a wartime vote. Rudik, leader of the opposition Holos party, said President Vladimir Putin should hold a legitimate vote first, citing bombardment, soldiers, displaced citizens and more than 8 million Ukrainians abroad. Ukraine's constitution bans national elections under martial law, in effect since Russia's 2022 invasion, and President Volodymyr Zelenskyy's term ended in 2024.",
+      "headline": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "summary": "Palestinians and Israeli peace groups have condemned Israel's new government for advancing construction plans for more than 3,000 settler homes in the occupied West Bank. Defence Minister Avigdor Lieberman welcomed the Higher Planning Council's steps on Wednesday, saying the government was 'committed to strengthening the settlements' and meeting residents' housing needs. Prime Minister Gadi Eisenkot's government took office last week and is under pressure to change West Bank policies. Settlements are illegal under international law and are widely seen as a major obstacle to peace.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T13:27:38.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+        "alt": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-6-kyiv-says-ukraine-ready-for-elections-after-three",
+      "category": "world",
+      "category_label": "International",
+      "rank": 5,
+      "role": "card",
+      "headline": "Kyiv says Ukraine ready for elections after three-month ceasefire following Trump demand",
+      "summary": "Ukrainian lawmaker Kira Rudik said Ukraine is ready to hold elections after at least three months of ceasefire, following President Donald Trump's call for a wartime vote, and challenged Vladimir Putin to hold a legitimate vote first. Rudik, leader of the opposition Holos party, said voting under daily bombardment would be unsafe and logistically impossible, citing soldiers, displaced citizens and more than 8 million Ukrainians abroad. Ukraine's constitution bans national elections under martial law, and President Volodymyr Zelenskyy's term ended in 2024.",
       "source": "Fox News",
       "lean": "right",
       "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
       "published_at": "2026-12-17T02:39:07.000Z",
       "image": {
         "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/zelenskyy-trump-russian-oil-attacks.jpg?ve=1&tl=1",
-        "alt": "Ukrainian lawmaker responds to Trump's wartime election call, says vote needs three-month ceasefire",
+        "alt": "Kyiv says Ukraine ready for elections after three-month ceasefire following Trump demand",
         "credit": "Fox News"
-      }
-    },
-    {
-      "id": "world-6-uk-diplomats-call-for-release-of-un-report",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "UK diplomats call for release of UN report on UAE's role in Sudan civil war",
-      "summary": "The UK mission to the United Nations is pressing for urgent publication of a UN weapons experts' report asserting that the United Arab Emirates armed factions and mercenaries in Sudan's civil war in defiance of an arms embargo. Completed in August, the report says the UAE-backed Rapid Support Forces killed as many as 6,000 people in El Fasher in October 2025 and raped tens of thousands of women. Publication has twice been delayed after objections from Bahrain. The UAE has denied arming the RSF.",
-      "source": "The Guardian",
-      "lean": "left",
-      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "published_at": "2026-12-16T16:31:39.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=fb66cdb02b94f7e9420fdd1a750fbca9",
-        "alt": "UK diplomats call for release of UN report on UAE's role in Sudan civil war",
-        "credit": "The Guardian"
       }
     },
     {
@@ -456,7 +456,7 @@
       "rank": 0,
       "role": "card",
       "headline": "McIlroy goes close to hole-in-one with putter",
-      "summary": "Rory McIlroy came close to a hole-in-one from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida, on Wednesday. The 37-year-old Northern Ireland golfer, the world number two, was left with the putter in the 14-Club Challenge, a closest-to-the-pin contest in which all 14 clubs must be used once. His left-to-right shot reached the middle of the green, ran a foot past the hole and settled about four feet from the pin.",
+      "summary": "Rory McIlroy came close to a hole-in-one from 150 yards using a putter at the Optum Golf Channel Games in Jupiter, Florida, on Wednesday. The 37-year-old from Northern Ireland, a six-time major winner and world number two, was left with the putter during the '14-Club Challenge', a closest-to-the-pin competition in which all 14 clubs must be used once. His shot reached the middle of the green, ran a foot past the hole and settled about four feet from the pin.",
       "source": "BBC Sport",
       "lean": "center",
       "url": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
@@ -468,13 +468,45 @@
       }
     },
     {
-      "id": "sports-2-belgian-fa-considers-legal-action-against-fifa-over",
+      "id": "sports-2-talksport-apologises-for-nicholas-suicide-remark",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
+      "headline": "Talksport apologises for Nicholas' suicide remark",
+      "summary": "TalkSport has apologised after commentator Mark Nicholas made a reference to suicide on the opening day of England's first Test in South Africa. Nicholas, a former Hampshire captain, made the comment during the morning session in Johannesburg while describing a delivery bowled to England opener Emilio Gay. McKenna then apologised on behalf of TalkSport and TalkSport 2 to anyone offended by the comment. Nicholas is also chair of the Marylebone Cricket Club.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T13:17:53.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7313/live/943147a0-fa19-11f1-a380-ff5aea4ad335.jpg",
+        "alt": "Talksport apologises for Nicholas' suicide remark",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-3-nba-deal-with-kawhi-leonard-affected-steve-ballmer",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
+      "headline": "NBA deal with Kawhi Leonard affected Steve Ballmer and the Clippers",
+      "summary": "Kawhi Leonard received a $700,000 fine after the NBA found the Clippers circumvented the salary cap to pay him, while the Clippers lost five first-round draft picks, were fined $30 million and owner Steve Ballmer received a one-year suspension. According to people with direct knowledge, the National Basketball Players Association worked with the league to limit Leonard's punishment. The agreement prevented Leonard and the union from challenging the league's findings through arbitration, an option Ballmer's team had been counting on.",
+      "source": "ESPN",
+      "lean": "center",
+      "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+      "published_at": "2026-12-17T11:33:30.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-4-belgian-fa-considers-legal-action-against-fifa-over",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
+      "role": "card",
       "headline": "Belgian FA considers legal action against Fifa over Balogun",
-      "summary": "The Belgian FA said it will seek external legal expertise after not receiving answers over the suspended World Cup ban for United States striker Folarin Balogun. It said the matter was unresolved at Wednesday's Fifa Council meeting in Doha, while Fifa said it was surprised and had provided an update on possible regulation changes. Balogun was sent off against Bosnia-Herzegovina and should have missed the last-16 tie against Belgium, but his one-game ban was suspended under Article 27 after intervention by President Donald Trump.",
+      "summary": "The Belgian FA says it will seek external legal expertise after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup. Balogun received a straight red card in the 2-0 last-32 win over Bosnia-Herzegovina and should have missed the last-16 tie against Belgium, but Fifa suspended his one-game ban under Article 27 following intervention by US President Donald Trump. Fifa said it was surprised by Belgium's move and had provided an update on work to potentially amend regulations.",
       "source": "BBC Sport",
       "lean": "center",
       "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
@@ -486,27 +518,27 @@
       }
     },
     {
-      "id": "sports-3-nuggets-trading-gordon-to-clippers-for-hachimura-jones",
+      "id": "sports-5-nuggets-trading-gordon-to-clippers-for-hachimura-jones",
       "category": "sports",
       "category_label": "Sports",
-      "rank": 2,
+      "rank": 4,
       "role": "card",
       "headline": "Nuggets trading Gordon to Clippers for Hachimura, Jones and Dunn",
-      "summary": "The Denver Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and a 2032 second-round pick to the LA Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn. Announced on Wednesday, the trade moves Denver out of the second apron and cuts its tax bill from $75.3 million to $29 million, according to Bobby Marks. Gordon, 31, was part of Denver's 2023 championship team but played 87 games over the previous two seasons because of injuries.",
+      "summary": "The Denver Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and a 2032 second-round pick to the LA Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn. The move takes Denver out of the second apron and reduces its tax bill from $75.3 million to $29 million, according to Bobby Marks. Gordon, 31, was part of Denver's 2023 championship team but played only 87 games across the 2024-25 and 2025-26 seasons because of injuries.",
       "source": "ESPN",
       "lean": "center",
       "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
-      "published_at": "2026-12-17T12:02:46.000Z",
+      "published_at": "2026-12-17T15:16:55.000Z",
       "image": null
     },
     {
-      "id": "sports-4-i-ve-always-been-called-slow-and-now",
+      "id": "sports-6-i-ve-always-been-called-slow-and-now",
       "category": "sports",
       "category_label": "Sports",
-      "rank": 3,
+      "rank": 5,
       "role": "card",
       "headline": "I've always been called slow and now I know why - Joyce",
-      "summary": "British heavyweight Joe Joyce says a neurodiversity diagnosis earlier this year helped him understand how his brain works after 40 years living in 'hard mode'. He said struggling to find words in interviews had led some fans to speculate about chronic traumatic encephalopathy, and the diagnosis helps people understand him rather than label him 'punchy'. Joyce earned a Fine Arts degree from Middlesex University in 2009 and wanted to become a painter before taking up boxing for fitness.",
+      "summary": "British heavyweight Joe Joyce says a neurodiversity diagnosis earlier this year has helped him understand how his brain works after spending his first 40 years living in 'hard mode'. Joyce said struggling to find words in interviews had led fans to speculate about chronic traumatic encephalopathy, and that the diagnosis allowed people to understand him better rather than label him 'punchy'. He obtained a Fine Arts degree from Middlesex University in 2009 before Cuban athlete Juan Hernandez Pineda spotted his boxing potential.",
       "source": "BBC Sport",
       "lean": "center",
       "url": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
@@ -518,250 +550,218 @@
       }
     },
     {
-      "id": "sports-5-crump-led-duke-ends-ucla-s-41-game",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "Crump-led Duke ends UCLA's 41-game win streak",
-      "summary": "No. 16 Duke beat No. 10 UCLA 65-56 in Phoenix on Wednesday night, ending UCLA's 41-game winning streak. Aaliyah Crump scored 19 points, including five 3-pointers, and Arianna Roberson added 10 points and 11 rebounds as Duke built a 40-21 halftime lead and held on. The streak had included last year's national championship game, won by UCLA on the same court. Sienna Betts finished with 15 points for UCLA but had seven turnovers.",
-      "source": "ESPN",
-      "lean": "center",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50805154/aaliyah-crump-duke-end-ucla-41-game-winning-streak",
-      "published_at": "2026-12-17T12:02:46.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-6-ferrari-want-confident-humility-from-new-team-boss",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "Ferrari want 'confident humility' from new team boss",
-      "summary": "Ferrari chief executive Benedetto Vigna says the team's next principal should show 'confident humility' and a will to progress. Frederic Vasseur resigned on Monday, and Vigna has taken over leadership of the F1 team until a replacement is found. Vigna said a leader must be confident in their abilities but humble enough to recognise nobody knows everything and to work as a team. Vasseur's position had been subject to speculation, despite Ferrari issuing a statement in September confirming its backing for him.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T11:55:07.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/25b2/live/cf8ce6c0-fa0e-11f1-9bd3-41cc38a77406.jpg",
-        "alt": "Ferrari want 'confident humility' from new team boss",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "tech-1-england-s-esports-team-crowned-champions-of-europe",
+      "id": "tech-1-tiktok-fined-1-9bn-and-told-to-remove",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
-      "headline": "England's esports team crowned champions of Europe",
-      "summary": "England's eLions won the UEFA eEuropean Championships after player Donovan 'Tekkz' Hunt defeated Portugal's João 'Jafonso' Vasconcelos 3-1 in the final in London. Hunt won alongside Kylem 'Lyricz' Edwards, Nick Den Hamer, Jordan Denman and Saahib Singh Reehal. It was the first individual title in six years for Hunt, 25, a leading player in Fifa and EA Sports FC gaming. He had earlier beaten Romania's RVPLegend 6-5 and then faced the Netherlands' Emre Yilmaz in the semi-final.",
+      "headline": "TikTok fined €1.9bn and told to remove 'addictive features'",
+      "summary": "TikTok has been fined €1.91bn (£1.6bn) and told to remove 'addictive features' such as infinite scroll in the European Union. The European Commission said the Chinese-owned company had failed to address risks relating to harm to users, in its biggest fine to date under its laws regulating tech companies. Commissioner Henna Virkkunen said TikTok functions like a slot machine accessible to minors. TikTok said it strongly disagreed, would appeal, and said the decision was not based on objective evidence.",
       "source": "BBC News",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:38:36.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:03:48.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2c26/live/bb1e5320-fa15-11f1-a427-531c3da5830f.jpg",
-        "alt": "England's esports team crowned champions of Europe",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+        "alt": "TikTok fined €1.9bn and told to remove 'addictive features'",
         "credit": "BBC News"
       }
     },
     {
-      "id": "tech-2-china-s-ai-companies-concerned-after-being-cut",
+      "id": "tech-2-china-s-a-i-companies-express-concern-over",
       "category": "tech",
       "category_label": "Tech",
       "rank": 1,
       "role": "card",
-      "headline": "China's AI companies concerned after being cut off from Nvidia",
-      "summary": "New U.S. restrictions on exporting chips have cut China's AI companies off from Nvidia. Businesspeople in China lament the restrictions, while domestic chip design and manufacture are falling short.",
+      "headline": "China's A.I. companies express concern over loss of access to Nvidia",
+      "summary": "China's A.I. companies have been cut off from Nvidia under new U.S. restrictions on exporting chips, prompting concern among businesspeople in China. Domestic chip design and manufacture are falling short.",
       "source": "The New York Times",
       "lean": "lean-left",
       "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
       "published_at": "2026-12-17T02:54:58.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg",
-        "alt": "China's AI companies concerned after being cut off from Nvidia",
+        "alt": "China's A.I. companies express concern over loss of access to Nvidia",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "tech-3-esa-member-states-approve-1-of-funding-required",
+      "id": "tech-3-hands-on-with-microsoft-s-faster-lighter-rust",
       "category": "tech",
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "ESA member states approve 1% of funding required for human spaceflight program",
-      "summary": "Leaders from 23 European Space Agency member states met in Rome on Tuesday, taking a tentative step toward Europe's first independent human spaceflight program. The aim is a crew flight to low-Earth orbit within 10 years; a real decision is due in 2028. No new funding was approved; instead, ESA may reallocate 260 million euros ($277 million) to space exploration. About 100 million euros ($107 million) will fund preliminary studies and development for a human-rated crew vehicle over two years.",
+      "headline": "Hands-on with Microsoft's faster, lighter, Rust-based Xbox PC app",
+      "summary": "A new Rust-based version of Microsoft's Xbox PC app is available to eligible Xbox Insider members, following the company's November pledge of a faster, simpler Xbox experience. Microsoft claims up to a 60 percent improvement in initial load times and up to a 70 percent reduction in memory use compared with the November redesign. In testing on an Asus ROG Xbox Ally, startup times fell by nearly 80 percent.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-      "published_at": "2026-12-17T12:15:24.000Z",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "published_at": "2026-12-17T14:10:45.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/More_power_first_Ariane_6_with_four_boosters_launched-2-1152x648-1797461382.jpg",
-        "alt": "ESA member states approve 1% of funding required for human spaceflight program",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
+        "alt": "Hands-on with Microsoft's faster, lighter, Rust-based Xbox PC app",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-4-tiktok-fined-1-9bn-and-told-to-stop",
+      "id": "tech-4-england-s-esports-team-crowned-champions-of-europe",
       "category": "tech",
       "category_label": "Tech",
       "rank": 3,
       "role": "card",
-      "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "summary": "TikTok has been fined €1.91bn (£1.6bn) and told to remove 'addictive features' such as infinite scroll in the European Union. The European Commission, issuing its biggest fine to date under its tech-company laws, said TikTok had failed to address risks relating to harm to users. TikTok said it strongly disagreed and would appeal. A spokesperson said the Commission disregarded its proposals and that the decision was not based on objective evidence, calling it a political decision.",
+      "headline": "England's esports team crowned champions of Europe",
+      "summary": "England's eLions have won the UEFA eEuropean Championships after lead player Donovan 'Tekkz' Hunt defeated Portugal's João 'Jafonso' Vasconcelos 3-1 in the grand final in London. Hunt won alongside Kylem 'Lyricz' Edwards, Nick Den Hamer, Jordan Denman and Saahib Singh Reehal. The victory is the first individual title in six years for Hunt, 25, a leading player in Fifa and EA Sports FC competitive gaming.",
       "source": "BBC News",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:29:05.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T13:05:17.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
-        "alt": "TikTok fined €1.9bn and told to stop 'addictive features'",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3a51/live/d5570660-fa1a-11f1-a380-ff5aea4ad335.jpg",
+        "alt": "England's esports team crowned champions of Europe",
         "credit": "BBC News"
       }
     },
     {
-      "id": "tech-5-open-ai-models-gained-wider-use-in-2026",
+      "id": "tech-5-science-corp-is-making-a-living-brain-implant",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
       "role": "card",
-      "headline": "Open AI models gained wider use in 2026",
-      "summary": "Open-source AI gained prominence in 2026. After breakthroughs in late 2025, many companies and developers used agentic AI workflows at large scale, generally with powerful but pricey models from Anthropic and OpenAI. By mid-year, many concluded the economics, including token costs, did not add up, while open-weights models, especially from Chinese labs, performed only slightly behind proprietary leaders at a fraction of the inference cost. Companies began piloting open models amid debate over what counts as open source.",
+      "headline": "Science Corp. is making a 'living' brain implant",
+      "summary": "Science Corp., based in Alameda, California, is developing a Parkinson's disease device that combines living, engineered brain cells with an electronic implant. The approach, known as a biohybrid neural interface, is intended to control the release of dopamine when and where it is needed. Chief executive Max Hodak, a Neuralink cofounder who left in 2021 to start Science, leads the company, which has raised more than $900 million.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "published_at": "2026-12-17T12:00:05.000Z",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "published_at": "2026-12-17T13:00:01.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
-        "alt": "Open AI models gained wider use in 2026",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg",
+        "alt": "Science Corp. is making a 'living' brain implant",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-6-protecting-yourself-after-a-company-data-breach",
+      "id": "tech-6-what-to-do-if-a-company-holding-your",
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
       "role": "card",
-      "headline": "Protecting yourself after a company data breach",
-      "summary": "In the past week, The Range, Sainsbury's and Ryanair warned customers their personal information was compromised; AJ Bell, Hargreaves Lansdown and the Department of Work and Pensions were affected. Prime Minister Andy Burnham told MPs that November saw more AI-assisted attacks reported to the National Cyber Security Centre than the previous six months combined. Marijus Briedis of NordVPN said people often first learn of it from the affected organisation, and unexpected login alerts, password changes or transactions should be investigated.",
+      "headline": "What to do if a company holding your data has been hacked",
+      "summary": "The Range, Sainsbury's and Ryanair warned customers in the past week that personal information had been compromised, with AJ Bell, Hargreaves Lansdown and the Department of Work and Pensions also affected. Prime Minister Andy Burnham told MPs more AI-assisted cyber attacks were reported to the National Cyber Security Centre in November than in the previous six months combined. Marijus Briedis of NordVPN said unexpected login alerts, password changes or transactions should be investigated.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T10:07:16.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
-        "alt": "Protecting yourself after a company data breach",
+        "alt": "What to do if a company holding your data has been hacked",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-1-an-mrna-vaccine-shows-promise-for-bladder-cancer",
+      "id": "business-1-european-central-bank-raises-rates-for-third-time",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "An mRNA Vaccine Shows Promise for Bladder Cancer",
-      "summary": "An mRNA vaccine has shown promise for bladder cancer in an early analysis of a clinical trial. Merck and Moderna said they were so encouraged that they would expand their research into more cancer types.",
+      "headline": "European Central Bank Raises Rates for Third Time This Year",
+      "summary": "The European Central Bank has raised rates for the third time this year. The move comes as the world's major central banks respond to high energy prices that threaten to lead to broader inflation.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
-      "published_at": "2026-12-17T11:45:04.000Z",
+      "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+      "published_at": "2026-12-17T14:55:35.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-cancer-vaccine-top-kvbz/17biz-cancer-vaccine-top-kvbz-mediumSquareAt3X.jpg",
-        "alt": "An mRNA Vaccine Shows Promise for Bladder Cancer",
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-europe-rates-lagarde-mbtf/17biz-europe-rates-lagarde-mbtf-mediumSquareAt3X.jpg",
+        "alt": "European Central Bank Raises Rates for Third Time This Year",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-2-poundland-bought-in-last-minute-deal-that-will",
+      "id": "business-2-interest-rates-held-at-4-in-close-vote",
       "category": "business",
       "category_label": "Business",
       "rank": 1,
       "role": "card",
-      "headline": "Poundland bought in last-minute deal that will save more than 10,000 jobs",
-      "summary": "Poundland, with about 600 stores in the UK and Ireland, has been bought out of administration by Blackburn-based property investor Salim Patel. The retailer collapsed into administration at the end of last month, putting thousands of staff at risk after weeks of uncertainty. Patel set up an investment vehicle separate from Adhan Group for the purchase. The deal covers Poundland's UK business and Dealz in Ireland; the UK sale is complete and the Irish sale is expected in about six weeks.",
+      "headline": "Interest rates held at 4% in close vote, but February rise possible",
+      "summary": "The Bank of England has held interest rates at 4% in a 5-4 vote, despite many analysts expecting a rise to 4.25% to curb rising prices. Governor Andrew Bailey, who backed holding rates, said the current level was appropriate for the moment but warned an increase as soon as February is possible. Inflation was 3.6% in the year to November, unchanged from the month before, partly due to falling petrol and diesel prices.",
       "source": "BBC News",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:08:21.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T15:34:08.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg",
-        "alt": "Poundland bought in last-minute deal that will save more than 10,000 jobs",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "Interest rates held at 4% in close vote, but February rise possible",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-3-ai-concerns-fuel-market-volatility-with-outlook-uncertain",
+      "id": "business-3-lutnick-says-bessent-was-wrong-to-blame-commerce",
       "category": "business",
       "category_label": "Business",
       "rank": 2,
       "role": "card",
-      "headline": "AI concerns fuel market volatility, with outlook uncertain as 2027 nears",
-      "summary": "Volatility amid AI concerns threatens to leave all three indices down for the year. The Dow closed Wednesday below its Jan. 2 level, down more than 6,800 points from its Aug. 5 high of 54,744.33. Experts linked the selloff to the expensive AI buildout and concerns, cited by Dan Alpert of Westwood Capital, over 'circular financing'. Goldman Sachs projected in August that global AI spending would exceed $1 trillion this year, including $581 billion in the U.S.",
+      "headline": "Lutnick says Bessent was 'wrong' to blame Commerce for sales to Megaspeed",
+      "summary": "Commerce Secretary Howard Lutnick told a Senate Banking Committee hearing on Thursday that Treasury Secretary Scott Bessent was wrong to blame him for not adding Megaspeed to a trade restriction list. Senator Elizabeth Warren said the Commerce Department's Bureau of Industry and Security added Megaspeed only three weeks ago and that diversion of Nvidia chips to China through the Singaporean firm occurred on Lutnick's watch. Megaspeed is affiliated with Alice Huang, whom U.S. intelligence officials suspect is a Chinese spy.",
       "source": "The Hill",
       "lean": "center",
-      "url": "https://thehill.com/business/6285681-ai-concerns-fuel-market-selloff/",
-      "published_at": "2026-12-17T11:00:00.000Z",
+      "url": "https://thehill.com/homenews/administration/6287503-lutnick-hearing-bessent-commerce-bis-megaspeed-nvidia-huang/",
+      "published_at": "2026-12-17T15:23:45.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AIStockMarkets_Rego_AP_YukiIwamura.jpg?w=900",
-        "alt": "AI concerns fuel market volatility, with outlook uncertain as 2027 nears",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/2__0140.jpeg?w=900",
+        "alt": "Lutnick says Bessent was 'wrong' to blame Commerce for sales to Megaspeed",
         "credit": "The Hill"
       }
     },
     {
-      "id": "business-4-tiktok-fined-a-record-2-billion-in-europe",
+      "id": "business-4-commerce-secretary-howard-lutnick-expected-to-face-bipartisan",
       "category": "business",
       "category_label": "Business",
       "rank": 3,
       "role": "card",
-      "headline": "TikTok fined a record $2 billion in Europe over addictive design",
-      "summary": "TikTok has been fined a record $2 billion in Europe over its app's addictive design. The European Union said the company had neglected the harmful impact of its app, especially on young people.",
+      "headline": "Commerce Secretary Howard Lutnick expected to face bipartisan scrutiny from senators",
+      "summary": "Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators. The questioning is expected to focus especially on export controls on advanced A.I. processors.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
-      "published_at": "2026-12-17T12:33:15.000Z",
+      "url": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
+      "published_at": "2026-12-17T13:14:48.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-eu-tiktok-01-lkhw/17biz-eu-tiktok-01-lkhw-mediumSquareAt3X.jpg",
-        "alt": "TikTok fined a record $2 billion in Europe over addictive design",
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17db-lutnick-cjvl/17db-lutnick-cjvl-mediumSquareAt3X.jpg",
+        "alt": "Commerce Secretary Howard Lutnick expected to face bipartisan scrutiny from senators",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-5-interest-rates-held-at-4-but-february-rise",
+      "id": "business-5-poundland-rescued-in-last-minute-deal-that-will",
       "category": "business",
       "category_label": "Business",
       "rank": 4,
       "role": "card",
-      "headline": "Interest rates held at 4%, but February rise 'possible'",
-      "summary": "Bank of England rate-setters voted 5-4 to hold interest rates at 4%, despite many analysts expecting a rise to 4.25% to curb rising prices. Policymakers warned an increase as soon as February is possible. Governor Andrew Bailey, who backed holding rates, said the current level was appropriate for the moment and inflation had eased. Inflation was 3.6% in the year to November, unchanged from the previous month, partly because of falling petrol and diesel prices.",
+      "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "summary": "Poundland, which collapsed into administration at the end of last month, has been bought by Blackburn-based property investor Salim Patel in a deal expected to save more than 10,000 jobs. The discount retailer has about 600 stores in the UK and Ireland, and Patel is a landlord to some stores through Adhan Group, which he runs with his brother. The UK sale is complete, while the sale of the Dealz stores in Ireland is expected in about six weeks.",
       "source": "BBC News",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T12:18:37.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T14:04:59.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "Interest rates held at 4%, but February rise 'possible'",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg",
+        "alt": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-6-raskin-launches-probe-into-fbi-handling-of-huang",
+      "id": "business-6-lutnick-commerce-augmented-and-enhanced-chip-export-rules",
       "category": "business",
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "Raskin launches probe into FBI handling of Huang affair",
-      "summary": "House Judiciary Democrats are probing the FBI's handling of Nvidia CEO Jensen Huang's interactions with a suspected Chinese spy. Rep. Jamie Raskin wrote to FBI Director Kash Patel and Attorney General Todd Blanche accusing the bureau of doing little to inform Huang and of avoiding investigating a White House ally. Rep. Jim Himes said Huang had still not received a defensive briefing or been asked about information exchanged with Alice Huang. Huang has appeared before four congressional committees.",
+      "headline": "Lutnick: Commerce 'augmented and enhanced' chip export rules in opening remarks",
+      "summary": "Commerce Secretary Howard Lutnick told the Senate Banking Committee that his agency had 'augmented and enhanced' chip export control rules under his leadership. He said the rules require the advanced chips industry to protect technology and are stronger and more comprehensive than those developed under the Biden administration. Lutnick was answering questions about his department's handling of chip export controls, and said national security was personal after his brother Gary was killed in the September 11, 2001 attacks.",
       "source": "The Hill",
       "lean": "center",
-      "url": "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe/",
-      "published_at": "2026-12-17T09:45:00.000Z",
+      "url": "https://thehill.com/policy/technology/6287267-lutnick-chip-export-controls-senate-banking/",
+      "published_at": "2026-12-17T14:54:01.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344841316231_701904-e1797460224848.jpg?w=900",
-        "alt": "Raskin launches probe into FBI handling of Huang affair",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/2__0435.jpeg?w=900",
+        "alt": "Lutnick: Commerce 'augmented and enhanced' chip export rules in opening remarks",
         "credit": "The Hill"
       }
     }

@@ -1,6 +1,6 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-18T21:44:46.353Z",
+  "generated_at": "2026-12-18T23:08:00.820Z",
   "edition_date": "2026-12-18",
   "timezone": "America/Los_Angeles",
   "edition_as_of": "2026-12-18T21:43:24.863Z",
@@ -139,6 +139,7 @@
       "summary": "The funeral of Chinese chef Jacky Liang drew a diverse crowd. It reflected the anger and grief that have followed his death.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location": null,
       "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
       "published_at": "2026-12-18T16:26:21.000Z",
       "image": {
@@ -157,6 +158,12 @@
       "summary": "Prime Minister Andy Burnham defended plans to scrap the House of Lords and replace it with a Senate of the Nations and Regions based on voting at the next general election, saying Britain cannot be a 'museum state.' Buckingham Palace said it was discussing how the Lords' strengths would be safeguarded, while Conservatives called the proposal ill-thought through and a distraction. It is part of Burnham's 10-year plan, which also includes £20bn for council homes.",
       "source": "BBC News",
       "lean": "center",
+      "location": {
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country"
+      },
       "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T16:03:19.000Z",
       "image": {
@@ -175,6 +182,7 @@
       "summary": "The CDC is reinstating about 250 workers who were on paid leave during a court battle over layoffs. According to the CDC union, this follows a settlement between the Trump administration and plaintiffs challenging an executive order to shrink the federal workforce. The workers received reduction-in-force notices last year, but a court blocked the Department of Health and Human Services from finalizing them. Most work in chronic disease, smoking prevention, birth defects, and HIV and sexually transmitted diseases, their union said.",
       "source": "The Hill",
       "lean": "center",
+      "location": null,
       "url": "https://thehill.com/policy/healthcare/6291809-cdc-reinstates-laid-off-staff/",
       "published_at": "2026-12-18T21:22:51.000Z",
       "image": {
@@ -193,6 +201,12 @@
       "summary": "Representative Anna Paulina Luna said the House task force on declassification of federal secrets is expected to be shut down in the next Congress, amid her dispute with California officials over the 1968 assassination of Senator Robert F. Kennedy. At Tuesday's hearing, the committee presented a firearm researchers allege could be a second weapon used in the shooting. Luna said California denied requests to release the original bullets for ballistics testing and allow convicted assassin Sirhan Sirhan to testify remotely.",
       "source": "Fox News",
       "lean": "right",
+      "location": {
+        "name": "California, United States",
+        "latitude": 37.2,
+        "longitude": -119.61,
+        "precision": "region"
+      },
       "url": "https://www.foxnews.com/politics/rep-luna-pushes-ballistics-test-alleged-second-rfk-assassination-weapon-they-got-away-with-it",
       "published_at": "2026-12-18T21:29:42.000Z",
       "image": {
@@ -211,6 +225,12 @@
       "summary": "Organizers had hoped for 30 rallies calling for justice in the killing of Mr Liang, a Chinese immigrant chef. More than 100 rallies were held across the country.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country"
+      },
       "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
       "published_at": "2026-12-18T19:24:04.000Z",
       "image": {
@@ -229,6 +249,12 @@
       "summary": "Congress passed a farm bill after the Senate approved it 88 to 9 on Friday, following House passage by 376 to 43 last week, and President Trump said he will sign it. The nearly 1,400-page bill is the first farm bill since 2018 and includes a two-year delay to federal SNAP cuts. It also allows SNAP recipients to buy hot rotisserie chickens with benefits. States will be required to pay part of food aid previously covered fully by the federal government.",
       "source": "NPR",
       "lean": "lean-left",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city"
+      },
       "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
       "published_at": "2026-12-18T15:53:15.000Z",
       "image": null
@@ -243,6 +269,12 @@
       "summary": "The family of UnitedHealthcare CEO Brian Thompson delivered victim impact statements on Friday during Luigi Mangione's sentencing hearing in New York City. His widow, Paulette Thompson, described telling their two sons, teenagers when Thompson was killed outside a midtown Manhattan hotel in December 2024, that their father had been murdered. She described Thompson as the centre of their family. The hearing ended with Mangione, his confessed killer, receiving a prison sentence of more than 35 years.",
       "source": "BBC News",
       "lean": "center",
+      "location": {
+        "name": "New York City, New York",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city"
+      },
       "url": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T21:40:14.000Z",
       "image": {
@@ -261,6 +293,12 @@
       "summary": "The Indiana Court of Appeals has ordered a new trial for Richard Allen. Allen was convicted in the 2017 murders of Liberty German, 14, and Abigail Williams, 13.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location": {
+        "name": "Indiana, United States",
+        "latitude": 39.9,
+        "longitude": -86.28,
+        "precision": "region"
+      },
       "url": "https://www.nytimes.com/2026/12/18/us/richard-allen-murder-convition-verdict-overturned.html",
       "published_at": "2026-12-18T21:34:45.000Z",
       "image": {
@@ -279,6 +317,7 @@
       "summary": "Economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, saying Lutnick 'spoke truthfully for himself' after deflecting Senate questions about Nvidia's advanced AI chips reaching China. In Wednesday Senate Banking Committee testimony, Lutnick pointed to Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer, saying they run trade and export control policy toward China. Scrutiny concerned Nvidia's sale of chips to Megaspeed, a Singaporean firm affiliated with Alice Huang, whom U.S. officials suspect is a Chinese spy.",
       "source": "The Hill",
       "lean": "center",
+      "location": null,
       "url": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
       "published_at": "2026-12-18T21:37:30.000Z",
       "image": {
@@ -297,6 +336,12 @@
       "summary": "The Democratic Socialists of America Communist Caucus accused Mayor Zohran Mamdani of forsaking police abolition over a city partnership with the Trump administration on subway crime following Jacky Liang's November murder. The FBI and NYPD said more transit crime suspects would be moved to federal court under Operation Safe Passage, aimed at repeat offenders. Mamdani said the approach was comprehensive and federal prosecutors had brought charges in the past. The DSA endorsed Mamdani and helped his campaign last year.",
       "source": "Washington Examiner",
       "lean": "lean-right",
+      "location": {
+        "name": "New York City, New York",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city"
+      },
       "url": "https://www.washingtonexaminer.com/news/crime/4839569/mamdani-angers-socialist-base-jacky-liang-murder/",
       "published_at": "2026-12-18T21:35:41.000Z",
       "image": {
@@ -315,6 +360,12 @@
       "summary": "Hundreds gathered in Brooklyn on Friday for a memorial for Liang 'Jacky' Jie Cai, 42, including family, officials, immigrants and people who had never met him. Liang was commuting home on 25 November when he was allegedly attacked by two boys on a subway platform after a confrontation on a train, and he died on 4 December. His cousin Jimmy Wu said they were standing 'not because of hatred but because of love.' Speakers called for action including subway safety.",
       "source": "BBC News",
       "lean": "center",
+      "location": {
+        "name": "Brooklyn, New York",
+        "latitude": 40.6501,
+        "longitude": -73.94958,
+        "precision": "city"
+      },
       "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T19:55:02.000Z",
       "image": {
@@ -333,6 +384,12 @@
       "summary": "Senators Mark Warner and Tom Cotton are seeking seven years of intelligence records on chip diversion to China. They want to determine how advanced Nvidia chips ended up in the country.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city"
+      },
       "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
       "published_at": "2026-12-18T21:20:51.000Z",
       "image": {
@@ -351,6 +408,12 @@
       "summary": "Ukraine attacked the Crimean Bridge connecting Russia to Crimea overnight with drones, according to Russian-installed regional head Sergei Aksyonov and Russia's transport ministry. Train services were temporarily halted but have since resumed, and Deputy Prime Minister Marat Khusnullin said no critical damage was caused, with no injuries reported. The 19km bridge was opened in 2018, four years after Russia annexed Crimea. It comes a month after Ukraine destroyed a road section and one of its two arches.",
       "source": "BBC News",
       "lean": "center",
+      "location": {
+        "name": "Crimea",
+        "latitude": 45.3,
+        "longitude": 34.4,
+        "precision": "region"
+      },
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T18:22:59.000Z",
       "image": {
@@ -369,6 +432,12 @@
       "summary": "UN experts said Eritrean man Filimon Ghirmay, deported by the US to Equatorial Guinea in November 2025, has been told he will be flown to Eritrea on Sunday. A US judge had granted him protection against removal there over religious and political persecution after he sought refuge in 2024. The UN urged Equatorial Guinea to suspend the deportation and allow departure to a third country, saying he faced ill-treatment and inadequate medical care while detained in Malabo.",
       "source": "The Guardian",
       "lean": "left",
+      "location": {
+        "name": "Malabo, Equatorial Guinea",
+        "latitude": 3.75578,
+        "longitude": 8.78166,
+        "precision": "city"
+      },
       "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
       "published_at": "2026-12-18T20:06:26.000Z",
       "image": {
@@ -387,6 +456,12 @@
       "summary": "Ukraine brought home 502 prisoners on Wednesday after 500 a day earlier in what was described as the largest exchange since Russia's full-scale invasion in February 2022, witnessed in Belarus by envoys Steve Witkoff and Jared Kushner. Some freed Ukrainians appeared severely underweight or needed wheelchairs or ambulances, and many were seriously ill or severely wounded, Ukraine's Coordination Headquarters said. A UN report a week earlier said 115 of 117 repatriated Ukrainian prisoners interviewed between June and November reported torture or mistreatment in Russian captivity.",
       "source": "Fox News",
       "lean": "right",
+      "location": {
+        "name": "Belarus",
+        "latitude": 53,
+        "longitude": 28,
+        "precision": "country"
+      },
       "url": "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal",
       "published_at": "2026-12-18T14:28:07.000Z",
       "image": {
@@ -405,6 +480,12 @@
       "summary": "Rihanna said she was terrified for her family during the 8 March shooting at her Beverly Hills home, in June grand jury testimony unsealed on Thursday. She was in an Airstream trailer outside with partner A$AP Rocky while their three children and her mother were in the main house. She recounted loud bangs shaking the trailer and two bullet holes in its windshield level with where her head had been. A 36-year-old woman charged with attempted murder has pleaded not guilty.",
       "source": "BBC News",
       "lean": "center",
+      "location": {
+        "name": "Beverly Hills, California",
+        "latitude": 34.07362,
+        "longitude": -118.40036,
+        "precision": "city"
+      },
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T20:23:54.000Z",
       "image": {
@@ -423,6 +504,12 @@
       "summary": "Romanian European Parliament member Cristian Terheș told Euronews Christmas markets in Strasbourg and elsewhere in Europe now resemble fortresses, with barriers and armed police, and said attendees worry about what could happen. The United States and United Kingdom have warned markets could be targets for terrorist attacks. Terheș argued stronger European Union external borders and more funding to protect them would make Europe safer. He cited the 2016 Berlin Christmas market truck attack, which killed 11 people in the crowd.",
       "source": "Fox News",
       "lean": "right",
+      "location": {
+        "name": "Europe",
+        "latitude": 48.45664,
+        "longitude": 7.50095,
+        "precision": "region"
+      },
       "url": "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member",
       "published_at": "2026-12-18T14:06:50.000Z",
       "image": {
@@ -441,6 +528,12 @@
       "summary": "Donald Trump's Board of Peace and a US-backed Palestinian administration signed an agreement with Egypt on Thursday to train a new civilian police force for Gaza, the board said. The National Committee for the Administration of Gaza, set up to take over from Hamas, opened recruitment in February and received about 2,000 applications within hours. Questions remain over who will serve, how it will operate and what role Hamas might retain, including its demand to retain Hamas-appointed employees.",
       "source": "The Guardian",
       "lean": "left",
+      "location": {
+        "name": "Gaza Strip",
+        "latitude": 31.42,
+        "longitude": 34.35,
+        "precision": "region"
+      },
       "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
       "published_at": "2026-12-17T21:58:47.000Z",
       "image": {
@@ -459,6 +552,12 @@
       "summary": "England's performance on day two of the first Test against South Africa in Johannesburg hinted at changes under coach Stephen Fleming and captain Joe Root, after a first day described as typical of the previous Bazball era. England limited South Africa to 150 to build a lead of 310 runs. Before play on Friday, Fleming and Root gathered England's five bowlers on the outfield to discuss last-minute plans.",
       "source": "BBC Sport",
       "lean": "center",
+      "location": {
+        "name": "Johannesburg, South Africa",
+        "latitude": -26.2041,
+        "longitude": 28.0473,
+        "precision": "city"
+      },
       "url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T19:41:25.000Z",
       "image": {
@@ -477,6 +576,7 @@
       "summary": "Liverpool midfielder Trey Nyoni, 19, scored his first goal at Anfield in Wednesday's 4-2 Carabao Cup quarter-final win over Bournemouth, running past three players before finishing. Nyoni called it the 'perfect goal' and said he has exceeded his own expectations this season under head coach Andoni Iraola. His form leaves Iraola with a rotation decision, as Liverpool are described as a better and more balanced team with Nyoni in midfield despite having plenty of games.",
       "source": "BBC Sport",
       "lean": "center",
+      "location": null,
       "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T17:19:03.000Z",
       "image": {
@@ -495,6 +595,12 @@
       "summary": "The NCAA has asked Texas's Seventh Court of Appeals for an emergency order staying a restraining order that would allow Texas Tech quarterback Thomas Castellanos to play in Saturday's College Football Playoff game. No. 10 Texas Tech face No. 7 Miami at 7:30 p.m. ET in a first-round game in Miami Gardens, Florida. Castellanos sued the NCAA on Thursday seeking $1 million in damages, and Judge John Grace issued the order. The CFP said Texas Tech would not forfeit while it remains in effect.",
       "source": "ESPN",
       "lean": "center",
+      "location": {
+        "name": "Miami Gardens, Florida",
+        "latitude": 25.94204,
+        "longitude": -80.2456,
+        "precision": "city"
+      },
       "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
       "published_at": "2026-12-18T21:32:27.000Z",
       "image": null
@@ -509,6 +615,7 @@
       "summary": "Fifa and Netflix announced on Thursday that Netflix has won US broadcast rights for the 2030 and 2034 men's World Cups, beating current holders Fox-Telemundo. The rights are reportedly worth up to £3.1bn ($4bn). Netflix streamed Anthony Joshua's heavyweight boxing clash against Tyson Fury in Cardiff earlier this month. The deal means the World Cup will be fully behind a paywall for the first time in the United States.",
       "source": "BBC Sport",
       "lean": "center",
+      "location": null,
       "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T20:14:31.000Z",
       "image": {
@@ -527,6 +634,12 @@
       "summary": "Indiana Pacers player Tyrese Haliburton will miss extended time with an aggravated strain of his left hamstring, sources said, with doctors still evaluating a timetable for his return. He left Wednesday's game against the Golden State Warriors in the third quarter. Haliburton has played only eight games this season after missing the entire 2025-26 season with a torn Achilles and 16 games after injuring his hamstring on 26 October. Indiana entered Friday 11-16 in the Eastern Conference.",
       "source": "ESPN",
       "lean": "center",
+      "location": {
+        "name": "Indianapolis, Indiana",
+        "latitude": 39.76838,
+        "longitude": -86.15804,
+        "precision": "city"
+      },
       "url": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
       "published_at": "2026-12-18T21:32:27.000Z",
       "image": null
@@ -541,6 +654,12 @@
       "summary": "Arsenal Women have appointed Nick Cushing as head coach after buying out his Denver Summit contract for £850,000. Cushing, whose contract in the United States ran until 2028, was Arsenal's priority candidate and has signed until the end of the 2028-29 season. He succeeds Renee Slegers, who left last month with Arsenal sixth in the Women's Super League, 12 points behind leaders Chelsea. Assistant Melissa Clarke-Reed will remain interim coach for Sunday's match at Charlton Athletic.",
       "source": "BBC Sport",
       "lean": "center",
+      "location": {
+        "name": "London, United Kingdom",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "precision": "city"
+      },
       "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T17:00:07.000Z",
       "image": {
@@ -559,6 +678,7 @@
       "summary": "Nvidia explained in a letter to Senator Cory Booker why Jensen Huang quickly returned to the company. The letter also detailed some of the company's interactions with Trump administration officials.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location": null,
       "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
       "published_at": "2026-12-18T20:11:03.000Z",
       "image": {
@@ -577,6 +697,7 @@
       "summary": "IO Interactive has announced it is developing a sequel to its James Bond game 007 First Light, in collaboration with Amazon MGM Studios. Chief executive Hakan Abrak said the new game, another original story, will be a continuation of First Light in many ways, and that the studio would like Patrick Gibson, who played a young Bond, to return. First Light has sold five million copies since launching in May.",
       "source": "BBC News",
       "lean": "center",
+      "location": null,
       "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T18:08:57.000Z",
       "image": {
@@ -595,6 +716,7 @@
       "summary": "A propellant-loading test on Friday marked the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, as another Starship was being prepared for liftoff from Texas this weekend. SpaceX had moved the 23-story Super Heavy booster to Launch Complex 39A on Thursday and lifted it onto a launch stand, the first rocket installed there since construction began almost five years ago. Further tests are planned to fill the booster with 8 million pounds of methane and liquid oxygen.",
       "source": "Ars Technica",
       "lean": "lean-left",
+      "location": null,
       "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
       "published_at": "2026-12-18T21:06:44.000Z",
       "image": {
@@ -613,6 +735,7 @@
       "summary": "CoreWeave's founders built what one called a hobby into a large network of data centers serving Microsoft, OpenAI, Nvidia and others. The company now carries a large amount of debt.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location": null,
       "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
       "published_at": "2026-12-18T11:54:02.000Z",
       "image": {
@@ -631,6 +754,12 @@
       "summary": "Cyber-attacks have increased sharply in the last two months, affecting organisations including the UK's Department for Work and Pensions, major brands, and travel, transport, financial, medical and cyber-security firms since the start of November. The Information Commission's Office said it is set to receive more reports of cyber incidents in 2026 than ever before. It received 3,270 reports in the months leading up to September, only 49 fewer than the record for a full year in 2023.",
       "source": "BBC News",
       "lean": "center",
+      "location": {
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country"
+      },
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T16:25:48.000Z",
       "image": {
@@ -649,6 +778,12 @@
       "summary": "According to an internal memo obtained by Reuters on Thursday, the US State Department has taken some systems offline after an undisclosed potential security incident. Its Cyber Incident Response Team is investigating, and affected systems are expected to remain offline during investigation and remediation. An official familiar with the matter said there had been no major operational impacts and it did not appear data was improperly accessed. The department has not confirmed whether an intrusion occurred or which systems were affected.",
       "source": "Ars Technica",
       "lean": "lean-left",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city"
+      },
       "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
       "published_at": "2026-12-18T20:48:59.000Z",
       "image": {
@@ -667,6 +802,12 @@
       "summary": "The Competition and Markets Authority said provisional findings indicate an illegal construction cartel rigged bids, affecting more than 1,100 tenders and overcharging taxpayers by millions of pounds for projects including schools and hospitals. Tenders also covered care homes, universities, shopping centres and housing. The regulator said firms used encrypted messaging and burner phones to conceal activity, and executive director Juliette Enser said hundreds of schools and other public bodies may have overpaid for essential building work.",
       "source": "BBC News",
       "lean": "center",
+      "location": {
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country"
+      },
       "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T12:20:42.000Z",
       "image": {
@@ -685,6 +826,7 @@
       "summary": "The simultaneous release of 'Avengers: Doomsday' and 'Dune: Part Three' has drawn comparisons with the 'Barbenheimer' phenomenon. The two films are expected to out-earn that earlier parallel release.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location": null,
       "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
       "published_at": "2026-12-18T20:36:27.000Z",
       "image": null
@@ -699,6 +841,7 @@
       "summary": "Two years after Brian Thompson's killing, UnitedHealthcare remains a focus of consumer criticism. Rising health care costs and delays in coverage for medical care have kept attention on the insurance company.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location": null,
       "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
       "published_at": "2026-12-18T18:13:57.000Z",
       "image": {
@@ -717,6 +860,7 @@
       "summary": "EPA Administrator Lee Zeldin said he would sign a final rule on Friday loosening rules on smog-forming pollution from heavy-duty trucks, in response to complaints about the Biden administration's rule. Zeldin said the changes would retain nearly 90 percent of the earlier rule's projected pollution reductions through 2055 at about half the cost, and make new trucks $6,000 cheaper. The Biden administration said its 2023 nitrogen oxide standards would cut releases by nearly 50 percent and prevent up to 2,900 premature deaths by 2045.",
       "source": "The Hill",
       "lean": "center",
+      "location": null,
       "url": "https://thehill.com/policy/energy-environment/6291023-trump-epa-truck-pollution-rules/",
       "published_at": "2026-12-18T19:09:54.000Z",
       "image": {
@@ -735,6 +879,12 @@
       "summary": "British retail sales volumes rose by a better-than-expected 0.3% in November from the previous month, helped by Black Friday discounts and the release of Grand Theft Auto VI, the Office for National Statistics said. The game recorded $3.8 billion (£2.9 billion) in retail sales on its first full day, described as the biggest entertainment launch in history. The November release of The Legend of Zelda: Ocarina of Time remake also contributed, the ONS said.",
       "source": "BBC News",
       "lean": "center",
+      "location": {
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country"
+      },
       "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T10:28:56.000Z",
       "image": {
@@ -753,6 +903,7 @@
       "summary": "University of Michigan consumer sentiment rose from 51.5 in November to 56.4 in December, its second consecutive monthly increase and 6.6 percent higher than in December 2025. Researchers said overall sentiment remained subdued and below its February 2026 level, before the Iran conflict. The expectations index rose from 52.9 to 58.7, while annual inflation increased from 2.4 percent in January to 3.7 percent in November, according to the consumer price index.",
       "source": "The Hill",
       "lean": "center",
+      "location": null,
       "url": "https://thehill.com/business/6290752-university-michigan-consumer-sentiment-rises/",
       "published_at": "2026-12-18T15:58:10.000Z",
       "image": {
@@ -814,5 +965,5 @@
       "lean": "lean-left"
     }
   ],
-  "attribution": "Stories, timestamps and photos come from the publishers' public RSS feeds listed in sources[]; each item links to the original story at item.url. Headlines and summaries are rewritten in neutral wording from the source material. item.lean and sources[].lean give the publication's established bias rating (AllSides / Ad Fontes style): left, lean-left, center, lean-right or right, null if unrated. Photos remain the publishers' copyright — credit item.source wherever a photo is shown."
+  "attribution": "Stories, timestamps and photos come from the publishers' public RSS feeds listed in sources[]; each item links to the original story at item.url. Headlines and summaries are rewritten in neutral wording from the source material. item.lean and sources[].lean give the publication's established bias rating (AllSides / Ad Fontes style): left, lean-left, center, lean-right or right, null if unrated. item.location gives where the reported event is occurring — {name, latitude, longitude, precision} with precision venue, city, region or country (a country pin sits on the country centroid) — or null when the story has no meaningful physical place. Photos remain the publishers' copyright — credit item.source wherever a photo is shown."
 }

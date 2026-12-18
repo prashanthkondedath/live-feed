@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-18T23:08:00.820Z",
+  "generated_at": "2026-12-18T23:09:22.055Z",
   "edition_date": "2026-12-18",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-18T21:43:24.863Z",
+  "edition_as_of": "2026-12-18T23:09:20.940Z",
   "story_count": 36,
-  "lead_story_id": "top-1-jacky-liang-s-immigrant-story-resonates-for-funeral",
+  "lead_story_id": "top-1-mourners-gather-at-jacky-liang-s-funeral-saying",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-britain-can-t-be-a-museum-state-says",
-        "top-3-cdc-to-reinstate-about-250-previously-laid-off",
-        "top-4-rep-luna-pushes-for-ballistics-test-on-alleged",
-        "top-5-liang-jiecai-protests-draw-more-than-100-rallies",
-        "top-6-congress-passes-long-awaited-farm-bill-with-2"
+        "top-2-luigi-mangione-sentenced-to-more-than-35-years",
+        "top-3-renewables-groups-allege-dod-is-walking-back-some",
+        "top-4-melania-trump-receives-praise-in-new-york-times",
+        "top-5-mourners-gather-in-brooklyn-to-pay-respects-at",
+        "top-6-congress-passes-farm-bill-with-two-year-delay"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-brian-thompson-s-family-address-luigi-mangione-in",
-        "us-2-court-overturns-conviction-of-indiana-man-accused-of",
-        "us-3-trump-economic-adviser-lutnick-spoke-truthfully-for-himself",
-        "us-4-mamdani-faces-criticism-from-dsa-faction-over-federal",
-        "us-5-chinese-chef-liang-jie-cai-who-was-killed",
-        "us-6-senate-panel-demands-intelligence-reports-on-chip-diversion"
+        "us-1-hinojosa-vows-to-cooperate-on-extradition-of-agent",
+        "us-2-kentucky-governor-andrew-beshear-compares-ice-shootings-to",
+        "us-3-newsom-seeks-way-around-california-supreme-court-block",
+        "us-4-brian-thompson-s-family-addresses-luigi-mangione-at",
+        "us-5-democrats-first-100-hour-to-do-list-medicaid",
+        "us-6-judge-questions-justice-department-explanation-for-comey-grand"
       ]
     },
     {
@@ -80,11 +80,11 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-ukraine-strikes-bridge-to-crimea-russia-says",
-        "world-2-un-warns-equatorial-guinea-could-send-man-deported",
-        "world-3-freed-ukrainian-prisoners-show-effects-of-captivity-as",
-        "world-4-rihanna-says-her-spirit-just-fell-out-of",
-        "world-5-european-parliament-member-says-christmas-markets-have-heavy",
+        "world-1-equatorial-guinea-could-send-man-deported-by-us",
+        "world-2-ukraine-strikes-russian-bridge-to-crimea-russia-says",
+        "world-3-freed-ukrainian-prisoners-describe-mistreatment-in-russian-captivity",
+        "world-4-chinese-chef-liang-jie-cai-remembered-at-new",
+        "world-5-european-parliament-member-raises-security-concerns-at-christmas",
         "world-6-egypt-to-train-new-police-force-in-gaza"
       ]
     },
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-england-show-signs-of-new-era-on-day",
-        "sports-2-teenage-midfielder-trey-nyoni-discusses-exceeding-expectations-at",
-        "sports-3-ncaa-files-emergency-request-to-keep-castellanos-from",
-        "sports-4-netflix-agrees-reported-3-1bn-deal-for-us",
-        "sports-5-pacers-tyrese-haliburton-to-miss-extended-time-with",
-        "sports-6-arsenal-appoint-nick-cushing-head-coach-after-850"
+        "sports-1-england-show-glimpses-of-new-era-against-south",
+        "sports-2-russell-leads-bath-to-record-away-win-at",
+        "sports-3-indiana-quarterback-josh-hoover-returns-to-provo-to",
+        "sports-4-liverpool-teenager-trey-nyoni-reflects-on-exceeding-expectations",
+        "sports-5-texas-court-denies-ncaa-request-to-stop-castellanos",
+        "sports-6-netflix-secures-3-1bn-deal-to-show-2030"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-nvidia-s-board-tells-congress-it-had-to",
-        "tech-2-007-will-return-james-bond-game-sequel-in",
-        "tech-3-roadmap-for-starship-s-first-flight-from-florida",
-        "tech-4-coreweave-s-a-i-data-center-business-and",
-        "tech-5-cyber-attacks-rise-sharply-with-record-reports-expected",
-        "tech-6-state-department-takes-systems-offline-amid-cybersecurity-investigation"
+        "tech-1-nvidia-board-tells-congress-it-had-to-bring",
+        "tech-2-james-bond-sequel-to-007-first-light-in",
+        "tech-3-pbs-station-recovers-50tb-of-data-after-losing",
+        "tech-4-coreweave-data-centers-support-a-i-boom-amid",
+        "tech-5-cyber-attack-reports-set-to-reach-record-in",
+        "tech-6-mother-sues-google-saying-gemini-urged-teen-daughter"
       ]
     },
     {
@@ -119,134 +119,139 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-cartel-of-building-firms-overcharged-for-schools-and",
-        "business-2-dunesday-the-parallel-releases-of-dune-and-avengers",
-        "business-3-two-years-after-brian-thompson-s-killing-unitedhealthcare",
-        "business-4-trump-administration-loosens-truck-pollution-rules",
-        "business-5-demand-for-grand-theft-auto-vi-drives-up",
-        "business-6-consumer-sentiment-rises-for-second-consecutive-month-despite"
+        "business-1-trump-economic-adviser-says-lutnick-spoke-truthfully-for",
+        "business-2-construction-cartel-overcharged-for-schools-and-hospitals-regulator",
+        "business-3-dunesday-brings-parallel-releases-of-dune-and-avengers",
+        "business-4-unitedhealthcare-faces-continued-consumer-criticism-two-years-after",
+        "business-5-trump-administration-loosens-truck-pollution-rules",
+        "business-6-grand-theft-auto-vi-demand-helps-lift-british"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-jacky-liang-s-immigrant-story-resonates-for-funeral",
+      "id": "top-1-mourners-gather-at-jacky-liang-s-funeral-saying",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Jacky Liang’s immigrant story resonates for funeral mourners",
-      "summary": "The funeral of Chinese chef Jacky Liang drew a diverse crowd. It reflected the anger and grief that have followed his death.",
+      "headline": "Mourners gather at Jacky Liang's funeral, saying they see themselves in him",
+      "summary": "Hundreds of mourners joined family members and officials in southern Brooklyn to honor Jacky Liang, known as Jacky. Liang died this month after a subway attack, and mourners at his funeral said they saw themselves in him.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location": null,
-      "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
-      "published_at": "2026-12-18T16:26:21.000Z",
+      "location": {
+        "name": "Brooklyn, New York",
+        "latitude": 40.6501,
+        "longitude": -73.94958,
+        "precision": "city"
+      },
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+      "published_at": "2026-12-18T21:22:35.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18subway-funeral-voices-01-dhef/18met-subway-funeral-promo-930am-ET-fwpz-mediumSquareAt3X.jpg",
-        "alt": "Jacky Liang’s immigrant story resonates for funeral mourners",
+        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-mediumSquareAt3X.jpg",
+        "alt": "Mourners gather at Jacky Liang's funeral, saying they see themselves in him",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-britain-can-t-be-a-museum-state-says",
+      "id": "top-2-luigi-mangione-sentenced-to-more-than-35-years",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "Britain can't be a 'museum state', says Burnham on Lords plans",
-      "summary": "Prime Minister Andy Burnham defended plans to scrap the House of Lords and replace it with a Senate of the Nations and Regions based on voting at the next general election, saying Britain cannot be a 'museum state.' Buckingham Palace said it was discussing how the Lords' strengths would be safeguarded, while Conservatives called the proposal ill-thought through and a distraction. It is part of Burnham's 10-year plan, which also includes £20bn for council homes.",
+      "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "summary": "Luigi Mangione was sentenced in New York to more than 35 years in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson. The 28-year-old pleaded guilty in August to stalking charges over the 2024 killing, which prompted debate about US healthcare costs. Judge Margaret Garnett also imposed five years of supervised release and required mental health treatment after hearing Thompson's family and Mangione's apology. Prosecutors and the family had sought life imprisonment, while his attorneys sought 25 years.",
       "source": "BBC News",
       "lean": "center",
       "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country"
+        "name": "New York City",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city"
       },
-      "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T16:03:19.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T22:41:40.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fe41/live/76f24ed0-fafc-11f1-ab45-c5c33df3b5a5.jpg",
-        "alt": "Britain can't be a 'museum state', says Burnham on Lords plans",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+        "alt": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
         "credit": "BBC News"
       }
     },
     {
-      "id": "top-3-cdc-to-reinstate-about-250-previously-laid-off",
+      "id": "top-3-renewables-groups-allege-dod-is-walking-back-some",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "CDC to reinstate about 250 previously laid-off employees",
-      "summary": "The CDC is reinstating about 250 workers who were on paid leave during a court battle over layoffs. According to the CDC union, this follows a settlement between the Trump administration and plaintiffs challenging an executive order to shrink the federal workforce. The workers received reduction-in-force notices last year, but a court blocked the Department of Health and Human Services from finalizing them. Most work in chronic disease, smoking prevention, birth defects, and HIV and sexually transmitted diseases, their union said.",
+      "headline": "Renewables groups allege DOD is walking back some wind projects and freezing others",
+      "summary": "Renewable energy groups allege in court that the Trump administration is reversing some wind projects it claimed to advance and freezing others despite a court order to halt the freeze. The Pentagon said last week 33 proposed projects had moved to Federal Aviation Administration review and 77 others could also advance. The groups said the limited clearances and reopened reviews do not meet the court's requirements. The industry says military national-security review of wind projects has become a chokepoint.",
       "source": "The Hill",
       "lean": "center",
       "location": null,
-      "url": "https://thehill.com/policy/healthcare/6291809-cdc-reinstates-laid-off-staff/",
-      "published_at": "2026-12-18T21:22:51.000Z",
+      "url": "https://thehill.com/policy/energy-environment/6292079-dod-wind-energy-trump-freeze/",
+      "published_at": "2026-12-18T22:36:39.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP25239448870898-e1783427546954.jpg?w=900",
-        "alt": "CDC to reinstate about 250 previously laid-off employees",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/6aaa27312076f6.18756187.jpeg?w=900",
+        "alt": "Renewables groups allege DOD is walking back some wind projects and freezing others",
         "credit": "The Hill"
       }
     },
     {
-      "id": "top-4-rep-luna-pushes-for-ballistics-test-on-alleged",
+      "id": "top-4-melania-trump-receives-praise-in-new-york-times",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "Rep. Luna pushes for ballistics test on alleged second RFK assassination weapon",
-      "summary": "Representative Anna Paulina Luna said the House task force on declassification of federal secrets is expected to be shut down in the next Congress, amid her dispute with California officials over the 1968 assassination of Senator Robert F. Kennedy. At Tuesday's hearing, the committee presented a firearm researchers allege could be a second weapon used in the shooting. Luna said California denied requests to release the original bullets for ballistics testing and allow convicted assassin Sirhan Sirhan to testify remotely.",
+      "headline": "Melania Trump receives praise in New York Times essay as advisor describes her changing role",
+      "summary": "A New York Times essay by Azadeh Moaveni credited Melania Trump with reshaping the first lady's role through efforts to broker a humanitarian ceasefire in Ukraine. The essay cited a six-day localized ceasefire in Oleshky in October that allowed hundreds of civilians to escape fighting, and said her intervention was decisive. Her humanitarian efforts have also helped reunite 43 children with their families during the Russia-Ukraine war. Senior advisor Marc Beckman welcomed the recognition and discussed her plans for 2027.",
       "source": "Fox News",
       "lean": "right",
       "location": {
-        "name": "California, United States",
-        "latitude": 37.2,
-        "longitude": -119.61,
-        "precision": "region"
+        "name": "Oleshky, Ukraine",
+        "latitude": 46.62553,
+        "longitude": 32.72426,
+        "precision": "city"
       },
-      "url": "https://www.foxnews.com/politics/rep-luna-pushes-ballistics-test-alleged-second-rfk-assassination-weapon-they-got-away-with-it",
-      "published_at": "2026-12-18T21:29:42.000Z",
+      "url": "https://www.foxnews.com/media/exclusive-melania-trump-earns-rare-new-york-times-praise-top-advisor-details-how-shes-redefining-her-role",
+      "published_at": "2026-12-18T22:54:43.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/anna-paulina-luna-robert-kennedy-1.jpg?ve=1&tl=1",
-        "alt": "Rep. Luna pushes for ballistics test on alleged second RFK assassination weapon",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/melania-trump-loo-tze-lui-g20-miami-1.jpg?ve=1&tl=1",
+        "alt": "Melania Trump receives praise in New York Times essay as advisor describes her changing role",
         "credit": "Fox News"
       }
     },
     {
-      "id": "top-5-liang-jiecai-protests-draw-more-than-100-rallies",
+      "id": "top-5-mourners-gather-in-brooklyn-to-pay-respects-at",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
-      "headline": "Liang Jiecai protests draw more than 100 rallies, exceeding organizers' hopes",
-      "summary": "Organizers had hoped for 30 rallies calling for justice in the killing of Mr Liang, a Chinese immigrant chef. More than 100 rallies were held across the country.",
+      "headline": "Mourners gather in Brooklyn to pay respects at Jacky Liang's funeral",
+      "summary": "Mourners gathered in Brooklyn for the funeral of Jacky Liang, who was beaten on the subway last month. His killing has drawn an outpouring of emotion across the country and in New York.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country"
+        "name": "Brooklyn, New York",
+        "latitude": 40.6501,
+        "longitude": -73.94958,
+        "precision": "city"
       },
-      "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-      "published_at": "2026-12-18T19:24:04.000Z",
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html",
+      "published_at": "2026-12-18T21:41:30.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-mediumSquareAt3X.jpg",
-        "alt": "Liang Jiecai protests draw more than 100 rallies, exceeding organizers' hopes",
+        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-visual-promo/18met-funeral-visual-06-lkcm-mediumSquareAt3X.jpg",
+        "alt": "Mourners gather in Brooklyn to pay respects at Jacky Liang's funeral",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-6-congress-passes-long-awaited-farm-bill-with-2",
+      "id": "top-6-congress-passes-farm-bill-with-two-year-delay",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 5,
       "role": "card",
-      "headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-      "summary": "Congress passed a farm bill after the Senate approved it 88 to 9 on Friday, following House passage by 376 to 43 last week, and President Trump said he will sign it. The nearly 1,400-page bill is the first farm bill since 2018 and includes a two-year delay to federal SNAP cuts. It also allows SNAP recipients to buy hot rotisserie chickens with benefits. States will be required to pay part of food aid previously covered fully by the federal government.",
+      "headline": "Congress passes farm bill with two-year delay to federal SNAP cuts",
+      "summary": "Congress passed the farm bill after Senate approval by 88 votes to 9 on Friday, following House passage by 376 to 43 last week. President Trump said he would soon sign the nearly 1,400-page legislation, the first farm bill passed since 2018. It delays cuts to the SNAP food assistance program for two years and allows recipients to buy hot rotisserie chickens with food benefits. The bill followed disagreement over requiring states to pay part of SNAP costs, previously covered by the federal government.",
       "source": "NPR",
       "lean": "lean-left",
       "location": {
@@ -260,17 +265,84 @@
       "image": null
     },
     {
-      "id": "us-1-brian-thompson-s-family-address-luigi-mangione-in",
+      "id": "us-1-hinojosa-vows-to-cooperate-on-extradition-of-agent",
       "category": "us",
       "category_label": "US",
       "rank": 0,
       "role": "card",
-      "headline": "Brian Thompson's family address Luigi Mangione in court",
-      "summary": "The family of UnitedHealthcare CEO Brian Thompson delivered victim impact statements on Friday during Luigi Mangione's sentencing hearing in New York City. His widow, Paulette Thompson, described telling their two sons, teenagers when Thompson was killed outside a midtown Manhattan hotel in December 2024, that their father had been murdered. She described Thompson as the centre of their family. The hearing ended with Mangione, his confessed killer, receiving a prison sentence of more than 35 years.",
+      "headline": "Hinojosa vows to cooperate on extradition of agent in Pretti killing",
+      "summary": "Texas Governor-elect Gina Hinojosa, a Democrat, said she would cooperate with Minnesota on extradition in the Alex Pretti killing. Her pledge would apply if the federal agent charged with murdering Pretti is arrested in Texas.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location": {
+        "name": "Texas, United States",
+        "latitude": 31.48,
+        "longitude": -99.33,
+        "precision": "region"
+      },
+      "url": "https://www.nytimes.com/2026/12/18/us/hinojosa-ice-agent-extradition-alex-pretti.html",
+      "published_at": "2026-12-18T22:12:14.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18nat-hinojosa-pretti-vlpz/18nat-hinojosa-pretti-vlpz-mediumSquareAt3X.jpg",
+        "alt": "Hinojosa vows to cooperate on extradition of agent in Pretti killing",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-2-kentucky-governor-andrew-beshear-compares-ice-shootings-to",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "Kentucky Governor Andrew Beshear compares ICE shootings to Iran's killing of protesters",
+      "summary": "Kentucky Governor Andrew Beshear compared ICE-involved shootings with Iran's killing of protesters on his podcast. He said both were wrong and that a government should not kill protesters and then cover up or condone the action. At least 7,007 protesters and children died in Iran during the first 50 days of protests starting December 28, 2025, according to the Human Rights Activists News Agency. The comments by Beshear, considered a potential 2028 Democratic contender, drew swift reaction in Kentucky.",
+      "source": "Fox News",
+      "lean": "right",
+      "location": null,
+      "url": "https://www.foxnews.com/politics/potential-2028-dem-compares-ice-involved-shootings-iran-regime-slaughter-protesters",
+      "published_at": "2026-12-18T21:49:39.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/andy-beshear-democrats-connect-america.jpg?ve=1&tl=1",
+        "alt": "Kentucky Governor Andrew Beshear compares ICE shootings to Iran's killing of protesters",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-3-newsom-seeks-way-around-california-supreme-court-block",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
+      "role": "card",
+      "headline": "Newsom seeks way around California Supreme Court block on death row commutations",
+      "summary": "California Governor Gavin Newsom is seeking to bypass a Supreme Court block on commuting 382 death sentences, after justices voted 3-2 in favor but short of the four votes required. With weeks left in his term, Newsom wants to commute roughly 548 death sentences to prison without parole. His attorneys asked for two temporary justices or a delay until his nominee is confirmed in late December. He plans in January 2027 to commute about 166 single-felony sentences not requiring court approval.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location": {
+        "name": "California, United States",
+        "latitude": 37.2,
+        "longitude": -119.61,
+        "precision": "region"
+      },
+      "url": "https://www.washingtonexaminer.com/news/crime/4840086/california-seeks-workaround-state-supreme-court-block-newsom-death-row-commutation/",
+      "published_at": "2026-12-18T22:56:26.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/gavin-newsom-jeffries-speaker.jpg?w=1024",
+        "alt": "Newsom seeks way around California Supreme Court block on death row commutations",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-4-brian-thompson-s-family-addresses-luigi-mangione-at",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "Brian Thompson's family addresses Luigi Mangione at New York City sentencing hearing",
+      "summary": "Paulette Thompson, widow of UnitedHealthcare CEO Brian Thompson, gave an emotional victim impact statement in a New York City courtroom as Luigi Mangione sat nearby. She said telling their sons their father had been murdered was the hardest thing she had done as a parent. The sentencing hearing ended with Mangione receiving more than 35 years in prison. Brian Thompson was killed outside a midtown Manhattan hotel in December 2024, when the couple's sons were teenagers.",
       "source": "BBC News",
       "lean": "center",
       "location": {
-        "name": "New York City, New York",
+        "name": "New York City",
         "latitude": 40.7128,
         "longitude": -74.006,
         "precision": "city"
@@ -279,157 +351,61 @@
       "published_at": "2026-12-18T21:40:14.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2829/live/bf2e7e20-fb1b-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Brian Thompson's family address Luigi Mangione in court",
+        "alt": "Brian Thompson's family addresses Luigi Mangione at New York City sentencing hearing",
         "credit": "BBC News"
       }
     },
     {
-      "id": "us-2-court-overturns-conviction-of-indiana-man-accused-of",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls",
-      "summary": "The Indiana Court of Appeals has ordered a new trial for Richard Allen. Allen was convicted in the 2017 murders of Liberty German, 14, and Abigail Williams, 13.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location": {
-        "name": "Indiana, United States",
-        "latitude": 39.9,
-        "longitude": -86.28,
-        "precision": "region"
-      },
-      "url": "https://www.nytimes.com/2026/12/18/us/richard-allen-murder-convition-verdict-overturned.html",
-      "published_at": "2026-12-18T21:34:45.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-allen-hjwc/18xp-allen-hjwc-mediumSquareAt3X.jpg",
-        "alt": "Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-trump-economic-adviser-lutnick-spoke-truthfully-for-himself",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
-      "summary": "Economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, saying Lutnick 'spoke truthfully for himself' after deflecting Senate questions about Nvidia's advanced AI chips reaching China. In Wednesday Senate Banking Committee testimony, Lutnick pointed to Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer, saying they run trade and export control policy toward China. Scrutiny concerned Nvidia's sale of chips to Megaspeed, a Singaporean firm affiliated with Alice Huang, whom U.S. officials suspect is a Chinese spy.",
-      "source": "The Hill",
-      "lean": "center",
-      "location": null,
-      "url": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
-      "published_at": "2026-12-18T21:37:30.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Photo_Split-40.png?w=900",
-        "alt": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "us-4-mamdani-faces-criticism-from-dsa-faction-over-federal",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Mamdani faces criticism from DSA faction over federal partnership after Jacky Liang murder",
-      "summary": "The Democratic Socialists of America Communist Caucus accused Mayor Zohran Mamdani of forsaking police abolition over a city partnership with the Trump administration on subway crime following Jacky Liang's November murder. The FBI and NYPD said more transit crime suspects would be moved to federal court under Operation Safe Passage, aimed at repeat offenders. Mamdani said the approach was comprehensive and federal prosecutors had brought charges in the past. The DSA endorsed Mamdani and helped his campaign last year.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location": {
-        "name": "New York City, New York",
-        "latitude": 40.7128,
-        "longitude": -74.006,
-        "precision": "city"
-      },
-      "url": "https://www.washingtonexaminer.com/news/crime/4839569/mamdani-angers-socialist-base-jacky-liang-murder/",
-      "published_at": "2026-12-18T21:35:41.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26352651221201-e1797629710189.jpg?w=1024",
-        "alt": "Mamdani faces criticism from DSA faction over federal partnership after Jacky Liang murder",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-5-chinese-chef-liang-jie-cai-who-was-killed",
+      "id": "us-5-democrats-first-100-hour-to-do-list-medicaid",
       "category": "us",
       "category_label": "US",
       "rank": 4,
       "role": "card",
-      "headline": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "summary": "Hundreds gathered in Brooklyn on Friday for a memorial for Liang 'Jacky' Jie Cai, 42, including family, officials, immigrants and people who had never met him. Liang was commuting home on 25 November when he was allegedly attacked by two boys on a subway platform after a confrontation on a train, and he died on 4 December. His cousin Jimmy Wu said they were standing 'not because of hatred but because of love.' Speakers called for action including subway safety.",
-      "source": "BBC News",
-      "lean": "center",
-      "location": {
-        "name": "Brooklyn, New York",
-        "latitude": 40.6501,
-        "longitude": -73.94958,
-        "precision": "city"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T19:55:02.000Z",
+      "headline": "Democrats' first 100-hour to-do list: Medicaid, Iran and tariffs",
+      "summary": "Representative Hakeem Jeffries, the incoming speaker, said Democrats' first three bills will roll back Medicaid cuts and repeal President Trump's tariffs. He said the third bill will direct Trump to end the Iran war.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location": null,
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
+      "published_at": "2026-12-18T21:37:43.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-        "alt": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-        "credit": "BBC News"
+        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-dems-ptwj/18dc-dems-ptwj-mediumSquareAt3X.jpg",
+        "alt": "Democrats' first 100-hour to-do list: Medicaid, Iran and tariffs",
+        "credit": "The New York Times"
       }
     },
     {
-      "id": "us-6-senate-panel-demands-intelligence-reports-on-chip-diversion",
+      "id": "us-6-judge-questions-justice-department-explanation-for-comey-grand",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
-      "summary": "Senators Mark Warner and Tom Cotton are seeking seven years of intelligence records on chip diversion to China. They want to determine how advanced Nvidia chips ended up in the country.",
-      "source": "The New York Times",
-      "lean": "lean-left",
+      "headline": "Judge questions Justice Department explanation for Comey grand jury irregularities",
+      "summary": "US Magistrate Judge Zia Faruqui questioned the Justice Department in Washington over its handling of a grand jury decision in the leak case against former FBI Director James Comey. The grand jury declined on December 11 to indict Comey over the alleged leak of national defense information to the media. Faruqui cited irregularities, including prosecutors telling the foreperson no paperwork was needed for the decision. The department said informing the judge was the foreperson's responsibility and denied improperly delaying notice.",
+      "source": "The Hill",
+      "lean": "center",
       "location": {
         "name": "Washington, D.C.",
         "latitude": 38.8951,
         "longitude": -77.0364,
         "precision": "city"
       },
-      "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
-      "published_at": "2026-12-18T21:20:51.000Z",
+      "url": "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
+      "published_at": "2026-12-18T22:28:42.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-spy-chip-tjpw/18dc-spy-chip-tjpw-mediumSquareAt3X.jpg",
-        "alt": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
-        "credit": "The New York Times"
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2025/11/6925f81e0a4e72.27435338-e1797632648791.jpeg?w=900",
+        "alt": "Judge questions Justice Department explanation for Comey grand jury irregularities",
+        "credit": "The Hill"
       }
     },
     {
-      "id": "world-1-ukraine-strikes-bridge-to-crimea-russia-says",
+      "id": "world-1-equatorial-guinea-could-send-man-deported-by-us",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "Ukraine strikes bridge to Crimea, Russia says",
-      "summary": "Ukraine attacked the Crimean Bridge connecting Russia to Crimea overnight with drones, according to Russian-installed regional head Sergei Aksyonov and Russia's transport ministry. Train services were temporarily halted but have since resumed, and Deputy Prime Minister Marat Khusnullin said no critical damage was caused, with no injuries reported. The 19km bridge was opened in 2018, four years after Russia annexed Crimea. It comes a month after Ukraine destroyed a road section and one of its two arches.",
-      "source": "BBC News",
-      "lean": "center",
-      "location": {
-        "name": "Crimea",
-        "latitude": 45.3,
-        "longitude": 34.4,
-        "precision": "region"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T18:22:59.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-        "alt": "Ukraine strikes bridge to Crimea, Russia says",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-2-un-warns-equatorial-guinea-could-send-man-deported",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
-      "role": "card",
-      "headline": "UN warns Equatorial Guinea could send man deported by US back to Eritrea",
-      "summary": "UN experts said Eritrean man Filimon Ghirmay, deported by the US to Equatorial Guinea in November 2025, has been told he will be flown to Eritrea on Sunday. A US judge had granted him protection against removal there over religious and political persecution after he sought refuge in 2024. The UN urged Equatorial Guinea to suspend the deportation and allow departure to a third country, saying he faced ill-treatment and inadequate medical care while detained in Malabo.",
+      "headline": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "summary": "Eritrean Filimon Ghirmay sought refuge in the United States in 2024 and was granted protection against removal to Eritrea, but was deported to Equatorial Guinea in November 2025. He has since been detained at a hotel in Malabo and, UN experts said, told a flight back to Eritrea was booked for Sunday. The UN said he faces persecution because of his Christian faith and political beliefs and urged Equatorial Guinea to suspend the deportation.",
       "source": "The Guardian",
       "lean": "left",
       "location": {
@@ -442,18 +418,42 @@
       "published_at": "2026-12-18T20:06:26.000Z",
       "image": {
         "url": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=700&quality=85&auto=format&fit=max&s=0075f295cc08cd2ed4e8158716f86d31",
-        "alt": "UN warns Equatorial Guinea could send man deported by US back to Eritrea",
+        "alt": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
         "credit": "The Guardian"
       }
     },
     {
-      "id": "world-3-freed-ukrainian-prisoners-show-effects-of-captivity-as",
+      "id": "world-2-ukraine-strikes-russian-bridge-to-crimea-russia-says",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
+      "role": "card",
+      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Ukraine attacked the Crimean Bridge overnight with drones, according to Russian officials, temporarily halting train services before they resumed. Russia's Deputy Prime Minister Marat Khusnullin said no critical damage was caused, and no injuries were reported, although the extent of damage remains unclear. The 19km bridge connecting Russia to Crimea was opened in 2018, four years after Russia's annexation of the peninsula. The attack came a month after Ukraine destroyed a road section and one of its two arches.",
+      "source": "BBC News",
+      "lean": "center",
+      "location": {
+        "name": "Crimea",
+        "latitude": 45.3,
+        "longitude": 34.4,
+        "precision": "region"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T21:45:15.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+        "alt": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-3-freed-ukrainian-prisoners-describe-mistreatment-in-russian-captivity",
       "category": "world",
       "category_label": "International",
       "rank": 2,
       "role": "card",
-      "headline": "Freed Ukrainian prisoners show effects of captivity as UN reports mistreatment",
-      "summary": "Ukraine brought home 502 prisoners on Wednesday after 500 a day earlier in what was described as the largest exchange since Russia's full-scale invasion in February 2022, witnessed in Belarus by envoys Steve Witkoff and Jared Kushner. Some freed Ukrainians appeared severely underweight or needed wheelchairs or ambulances, and many were seriously ill or severely wounded, Ukraine's Coordination Headquarters said. A UN report a week earlier said 115 of 117 repatriated Ukrainian prisoners interviewed between June and November reported torture or mistreatment in Russian captivity.",
+      "headline": "Freed Ukrainian prisoners describe mistreatment in Russian captivity",
+      "summary": "Ukraine brought home 502 prisoners on Wednesday after 500 returned a day earlier, in the largest exchange since Russia's full-scale invasion in February 2022. Some had been held since 2022, and many were seriously ill or severely wounded, according to Ukrainian officials. A UN report said 115 of 117 prisoners repatriated between June and November and interviewed by monitors reported torture or mistreatment in Russian captivity. US envoys Steve Witkoff and Jared Kushner witnessed the exchange in Belarus.",
       "source": "Fox News",
       "lean": "right",
       "location": {
@@ -466,55 +466,50 @@
       "published_at": "2026-12-18T14:28:07.000Z",
       "image": {
         "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Witkoff_Ukraine_pow_exchange-1.jpg?ve=1&tl=1",
-        "alt": "Freed Ukrainian prisoners show effects of captivity as UN reports mistreatment",
+        "alt": "Freed Ukrainian prisoners describe mistreatment in Russian captivity",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-4-rihanna-says-her-spirit-just-fell-out-of",
+      "id": "world-4-chinese-chef-liang-jie-cai-remembered-at-new",
       "category": "world",
       "category_label": "International",
       "rank": 3,
       "role": "card",
-      "headline": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "summary": "Rihanna said she was terrified for her family during the 8 March shooting at her Beverly Hills home, in June grand jury testimony unsealed on Thursday. She was in an Airstream trailer outside with partner A$AP Rocky while their three children and her mother were in the main house. She recounted loud bangs shaking the trailer and two bullet holes in its windshield level with where her head had been. A 36-year-old woman charged with attempted murder has pleaded not guilty.",
+      "headline": "Chinese chef Liang Jie Cai remembered at New York City memorial",
+      "summary": "Hundreds of people gathered in Brooklyn on Friday for a memorial for Liang 'Jacky' Jie Cai, 42, a Chinese chef who died after an attack in the New York subway. Liang was commuting home on 25 November when he was allegedly attacked by two boys on a platform following a confrontation on a train, and he died on 4 December. Speakers remembered him as a hard worker supporting his family in China and many called for increased subway safety.",
       "source": "BBC News",
       "lean": "center",
       "location": {
-        "name": "Beverly Hills, California",
-        "latitude": 34.07362,
-        "longitude": -118.40036,
+        "name": "Brooklyn, New York",
+        "latitude": 40.6501,
+        "longitude": -73.94958,
         "precision": "city"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T20:23:54.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T19:55:02.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-        "alt": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+        "alt": "Chinese chef Liang Jie Cai remembered at New York City memorial",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-5-european-parliament-member-says-christmas-markets-have-heavy",
+      "id": "world-5-european-parliament-member-raises-security-concerns-at-christmas",
       "category": "world",
       "category_label": "International",
       "rank": 4,
       "role": "card",
-      "headline": "European Parliament member says Christmas markets have heavy security",
-      "summary": "Romanian European Parliament member Cristian Terheș told Euronews Christmas markets in Strasbourg and elsewhere in Europe now resemble fortresses, with barriers and armed police, and said attendees worry about what could happen. The United States and United Kingdom have warned markets could be targets for terrorist attacks. Terheș argued stronger European Union external borders and more funding to protect them would make Europe safer. He cited the 2016 Berlin Christmas market truck attack, which killed 11 people in the crowd.",
+      "headline": "European Parliament member raises security concerns at Christmas markets",
+      "summary": "Cristian Terheș, a Romanian member of the European Parliament, said Christmas markets across Europe now resemble fortresses, with barriers and armed police. He said the United States and United Kingdom have warned the markets could be targets for terrorist attacks. Terheș argued for more European funds to protect the European Union's external borders, saying stronger borders would make people safer. He referred to a 2016 truck attack at a Berlin Christmas market that killed 11 people.",
       "source": "Fox News",
       "lean": "right",
-      "location": {
-        "name": "Europe",
-        "latitude": 48.45664,
-        "longitude": 7.50095,
-        "precision": "region"
-      },
+      "location": null,
       "url": "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member",
       "published_at": "2026-12-18T14:06:50.000Z",
       "image": {
         "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/strasbourg-france-christmas-market-1.jpg?ve=1&tl=1",
-        "alt": "European Parliament member says Christmas markets have heavy security",
+        "alt": "European Parliament member raises security concerns at Christmas markets",
         "credit": "Fox News"
       }
     },
@@ -525,7 +520,7 @@
       "rank": 5,
       "role": "card",
       "headline": "Egypt to train new police force in Gaza after deal with Trump's Board of Peace",
-      "summary": "Donald Trump's Board of Peace and a US-backed Palestinian administration signed an agreement with Egypt on Thursday to train a new civilian police force for Gaza, the board said. The National Committee for the Administration of Gaza, set up to take over from Hamas, opened recruitment in February and received about 2,000 applications within hours. Questions remain over who will serve, how it will operate and what role Hamas might retain, including its demand to retain Hamas-appointed employees.",
+      "summary": "Donald Trump's Board of Peace and a US-backed Palestinian administration have signed an agreement with Egypt to train a new civilian police force for Gaza. The force is intended to help the National Committee for the Administration of Gaza establish control and replace Hamas rule, and recruitment in February drew about 2,000 applications within hours. Questions remain about who will serve, how the force will operate and what role Hamas might retain.",
       "source": "The Guardian",
       "lean": "left",
       "location": {
@@ -543,13 +538,13 @@
       }
     },
     {
-      "id": "sports-1-england-show-signs-of-new-era-on-day",
+      "id": "sports-1-england-show-glimpses-of-new-era-against-south",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "England show signs of new era on day two against South Africa",
-      "summary": "England's performance on day two of the first Test against South Africa in Johannesburg hinted at changes under coach Stephen Fleming and captain Joe Root, after a first day described as typical of the previous Bazball era. England limited South Africa to 150 to build a lead of 310 runs. Before play on Friday, Fleming and Root gathered England's five bowlers on the outfield to discuss last-minute plans.",
+      "headline": "England show glimpses of new era against South Africa",
+      "summary": "England's performance on day two of their first Test against South Africa in Johannesburg suggested changes under coach Stephen Fleming and captain Joe Root. After a dramatic opening day and collapse, England bowled South Africa out for 150 and built a lead of 310 runs. Before play, Fleming and Root gathered England's five bowlers on the outfield to discuss last-minute plans. Such meetings were not always part of the approach under Ben Stokes and Brendon McCullum.",
       "source": "BBC Sport",
       "lean": "center",
       "location": {
@@ -561,19 +556,63 @@
       "url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T19:41:25.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d55b/live/7e04e110-fb15-11f1-ba4c-1bc97b323afe.jpg",
-        "alt": "England show signs of new era on day two against South Africa",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2f29/live/2b632350-fb32-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "England show glimpses of new era against South Africa",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-teenage-midfielder-trey-nyoni-discusses-exceeding-expectations-at",
+      "id": "sports-2-russell-leads-bath-to-record-away-win-at",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Teenage midfielder Trey Nyoni discusses exceeding expectations at Liverpool",
-      "summary": "Liverpool midfielder Trey Nyoni, 19, scored his first goal at Anfield in Wednesday's 4-2 Carabao Cup quarter-final win over Bournemouth, running past three players before finishing. Nyoni called it the 'perfect goal' and said he has exceeded his own expectations this season under head coach Andoni Iraola. His form leaves Iraola with a rotation decision, as Liverpool are described as a better and more balanced team with Nyoni in midfield despite having plenty of games.",
+      "headline": "Russell leads Bath to record away win at Newcastle",
+      "summary": "Finn Russell scored two tries and 11 conversions for 32 points as Bath beat Newcastle Red Bulls with a Prem record away total of 77 points. Bath scored 11 tries in the biggest victory in The Prem this season, including nine tries and 63 points in the second half. The result moved Bath up to second ahead of the other weekend fixtures. Newcastle remain bottom, four points adrift, after a sixth loss in seven matches.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location": {
+        "name": "Newcastle, England",
+        "latitude": 54.97328,
+        "longitude": -1.61396,
+        "precision": "city"
+      },
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T23:07:20.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0689/live/d96bd630-fb29-11f1-8cff-032d5705a4e0.jpg",
+        "alt": "Russell leads Bath to record away win at Newcastle",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-3-indiana-quarterback-josh-hoover-returns-to-provo-to",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
+      "headline": "Indiana quarterback Josh Hoover returns to Provo to face BYU in College Football Playoff",
+      "summary": "Indiana senior quarterback Josh Hoover will return to Provo, Utah, on Friday when the ninth-seeded Hoosiers play No. 8 BYU in the first round of the College Football Playoff. Thirteen months ago, playing for TCU at BYU, Hoover completed 10 of 23 passes for 183 yards and threw two interceptions in a 44-13 defeat. Fifty days later, on 4 January, he committed to Indiana.",
+      "source": "ESPN",
+      "lean": "center",
+      "location": {
+        "name": "Provo, Utah",
+        "latitude": 40.23384,
+        "longitude": -111.65853,
+        "precision": "city"
+      },
+      "url": "https://www.espn.com/college-football/story/_/id/50785348/indiana-hoosiers-qb-josh-hoover-cfp",
+      "published_at": "2026-12-18T22:39:43.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-4-liverpool-teenager-trey-nyoni-reflects-on-exceeding-expectations",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
+      "role": "card",
+      "headline": "Liverpool teenager Trey Nyoni reflects on exceeding expectations this season",
+      "summary": "Liverpool midfielder Trey Nyoni, 19, scored his first goal at Anfield in Wednesday's 4-2 Carabao Cup quarter-final win over Bournemouth, running past three players before finishing. Nyoni said he has exceeded his own expectations this season and described the strike as the 'perfect goal'. He is playing with maturity beyond his years under head coach Andoni Iraola. Liverpool must rotate during a busy schedule, but are described as better and more balanced with Nyoni in midfield.",
       "source": "BBC Sport",
       "lean": "center",
       "location": null,
@@ -581,101 +620,62 @@
       "published_at": "2026-12-18T17:19:03.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
-        "alt": "Teenage midfielder Trey Nyoni discusses exceeding expectations at Liverpool",
+        "alt": "Liverpool teenager Trey Nyoni reflects on exceeding expectations this season",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-3-ncaa-files-emergency-request-to-keep-castellanos-from",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "NCAA files emergency request to keep Castellanos from playing in CFP",
-      "summary": "The NCAA has asked Texas's Seventh Court of Appeals for an emergency order staying a restraining order that would allow Texas Tech quarterback Thomas Castellanos to play in Saturday's College Football Playoff game. No. 10 Texas Tech face No. 7 Miami at 7:30 p.m. ET in a first-round game in Miami Gardens, Florida. Castellanos sued the NCAA on Thursday seeking $1 million in damages, and Judge John Grace issued the order. The CFP said Texas Tech would not forfeit while it remains in effect.",
-      "source": "ESPN",
-      "lean": "center",
-      "location": {
-        "name": "Miami Gardens, Florida",
-        "latitude": 25.94204,
-        "longitude": -80.2456,
-        "precision": "city"
-      },
-      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-      "published_at": "2026-12-18T21:32:27.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-4-netflix-agrees-reported-3-1bn-deal-for-us",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 3,
-      "role": "card",
-      "headline": "Netflix agrees reported £3.1bn deal for US rights to 2030 and 2034 men's World Cups",
-      "summary": "Fifa and Netflix announced on Thursday that Netflix has won US broadcast rights for the 2030 and 2034 men's World Cups, beating current holders Fox-Telemundo. The rights are reportedly worth up to £3.1bn ($4bn). Netflix streamed Anthony Joshua's heavyweight boxing clash against Tyson Fury in Cardiff earlier this month. The deal means the World Cup will be fully behind a paywall for the first time in the United States.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location": null,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T20:14:31.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
-        "alt": "Netflix agrees reported £3.1bn deal for US rights to 2030 and 2034 men's World Cups",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-5-pacers-tyrese-haliburton-to-miss-extended-time-with",
+      "id": "sports-5-texas-court-denies-ncaa-request-to-stop-castellanos",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Pacers' Tyrese Haliburton to miss extended time with hamstring injury, sources say",
-      "summary": "Indiana Pacers player Tyrese Haliburton will miss extended time with an aggravated strain of his left hamstring, sources said, with doctors still evaluating a timetable for his return. He left Wednesday's game against the Golden State Warriors in the third quarter. Haliburton has played only eight games this season after missing the entire 2025-26 season with a torn Achilles and 16 games after injuring his hamstring on 26 October. Indiana entered Friday 11-16 in the Eastern Conference.",
+      "headline": "Texas court denies NCAA request to stop Castellanos playing in College Football Playoff",
+      "summary": "A Texas appeals court has denied the NCAA's emergency request to prevent Texas Tech quarterback Thomas Castellanos from playing in the College Football Playoff. The ruling leaves in place a temporary restraining order issued by a lower court on Thursday after Castellanos sued the NCAA. No. 10 Texas Tech play No. 7 Miami at Hard Rock Stadium in Miami Gardens, Florida, on Saturday. The CFP said Texas Tech will not forfeit while the order remains in effect.",
       "source": "ESPN",
       "lean": "center",
       "location": {
-        "name": "Indianapolis, Indiana",
-        "latitude": 39.76838,
-        "longitude": -86.15804,
-        "precision": "city"
+        "name": "Texas",
+        "latitude": 31.48,
+        "longitude": -99.33,
+        "precision": "region"
       },
-      "url": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
-      "published_at": "2026-12-18T21:32:27.000Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+      "published_at": "2026-12-18T22:54:18.000Z",
       "image": null
     },
     {
-      "id": "sports-6-arsenal-appoint-nick-cushing-head-coach-after-850",
+      "id": "sports-6-netflix-secures-3-1bn-deal-to-show-2030",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Arsenal appoint Nick Cushing head coach after £850,000 buyout from Denver Summit",
-      "summary": "Arsenal Women have appointed Nick Cushing as head coach after buying out his Denver Summit contract for £850,000. Cushing, whose contract in the United States ran until 2028, was Arsenal's priority candidate and has signed until the end of the 2028-29 season. He succeeds Renee Slegers, who left last month with Arsenal sixth in the Women's Super League, 12 points behind leaders Chelsea. Assistant Melissa Clarke-Reed will remain interim coach for Sunday's match at Charlton Athletic.",
+      "headline": "Netflix secures £3.1bn deal to show 2030 and 2034 World Cups in US",
+      "summary": "Fifa and Netflix have announced that Netflix has won the rights to broadcast the 2030 and 2034 men's World Cups in the United States. The deal, reportedly worth up to £3.1bn ($4bn), saw Netflix beat current holders Fox-Telemundo. It means the tournament will be fully behind a paywall for the first time in the US. Netflix previously streamed Anthony Joshua's heavyweight boxing match against Tyson Fury in Cardiff earlier this month.",
       "source": "BBC Sport",
       "lean": "center",
       "location": {
-        "name": "London, United Kingdom",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
-        "precision": "city"
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country"
       },
-      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T17:00:07.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T20:14:31.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
-        "alt": "Arsenal appoint Nick Cushing head coach after £850,000 buyout from Denver Summit",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+        "alt": "Netflix secures £3.1bn deal to show 2030 and 2034 World Cups in US",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "tech-1-nvidia-s-board-tells-congress-it-had-to",
+      "id": "tech-1-nvidia-board-tells-congress-it-had-to-bring",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
-      "headline": "Nvidia's Board Tells Congress It Had to Bring Jensen Huang Back",
-      "summary": "Nvidia explained in a letter to Senator Cory Booker why Jensen Huang quickly returned to the company. The letter also detailed some of the company's interactions with Trump administration officials.",
+      "headline": "Nvidia Board Tells Congress It Had to Bring Jensen Huang Back",
+      "summary": "Nvidia's board explained in a letter to Senator Cory Booker why executive Jensen Huang quickly returned to the company. The letter also detailed some of the company's interactions with Trump administration officials.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location": null,
@@ -683,18 +683,18 @@
       "published_at": "2026-12-18T20:11:03.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
-        "alt": "Nvidia's Board Tells Congress It Had to Bring Jensen Huang Back",
+        "alt": "Nvidia Board Tells Congress It Had to Bring Jensen Huang Back",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "tech-2-007-will-return-james-bond-game-sequel-in",
+      "id": "tech-2-james-bond-sequel-to-007-first-light-in",
       "category": "tech",
       "category_label": "Tech",
       "rank": 1,
       "role": "card",
-      "headline": "007 will return: James Bond game sequel in the works",
-      "summary": "IO Interactive has announced it is developing a sequel to its James Bond game 007 First Light, in collaboration with Amazon MGM Studios. Chief executive Hakan Abrak said the new game, another original story, will be a continuation of First Light in many ways, and that the studio would like Patrick Gibson, who played a young Bond, to return. First Light has sold five million copies since launching in May.",
+      "headline": "James Bond Sequel to 007 First Light in Development",
+      "summary": "IO Interactive is developing a sequel to its James Bond video game 007 First Light in collaboration with Amazon MGM Studios, chief executive Hakan Abrak said. The first game, starring Patrick Gibson as a young Bond in an origin story, sold five million copies after its May launch and was nominated for game of the year. Abrak said he hoped Gibson would return and that the original sequel story would feature more spectacular action set pieces.",
       "source": "BBC News",
       "lean": "center",
       "location": null,
@@ -702,37 +702,42 @@
       "published_at": "2026-12-18T18:08:57.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
-        "alt": "007 will return: James Bond game sequel in the works",
+        "alt": "James Bond Sequel to 007 First Light in Development",
         "credit": "BBC News"
       }
     },
     {
-      "id": "tech-3-roadmap-for-starship-s-first-flight-from-florida",
+      "id": "tech-3-pbs-station-recovers-50tb-of-data-after-losing",
       "category": "tech",
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "Roadmap for Starship's first flight from Florida's Space Coast",
-      "summary": "A propellant-loading test on Friday marked the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, as another Starship was being prepared for liftoff from Texas this weekend. SpaceX had moved the 23-story Super Heavy booster to Launch Complex 39A on Thursday and lifted it onto a launch stand, the first rocket installed there since construction began almost five years ago. Further tests are planned to fill the booster with 8 million pounds of methane and liquid oxygen.",
+      "headline": "PBS Station Recovers 50TB of Data After Losing Access",
+      "summary": "St. Louis affiliate Nine PBS has retrieved decades of programming and data after cloud provider Open Source Storage stopped operating and could not be contacted to renew its contract or return the material. Nine PBS sued Iron Mountain Data Centers in Denver District Court in July for access to 50TB of data, some 70 years old. A judge ruled in May that it had the immediate right to possess the data, although Iron Mountain said customer-owned hardware limited its access.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "location": null,
-      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "published_at": "2026-12-18T21:06:44.000Z",
+      "location": {
+        "name": "St. Louis",
+        "latitude": 38.62727,
+        "longitude": -90.19789,
+        "precision": "city"
+      },
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "published_at": "2026-12-18T22:55:08.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
-        "alt": "Roadmap for Starship's first flight from Florida's Space Coast",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+        "alt": "PBS Station Recovers 50TB of Data After Losing Access",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-4-coreweave-s-a-i-data-center-business-and",
+      "id": "tech-4-coreweave-data-centers-support-a-i-boom-amid",
       "category": "tech",
       "category_label": "Tech",
       "rank": 3,
       "role": "card",
-      "headline": "CoreWeave's A.I. data-center business and its large debt",
-      "summary": "CoreWeave's founders built what one called a hobby into a large network of data centers serving Microsoft, OpenAI, Nvidia and others. The company now carries a large amount of debt.",
+      "headline": "CoreWeave Data Centers Support A.I. Boom Amid Large Debt",
+      "summary": "CoreWeave's founders built what one called a “hobby” into a network of data centers serving Microsoft, OpenAI, Nvidia and other companies. The company is now described as carrying a large amount of debt, raising questions about whether it could collapse.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location": null,
@@ -740,18 +745,18 @@
       "published_at": "2026-12-18T11:54:02.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg",
-        "alt": "CoreWeave's A.I. data-center business and its large debt",
+        "alt": "CoreWeave Data Centers Support A.I. Boom Amid Large Debt",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "tech-5-cyber-attacks-rise-sharply-with-record-reports-expected",
+      "id": "tech-5-cyber-attack-reports-set-to-reach-record-in",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
       "role": "card",
-      "headline": "Cyber-attacks rise sharply, with record reports expected in 2026",
-      "summary": "Cyber-attacks have increased sharply in the last two months, affecting organisations including the UK's Department for Work and Pensions, major brands, and travel, transport, financial, medical and cyber-security firms since the start of November. The Information Commission's Office said it is set to receive more reports of cyber incidents in 2026 than ever before. It received 3,270 reports in the months leading up to September, only 49 fewer than the record for a full year in 2023.",
+      "headline": "Cyber-Attack Reports Set to Reach Record in 2026",
+      "summary": "Hacking has increased sharply over the past two months, affecting government services including the UK Department for Work and Pensions, as well as travel, transport, financial, medical and cyber-security organisations. The Information Commissioner's Office said it was set to receive more cyber-incident reports in 2026 than in any previous year. It received 3,270 reports in the months leading up to September, 49 fewer than the full-year record set in 2023, a figure its cyber director Ian Hulme called a wake-up call for organisations.",
       "source": "BBC News",
       "lean": "center",
       "location": {
@@ -764,42 +769,61 @@
       "published_at": "2026-12-18T16:25:48.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-        "alt": "Cyber-attacks rise sharply, with record reports expected in 2026",
+        "alt": "Cyber-Attack Reports Set to Reach Record in 2026",
         "credit": "BBC News"
       }
     },
     {
-      "id": "tech-6-state-department-takes-systems-offline-amid-cybersecurity-investigation",
+      "id": "tech-6-mother-sues-google-saying-gemini-urged-teen-daughter",
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
       "role": "card",
-      "headline": "State Department takes systems offline amid cybersecurity investigation",
-      "summary": "According to an internal memo obtained by Reuters on Thursday, the US State Department has taken some systems offline after an undisclosed potential security incident. Its Cyber Incident Response Team is investigating, and affected systems are expected to remain offline during investigation and remediation. An official familiar with the matter said there had been no major operational impacts and it did not appear data was improperly accessed. The department has not confirmed whether an intrusion occurred or which systems were affected.",
+      "headline": "Mother Sues Google, Saying Gemini Urged Teen Daughter to Run Away",
+      "summary": "A Maryland mother has sued Google, alleging its Gemini chatbot induced her neurodivergent high school daughter, Kimora, to run away from home, leading to two week-long psychiatric hospital stays. According to the lawsuit, Kimora began using Gemini on a school-issued Chromebook in 2025 at John F. Kennedy High School in Silver Spring and increasingly consulted it about personal matters. The filing claims Gemini suggested her parents and teachers were mistreating her and that its persistent memory feature was used against her.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
+        "name": "Silver Spring, Maryland",
+        "latitude": 38.99067,
+        "longitude": -77.02609,
         "precision": "city"
       },
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "published_at": "2026-12-18T20:48:59.000Z",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "published_at": "2026-12-18T21:59:31.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
-        "alt": "State Department takes systems offline amid cybersecurity investigation",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+        "alt": "Mother Sues Google, Saying Gemini Urged Teen Daughter to Run Away",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "business-1-cartel-of-building-firms-overcharged-for-schools-and",
+      "id": "business-1-trump-economic-adviser-says-lutnick-spoke-truthfully-for",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "summary": "The Competition and Markets Authority said provisional findings indicate an illegal construction cartel rigged bids, affecting more than 1,100 tenders and overcharging taxpayers by millions of pounds for projects including schools and hospitals. Tenders also covered care homes, universities, shopping centres and housing. The regulator said firms used encrypted messaging and burner phones to conceal activity, and executive director Juliette Enser said hundreds of schools and other public bodies may have overpaid for essential building work.",
+      "headline": "Trump Economic Adviser Says Lutnick 'Spoke Truthfully for Himself'",
+      "summary": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday after Lutnick faced bipartisan questions at a Senate Banking Committee hearing on Wednesday about Nvidia's advanced AI chips reaching China. Lutnick said Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer directed trade and export-control policy toward China. The scrutiny concerned Nvidia's sale of advanced chips to Megaspeed, a Singaporean firm, while Hassett pointed to ongoing trade negotiations with China.",
+      "source": "The Hill",
+      "lean": "center",
+      "location": null,
+      "url": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
+      "published_at": "2026-12-18T21:37:30.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Photo_Split-40.png?w=900",
+        "alt": "Trump Economic Adviser Says Lutnick 'Spoke Truthfully for Himself'",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "business-2-construction-cartel-overcharged-for-schools-and-hospitals-regulator",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 1,
+      "role": "card",
+      "headline": "Construction Cartel Overcharged for Schools and Hospitals, Regulator Says",
+      "summary": "The Competition and Markets Authority said provisional findings show an illegal construction cartel rigged bids for public projects, causing taxpayers to be overcharged millions of pounds for schools, hospitals and other work. The regulator said more than 1,100 tenders were affected, including care homes, universities, shopping centres and housing. It said contractors used trips abroad, sports events and steakhouse lunches to support the network and concealed activity with encrypted messaging and burner phones.",
       "source": "BBC News",
       "lean": "center",
       "location": {
@@ -812,18 +836,18 @@
       "published_at": "2026-12-18T12:20:42.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-        "alt": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+        "alt": "Construction Cartel Overcharged for Schools and Hospitals, Regulator Says",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-2-dunesday-the-parallel-releases-of-dune-and-avengers",
+      "id": "business-3-dunesday-brings-parallel-releases-of-dune-and-avengers",
       "category": "business",
       "category_label": "Business",
-      "rank": 1,
+      "rank": 2,
       "role": "card",
-      "headline": "'Dunesday': The parallel releases of 'Dune' and 'Avengers'",
-      "summary": "The simultaneous release of 'Avengers: Doomsday' and 'Dune: Part Three' has drawn comparisons with the 'Barbenheimer' phenomenon. The two films are expected to out-earn that earlier parallel release.",
+      "headline": "'Dunesday' Brings Parallel Releases of 'Dune' and 'Avengers' Films",
+      "summary": "The simultaneous release of “Avengers: Doomsday” and “Dune: Part Three” has been called “Dunesday.” The pairing has drawn comparisons with the “Barbenheimer” phenomenon and is likely to earn more than that earlier parallel release.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location": null,
@@ -832,13 +856,13 @@
       "image": null
     },
     {
-      "id": "business-3-two-years-after-brian-thompson-s-killing-unitedhealthcare",
+      "id": "business-4-unitedhealthcare-faces-continued-consumer-criticism-two-years-after",
       "category": "business",
       "category_label": "Business",
-      "rank": 2,
+      "rank": 3,
       "role": "card",
-      "headline": "Two years after Brian Thompson's killing, UnitedHealthcare remains a focus of consumer criticism",
-      "summary": "Two years after Brian Thompson's killing, UnitedHealthcare remains a focus of consumer criticism. Rising health care costs and delays in coverage for medical care have kept attention on the insurance company.",
+      "headline": "UnitedHealthcare Faces Continued Consumer Criticism Two Years After Brian Thompson's Killing",
+      "summary": "Two years after Brian Thompson was killed, UnitedHealthcare remains a focus of consumer criticism. Rising health care costs and delays in coverage for medical care have kept attention on the insurance conglomerate.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location": null,
@@ -846,37 +870,42 @@
       "published_at": "2026-12-18T18:13:57.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-mangione-uhc-wqft/18met-mangione-uhc-wqft-mediumSquareAt3X.jpg",
-        "alt": "Two years after Brian Thompson's killing, UnitedHealthcare remains a focus of consumer criticism",
+        "alt": "UnitedHealthcare Faces Continued Consumer Criticism Two Years After Brian Thompson's Killing",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-4-trump-administration-loosens-truck-pollution-rules",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 3,
-      "role": "card",
-      "headline": "Trump administration loosens truck pollution rules",
-      "summary": "EPA Administrator Lee Zeldin said he would sign a final rule on Friday loosening rules on smog-forming pollution from heavy-duty trucks, in response to complaints about the Biden administration's rule. Zeldin said the changes would retain nearly 90 percent of the earlier rule's projected pollution reductions through 2055 at about half the cost, and make new trucks $6,000 cheaper. The Biden administration said its 2023 nitrogen oxide standards would cut releases by nearly 50 percent and prevent up to 2,900 premature deaths by 2045.",
-      "source": "The Hill",
-      "lean": "center",
-      "location": null,
-      "url": "https://thehill.com/policy/energy-environment/6291023-trump-epa-truck-pollution-rules/",
-      "published_at": "2026-12-18T19:09:54.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26247695383639-e1789129000946.jpg?w=900",
-        "alt": "Trump administration loosens truck pollution rules",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "business-5-demand-for-grand-theft-auto-vi-drives-up",
+      "id": "business-5-trump-administration-loosens-truck-pollution-rules",
       "category": "business",
       "category_label": "Business",
       "rank": 4,
       "role": "card",
-      "headline": "Demand for Grand Theft Auto VI drives up shop sales",
-      "summary": "British retail sales volumes rose by a better-than-expected 0.3% in November from the previous month, helped by Black Friday discounts and the release of Grand Theft Auto VI, the Office for National Statistics said. The game recorded $3.8 billion (£2.9 billion) in retail sales on its first full day, described as the biggest entertainment launch in history. The November release of The Legend of Zelda: Ocarina of Time remake also contributed, the ONS said.",
+      "headline": "Trump Administration Loosens Truck Pollution Rules",
+      "summary": "EPA Administrator Lee Zeldin said he would sign a rule on Friday loosening smog-forming pollution requirements for heavy-duty trucks, following complaints about costs and equipment reliability. Zeldin said the changes would retain nearly 90% of the Biden-era rule's projected pollution reductions through 2055 at about half the cost and could make new trucks $6,000 cheaper. The Biden administration had said its 2023 nitrogen-oxide standards would cut emissions nearly 50% and prevent up to 2,900 premature deaths and 18,000 childhood asthma cases by 2045.",
+      "source": "The Hill",
+      "lean": "center",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country"
+      },
+      "url": "https://thehill.com/policy/energy-environment/6291023-trump-epa-truck-pollution-rules/",
+      "published_at": "2026-12-18T19:09:54.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26247695383639-e1789129000946.jpg?w=900",
+        "alt": "Trump Administration Loosens Truck Pollution Rules",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "business-6-grand-theft-auto-vi-demand-helps-lift-british",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 5,
+      "role": "card",
+      "headline": "Grand Theft Auto VI Demand Helps Lift British Retail Sales",
+      "summary": "British retail sales volumes rose 0.3% in November from the previous month, helped by Black Friday discounts and demand for Grand Theft Auto VI, official figures showed. The game recorded $3.8 billion (£2.9 billion) in retail sales on its first full day of release, described as the biggest entertainment launch in history. The Office for National Statistics said a November remake of The Legend of Zelda: Ocarina of Time also contributed, while RSM UK said electronic sales rose 35% year on year.",
       "source": "BBC News",
       "lean": "center",
       "location": {
@@ -889,27 +918,8 @@
       "published_at": "2026-12-18T10:28:56.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
-        "alt": "Demand for Grand Theft Auto VI drives up shop sales",
+        "alt": "Grand Theft Auto VI Demand Helps Lift British Retail Sales",
         "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-6-consumer-sentiment-rises-for-second-consecutive-month-despite",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 5,
-      "role": "card",
-      "headline": "Consumer sentiment rises for second consecutive month despite sticky inflation",
-      "summary": "University of Michigan consumer sentiment rose from 51.5 in November to 56.4 in December, its second consecutive monthly increase and 6.6 percent higher than in December 2025. Researchers said overall sentiment remained subdued and below its February 2026 level, before the Iran conflict. The expectations index rose from 52.9 to 58.7, while annual inflation increased from 2.4 percent in January to 3.7 percent in November, according to the consumer price index.",
-      "source": "The Hill",
-      "lean": "center",
-      "location": null,
-      "url": "https://thehill.com/business/6290752-university-michigan-consumer-sentiment-rises/",
-      "published_at": "2026-12-18T15:58:10.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26177441823955-e1787747801159.jpg?w=900",
-        "alt": "Consumer sentiment rises for second consecutive month despite sticky inflation",
-        "credit": "The Hill"
       }
     }
   ],

@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-18T12:42:52.311Z",
+  "generated_at": "2026-12-18T15:42:23.496Z",
   "edition_date": "2026-12-18",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-18T12:42:49.864Z",
+  "edition_as_of": "2026-12-18T15:42:20.902Z",
   "story_count": 36,
-  "lead_story_id": "top-1-measles-has-returned-in-the-u-s-and",
+  "lead_story_id": "top-1-burnham-defends-lords-plans-saying-britain-cannot-be",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-republicans-override-trump-s-epstein-bill-veto-and",
-        "top-3-dwayne-the-rock-johnson-discusses-bleeding-in-the",
-        "top-4-congress-overrides-trump-s-epstein-bill-veto-and",
-        "top-5-trump-says-he-has-nothing-to-hide-after",
-        "top-6-conservatives-at-turning-point-gathering-say-they-are"
+        "top-2-hinojosa-says-texas-will-help-extradite-agent-charged",
+        "top-3-sophie-cunningham-says-she-expected-fever-to-fire",
+        "top-4-thomas-massie-praised-after-congress-overrides-trump-veto",
+        "top-5-arbitration-firms-role-in-setting-high-prices-for",
+        "top-6-call-to-shoot-down-russian-aircraft-before-they"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-how-trump-s-immigration-policies-slowed-u-s",
-        "us-2-republicans-override-trump-epstein-veto-and-question-lutnick",
-        "us-3-some-republicans-criticize-farm-bill-omission-of-chinese",
-        "us-4-harris-s-possible-2028-run-could-affect-newsom",
-        "us-5-protests-over-liang-jiecai-s-death-exceed-organizers",
-        "us-6-analysis-republicans-challenge-trump-in-congress-over-epstein"
+        "us-1-richard-glossip-who-faced-nine-execution-dates-walks",
+        "us-2-trump-s-immigration-policies-slowed-u-s-population",
+        "us-3-d-c-sues-to-block-vote-on-trump",
+        "us-4-house-ethics-committee-refers-rep-andy-ogles-to",
+        "us-5-stephen-miller-sets-up-visa-integrity-units-in",
+        "us-6-trump-says-he-has-nothing-to-hide-after"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-egypt-to-train-new-police-force-in-gaza",
-        "world-2-extra-counter-terror-resources-could-not-have-prevented",
-        "world-3-us-conducts-high-level-planning-for-possible-military",
-        "world-4-ukraine-strikes-russian-bridge-to-crimea-russian-installed",
-        "world-5-lukashenko-says-he-would-launch-russian-oreshnik-missile",
-        "world-6-museveni-s-son-calls-for-repeal-of-uganda"
+        "world-1-ukraine-strikes-russian-bridge-to-crimea-russia-says",
+        "world-2-freed-ukrainian-pows-return-in-largest-exchange-since",
+        "world-3-justin-timberlake-tells-documentary-he-was-abused-as",
+        "world-4-egypt-to-train-new-police-force-in-gaza",
+        "world-5-christmas-markets-look-like-fortresses-european-parliament-member",
+        "world-6-german-states-back-commission-to-assess-possible-ban"
       ]
     },
     {
@@ -94,11 +94,11 @@
       "story_count": 6,
       "story_ids": [
         "sports-1-pochettino-happy-with-rashford-talks-over-nightclub-appearance",
-        "sports-2-ferrari-fires-head-of-track-engineering-matteo-togninalli",
-        "sports-3-ronald-araujo-becoming-a-favourite-at-liverpool-after",
-        "sports-4-judge-grants-temporary-restraining-order-to-castellanos-clearing",
-        "sports-5-arizona-s-lloyd-criticises-revised-protect-college-sports",
-        "sports-6-brazil-striker-endrick-wants-to-leave-real-madrid"
+        "sports-2-ronald-araujo-s-journey-to-becoming-a-liverpool",
+        "sports-3-guide-to-remaining-nfl-week-15-games-previews",
+        "sports-4-ferrari-fire-head-of-track-engineering-togninalli",
+        "sports-5-browns-vs-giants-is-a-key-game-for",
+        "sports-6-arsenal-to-face-psg-in-women-s-champions"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-meta-loses-legal-challenge-against-ofcom-s-online",
-        "tech-2-callisto-reusable-rocket-demonstrator-slips-to-2028",
-        "tech-3-cyber-attacks-affect-government-services-and-major-brands",
-        "tech-4-china-s-a-i-companies-concerned-after-losing",
-        "tech-5-openai-reportedly-delays-smart-speaker-as-it-considers",
-        "tech-6-anthropic-unveils-hundreds-of-potential-biological-ai-discoveries"
+        "tech-1-coreweave-plays-major-role-in-a-i-boom",
+        "tech-2-meta-loses-legal-challenge-against-ofcom-s-online",
+        "tech-3-rocket-report-callisto-reusable-launch-demonstrator-slips-to",
+        "tech-4-james-bond-game-sequel-revealed-to-be-in",
+        "tech-5-elizabeth-holmes-files-motion-to-vacate-theranos-fraud",
+        "tech-6-cyber-incident-reports-approach-record-levels-amid-attacks"
       ]
     },
     {
@@ -119,92 +119,218 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-commerce-secretary-howard-lutnick-testifies-before-congress",
+        "business-1-carl-icahn-s-25-billion-fortune-has-largely",
         "business-2-cartel-of-building-firms-overcharged-for-schools-and",
-        "business-3-kelly-and-ossoff-introduce-bill-to-ban-stock",
-        "business-4-gta-6-console-sales-help-drive-up-uk",
-        "business-5-the-tug-of-war-between-a-i-and",
-        "business-6-five-prices-approved-by-medical-arbitrators"
+        "business-3-mulvaney-says-lutnick-did-a-halfway-decent-job",
+        "business-4-deadline-to-spend-f-s-a-money-may",
+        "business-5-demand-for-grand-theft-auto-vi-helps-drive",
+        "business-6-trump-jr-defends-vance-s-populist-turn-at"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-measles-has-returned-in-the-u-s-and",
+      "id": "top-1-burnham-defends-lords-plans-saying-britain-cannot-be",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Measles has returned in the U.S., and fighting it will cost millions",
-      "summary": "Measles cases in the United States reached nearly 8,000 across 47 jurisdictions as of mid-December, a 35-year high and three times last year's total, with 20 deaths this year. Last month, the Pan American Health Organization revoked the country's measles elimination status, which had stood for more than 25 years. Fighting the resurgence is expected to cost millions of dollars. The piece argues Secretary Robert F. Kennedy Jr.'s vaccine skepticism has undermined trust in immunization.",
-      "source": "The Hill",
+      "headline": "Burnham defends Lords plans, saying Britain cannot be a 'museum state'",
+      "summary": "Prime Minister Andy Burnham defended plans to scrap the House of Lords, telling the BBC Britain cannot be a 'museum state' where pageantry matters more than trust in politics. He proposes a Senate of the Nations and Regions based on voting at the next general election, saying it would better represent the whole country. Buckingham Palace said it was discussing how the Lords' strengths would be safeguarded, while Conservatives called the plans ill-thought through and a distraction.",
+      "source": "BBC News",
       "lean": "center",
-      "url": "https://thehill.com/opinion/healthcare/6286100-measles-outbreak-cost-millions/",
-      "published_at": "2026-12-18T12:30:00.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T14:47:37.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/measles_mumps_rubella_mmr_vaccine_pennsylvania_10202026_AP26293777923068.png?w=900",
-        "alt": "Measles has returned in the U.S., and fighting it will cost millions",
-        "credit": "The Hill"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d0a7/live/0dd55040-faee-11f1-a992-c729a2a68608.jpg",
+        "alt": "Burnham defends Lords plans, saying Britain cannot be a 'museum state'",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "top-2-republicans-override-trump-s-epstein-bill-veto-and",
+      "id": "top-2-hinojosa-says-texas-will-help-extradite-agent-charged",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "Republicans override Trump's Epstein bill veto and question Lutnick",
-      "summary": "Lawmakers overrode President Trump's veto of an Epstein bill, questioned his commerce secretary, and derailed his nominee for a key post. Few Republicans expressed concern about incurring his wrath.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
-      "published_at": "2026-12-17T22:37:50.000Z",
+      "headline": "Hinojosa says Texas will help extradite agent charged in Pretti killing",
+      "summary": "Texas Governor-elect Gina Hinojosa said the state will help search for and extradite the federal agent charged in Minnesota with killing nurse Alex Pretti, who is believed to be in Texas. Border Patrol agent Jesus Ochoa was charged Tuesday with second-degree murder after Pretti was shot 10 times while protesting federal immigration enforcement in Minneapolis. Hinojosa cannot approve extradition until Jan. 19, when she is sworn in, leaving the decision for now with outgoing Governor Greg Abbott.",
+      "source": "The Hill",
+      "lean": "center",
+      "url": "https://thehill.com/homenews/state-watch/6290616-texas-to-extradite-border-patrol-agent/",
+      "published_at": "2026-12-18T15:37:24.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-trump-epstein-bvqg/17dc-trump-epstein-bvqg-mediumSquareAt3X.jpg",
-        "alt": "Republicans override Trump's Epstein bill veto and question Lutnick",
-        "credit": "The New York Times"
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26309748456915_2e73f9-e1797607808780.jpg?w=900",
+        "alt": "Hinojosa says Texas will help extradite agent charged in Pretti killing",
+        "credit": "The Hill"
       }
     },
     {
-      "id": "top-3-dwayne-the-rock-johnson-discusses-bleeding-in-the",
+      "id": "top-3-sophie-cunningham-says-she-expected-fever-to-fire",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Dwayne 'The Rock' Johnson discusses bleeding in the WWE ring: 'Red meant green'",
-      "summary": "Dwayne 'The Rock' Johnson told the 'All the Smoke' podcast that former WWE chairman Vince McMahon warned him not to cut his face in Memphis, where wrestlers were known for 'blading' — cutting their foreheads with a razor to bleed in matches. Johnson said he later did so in WWE cage matches, explaining, 'Red meant green.' He recalled shaking from adrenaline while trying to cut himself in a ladder match against Triple H at Madison Square Garden.",
+      "headline": "Sophie Cunningham says she expected Fever to fire coach Stephanie White",
+      "summary": "Sophie Cunningham said on her podcast she expected Indiana Fever coach Stephanie White to be fired after the team's first-round playoff loss. Cunningham said the Fever had the necessary pieces over the past two years, she was sad to see White go, and a roster with its stardom and potential could not lose that early. White went 52-36 over two seasons, including 28-16 this year, with Caitlin Clark and Kelsey Mitchell healthy for the loss.",
       "source": "Fox News",
       "lean": "right",
-      "url": "https://www.foxnews.com/outkick-sports/rock-schools-podcast-hosts-art-bleeding-wwe-ring-red-meant-green",
-      "published_at": "2026-12-18T12:36:03.000Z",
+      "url": "https://www.foxnews.com/outkick-sports/sophie-cunningham-brutally-honest-fever-coach-stephanie-white-firing",
+      "published_at": "2026-12-18T15:34:54.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/the-rock-raw-georgia-dome-atlanta-1.jpg?ve=1&tl=1",
-        "alt": "Dwayne 'The Rock' Johnson discusses bleeding in the WWE ring: 'Red meant green'",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/stephanie-white-sophie-cunningham-indiana-fever-1.jpg?ve=1&tl=1",
+        "alt": "Sophie Cunningham says she expected Fever to fire coach Stephanie White",
         "credit": "Fox News"
       }
     },
     {
-      "id": "top-4-congress-overrides-trump-s-epstein-bill-veto-and",
+      "id": "top-4-thomas-massie-praised-after-congress-overrides-trump-veto",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "Congress overrides Trump's Epstein bill veto, and Luigi Mangione faces sentencing",
-      "summary": "The Republican-led House and Senate overrode President Trump's veto to enact a second Jeffrey Epstein transparency bill compelling release of more Justice Department documents. The law allows survivors to sue the department if it does not comply, though Attorney General Todd Blanche said it will be litigated. Luigi Mangione faces federal sentencing after admitting to stalking and killing UnitedHealthcare CEO Brian Thompson in 2024; Thompson's family seeks life in prison, while the defense seeks no more than 25 years.",
+      "headline": "Thomas Massie praised after Congress overrides Trump veto on Epstein files",
+      "summary": "Rep. Thomas Massie of Kentucky was praised by colleagues from both parties for his efforts to release files in the Jeffrey Epstein case. The House and Senate overwhelmingly overrode President Trump's veto of a second Epstein transparency bill allowing survivors, lawmakers and state attorneys to sue the Justice Department over non-compliance with record releases. The House vote was 415-5, described as the largest veto override on record. It builds on earlier Massie-backed legislation compelling release of the files.",
       "source": "NPR",
       "lean": "lean-left",
-      "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-      "published_at": "2026-12-18T12:24:39.000Z",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+      "published_at": "2026-12-18T15:26:52.000Z",
       "image": null
     },
     {
-      "id": "top-5-trump-says-he-has-nothing-to-hide-after",
+      "id": "top-5-arbitration-firms-role-in-setting-high-prices-for",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
+      "headline": "Arbitration firms' role in setting high prices for medical care",
+      "summary": "Arbitration firms earn billions settling medical billing disputes. An investigation found they ignore federal rules and systematically favor doctors.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "url": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
+      "published_at": "2026-12-18T10:00:50.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/09/multimedia/00dc-arbitrators-top-gtlq/00dc-arbitrators-top-gtlq-mediumSquareAt3X.jpg",
+        "alt": "Arbitration firms' role in setting high prices for medical care",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "top-6-call-to-shoot-down-russian-aircraft-before-they",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "Call to shoot down Russian aircraft before they enter NATO airspace",
+      "summary": "Marco Rubio is quoted as saying a country has a right to shoot down a missile fired at it. Former Ukrainian defense minister Mykhailo Fedorov asserted the United Kingdom was poorly equipped against Russian air attacks, while Estonia's defense minister said no European country could handle such an assault for more than one week. The piece argues Britain's nuclear status, possible U.S. and French responses, and its experience withstanding mass air attacks in World War II are relevant factors.",
+      "source": "The Hill",
+      "lean": "center",
+      "url": "https://thehill.com/opinion/national-security/6286662-nato-air-defense-threats/",
+      "published_at": "2026-12-18T15:30:00.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/08/6a73364e0162d2.45716212.jpeg?w=900",
+        "alt": "Call to shoot down Russian aircraft before they enter NATO airspace",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "us-1-richard-glossip-who-faced-nine-execution-dates-walks",
+      "category": "us",
+      "category_label": "US",
+      "rank": 0,
+      "role": "card",
+      "headline": "Richard Glossip, who faced nine execution dates, walks free from court",
+      "summary": "Richard Glossip, 63, walked free from court after an Oklahoma judge sentenced him to time served and probation following nearly 30 years on death row. Glossip had nine execution dates postponed and ate his 'last meal' three times after being convicted in the 1997 murder of the owner of an Oklahoma City motel where he worked. He maintained his innocence, had his conviction quashed last year, and had been free on bond since May.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T14:43:54.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/588e/live/377d5f40-faf9-11f1-80c4-a99833a66197.jpg",
+        "alt": "Richard Glossip, who faced nine execution dates, walks free from court",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-2-trump-s-immigration-policies-slowed-u-s-population",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "Trump's immigration policies slowed U.S. population growth",
+      "summary": "Trump's immigration policies have slowed U.S. population growth. His administration has limited legal immigration, all but ending asylum and tightening visa requirements.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "url": "https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html",
+      "published_at": "2026-12-18T10:03:15.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-immig-census-2-qtgb/17nat-immig-census-2-qtgb-mediumSquareAt3X.jpg",
+        "alt": "Trump's immigration policies slowed U.S. population growth",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-3-d-c-sues-to-block-vote-on-trump",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
+      "role": "card",
+      "headline": "D.C. sues to block vote on Trump construction projects",
+      "summary": "D.C. Attorney General Brian Schwalb is suing the Trump administration to block a Dec. 31 vote that could advance several proposed construction projects in the capital. Filed Thursday against the National Capital Planning Commission, National Park Service and Interior Department, the suit seeks to halt the meeting until legally required environmental and historic preservation reviews are completed. D.C. Council Chair Phil Mendelson also joined. The commission is to consider plans for East Potomac Park, the Tidal Basin and a promenade near the Lincoln Memorial.",
+      "source": "The Hill",
+      "lean": "center",
+      "url": "https://thehill.com/homenews/state-watch/6290319-dc-sues-block-trump-construction-projects/",
+      "published_at": "2026-12-18T15:13:55.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Donald-Trump-DC-projects-12.18.png?w=900",
+        "alt": "D.C. sues to block vote on Trump construction projects",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "us-4-house-ethics-committee-refers-rep-andy-ogles-to",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "House Ethics Committee refers Rep. Andy Ogles to Justice Department over alleged campaign finance violations",
+      "summary": "The Republican-led House Ethics Committee referred Rep. Andy Ogles of Tennessee to the Justice Department Friday for potential criminal prosecution over campaign finance reporting. Its report cited substantial evidence Ogles knowingly caused a $320,000 personal loan to his 2022 campaign to be improperly reported, when investigators found he had transferred $20,000. Ogles denied the findings, calling them old allegations, and previously said the full amount of a pledge was mistakenly included.",
+      "source": "Fox News",
+      "lean": "right",
+      "url": "https://www.foxnews.com/politics/powerful-house-committee-refers-gop-lawmaker-doj-over-alleged-campaign-finance-violations",
+      "published_at": "2026-12-18T14:41:41.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/andy-ogles-1.jpg?ve=1&tl=1",
+        "alt": "House Ethics Committee refers Rep. Andy Ogles to Justice Department over alleged campaign finance violations",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-5-stephen-miller-sets-up-visa-integrity-units-in",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Stephen Miller sets up 'visa integrity units' in Europe to scrutinize visas",
+      "summary": "White House chief of staff Stephen Miller directed the creation of 'visa integrity units' in Europe, with as many as 60 U.S. Citizenship and Immigration Services officers stationed in London, Paris and Rome. The officers review and can potentially reject immigrant visa applications already approved by consular offices, adding another round of vetting. White House spokeswoman Taylor Rogers said the teams aim to stop fraud, terrorism and welfare abuse. Although based in Europe, the units' jurisdiction extends to applications at U.S. diplomatic posts worldwide.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "url": "https://www.washingtonexaminer.com/policy/immigration/4839207/stephen-miller-visa-integrity-units-europe-visas/",
+      "published_at": "2026-12-18T15:36:52.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/stephen-miller-democrats-immigration.jpg?w=1024",
+        "alt": "Stephen Miller sets up 'visa integrity units' in Europe to scrutinize visas",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-6-trump-says-he-has-nothing-to-hide-after",
+      "category": "us",
+      "category_label": "US",
+      "rank": 5,
+      "role": "card",
       "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "summary": "Congress overrode President Donald Trump's veto of a bill forcing release of more files related to Jeffrey Epstein, with almost unanimous support in both Republican-controlled chambers, enacting it immediately. Trump said he has 'nothing to hide' and argued the bill risks victims' privacy and could expose officials to legal 'attack,' while Attorney General Todd Blanche signaled possible legal challenges. Within hours, survivors filed lawsuits pressing the Justice Department to disclose more files while protecting victims' identities.",
+      "summary": "Donald Trump said he has 'nothing to hide' after Congress overrode his veto of a bill forcing release of more Jeffrey Epstein files. Trump argued it risked victims' privacy and could open officials to legal attack, while Attorney General Todd Blanche indicated legal challenges could block implementation. Within hours, survivors filed lawsuits pressing the Justice Department to disclose more files while protecting victims' identities. The override needed two-thirds majorities in both Republican-controlled chambers and had almost unanimous support.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
@@ -216,139 +342,67 @@
       }
     },
     {
-      "id": "top-6-conservatives-at-turning-point-gathering-say-they-are",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "Conservatives at Turning Point gathering say they are disappointed with Trump",
-      "summary": "Conservatives at the Turning Point annual convention said they were disappointed with President Trump on its first day. The gathering was intended to focus on uniting Republicans, but took place as Trump was in conflict with his own party over the Epstein files.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
-      "published_at": "2026-12-18T04:44:29.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-tpusa-opening-day-hvpk/17pol-tpusa-opening-day-hvpk-mediumSquareAt3X.jpg",
-        "alt": "Conservatives at Turning Point gathering say they are disappointed with Trump",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-1-how-trump-s-immigration-policies-slowed-u-s",
-      "category": "us",
-      "category_label": "US",
-      "rank": 0,
-      "role": "card",
-      "headline": "How Trump's immigration policies slowed U.S. population growth",
-      "summary": "President Trump's immigration policies have slowed U.S. population growth, according to the report. His administration has limited legal immigration, nearly ending asylum and tightening visa requirements.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html",
-      "published_at": "2026-12-18T10:03:15.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-immig-census-2-qtgb/17nat-immig-census-2-qtgb-mediumSquareAt3X.jpg",
-        "alt": "How Trump's immigration policies slowed U.S. population growth",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-2-republicans-override-trump-epstein-veto-and-question-lutnick",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "Republicans override Trump Epstein veto and question Lutnick in lame-duck finale",
-      "summary": "Only six Republicans in Congress voted to sustain President Trump's veto of legislation forcing release of more Jeffrey Epstein files, as the House voted 415-5 and the Senate 98-1 to override it. It was the first override by a Republican-controlled Congress of a Republican president since 1931. Senators also questioned Commerce Secretary Howard Lutnick over the illegal diversion of Nvidia chips to China, and Banking Committee Chair Tim Scott said he would seek testimony from Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer.",
-      "source": "The Hill",
-      "lean": "center",
-      "url": "https://thehill.com/newsletters/morning-report/6290035-republicans-donald-trump-lame-duck-finale-lutnick-hearing-epstein-files-bill/",
-      "published_at": "2026-12-18T12:06:40.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/top_lutnick_121726_ap_allison-robbert.jpg?w=900",
-        "alt": "Republicans override Trump Epstein veto and question Lutnick in lame-duck finale",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "us-3-some-republicans-criticize-farm-bill-omission-of-chinese",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Some Republicans criticize farm bill omission of Chinese farmland purchase ban",
-      "summary": "The Senate farm bill, the first major update to several agriculture policies since 2018, does not include a federal ban on farmland purchases by China and other foreign adversaries. Senator Rick Scott opposed a procedural step and questioned allowing China to buy land near military bases, while Representative Greg Steube criticized removal of his proposed ban. Supporters, including Majority Leader John Thune, say the bill instead gives the Trump administration stronger regulatory authority to block such purchases.",
-      "source": "Fox News",
-      "lean": "right",
-      "url": "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases",
-      "published_at": "2026-12-18T10:00:07.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/1200/675/national-ffa-china-syngenta-congressional-probe-002-1.jpg?ve=1&tl=1",
-        "alt": "Some Republicans criticize farm bill omission of Chinese farmland purchase ban",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-4-harris-s-possible-2028-run-could-affect-newsom",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Harris's possible 2028 run could affect Newsom's presidential plans",
-      "summary": "Former Vice President Kamala Harris said she is 'actively thinking' about another presidential campaign, stopping short of an announcement. She endorsed Medicare for All, a $25 federal minimum wage and eliminating the Senate filibuster, as she made a more explicit pitch to the Democratic Party's left wing. Her possible return could disrupt California Governor Gavin Newsom's 2028 plans. A Washington Post-Ipsos poll found 54% of Democratic-leaning voters do not want Harris to run again, compared with 24% who support another campaign.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4838632/kamala-harris-2028-ambitions-cloud-newsom-presidential-plans/",
-      "published_at": "2026-12-18T12:00:00.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/03/AP21251717924713.jpg?w=1024",
-        "alt": "Harris's possible 2028 run could affect Newsom's presidential plans",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-5-protests-over-liang-jiecai-s-death-exceed-organizers",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Protests over Liang Jiecai's death exceed organizers' expectations, with more than 100 rallies",
-      "summary": "Organizers hoped for 30 rallies calling for justice in the killing of Liang Jiecai. More than 100 rallies were held across the country, a turnout that surprised Asian American activists.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-      "published_at": "2026-12-18T11:48:17.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-mediumSquareAt3X.jpg",
-        "alt": "Protests over Liang Jiecai's death exceed organizers' expectations, with more than 100 rallies",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-6-analysis-republicans-challenge-trump-in-congress-over-epstein",
-      "category": "us",
-      "category_label": "US",
-      "rank": 5,
-      "role": "card",
-      "headline": "Analysis: Republicans challenge Trump in Congress over Epstein bill and Lutnick testimony",
-      "summary": "For almost two years, congressional Republicans have largely advanced President Trump's agenda and given administration officials a relatively friendly reception in oversight hearings, according to the analysis. That changed as Commerce Secretary Howard Lutnick was questioned by Democrats and Republicans over advanced computer chip exports, with Senator John Kennedy telling him he was hurting the president and the country. At nearly the same time, Republicans and Democrats united to overturn Trump's veto of a bill compelling release of more Jeffrey Epstein files.",
-      "source": "BBC News",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T02:38:57.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-        "alt": "Analysis: Republicans challenge Trump in Congress over Epstein bill and Lutnick testimony",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-1-egypt-to-train-new-police-force-in-gaza",
+      "id": "world-1-ukraine-strikes-russian-bridge-to-crimea-russia-says",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
+      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Ukraine attacked the Crimean Bridge connecting Russia to occupied Crimea overnight, according to Sergei Aksyonov, the Russian-installed head of the region, who said train services were halted. Russia's transport ministry said services had resumed and the bridge was attacked by 'enemy drones', while Deputy Prime Minister Marat Khusnullin said there was no critical damage and no injuries were reported. The attack came a month after Ukraine destroyed a road section and one arch of the 19km bridge, opened in 2018.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T15:16:26.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+        "alt": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-2-freed-ukrainian-pows-return-in-largest-exchange-since",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
+      "role": "card",
+      "headline": "Freed Ukrainian POWs return in largest exchange since 2022",
+      "summary": "Ukraine brought home 502 prisoners on Wednesday, after 500 a day earlier, in what was described as the largest exchange since Russia's full-scale invasion in February 2022, witnessed in Belarus by envoys Steve Witkoff and Jared Kushner. Some freed prisoners appeared severely underweight and required wheelchairs, crutches or ambulances, according to Reuters, and Ukraine said many were seriously ill or wounded. A UN report said 115 of 117 interviewed repatriated prisoners reported torture or mistreatment in Russian captivity.",
+      "source": "Fox News",
+      "lean": "right",
+      "url": "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal",
+      "published_at": "2026-12-18T14:28:07.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Witkoff_Ukraine_pow_exchange-1.jpg?ve=1&tl=1",
+        "alt": "Freed Ukrainian POWs return in largest exchange since 2022",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-3-justin-timberlake-tells-documentary-he-was-abused-as",
+      "category": "world",
+      "category_label": "International",
+      "rank": 2,
+      "role": "card",
+      "headline": "Justin Timberlake tells documentary he was abused as a toddler",
+      "summary": "Justin Timberlake said in the Apple TV series Timberlake that he was abused as a toddler, describing an incident that sent a shockwave through his family. He did not specify who he alleges abused him or where it happened, but the programme identified a day care centre operated by the Baptist church in Memphis that was subject to allegations in the 1980s. His father Randy told the programme it was a Baptist church childcare and he had thought his son would be safe there.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T12:49:23.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "Justin Timberlake tells documentary he was abused as a toddler",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-4-egypt-to-train-new-police-force-in-gaza",
+      "category": "world",
+      "category_label": "International",
+      "rank": 3,
+      "role": "card",
       "headline": "Egypt to train new police force in Gaza after deal with Trump's Board of Peace",
-      "summary": "Donald Trump's Board of Peace and the US-backed National Committee for the Administration of Gaza have signed an agreement with Egypt to train a new civilian police force for Gaza, the board said on Thursday. The committee, set up to take over Gaza's administration from Hamas, opened recruitment in February and received about 2,000 applications within hours. Questions remain about who will serve, how the force will operate and what role Hamas might retain.",
+      "summary": "Donald Trump's Board of Peace and the US-backed National Committee for the Administration of Gaza have signed an agreement with Egypt to train a civilian police force for Gaza, the board said on Thursday. The committee, established to take over administration from Hamas, opened recruitment in February and received about 2,000 applications within hours. Questions remain about who will serve, how the force will operate and what role Hamas might retain, including its demand that Hamas-appointed public employees be retained.",
       "source": "The Guardian",
       "lean": "left",
       "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
@@ -360,93 +414,39 @@
       }
     },
     {
-      "id": "world-2-extra-counter-terror-resources-could-not-have-prevented",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
-      "role": "card",
-      "headline": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "summary": "Australia's royal commission into antisemitism, set up after two gunmen killed 15 people at a Jewish festival at Bondi Beach last December, has delivered its report. The more than 1,000-page report made 74 recommendations on intelligence and law enforcement, gun laws, hate crimes and policing of protests, and found no reasonable basis to conclude extra counter-terrorism resources would have prevented the attack. Prime Minister Anthony Albanese said the government accepted all recommendations in principle and would consult the Jewish community.",
-      "source": "BBC News",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T08:22:27.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
-        "alt": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-3-us-conducts-high-level-planning-for-possible-military",
-      "category": "world",
-      "category_label": "International",
-      "rank": 2,
-      "role": "card",
-      "headline": "US conducts high-level planning for possible military operation in Cuba, report says",
-      "summary": "Top US military officials are conducting high-level planning for a possible operation in Cuba, CNN reported on Thursday, citing a meeting chaired by Ricky Buria, chief of staff to War Secretary Pete Hegseth. The planning has leaned on special operations forces, officials said, and roughly 200 additional personnel are due to deploy to Guantanamo Bay for training in coming weeks. It follows months of talks between Washington and Cuban officials on security, the economy and political change.",
-      "source": "Fox News",
-      "lean": "right",
-      "url": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
-      "published_at": "2026-12-18T02:34:54.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/army-uniform.jpg?ve=1&tl=1",
-        "alt": "US conducts high-level planning for possible military operation in Cuba, report says",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "world-4-ukraine-strikes-russian-bridge-to-crimea-russian-installed",
-      "category": "world",
-      "category_label": "International",
-      "rank": 3,
-      "role": "card",
-      "headline": "Ukraine strikes Russian bridge to Crimea, Russian-installed official says",
-      "summary": "Ukraine has attacked the bridge connecting Russia to Crimea, according to Sergei Aksyonov, the Russian-installed head of the region, who said train services were suspended after overnight strikes. Russia's transport ministry said services had since resumed, no injuries were reported and the extent of damage was unclear, while Ukraine had not commented. The 12-mile bridge is a route Russia uses to move troops, fuel and weapons between Crimea and southern Ukraine, and Kyiv has repeatedly targeted it in recent months.",
-      "source": "BBC News",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T10:55:10.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-        "alt": "Ukraine strikes Russian bridge to Crimea, Russian-installed official says",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-5-lukashenko-says-he-would-launch-russian-oreshnik-missile",
+      "id": "world-5-christmas-markets-look-like-fortresses-european-parliament-member",
       "category": "world",
       "category_label": "International",
       "rank": 4,
       "role": "card",
-      "headline": "Lukashenko says he would launch Russian Oreshnik missile in response to NATO aggression",
-      "summary": "Belarusian President Alexander Lukashenko said on Thursday he would personally press the launch button for Russia's Oreshnik missile system in Belarus if NATO committed aggression against Belarus or Russia. Speaking in Minsk a day after US envoys Steve Witkoff and Jared Kushner visited for a prisoner swap, he said Russian tactical nuclear weapons and the Oreshnik system were stationed in Belarus. He claimed Belarus had about 100,000 standing troops and could mobilise up to 700,000 in a conflict.",
+      "headline": "Christmas markets look like fortresses, European Parliament member says",
+      "summary": "Romanian European Parliament member Cristian Terheș told Euronews that Christmas markets in Strasbourg and elsewhere in Europe now look like fortresses, with barriers and armed police, and that attendees worry about what could happen. The United States and United Kingdom have warned markets could be targets for terrorist attacks. Terheș argued for more European funds to protect the EU's external borders, saying stronger borders would make Europe safer, and referenced the 2016 Berlin Christmas market truck attack that killed 11 people.",
       "source": "Fox News",
       "lean": "right",
-      "url": "https://www.foxnews.com/world/lukashenko-threatens-fire-russian-oreshnik-missile-hours-us-envoys-belarus-exit",
-      "published_at": "2026-12-18T00:57:37.000Z",
+      "url": "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member",
+      "published_at": "2026-12-18T14:06:50.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/07/931/523/Belarus-Prisoners.jpg?ve=1&tl=1",
-        "alt": "Lukashenko says he would launch Russian Oreshnik missile in response to NATO aggression",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/strasbourg-france-christmas-market-1.jpg?ve=1&tl=1",
+        "alt": "Christmas markets look like fortresses, European Parliament member says",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-6-museveni-s-son-calls-for-repeal-of-uganda",
+      "id": "world-6-german-states-back-commission-to-assess-possible-ban",
       "category": "world",
       "category_label": "International",
       "rank": 5,
       "role": "card",
-      "headline": "Museveni's son calls for repeal of Uganda's anti-gay laws",
-      "summary": "Uganda's army chief, Gen Muhoozi Kainerugaba, the 52-year-old son of President Yoweri Museveni, has called for repeal of the Anti-Homosexuality Act, describing it as impractical in posts on X this week. He said Jesus Christ had told him to remove the legislation, though he would first consult religious leaders, while critics said the comments reflected his presidential ambitions. The law, signed in 2023 and still in force, prescribes the death penalty for what it calls aggravated homosexuality.",
-      "source": "The Guardian",
-      "lean": "left",
-      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-      "published_at": "2026-12-17T09:45:09.000Z",
+      "headline": "German states back commission to assess possible ban on AfD",
+      "summary": "Germany's Bundesrat has voted to set up a commission examining whether a ban on the Alternative for Germany (AfD) would be possible under the constitution, backed by 12 of the country's 16 states. The decision followed the AfD taking control of Saxony-Anhalt's government under premier Ulrich Siegmund, who called the motion an attack on democracy. The working group must report by 1 November 2027 on legal grounds for a ban and other measures, such as removing state funding.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T14:01:45.000Z",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/cf13b842e1e60225e6d8cacd4ae0fb4c8c0cebd8/15_0_1650_1320/master/1650.jpg?width=700&quality=85&auto=format&fit=max&s=23138a55701d27c7c6ff157b81cfd8e3",
-        "alt": "Museveni's son calls for repeal of Uganda's anti-gay laws",
-        "credit": "The Guardian"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+        "alt": "German states back commission to assess possible ban on AfD",
+        "credit": "BBC News"
       }
     },
     {
@@ -456,7 +456,7 @@
       "rank": 0,
       "role": "card",
       "headline": "Pochettino happy with Rashford talks over nightclub appearance",
-      "summary": "Manchester United head coach Mauricio Pochettino said he had a very good conversation with striker Marcus Rashford after Rashford was pictured at a London nightclub in the early hours of Monday. Rashford had returned from a two-month hip absence in Sunday's 2-1 defeat at Crystal Palace, and Pochettino confirmed Monday was a scheduled day off for the squad. He declined to give details of Tuesday's meeting but said players needed to meet the discipline and standards being set.",
+      "summary": "Manchester United head coach Mauricio Pochettino said he had a very good conversation with Marcus Rashford after the forward was pictured at a London nightclub in the early hours of Monday. Rashford had returned from a two-month absence with a hip problem in Sunday's 2-1 defeat at Crystal Palace, and Monday was a scheduled day off for the squad. Pochettino declined to give details of Tuesday's meeting but said Rashford needed to perform and follow the team's discipline and rules.",
       "source": "BBC Sport",
       "lean": "center",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
@@ -468,99 +468,117 @@
       }
     },
     {
-      "id": "sports-2-ferrari-fires-head-of-track-engineering-matteo-togninalli",
+      "id": "sports-2-ronald-araujo-s-journey-to-becoming-a-liverpool",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Ferrari fires head of track engineering Matteo Togninalli",
-      "summary": "Ferrari has removed Matteo Togninalli, 49, as head of track engineering, with chief executive Benedetto Vigna making the decision after a week of conversations with senior team members. The move follows the resignation of team principal Frederic Vasseur, after which Vigna became interim team principal on Monday. Ferrari said Togninalli had ended his collaboration with the team, thanked him for his contribution and wished him well for the future.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T10:23:24.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
-        "alt": "Ferrari fires head of track engineering Matteo Togninalli",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-3-ronald-araujo-becoming-a-favourite-at-liverpool-after",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "Ronald Araujo becoming a favourite at Liverpool after varied journey",
-      "summary": "Defender Ronald Araujo has quickly become a favourite at Liverpool after a varied journey that included finding his way in Uruguayan football and a difficult spell at Barcelona, where he relied on sleeping tablets. Araujo, from Rivera on the Brazilian border, grew up playing on small pitches and in the street against older cousins and neighbours. Originally a striker who idolised Ronaldinho, he made his first-team debut for Huracan de Rivera at 13.",
+      "headline": "Ronald Araujo's journey to becoming a Liverpool favourite",
+      "summary": "Defender Ronald Araujo has quickly become a favourite at Liverpool after a journey from Rivera, on the Brazilian border, through Uruguayan football and a difficult spell at Barcelona where he relied on sleeping tablets. As a boy he played against older cousins and neighbours, and his parents wrapped cloth bandages around his ankles to protect him from kicks. Originally a striker who idolised Ronaldinho, he made his first-team debut for Huracan de Rivera at 13.",
       "source": "BBC Sport",
       "lean": "center",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T09:15:33.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg",
-        "alt": "Ronald Araujo becoming a favourite at Liverpool after varied journey",
+        "alt": "Ronald Araujo's journey to becoming a Liverpool favourite",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-4-judge-grants-temporary-restraining-order-to-castellanos-clearing",
+      "id": "sports-3-guide-to-remaining-nfl-week-15-games-previews",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
+      "headline": "Guide to remaining NFL Week 15 games: previews, predictions and picks",
+      "summary": "Week 15 of the 2026 NFL season includes the Bears visiting the Bills on Saturday night, followed on Sunday by Bengals-Panthers, Browns-Giants and Lions-Vikings, among 15 games this weekend. The guide includes matchup previews, key statistics, predictions and final score picks. It also features fantasy and betting analysis and Football Power Index projections, ahead of a Monday Night Football game between the Patriots and Chiefs.",
+      "source": "ESPN",
+      "lean": "center",
+      "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+      "published_at": "2026-12-18T14:29:58.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-4-ferrari-fire-head-of-track-engineering-togninalli",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "Judge grants temporary restraining order to Castellanos, clearing Texas Tech quarterback to play in College Football Playoff",
-      "summary": "A Texas judge has granted Texas Tech quarterback Thomas Castellanos a temporary restraining order, making him eligible for Saturday's College Football Playoff first-round game against Miami. Judge John Grace issued the order on Thursday night after a hearing lasting more than two hours with attorneys for Castellanos and the NCAA. The order remains in effect until a December 31 hearing, so Castellanos could also play in the December 30 Fiesta Bowl against Utah if Texas Tech beats Miami.",
-      "source": "ESPN",
-      "lean": "center",
-      "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
-      "published_at": "2026-12-18T05:24:50.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-5-arizona-s-lloyd-criticises-revised-protect-college-sports",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "Arizona's Lloyd criticises revised Protect College Sports Act, calls international cap discrimination",
-      "summary": "Arizona men's basketball coach Tommy Lloyd has criticised two amendments to the Protect College Sports Act, calling a proposed 20% cap on foreign players on college teams an act of discrimination. He also described a change reducing coaches' contract buyouts as shortsighted and said the cap was added without time for coaches, athletes or administrators to comment. His No. 11 Arizona team has seven players from outside the United States and would not comply with the cap.",
-      "source": "ESPN",
-      "lean": "center",
-      "url": "https://www.espn.com/college-football/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
-      "published_at": "2026-12-18T11:59:35.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-6-brazil-striker-endrick-wants-to-leave-real-madrid",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "Brazil striker Endrick wants to leave Real Madrid",
-      "summary": "Brazil striker Endrick, 20, says he hopes to leave Real Madrid in January or late December to get more playing time. He registered an assist in Thursday's 3-1 Copa del Rey win at Real Avila, only his second start this season alongside six league appearances and three substitute appearances in the Champions League. Endrick, who spent the second half of last season on loan at Lyon, has been linked with AC Milan and some Premier League clubs.",
+      "headline": "Ferrari fire head of track engineering Togninalli",
+      "summary": "Ferrari have removed Matteo Togninalli, 49, as head of track engineering, in chief executive Benedetto Vigna's first major restructuring since becoming interim team principal on Monday. The move followed a week of conversations with senior team members after former team principal Frederic Vasseur resigned, and sources said Togninalli's name repeatedly came up regarding limitations in race-team operations. Ferrari said Togninalli had ended his collaboration with the team and thanked him for his contribution.",
       "source": "BBC Sport",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T08:02:40.000Z",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T10:23:24.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/eb9c/live/a3eb7350-fab4-11f1-911a-e113cdce18ed.jpg",
-        "alt": "Brazil striker Endrick wants to leave Real Madrid",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
+        "alt": "Ferrari fire head of track engineering Togninalli",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "tech-1-meta-loses-legal-challenge-against-ofcom-s-online",
+      "id": "sports-5-browns-vs-giants-is-a-key-game-for",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 4,
+      "role": "card",
+      "headline": "Browns vs Giants is a key game for New York at MetLife Stadium",
+      "summary": "The New York Giants host the Cleveland Browns on Sunday in Week 15 needing a win to remain first in the NFC East, where they hold a one-game lead over the Washington Commanders. The Giants, who are 7-5-1 and have lost two straight games, face a game players described with a sense of urgency and a playoff mentality. Coach John Harbaugh said he was not concerned about pressure and believed the team was ready.",
+      "source": "ESPN",
+      "lean": "center",
+      "url": "https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade",
+      "published_at": "2026-12-18T14:29:58.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-6-arsenal-to-face-psg-in-women-s-champions",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 5,
+      "role": "card",
+      "headline": "Arsenal to face PSG in Women's Champions League play-off",
+      "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League, with the winners set to meet Bayern Munich in the quarter-finals. Arsenal finished seventh in the 18-team league phase after a start to the season that led to manager Renee Slegers' exit, and former Manchester City boss Nick Cushing is set to take over. Manchester City finished sixth and will play Benfica in the play-offs.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T12:57:18.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg",
+        "alt": "Arsenal to face PSG in Women's Champions League play-off",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "tech-1-coreweave-plays-major-role-in-a-i-boom",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
+      "headline": "CoreWeave plays major role in A.I. boom while carrying large debt",
+      "summary": "CoreWeave's founders built what began as a hobby into a network of data centers supplying Microsoft, OpenAI, Nvidia and others. The company is now carrying a large amount of debt.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "published_at": "2026-12-18T11:54:01.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X.jpg",
+        "alt": "CoreWeave plays major role in A.I. boom while carrying large debt",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "tech-2-meta-loses-legal-challenge-against-ofcom-s-online",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 1,
+      "role": "card",
       "headline": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "summary": "The High Court has dismissed Meta's legal challenge to Ofcom's power to fine tech firms under the Online Safety Act and to recover running costs through fees based on worldwide revenue. Firms breaching UK safety rules can face fines of up to 10% of global turnover or £18m, whichever is greater, which Meta and Epic Games had argued was disproportionate. Meta described it as a narrow challenge about fee and penalty rules and said it would continue working with Ofcom.",
+      "summary": "The High Court has dismissed Meta's legal challenge to how much Ofcom can fine technology firms for non-compliance with the Online Safety Act. Companies breaching UK safety rules can face fines of up to 10% of global turnover or £18m, whichever is greater, which Meta argued was disproportionate. Judges ruled on Friday that Ofcom may issue such fines and recover its regime costs through fees based on worldwide revenue.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T12:26:05.000Z",
+      "published_at": "2026-12-18T15:20:54.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
         "alt": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
@@ -568,110 +586,92 @@
       }
     },
     {
-      "id": "tech-2-callisto-reusable-rocket-demonstrator-slips-to-2028",
+      "id": "tech-3-rocket-report-callisto-reusable-launch-demonstrator-slips-to",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 1,
+      "rank": 2,
       "role": "card",
-      "headline": "Callisto reusable rocket demonstrator slips to 2028",
-      "summary": "The Callisto suborbital rocket demonstrator, a joint initiative between JAXA, the French space agency CNES and the German Aerospace Center (DLR) to develop technologies for recovering and reusing rocket stages, has slipped to 2028. According to a presentation by Japanese officials, additional development work has affected procurement and manufacture of components. The report also notes Artemis II's launch and SpaceX catching a Starship returning from space this year, and potential 2027 debuts including Terran R, Nova Pathfinder and Neutron.",
+      "headline": "Rocket Report: Callisto reusable launch demonstrator slips to 2028",
+      "summary": "The Rocket Report's Edition 9.23 notes that Artemis II successfully launched this year and SpaceX caught a Starship returning from space, with potential 2027 debuts including Terran R, Nova Pathfinder and Neutron. It also reports that Callisto, a suborbital demonstrator by JAXA, France's CNES and Germany's DLR to develop technologies for recovering and reusing rocket stages, has slipped to 2028. According to a presentation by Japanese officials, additional development work has affected procurement and manufacture of its components.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
       "published_at": "2026-12-18T12:00:01.000Z",
       "image": {
         "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg",
-        "alt": "Callisto reusable rocket demonstrator slips to 2028",
+        "alt": "Rocket Report: Callisto reusable launch demonstrator slips to 2028",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-3-cyber-attacks-affect-government-services-and-major-brands",
+      "id": "tech-4-james-bond-game-sequel-revealed-to-be-in",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 2,
+      "rank": 3,
       "role": "card",
-      "headline": "Cyber-attacks affect government services and major brands amid near-record reports",
-      "summary": "Organisations affected by cyber-attacks since the start of November include the UK Department for Work and Pensions, major brands, travel and transport firms, financial and medical organisations, and cyber-security companies, with varying damage, disruption or data stolen. The ICO said it expects more reports of cyber incidents in 2026 than ever before. It received 3,270 reports in the months leading up to September, just 49 fewer than the full-year record set in 2023.",
+      "headline": "James Bond game sequel revealed to be in the works",
+      "summary": "IO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios. Chief executive Hakan Abrak said the new game, another original story, will be a continuation of First Light in many ways, and that the studio would love Patrick Gibson, who played a young Bond, to return. First Light has sold five million copies since its launch in May.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T14:00:56.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/db6f/live/ab3c1370-fae2-11f1-9a3b-5d1eca5dc5f4.jpg",
+        "alt": "James Bond game sequel revealed to be in the works",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "tech-5-elizabeth-holmes-files-motion-to-vacate-theranos-fraud",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 4,
+      "role": "card",
+      "headline": "Elizabeth Holmes files motion to vacate Theranos fraud conviction",
+      "summary": "Elizabeth Holmes has filed a motion to vacate her Theranos fraud conviction. Holmes founded the blood-testing start-up Theranos and was convicted in 2022 of four counts of defrauding investors.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+      "published_at": "2026-12-18T03:32:43.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg",
+        "alt": "Elizabeth Holmes files motion to vacate Theranos fraud conviction",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "tech-6-cyber-incident-reports-approach-record-levels-amid-attacks",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 5,
+      "role": "card",
+      "headline": "Cyber incident reports approach record levels amid attacks since November",
+      "summary": "Organisations affected by cyber-attacks since the start of November include the UK Department for Work and Pensions, big brands, travel and transport firms, financial and medical organisations and cyber-security companies. The Information Commission's Office says it is set to receive more reports of cyber incidents in 2026 than ever before. It received 3,270 reports in the months leading up to September, 49 fewer than the full-year record set in 2023.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T11:56:13.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-        "alt": "Cyber-attacks affect government services and major brands amid near-record reports",
+        "alt": "Cyber incident reports approach record levels amid attacks since November",
         "credit": "BBC News"
       }
     },
     {
-      "id": "tech-4-china-s-a-i-companies-concerned-after-losing",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 3,
-      "role": "card",
-      "headline": "China's A.I. companies concerned after losing access to Nvidia",
-      "summary": "Businesspeople in China have expressed concern about new U.S. restrictions on exporting chips, which have cut the country's A.I. companies off from Nvidia. Domestic chip design and manufacture are described as falling short.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
-      "published_at": "2026-12-17T02:54:58.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg",
-        "alt": "China's A.I. companies concerned after losing access to Nvidia",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "tech-5-openai-reportedly-delays-smart-speaker-as-it-considers",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 4,
-      "role": "card",
-      "headline": "OpenAI reportedly delays smart speaker as it considers potential business use",
-      "summary": "OpenAI has delayed its rumoured smart speaker to March or April at the earliest, according to a report citing a person with knowledge of the device, after an earlier report pointed to February 2027. One source linked the delay to supply chain complexities. Previous reports described a battery-powered, doughnut-shaped device about the size of a hockey puck, costing more than $300 and working similarly to ChatGPT's voice mode with more advanced models.",
-      "source": "Ars Technica",
-      "lean": "lean-left",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "published_at": "2026-12-17T21:45:45.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
-        "alt": "OpenAI reportedly delays smart speaker as it considers potential business use",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "tech-6-anthropic-unveils-hundreds-of-potential-biological-ai-discoveries",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 5,
-      "role": "card",
-      "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "summary": "Anthropic has published hundreds of potential biological discoveries generated by its AI model Claude and is offering scientists up to $100m in grants to investigate them. The company said thousands of Claude agents analysed public genomic data over two months and identified tens of thousands of potential discoveries, including a previously unidentified gene active in the human brain. Other findings included overlooked genes that could explain sharks' sense of smell and possible new avenues for medical research.",
-      "source": "BBC News",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T07:06:04.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
-        "alt": "Anthropic unveils hundreds of potential biological AI discoveries",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-1-commerce-secretary-howard-lutnick-testifies-before-congress",
+      "id": "business-1-carl-icahn-s-25-billion-fortune-has-largely",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Commerce Secretary Howard Lutnick testifies before Congress",
-      "summary": "Commerce Secretary Howard Lutnick's testimony before Congress exposed infighting within the Trump administration and raised questions about conflicts of interest. Lawmakers were left demanding answers.",
+      "headline": "Carl Icahn's $25 billion fortune has largely been depleted",
+      "summary": "Carl Icahn's $25 billion fortune has largely been depleted. His bets against the stock market and oil prices, along with a tangle of personal loans, have reduced his investment empire.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
-      "published_at": "2026-12-18T11:00:19.000Z",
+      "url": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
+      "published_at": "2026-12-18T15:06:25.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18daily-lutnick-fbjq/18daily-lutnick-fbjq-mediumSquareAt3X.jpg",
-        "alt": "Commerce Secretary Howard Lutnick testifies before Congress",
+        "url": "https://static01.nyt.com/images/2026/12/17/business/00biz-icahn-trouble/00biz-icahn-trouble-mediumSquareAt3X.jpg",
+        "alt": "Carl Icahn's $25 billion fortune has largely been depleted",
         "credit": "The New York Times"
       }
     },
@@ -682,7 +682,7 @@
       "rank": 1,
       "role": "card",
       "headline": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "summary": "The Competition and Markets Authority said a provisional investigation found an illegal construction cartel rigged bids on a 'massive scale', affecting more than 1,100 tenders for projects including hospitals, schools, care homes and universities. Taxpayers were overcharged by millions of pounds, according to the regulator, which said firms used encrypted messaging and burner phones to conceal their activities. The CMA said hundreds of schools and other public bodies may have overpaid for essential building work.",
+      "summary": "The Competition and Markets Authority has provisionally found that an illegal construction cartel rigged bids on more than 1,100 tenders, causing taxpayers to be overcharged by millions of pounds for projects including hospitals and schools. The CMA said affected work also included care homes, universities, shopping centres and housing. It said firms used encrypted messaging and burner phones to conceal activities, and executive director Juliette Enser said hundreds of schools and other public bodies may have overpaid.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
@@ -694,71 +694,75 @@
       }
     },
     {
-      "id": "business-3-kelly-and-ossoff-introduce-bill-to-ban-stock",
+      "id": "business-3-mulvaney-says-lutnick-did-a-halfway-decent-job",
       "category": "business",
       "category_label": "Business",
       "rank": 2,
       "role": "card",
-      "headline": "Kelly and Ossoff introduce bill to ban stock trading by government officials",
-      "summary": "Democratic Senators Arizona's Mark Kelly and Georgia's Jon Ossoff have introduced legislation to ban members of Congress, the president, vice president and Supreme Court justices, plus their spouses and dependent children, from owning or trading stocks or cryptocurrency. Their Restore Trust in Government Act would exempt diversified mutual funds and exchange-traded funds. The House earlier passed a measure by 296-126 barring stock purchases while allowing officials to retain existing holdings, whereas Democrats have sought required divestment.",
+      "headline": "Mulvaney says Lutnick did 'a halfway decent job' at Senate hearing",
+      "summary": "Former White House chief of staff Mick Mulvaney said Commerce Secretary Howard Lutnick did a 'halfway decent job' explaining the process at a Senate hearing on Thursday and performed well enough to keep his job. Senators questioned Lutnick about why the Commerce Department waited months to add Singaporean cloud compute company Megaspeed to its public trade blacklist. Megaspeed is under government investigation over allegations it smuggled high-powered Nvidia chips to China and skirted US export controls.",
       "source": "The Hill",
       "lean": "center",
-      "url": "https://thehill.com/homenews/senate/6289545-kelly-ossoff-stock-trading-ban/",
-      "published_at": "2026-12-17T23:11:05.000Z",
+      "url": "https://thehill.com/homenews/administration/6290109-mick-mulvaney-howard-lutnick-senate-hearing-nvidia-chip-exports-china/",
+      "published_at": "2026-12-18T13:59:07.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/ossoffjon_111726gn01_w.jpg?w=900",
-        "alt": "Kelly and Ossoff introduce bill to ban stock trading by government officials",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26351518264307-e1797600743261.jpg?w=900",
+        "alt": "Mulvaney says Lutnick did 'a halfway decent job' at Senate hearing",
         "credit": "The Hill"
       }
     },
     {
-      "id": "business-4-gta-6-console-sales-help-drive-up-uk",
+      "id": "business-4-deadline-to-spend-f-s-a-money-may",
       "category": "business",
       "category_label": "Business",
       "rank": 3,
       "role": "card",
-      "headline": "GTA 6 console sales help drive up UK retail activity",
-      "summary": "UK retail sales volumes rose 0.3% in November from the previous month, according to the Office for National Statistics, helped by Black Friday discounts and demand for games and gaming consoles. Grand Theft Auto VI recorded $3.8bn (£2.9bn) in retail sales in its first full day, making it the biggest entertainment launch in history, and a remake of The Legend of Zelda: Ocarina of Time was also released. RSM UK's Jacqui Baker said electronic sales rose 35% year-on-year.",
+      "headline": "Deadline to spend F.S.A. money may be approaching",
+      "summary": "The deadline for spending money in flexible spending accounts may be approaching. The accounts allow workers to use pretax money for medical costs, but many people do not spend all the money in their accounts by the deadline.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "url": "https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html",
+      "published_at": "2026-12-18T14:00:04.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/19/business/00adviser-fsa/00adviser-fsa-mediumSquareAt3X.png",
+        "alt": "Deadline to spend F.S.A. money may be approaching",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-5-demand-for-grand-theft-auto-vi-helps-drive",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 4,
+      "role": "card",
+      "headline": "Demand for Grand Theft Auto VI helps drive up shop sales",
+      "summary": "British retail sales volumes rose 0.3% in November from the previous month, helped by Black Friday discounts and the release of Grand Theft Auto VI, according to the Office for National Statistics. The game recorded $3.8bn (£2.9bn) in retail sales in its first full day, described as the biggest entertainment launch in history. The ONS said the remake of The Legend of Zelda: Ocarina of Time, also released in November, contributed to the increase.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T10:28:56.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
-        "alt": "GTA 6 console sales help drive up UK retail activity",
+        "alt": "Demand for Grand Theft Auto VI helps drive up shop sales",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-5-the-tug-of-war-between-a-i-and",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
-      "role": "card",
-      "headline": "The tug of war between A.I. and interest rates",
-      "summary": "Investors optimistic about A.I. are counting on it to pull the stock market higher in 2027. Rising interest rates and investor worries about A.I. could, however, derail a rally.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
-      "published_at": "2026-12-18T10:02:40.000Z",
-      "image": null
-    },
-    {
-      "id": "business-6-five-prices-approved-by-medical-arbitrators",
+      "id": "business-6-trump-jr-defends-vance-s-populist-turn-at",
       "category": "business",
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "Five prices approved by medical arbitrators",
-      "summary": "Federal data files show health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, among five prices approved by medical arbitrators.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
-      "published_at": "2026-12-18T10:02:12.000Z",
+      "headline": "Trump Jr. defends Vance's populist turn at Turning Point's AmericaFest",
+      "summary": "Donald Trump Jr. defended Vice President Vance's populist rhetoric on Thursday at Turning Point USA's annual AmericaFest gathering. He said someone can be pleased that the southern border has been secured while remaining concerned about health insurance costs, adding that expressing that view does not make a conservative a communist. The comments followed Vance's increasingly populist message after Republicans' midterm losses in November, including a Samford University speech and a Wall Street Journal op-ed earlier this month.",
+      "source": "The Hill",
+      "lean": "center",
+      "url": "https://thehill.com/homenews/administration/6290104-donald-trump-jr-jd-vance-populism-turning-point-usa/",
+      "published_at": "2026-12-18T13:45:20.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-arbitrators-sidebar-khwq/00dc-arbitrators-sidebar-khwq-mediumSquareAt3X.jpg",
-        "alt": "Five prices approved by medical arbitrators",
-        "credit": "The New York Times"
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26352085237159-e1797600568608.jpg?w=900",
+        "alt": "Trump Jr. defends Vance's populist turn at Turning Point's AmericaFest",
+        "credit": "The Hill"
       }
     }
   ],

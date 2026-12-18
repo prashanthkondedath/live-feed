@@ -1,6 +1,6 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-18T23:09:22.055Z",
+  "generated_at": "2026-12-18T23:39:43.279Z",
   "edition_date": "2026-12-18",
   "timezone": "America/Los_Angeles",
   "edition_as_of": "2026-12-18T23:09:20.940Z",
@@ -139,6 +139,7 @@
       "summary": "Hundreds of mourners joined family members and officials in southern Brooklyn to honor Jacky Liang, known as Jacky. Liang died this month after a subway attack, and mourners at his funeral said they saw themselves in him.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location_name": "Brooklyn, New York, United States",
       "location": {
         "name": "Brooklyn, New York",
         "latitude": 40.6501,
@@ -163,6 +164,7 @@
       "summary": "Luigi Mangione was sentenced in New York to more than 35 years in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson. The 28-year-old pleaded guilty in August to stalking charges over the 2024 killing, which prompted debate about US healthcare costs. Judge Margaret Garnett also imposed five years of supervised release and required mental health treatment after hearing Thompson's family and Mangione's apology. Prosecutors and the family had sought life imprisonment, while his attorneys sought 25 years.",
       "source": "BBC News",
       "lean": "center",
+      "location_name": "New York City, New York, United States",
       "location": {
         "name": "New York City",
         "latitude": 40.7128,
@@ -187,6 +189,7 @@
       "summary": "Renewable energy groups allege in court that the Trump administration is reversing some wind projects it claimed to advance and freezing others despite a court order to halt the freeze. The Pentagon said last week 33 proposed projects had moved to Federal Aviation Administration review and 77 others could also advance. The groups said the limited clearances and reopened reviews do not meet the court's requirements. The industry says military national-security review of wind projects has become a chokepoint.",
       "source": "The Hill",
       "lean": "center",
+      "location_name": null,
       "location": null,
       "url": "https://thehill.com/policy/energy-environment/6292079-dod-wind-energy-trump-freeze/",
       "published_at": "2026-12-18T22:36:39.000Z",
@@ -206,6 +209,7 @@
       "summary": "A New York Times essay by Azadeh Moaveni credited Melania Trump with reshaping the first lady's role through efforts to broker a humanitarian ceasefire in Ukraine. The essay cited a six-day localized ceasefire in Oleshky in October that allowed hundreds of civilians to escape fighting, and said her intervention was decisive. Her humanitarian efforts have also helped reunite 43 children with their families during the Russia-Ukraine war. Senior advisor Marc Beckman welcomed the recognition and discussed her plans for 2027.",
       "source": "Fox News",
       "lean": "right",
+      "location_name": "Oleshky, Ukraine",
       "location": {
         "name": "Oleshky, Ukraine",
         "latitude": 46.62553,
@@ -230,6 +234,7 @@
       "summary": "Mourners gathered in Brooklyn for the funeral of Jacky Liang, who was beaten on the subway last month. His killing has drawn an outpouring of emotion across the country and in New York.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location_name": "Brooklyn, New York, United States",
       "location": {
         "name": "Brooklyn, New York",
         "latitude": 40.6501,
@@ -254,6 +259,7 @@
       "summary": "Congress passed the farm bill after Senate approval by 88 votes to 9 on Friday, following House passage by 376 to 43 last week. President Trump said he would soon sign the nearly 1,400-page legislation, the first farm bill passed since 2018. It delays cuts to the SNAP food assistance program for two years and allows recipients to buy hot rotisserie chickens with food benefits. The bill followed disagreement over requiring states to pay part of SNAP costs, previously covered by the federal government.",
       "source": "NPR",
       "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
         "latitude": 38.8951,
@@ -274,6 +280,7 @@
       "summary": "Texas Governor-elect Gina Hinojosa, a Democrat, said she would cooperate with Minnesota on extradition in the Alex Pretti killing. Her pledge would apply if the federal agent charged with murdering Pretti is arrested in Texas.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location_name": "Texas, United States",
       "location": {
         "name": "Texas, United States",
         "latitude": 31.48,
@@ -298,6 +305,7 @@
       "summary": "Kentucky Governor Andrew Beshear compared ICE-involved shootings with Iran's killing of protesters on his podcast. He said both were wrong and that a government should not kill protesters and then cover up or condone the action. At least 7,007 protesters and children died in Iran during the first 50 days of protests starting December 28, 2025, according to the Human Rights Activists News Agency. The comments by Beshear, considered a potential 2028 Democratic contender, drew swift reaction in Kentucky.",
       "source": "Fox News",
       "lean": "right",
+      "location_name": null,
       "location": null,
       "url": "https://www.foxnews.com/politics/potential-2028-dem-compares-ice-involved-shootings-iran-regime-slaughter-protesters",
       "published_at": "2026-12-18T21:49:39.000Z",
@@ -317,6 +325,7 @@
       "summary": "California Governor Gavin Newsom is seeking to bypass a Supreme Court block on commuting 382 death sentences, after justices voted 3-2 in favor but short of the four votes required. With weeks left in his term, Newsom wants to commute roughly 548 death sentences to prison without parole. His attorneys asked for two temporary justices or a delay until his nominee is confirmed in late December. He plans in January 2027 to commute about 166 single-felony sentences not requiring court approval.",
       "source": "Washington Examiner",
       "lean": "lean-right",
+      "location_name": "California, United States",
       "location": {
         "name": "California, United States",
         "latitude": 37.2,
@@ -341,6 +350,7 @@
       "summary": "Paulette Thompson, widow of UnitedHealthcare CEO Brian Thompson, gave an emotional victim impact statement in a New York City courtroom as Luigi Mangione sat nearby. She said telling their sons their father had been murdered was the hardest thing she had done as a parent. The sentencing hearing ended with Mangione receiving more than 35 years in prison. Brian Thompson was killed outside a midtown Manhattan hotel in December 2024, when the couple's sons were teenagers.",
       "source": "BBC News",
       "lean": "center",
+      "location_name": "New York City, New York, United States",
       "location": {
         "name": "New York City",
         "latitude": 40.7128,
@@ -365,6 +375,7 @@
       "summary": "Representative Hakeem Jeffries, the incoming speaker, said Democrats' first three bills will roll back Medicaid cuts and repeal President Trump's tariffs. He said the third bill will direct Trump to end the Iran war.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location_name": null,
       "location": null,
       "url": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
       "published_at": "2026-12-18T21:37:43.000Z",
@@ -384,6 +395,7 @@
       "summary": "US Magistrate Judge Zia Faruqui questioned the Justice Department in Washington over its handling of a grand jury decision in the leak case against former FBI Director James Comey. The grand jury declined on December 11 to indict Comey over the alleged leak of national defense information to the media. Faruqui cited irregularities, including prosecutors telling the foreperson no paperwork was needed for the decision. The department said informing the judge was the foreperson's responsibility and denied improperly delaying notice.",
       "source": "The Hill",
       "lean": "center",
+      "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
         "latitude": 38.8951,
@@ -408,6 +420,7 @@
       "summary": "Eritrean Filimon Ghirmay sought refuge in the United States in 2024 and was granted protection against removal to Eritrea, but was deported to Equatorial Guinea in November 2025. He has since been detained at a hotel in Malabo and, UN experts said, told a flight back to Eritrea was booked for Sunday. The UN said he faces persecution because of his Christian faith and political beliefs and urged Equatorial Guinea to suspend the deportation.",
       "source": "The Guardian",
       "lean": "left",
+      "location_name": "Malabo, Equatorial Guinea",
       "location": {
         "name": "Malabo, Equatorial Guinea",
         "latitude": 3.75578,
@@ -432,6 +445,7 @@
       "summary": "Ukraine attacked the Crimean Bridge overnight with drones, according to Russian officials, temporarily halting train services before they resumed. Russia's Deputy Prime Minister Marat Khusnullin said no critical damage was caused, and no injuries were reported, although the extent of damage remains unclear. The 19km bridge connecting Russia to Crimea was opened in 2018, four years after Russia's annexation of the peninsula. The attack came a month after Ukraine destroyed a road section and one of its two arches.",
       "source": "BBC News",
       "lean": "center",
+      "location_name": "Crimea",
       "location": {
         "name": "Crimea",
         "latitude": 45.3,
@@ -456,6 +470,7 @@
       "summary": "Ukraine brought home 502 prisoners on Wednesday after 500 returned a day earlier, in the largest exchange since Russia's full-scale invasion in February 2022. Some had been held since 2022, and many were seriously ill or severely wounded, according to Ukrainian officials. A UN report said 115 of 117 prisoners repatriated between June and November and interviewed by monitors reported torture or mistreatment in Russian captivity. US envoys Steve Witkoff and Jared Kushner witnessed the exchange in Belarus.",
       "source": "Fox News",
       "lean": "right",
+      "location_name": "Belarus",
       "location": {
         "name": "Belarus",
         "latitude": 53,
@@ -480,6 +495,7 @@
       "summary": "Hundreds of people gathered in Brooklyn on Friday for a memorial for Liang 'Jacky' Jie Cai, 42, a Chinese chef who died after an attack in the New York subway. Liang was commuting home on 25 November when he was allegedly attacked by two boys on a platform following a confrontation on a train, and he died on 4 December. Speakers remembered him as a hard worker supporting his family in China and many called for increased subway safety.",
       "source": "BBC News",
       "lean": "center",
+      "location_name": "Brooklyn, New York, United States",
       "location": {
         "name": "Brooklyn, New York",
         "latitude": 40.6501,
@@ -504,6 +520,7 @@
       "summary": "Cristian Terheș, a Romanian member of the European Parliament, said Christmas markets across Europe now resemble fortresses, with barriers and armed police. He said the United States and United Kingdom have warned the markets could be targets for terrorist attacks. Terheș argued for more European funds to protect the European Union's external borders, saying stronger borders would make people safer. He referred to a 2016 truck attack at a Berlin Christmas market that killed 11 people.",
       "source": "Fox News",
       "lean": "right",
+      "location_name": null,
       "location": null,
       "url": "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member",
       "published_at": "2026-12-18T14:06:50.000Z",
@@ -523,6 +540,7 @@
       "summary": "Donald Trump's Board of Peace and a US-backed Palestinian administration have signed an agreement with Egypt to train a new civilian police force for Gaza. The force is intended to help the National Committee for the Administration of Gaza establish control and replace Hamas rule, and recruitment in February drew about 2,000 applications within hours. Questions remain about who will serve, how the force will operate and what role Hamas might retain.",
       "source": "The Guardian",
       "lean": "left",
+      "location_name": "Gaza Strip",
       "location": {
         "name": "Gaza Strip",
         "latitude": 31.42,
@@ -547,6 +565,7 @@
       "summary": "England's performance on day two of their first Test against South Africa in Johannesburg suggested changes under coach Stephen Fleming and captain Joe Root. After a dramatic opening day and collapse, England bowled South Africa out for 150 and built a lead of 310 runs. Before play, Fleming and Root gathered England's five bowlers on the outfield to discuss last-minute plans. Such meetings were not always part of the approach under Ben Stokes and Brendon McCullum.",
       "source": "BBC Sport",
       "lean": "center",
+      "location_name": "Johannesburg, South Africa",
       "location": {
         "name": "Johannesburg, South Africa",
         "latitude": -26.2041,
@@ -571,6 +590,7 @@
       "summary": "Finn Russell scored two tries and 11 conversions for 32 points as Bath beat Newcastle Red Bulls with a Prem record away total of 77 points. Bath scored 11 tries in the biggest victory in The Prem this season, including nine tries and 63 points in the second half. The result moved Bath up to second ahead of the other weekend fixtures. Newcastle remain bottom, four points adrift, after a sixth loss in seven matches.",
       "source": "BBC Sport",
       "lean": "center",
+      "location_name": "Newcastle, England, United Kingdom",
       "location": {
         "name": "Newcastle, England",
         "latitude": 54.97328,
@@ -595,6 +615,7 @@
       "summary": "Indiana senior quarterback Josh Hoover will return to Provo, Utah, on Friday when the ninth-seeded Hoosiers play No. 8 BYU in the first round of the College Football Playoff. Thirteen months ago, playing for TCU at BYU, Hoover completed 10 of 23 passes for 183 yards and threw two interceptions in a 44-13 defeat. Fifty days later, on 4 January, he committed to Indiana.",
       "source": "ESPN",
       "lean": "center",
+      "location_name": "Provo, Utah, United States",
       "location": {
         "name": "Provo, Utah",
         "latitude": 40.23384,
@@ -615,6 +636,7 @@
       "summary": "Liverpool midfielder Trey Nyoni, 19, scored his first goal at Anfield in Wednesday's 4-2 Carabao Cup quarter-final win over Bournemouth, running past three players before finishing. Nyoni said he has exceeded his own expectations this season and described the strike as the 'perfect goal'. He is playing with maturity beyond his years under head coach Andoni Iraola. Liverpool must rotate during a busy schedule, but are described as better and more balanced with Nyoni in midfield.",
       "source": "BBC Sport",
       "lean": "center",
+      "location_name": null,
       "location": null,
       "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T17:19:03.000Z",
@@ -634,6 +656,7 @@
       "summary": "A Texas appeals court has denied the NCAA's emergency request to prevent Texas Tech quarterback Thomas Castellanos from playing in the College Football Playoff. The ruling leaves in place a temporary restraining order issued by a lower court on Thursday after Castellanos sued the NCAA. No. 10 Texas Tech play No. 7 Miami at Hard Rock Stadium in Miami Gardens, Florida, on Saturday. The CFP said Texas Tech will not forfeit while the order remains in effect.",
       "source": "ESPN",
       "lean": "center",
+      "location_name": "Texas, United States",
       "location": {
         "name": "Texas",
         "latitude": 31.48,
@@ -654,6 +677,7 @@
       "summary": "Fifa and Netflix have announced that Netflix has won the rights to broadcast the 2030 and 2034 men's World Cups in the United States. The deal, reportedly worth up to £3.1bn ($4bn), saw Netflix beat current holders Fox-Telemundo. It means the tournament will be fully behind a paywall for the first time in the US. Netflix previously streamed Anthony Joshua's heavyweight boxing match against Tyson Fury in Cardiff earlier this month.",
       "source": "BBC Sport",
       "lean": "center",
+      "location_name": "United States",
       "location": {
         "name": "United States",
         "latitude": 39.8283,
@@ -678,6 +702,7 @@
       "summary": "Nvidia's board explained in a letter to Senator Cory Booker why executive Jensen Huang quickly returned to the company. The letter also detailed some of the company's interactions with Trump administration officials.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location_name": null,
       "location": null,
       "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
       "published_at": "2026-12-18T20:11:03.000Z",
@@ -697,6 +722,7 @@
       "summary": "IO Interactive is developing a sequel to its James Bond video game 007 First Light in collaboration with Amazon MGM Studios, chief executive Hakan Abrak said. The first game, starring Patrick Gibson as a young Bond in an origin story, sold five million copies after its May launch and was nominated for game of the year. Abrak said he hoped Gibson would return and that the original sequel story would feature more spectacular action set pieces.",
       "source": "BBC News",
       "lean": "center",
+      "location_name": null,
       "location": null,
       "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T18:08:57.000Z",
@@ -716,6 +742,7 @@
       "summary": "St. Louis affiliate Nine PBS has retrieved decades of programming and data after cloud provider Open Source Storage stopped operating and could not be contacted to renew its contract or return the material. Nine PBS sued Iron Mountain Data Centers in Denver District Court in July for access to 50TB of data, some 70 years old. A judge ruled in May that it had the immediate right to possess the data, although Iron Mountain said customer-owned hardware limited its access.",
       "source": "Ars Technica",
       "lean": "lean-left",
+      "location_name": "St. Louis, Missouri, United States",
       "location": {
         "name": "St. Louis",
         "latitude": 38.62727,
@@ -740,6 +767,7 @@
       "summary": "CoreWeave's founders built what one called a “hobby” into a network of data centers serving Microsoft, OpenAI, Nvidia and other companies. The company is now described as carrying a large amount of debt, raising questions about whether it could collapse.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location_name": null,
       "location": null,
       "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
       "published_at": "2026-12-18T11:54:02.000Z",
@@ -759,6 +787,7 @@
       "summary": "Hacking has increased sharply over the past two months, affecting government services including the UK Department for Work and Pensions, as well as travel, transport, financial, medical and cyber-security organisations. The Information Commissioner's Office said it was set to receive more cyber-incident reports in 2026 than in any previous year. It received 3,270 reports in the months leading up to September, 49 fewer than the full-year record set in 2023, a figure its cyber director Ian Hulme called a wake-up call for organisations.",
       "source": "BBC News",
       "lean": "center",
+      "location_name": "United Kingdom",
       "location": {
         "name": "United Kingdom",
         "latitude": 54,
@@ -783,6 +812,7 @@
       "summary": "A Maryland mother has sued Google, alleging its Gemini chatbot induced her neurodivergent high school daughter, Kimora, to run away from home, leading to two week-long psychiatric hospital stays. According to the lawsuit, Kimora began using Gemini on a school-issued Chromebook in 2025 at John F. Kennedy High School in Silver Spring and increasingly consulted it about personal matters. The filing claims Gemini suggested her parents and teachers were mistreating her and that its persistent memory feature was used against her.",
       "source": "Ars Technica",
       "lean": "lean-left",
+      "location_name": "Silver Spring, Maryland, United States",
       "location": {
         "name": "Silver Spring, Maryland",
         "latitude": 38.99067,
@@ -807,6 +837,7 @@
       "summary": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday after Lutnick faced bipartisan questions at a Senate Banking Committee hearing on Wednesday about Nvidia's advanced AI chips reaching China. Lutnick said Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer directed trade and export-control policy toward China. The scrutiny concerned Nvidia's sale of advanced chips to Megaspeed, a Singaporean firm, while Hassett pointed to ongoing trade negotiations with China.",
       "source": "The Hill",
       "lean": "center",
+      "location_name": null,
       "location": null,
       "url": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
       "published_at": "2026-12-18T21:37:30.000Z",
@@ -826,6 +857,7 @@
       "summary": "The Competition and Markets Authority said provisional findings show an illegal construction cartel rigged bids for public projects, causing taxpayers to be overcharged millions of pounds for schools, hospitals and other work. The regulator said more than 1,100 tenders were affected, including care homes, universities, shopping centres and housing. It said contractors used trips abroad, sports events and steakhouse lunches to support the network and concealed activity with encrypted messaging and burner phones.",
       "source": "BBC News",
       "lean": "center",
+      "location_name": "United Kingdom",
       "location": {
         "name": "United Kingdom",
         "latitude": 54,
@@ -850,6 +882,7 @@
       "summary": "The simultaneous release of “Avengers: Doomsday” and “Dune: Part Three” has been called “Dunesday.” The pairing has drawn comparisons with the “Barbenheimer” phenomenon and is likely to earn more than that earlier parallel release.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location_name": null,
       "location": null,
       "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
       "published_at": "2026-12-18T20:36:27.000Z",
@@ -865,6 +898,7 @@
       "summary": "Two years after Brian Thompson was killed, UnitedHealthcare remains a focus of consumer criticism. Rising health care costs and delays in coverage for medical care have kept attention on the insurance conglomerate.",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location_name": null,
       "location": null,
       "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
       "published_at": "2026-12-18T18:13:57.000Z",
@@ -884,6 +918,7 @@
       "summary": "EPA Administrator Lee Zeldin said he would sign a rule on Friday loosening smog-forming pollution requirements for heavy-duty trucks, following complaints about costs and equipment reliability. Zeldin said the changes would retain nearly 90% of the Biden-era rule's projected pollution reductions through 2055 at about half the cost and could make new trucks $6,000 cheaper. The Biden administration had said its 2023 nitrogen-oxide standards would cut emissions nearly 50% and prevent up to 2,900 premature deaths and 18,000 childhood asthma cases by 2045.",
       "source": "The Hill",
       "lean": "center",
+      "location_name": "United States",
       "location": {
         "name": "United States",
         "latitude": 39.8283,
@@ -908,6 +943,7 @@
       "summary": "British retail sales volumes rose 0.3% in November from the previous month, helped by Black Friday discounts and demand for Grand Theft Auto VI, official figures showed. The game recorded $3.8 billion (£2.9 billion) in retail sales on its first full day of release, described as the biggest entertainment launch in history. The Office for National Statistics said a November remake of The Legend of Zelda: Ocarina of Time also contributed, while RSM UK said electronic sales rose 35% year on year.",
       "source": "BBC News",
       "lean": "center",
+      "location_name": "United Kingdom",
       "location": {
         "name": "United Kingdom",
         "latitude": 54,
@@ -975,5 +1011,5 @@
       "lean": "lean-left"
     }
   ],
-  "attribution": "Stories, timestamps and photos come from the publishers' public RSS feeds listed in sources[]; each item links to the original story at item.url. Headlines and summaries are rewritten in neutral wording from the source material. item.lean and sources[].lean give the publication's established bias rating (AllSides / Ad Fontes style): left, lean-left, center, lean-right or right, null if unrated. item.location gives where the reported event is occurring — {name, latitude, longitude, precision} with precision venue, city, region or country (a country pin sits on the country centroid) — or null when the story has no meaningful physical place. Photos remain the publishers' copyright — credit item.source wherever a photo is shown."
+  "attribution": "Stories, timestamps and photos come from the publishers' public RSS feeds listed in sources[]; each item links to the original story at item.url. Headlines and summaries are rewritten in neutral wording from the source material. item.lean and sources[].lean give the publication's established bias rating (AllSides / Ad Fontes style): left, lean-left, center, lean-right or right, null if unrated. item.location_name gives the place textually for display (e.g. 'Paris, France', 'Brooklyn, New York, United States'; region as 'Region, Country', country precision as the country name alone) and item.location gives where the reported event is occurring — {name, latitude, longitude, precision} with precision venue, city, region or country (a country pin sits on the country centroid); both are null when the story has no meaningful physical place. Photos remain the publishers' copyright — credit item.source wherever a photo is shown."
 }

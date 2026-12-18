@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-18T00:46:32.377Z",
+  "generated_at": "2026-12-18T03:46:31.620Z",
   "edition_date": "2026-12-17",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-18T00:46:28.921Z",
+  "edition_as_of": "2026-12-18T03:46:28.242Z",
   "story_count": 36,
-  "lead_story_id": "top-1-howard-lutnick-faces-senate-questioning-about-nvidia-and",
+  "lead_story_id": "top-1-senators-question-howard-lutnick-on-nvidia-chips-and",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-house-of-lords-to-be-scrapped-in-burnham",
-        "top-3-dan-bishop-resigns-from-us-attorney-role-in",
-        "top-4-former-cia-officer-shares-nyc-subway-safety-advice",
-        "top-5-trump-faces-republican-pushback-as-lawmakers-override-epstein",
-        "top-6-the-eu-fines-tiktok-2-billion-over-its"
+        "top-2-house-of-lords-to-be-abolished-in-burnham",
+        "top-3-massie-cites-laken-riley-act-in-defending-his",
+        "top-4-report-details-assaults-and-death-threats-against-conservative",
+        "top-5-republicans-override-epstein-bill-veto-and-question-lutnick",
+        "top-6-eu-fines-tiktok-2-billion-over-design-regulators"
       ]
     },
     {
@@ -68,11 +68,11 @@
       "story_count": 6,
       "story_ids": [
         "us-1-new-epstein-files-bill-becomes-law-after-us",
-        "us-2-trump-faces-grievances-from-republicans",
-        "us-3-texas-republican-calls-for-firing-of-pentagon-s",
-        "us-4-poll-voters-see-cyberattacks-as-greatest-threat-to",
-        "us-5-office-of-congressional-conduct-finds-no-issues-with",
-        "us-6-analysis-trump-faces-congressional-challenges-in-preview-of"
+        "us-2-california-church-leader-spent-2-million-in-donations",
+        "us-3-us-records-first-net-migration-loss-since-1954",
+        "us-4-analysis-trump-faces-increased-scrutiny-from-congress-in",
+        "us-5-conservatives-at-turning-point-gathering-say-they-are",
+        "us-6-americans-more-likely-to-turn-to-doctors-than"
       ]
     },
     {
@@ -81,11 +81,11 @@
       "story_count": 6,
       "story_ids": [
         "world-1-egypt-to-train-new-police-force-in-gaza",
-        "world-2-pentagon-preparing-to-send-hundreds-of-us-troops",
-        "world-3-sara-duterte-ousted-as-philippines-vice-president-and",
-        "world-4-israeli-police-use-water-cannons-on-protesters-as",
+        "world-2-washington-increases-high-level-planning-for-possible-military",
+        "world-3-lukashenko-says-he-would-fire-russian-oreshnik-missile",
+        "world-4-us-commerce-secretary-rejects-blame-for-nvidia-chips",
         "world-5-museveni-s-son-calls-for-repeal-of-uganda",
-        "world-6-palestinians-and-israeli-peace-groups-criticise-israel-s"
+        "world-6-pentagon-to-send-hundreds-of-us-troops-to"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-asa-tribe-scores-56-on-test-debut-for",
-        "sports-2-manchester-city-to-face-everton-liverpool-to-face",
-        "sports-3-10-years-of-kyle-shanahan-john-lynch-brock",
-        "sports-4-third-seed-gerwyn-price-knocked-out-of-pdc",
-        "sports-5-los-angeles-chargers-look-to-maintain-offensive-form",
-        "sports-6-vrancken-s-hearts-secure-conference-league-play-off"
+        "sports-1-how-debutant-asa-tribe-seized-the-day-in",
+        "sports-2-manchester-city-to-face-everton-liverpool-to-play",
+        "sports-3-judge-grants-temporary-restraining-order-to-castellanos-clearing",
+        "sports-4-third-seed-gerwyn-price-knocked-out-of-world",
+        "sports-5-sportsbooks-face-uncertainty-over-castellanos-eligibility-and-texas",
+        "sports-6-vrancken-s-hearts-secure-landmark-win-to-reach"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-hacking-surge-hits-government-services-and-major-brands",
-        "tech-2-openai-reportedly-delays-smart-speaker-release",
-        "tech-3-chinese-ai-companies-concerned-about-being-cut-off",
-        "tech-4-amazon-and-walmart-compete-on-faster-delivery",
+        "tech-1-anthropic-publishes-hundreds-of-potential-biological-discoveries-generated",
+        "tech-2-openai-reportedly-delays-smart-speaker",
+        "tech-3-crypto-thefts-rise-past-9bn-to-record-high",
+        "tech-4-cut-off-from-nvidia-china-s-ai-companies",
         "tech-5-physicists-create-nanoscale-christmas-tree-from-39-carbon",
-        "tech-6-lutnick-rejects-blame-for-nvidia-chip-smuggling-and"
+        "tech-6-cyber-attacks-increase-in-past-two-months-amid"
       ]
     },
     {
@@ -119,114 +119,114 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-michigan-passes-bill-requiring-politicians-to-disclose-payments",
+        "business-1-japan-says-its-deflationary-period-is-over",
         "business-2-why-some-cyclists-run-red-lights-and-what",
         "business-3-kelly-and-ossoff-introduce-bill-to-ban-stock",
-        "business-4-at-t-to-pay-59-million-to-states",
-        "business-5-stocks-rally-after-weeks-of-steep-losses",
-        "business-6-epstein-victims-sue-justice-department-to-slow-release"
+        "business-4-elizabeth-holmes-files-motion-to-vacate-theranos-fraud",
+        "business-5-at-t-agrees-59-million-settlement-with-states",
+        "business-6-michigan-passes-bill-requiring-politicians-to-disclose-payments"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-howard-lutnick-faces-senate-questioning-about-nvidia-and",
+      "id": "top-1-senators-question-howard-lutnick-on-nvidia-chips-and",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Howard Lutnick Faces Senate Questioning About Nvidia and Jensen Huang",
-      "summary": "Commerce Secretary Howard Lutnick faced questioning from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+      "headline": "Senators question Howard Lutnick on Nvidia, chips and China",
+      "summary": "Commerce Secretary Howard Lutnick faced questioning from the Senate on Thursday. Senators asked about his treatment of Nvidia and technology sales overseen by his department.",
       "source": "The New York Times",
       "lean": "lean-left",
       "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
       "published_at": "2026-12-17T23:09:06.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-mediumSquareAt3X.jpg",
-        "alt": "Howard Lutnick Faces Senate Questioning About Nvidia and Jensen Huang",
+        "alt": "Senators question Howard Lutnick on Nvidia, chips and China",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-house-of-lords-to-be-scrapped-in-burnham",
+      "id": "top-2-house-of-lords-to-be-abolished-in-burnham",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "summary": "Prime Minister Andy Burnham has promised to abolish the House of Lords and replace it with an indirectly elected senate of nations and regions under a 10-year plan. He said he wants to legislate in this parliament so the senate can be voted in at the next election. Buckingham Palace said it was seeking assurances that the Upper Chamber's experience and legislative scrutiny would be safeguarded, and Burnham said he was confident he could address its concerns.",
+      "headline": "House of Lords to be abolished in Burnham's 10-year plan as Palace seeks assurances on details",
+      "summary": "Andy Burnham has promised to abolish the House of Lords and replace it with an indirectly elected senate of nations and regions as part of a 10-year plan. He said he wants to legislate in this parliament so the senate can be voted in at the next election. Buckingham Palace is seeking assurances that the Upper Chamber's experience and legislative scrutiny will be safeguarded. Burnham said he is confident he can address those concerns.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T20:47:12.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-        "alt": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+        "alt": "House of Lords to be abolished in Burnham's 10-year plan as Palace seeks assurances on details",
         "credit": "BBC News"
       }
     },
     {
-      "id": "top-3-dan-bishop-resigns-from-us-attorney-role-in",
+      "id": "top-3-massie-cites-laken-riley-act-in-defending-his",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
-      "summary": "Dan Bishop announced Thursday he is stepping down as United States Attorney for the Middle District of North Carolina after more than a year in the role, without giving a reason. Bishop, who previously served three terms in Congress, oversaw investigations into President Trump's unsubstantiated 2020 election fraud claims. Matthew Ellis will serve as acting U.S. attorney, according to the U.S. Attorney's Office. Senator Thom Tillis said Bishop resigned 'because he is an honorable man.'",
+      "headline": "Massie cites Laken Riley Act in defending his Epstein bill",
+      "summary": "Rep. Thomas Massie said Thursday the Epstein Files Transparency Act II was modeled after the Laken Riley Act, which President Trump signed last year. Massie said the new law gives state attorneys general access to Justice Department files on Jeffrey Epstein to prosecute crimes in state court. He argued both laws let state attorneys general bring cases against the federal government and questioned why Trump supported one but vetoed the other. Congress overrode the veto, with six Republicans siding with Trump.",
       "source": "The Hill",
       "lean": "center",
-      "url": "https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/",
-      "published_at": "2026-12-18T00:35:11.000Z",
+      "url": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/",
+      "published_at": "2026-12-18T02:13:12.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2025/02/bishopdan_022525gn01_w.jpg?w=900",
-        "alt": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2025/01/Zoom-In-Trump_012925_Evan-Vucci.jpg?w=900",
+        "alt": "Massie cites Laken Riley Act in defending his Epstein bill",
         "credit": "The Hill"
       }
     },
     {
-      "id": "top-4-former-cia-officer-shares-nyc-subway-safety-advice",
+      "id": "top-4-report-details-assaults-and-death-threats-against-conservative",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "Former CIA officer shares NYC subway safety advice after fatal attack on Brooklyn chef Jacky Liang",
-      "summary": "Former CIA and State Department officer Matt Osborne has urged New York City subway riders to focus on 'awareness, not fear' after the fatal attack on Brooklyn chef Jie Cai 'Jacky' Liang, who died on Dec. 4. Osborne, now a certified instructor with the United States Concealed Carry Association, advised standing back from tracks, identifying exits and officers, and keeping at least one earbud out. He also questioned whether pledges on turnstile funding and extra deployments would be enough.",
+      "headline": "Report details assaults and death threats against conservative students on US college campuses",
+      "summary": "Young America's Foundation compiled 12 incidents in its annual \"Dirty Dozen\" report on hostility toward conservative students on US campuses in 2026. It cites death threats invoking Charlie Kirk's assassination, physical assaults and vandalism of a 9/11 memorial, and accuses administrators of failing to protect students' free speech rights. Examples include FBI-investigated threats at the University of Alabama and assault charges at the University of Michigan. Coordinator Rob Tandy said hostility increased after Kirk's assassination, without providing figures.",
       "source": "Fox News",
       "lean": "right",
-      "url": "https://www.foxnews.com/us/former-cia-officer-shares-nyc-subway-safety-playbook-fatal-attack-brooklyn-chef-jacky-liang",
-      "published_at": "2026-12-18T00:33:24.000Z",
+      "url": "https://www.foxnews.com/politics/exclusive-report-details-assaults-death-threats-conservative-students-us-college-campuses",
+      "published_at": "2026-12-18T02:44:20.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/nyc-subway-police-presence.jpg?ve=1&tl=1",
-        "alt": "Former CIA officer shares NYC subway safety advice after fatal attack on Brooklyn chef Jacky Liang",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/YAF-Dirty-Dozen-report.jpg?ve=1&tl=1",
+        "alt": "Report details assaults and death threats against conservative students on US college campuses",
         "credit": "Fox News"
       }
     },
     {
-      "id": "top-5-trump-faces-republican-pushback-as-lawmakers-override-epstein",
+      "id": "top-5-republicans-override-epstein-bill-veto-and-question-lutnick",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
-      "headline": "Trump faces Republican pushback as lawmakers override Epstein bill veto and question Lutnick",
-      "summary": "Lawmakers overrode President Trump's veto of an Epstein bill, questioned Commerce Secretary Lutnick, and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.",
+      "headline": "Republicans override Epstein bill veto and question Lutnick",
+      "summary": "Lawmakers overrode a veto, questioned the president's commerce secretary and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.",
       "source": "The New York Times",
       "lean": "lean-left",
       "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
       "published_at": "2026-12-17T22:37:50.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-trump-epstein-bvqg/17dc-trump-epstein-bvqg-mediumSquareAt3X.jpg",
-        "alt": "Trump faces Republican pushback as lawmakers override Epstein bill veto and question Lutnick",
+        "alt": "Republicans override Epstein bill veto and question Lutnick",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-6-the-eu-fines-tiktok-2-billion-over-its",
+      "id": "top-6-eu-fines-tiktok-2-billion-over-design-regulators",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 5,
       "role": "card",
-      "headline": "The EU fines TikTok $2 billion over its 'addictive' design",
-      "summary": "European Union digital regulators fined TikTok a record 1.9 billion euros ($2 billion) on Thursday over its design and demanded changes including removing infinite scroll and autoplay. The European Commission said its investigation found TikTok neglected to assess serious risks to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults. It said TikTok must add screen-time breaks and prevent minors using the app at night. TikTok said it strongly disagreed and would appeal.",
+      "headline": "EU fines TikTok $2 billion over design regulators called addictive",
+      "summary": "EU regulators fined TikTok a record 1.9 billion euros ($2 billion) on Thursday over its design and demanded changes including removing infinite scroll and autoplay. The European Commission said TikTok neglected to assess serious risks to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults. It said TikTok must disable key features, add screen-time breaks and prevent minors using the app at night. TikTok said it strongly disagreed, would appeal and called the decision political rather than evidence-based.",
       "source": "NPR",
       "lean": "lean-left",
       "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
@@ -240,7 +240,7 @@
       "rank": 0,
       "role": "card",
       "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "summary": "The US Congress has overridden President Donald Trump's veto of a bill forcing the release of more files related to Jeffrey Epstein, immediately enacting it into law. The override, the first of Trump's second term, came less than a day after his veto and passed the House by 415 votes to 5. Trump argued the bill risked victims' privacy and could open officials to legal 'attack.' Attorney General Todd Blanche signalled legal challenges could be mounted to block its implementation.",
+      "summary": "Congress has overridden President Donald Trump's veto of a bill forcing the release of more files related to Jeffrey Epstein, enacting it into law less than a day after the veto. It was the first veto override of Trump's second term, with the House voting 415 to 5; all five opponents were Republicans. Trump argued the bill risked victims' privacy and could open officials to legal attack. Attorney General Todd Blanche signalled legal challenges could be mounted to block implementation.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
@@ -252,93 +252,93 @@
       }
     },
     {
-      "id": "us-2-trump-faces-grievances-from-republicans",
+      "id": "us-2-california-church-leader-spent-2-million-in-donations",
       "category": "us",
       "category_label": "US",
       "rank": 1,
       "role": "card",
-      "headline": "Trump faces grievances from Republicans",
-      "summary": "For years, Republicans have done everything Trump wanted. That is no longer the case.",
+      "headline": "California church leader spent $2 million in donations on himself, US says",
+      "summary": "Federal prosecutors said a Southern California preacher who called himself the New Age Moses spent $2 million in donations on himself. They said he paid for Teslas, Las Vegas hotels and luxury rentals while preaching a modest lifestyle.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans.html",
-      "published_at": "2026-12-17T23:38:16.000Z",
+      "url": "https://www.nytimes.com/2026/12/17/us/huntington-beach-church-fraud.html",
+      "published_at": "2026-12-18T03:20:49.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-onpolitics-newsletter-alt-wcpb/17pol-onpolitics-newsletter-alt-wcpb-mediumSquareAt3X.jpg",
-        "alt": "Trump faces grievances from Republicans",
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-church-wqbh/17xp-church-wqbh-mediumSquareAt3X.jpg",
+        "alt": "California church leader spent $2 million in donations on himself, US says",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-3-texas-republican-calls-for-firing-of-pentagon-s",
+      "id": "us-3-us-records-first-net-migration-loss-since-1954",
       "category": "us",
       "category_label": "US",
       "rank": 2,
       "role": "card",
-      "headline": "Texas Republican calls for firing of Pentagon's No. 3 official",
-      "summary": "Texas Republican Representative Jake Ellzey has called for Pentagon policy chief Elbridge Colby, the department's No. 3 official, to be fired. Ellzey argued Colby had harmed the prospect of world peace more than anyone else in the Trump administration. Republican defense hawks have accused Colby of being disingenuous in testimony, halting U.S. military aid to Ukraine and not sufficiently informing senators in closed-door briefings. Pentagon spokesperson Sean Parnell said the department was grateful to have Colby in its senior leadership.",
-      "source": "The Hill",
-      "lean": "center",
-      "url": "https://thehill.com/newsletters/defense-national-security/6289639-texas-republican-firing-pentagon-elbridge-colby/",
-      "published_at": "2026-12-18T00:30:42.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/04/colbyelbridge_030326gn09_w.jpg?w=900",
-        "alt": "Texas Republican calls for firing of Pentagon's No. 3 official",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "us-4-poll-voters-see-cyberattacks-as-greatest-threat-to",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Poll: Voters see cyberattacks as greatest threat to US stability",
-      "summary": "A poll found 77% of voters say cyberattacks pose a major threat to U.S. stability, the highest share for any threat tested. About two-thirds also rated online misinformation (68%) and political divisions (65%) as major threats, while 60% said the same about Russia. On preparation, 61% said they had enabled two-factor authentication and 52% had changed a password. Fewer reported stockpiling food or water (39%) or withdrawing cash (31%).",
-      "source": "Fox News",
-      "lean": "right",
-      "url": "https://www.foxnews.com/politics/fox-news-poll-voters-see-cyberattacks-greatest-threat-us-stability",
-      "published_at": "2026-12-17T23:00:05.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jensen-huang-december-3-2026.jpg?ve=1&tl=1",
-        "alt": "Poll: Voters see cyberattacks as greatest threat to US stability",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-5-office-of-congressional-conduct-finds-no-issues-with",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Office of Congressional Conduct finds no issues with Ilhan Omar's financial disclosures",
-      "summary": "The House Ethics Committee released an Office of Congressional Conduct conclusion that Representative Ilhan Omar did not report false or incomplete information in her financial disclosures. The office's board voted 5 to 1 in June 2026 to recommend dismissing allegations over sharply increased 2023-2024 valuations of two companies founded by Omar's husband, though the committee said its review is continuing. The office said Omar acknowledged inaccuracies, filed amendments and attributed discrepancies to a third-party tax preparer error.",
+      "headline": "US records first net migration loss since 1954",
+      "summary": "The United States recorded its first net negative migration in over seven decades this year, with more people leaving than entering, according to a Census Bureau report released Thursday. The report said the Trump administration's immigration measures sharply reduced international immigration, leaving population growth dependent on births outnumbering deaths. Twenty-six states had net international migration losses, while the other 24 had lower migration than in the past. Texas grew fastest numerically and Idaho by percentage between 2025 and 2026.",
       "source": "Washington Examiner",
       "lean": "lean-right",
-      "url": "https://www.washingtonexaminer.com/news/house/4838777/office-congressional-conduct-no-issues-ilhan-omar-financial-disclosure-forms/",
-      "published_at": "2026-12-17T23:53:37.000Z",
+      "url": "https://www.washingtonexaminer.com/policy/immigration/4838958/us-first-net-migration-loss-1954/",
+      "published_at": "2026-12-18T03:33:13.000Z",
       "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26220751953838.jpg?w=1024",
-        "alt": "Office of Congressional Conduct finds no issues with Ilhan Omar's financial disclosures",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2024/12/border-crossing.webp?w=1024",
+        "alt": "US records first net migration loss since 1954",
         "credit": "Washington Examiner"
       }
     },
     {
-      "id": "us-6-analysis-trump-faces-congressional-challenges-in-preview-of",
+      "id": "us-4-analysis-trump-faces-increased-scrutiny-from-congress-in",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "Analysis: Trump faces increased scrutiny from Congress in preview of what's to come",
+      "summary": "Anthony Zurcher writes that President Trump received a preview of a more adversarial Congress next month after almost two years of largely friendly Republican oversight. Commerce Secretary Howard Lutnick was questioned by Democrats and Republicans about his handling of advanced computer chip exports. At almost the same time, Congress overrode Trump's veto of a bill to release more Jeffrey Epstein files, with the Senate voting 98 to 1. Both chambers easily surpassed the required two-thirds majority.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T02:38:57.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+        "alt": "Analysis: Trump faces increased scrutiny from Congress in preview of what's to come",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-5-conservatives-at-turning-point-gathering-say-they-are",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Conservatives at Turning Point gathering say they are disappointed with Trump",
+      "summary": "Conservatives at the Turning Point gathering said they were disappointed with President Trump. The first day of the annual convention was intended to focus on uniting Republicans, but took place as Trump was in conflict with his own party over the Epstein files.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
+      "published_at": "2026-12-18T03:01:17.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-tpusa-opening-day-hvpk/17pol-tpusa-opening-day-hvpk-mediumSquareAt3X.jpg",
+        "alt": "Conservatives at Turning Point gathering say they are disappointed with Trump",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-6-americans-more-likely-to-turn-to-doctors-than",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Analysis: Trump faces congressional challenges in preview of what's to come",
-      "summary": "For almost two years, congressional Republicans have advanced President Trump's agenda and provided light oversight of his administration, but he received a preview of a more adversarial Congress next month. Commerce Secretary Howard Lutnick faced questioning from Democrats and Republicans on the Senate Banking Committee over advanced computer chip exports. At almost the same time, Congress overrode Trump's veto of a bill to release more Jeffrey Epstein files. The Senate voted 98 to 1, easily exceeding the required two-thirds majority.",
-      "source": "BBC News",
+      "headline": "Americans more likely to turn to doctors than AI or social media for medical advice, Gallup survey finds",
+      "summary": "A West Health-Gallup survey released Thursday found 88 percent of US adults seek medical advice from their own doctor, while 31 percent use AI tools such as ChatGPT for health questions. Twenty-five percent described the information as very helpful and 65 percent as somewhat helpful. Sixty-nine percent use websites from established medical institutions, compared with 18 percent who use social media. Only 7 percent said they use AI frequently for medical information.",
+      "source": "The Hill",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T00:42:48.000Z",
+      "url": "https://thehill.com/policy/healthcare/6289746-ai-medical-advice-survey/",
+      "published_at": "2026-12-18T01:10:28.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-        "alt": "Analysis: Trump faces congressional challenges in preview of what's to come",
-        "credit": "BBC News"
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/04/GettyImages-1424868032-e1779474283148.jpg?w=900",
+        "alt": "Americans more likely to turn to doctors than AI or social media for medical advice, Gallup survey finds",
+        "credit": "The Hill"
       }
     },
     {
@@ -348,7 +348,7 @@
       "rank": 0,
       "role": "card",
       "headline": "Egypt to train new police force in Gaza after deal with Trump's Board of Peace",
-      "summary": "Donald Trump's Board of Peace and a US-backed Palestinian administration have signed an agreement with Egypt to train a new civilian police force for Gaza, the board said on Thursday. The National Committee for the Administration of Gaza opened recruitment in February, drawing about 2,000 applications within hours. The force is intended to help the new administration establish control, but questions remain over who will serve, how it will operate and what role Hamas might retain.",
+      "summary": "Donald Trump's Board of Peace and the US-backed National Committee for the Administration of Gaza signed an agreement with Egypt on Thursday to train a new civilian police force for Gaza, the board said. The committee, set up to take over administration from Hamas, opened recruitment in February and received about 2,000 applications within hours. Questions remain over who will serve and what role Hamas might retain, although Hamas says it is ready to hand over administration.",
       "source": "The Guardian",
       "lean": "left",
       "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
@@ -360,57 +360,57 @@
       }
     },
     {
-      "id": "world-2-pentagon-preparing-to-send-hundreds-of-us-troops",
+      "id": "world-2-washington-increases-high-level-planning-for-possible-military",
       "category": "world",
       "category_label": "International",
       "rank": 1,
       "role": "card",
-      "headline": "Pentagon preparing to send hundreds of US troops to Guantánamo Bay amid pressure on Cuba",
-      "summary": "The Pentagon is preparing to deploy hundreds of US troops to Guantánamo Bay for training exercises, according to reports. Officials said no operation against Cuba has been ordered, but the exercises are intended in part to show the US could act if Donald Trump gives an order. The move follows months of US sanctions and an indictment of 95-year-old former leader Raúl Castro. Planners are expected to arrive first, and equipment could remain after the exercises.",
+      "headline": "Washington increases high-level planning for possible military operation in Cuba, report says",
+      "summary": "US military officials are conducting high-level planning for a possible operation in Cuba, CNN reported on Thursday, as the Trump administration increases pressure on Havana. Ricky Buria, chief of staff to War Secretary Pete Hegseth, chaired a meeting this week with Southern Command chief Gen. Frank Donovan and Joint Special Operations Command head Lt. Gen. Jonathan Braga. Planning has leaned on special operations forces and follows months of talks with Cuban officials on security, the economy and political change.",
       "source": "Fox News",
       "lean": "right",
-      "url": "https://www.foxnews.com/world/pentagon-poised-send-hundreds-us-troops-guantanamo-bay-rising-cuba-pressure",
-      "published_at": "2026-12-17T23:43:47.000Z",
+      "url": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
+      "published_at": "2026-12-18T02:34:54.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/naval-station-guantanamo-bay.jpg?ve=1&tl=1",
-        "alt": "Pentagon preparing to send hundreds of US troops to Guantánamo Bay amid pressure on Cuba",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/army-uniform.jpg?ve=1&tl=1",
+        "alt": "Washington increases high-level planning for possible military operation in Cuba, report says",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-3-sara-duterte-ousted-as-philippines-vice-president-and",
+      "id": "world-3-lukashenko-says-he-would-fire-russian-oreshnik-missile",
       "category": "world",
       "category_label": "International",
       "rank": 2,
       "role": "card",
-      "headline": "Sara Duterte ousted as Philippines vice-president and banned from holding public office",
-      "summary": "The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from public office after finding her guilty of amassing unexplained wealth. The decision on Thursday affects her plans to run for president in 2028, where she is the frontrunner. She is the first vice-president to be ousted after conviction in an impeachment trial. A replacement is usually nominated by the president from the Senate and House of Representatives and must be confirmed by both chambers.",
-      "source": "BBC News",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T11:20:14.000Z",
+      "headline": "Lukashenko says he would fire Russian Oreshnik missile if NATO attacks, after US envoys' Belarus visit",
+      "summary": "Belarusian President Alexander Lukashenko said on Thursday he would personally press the launch button for Russia's Oreshnik missile system if NATO committed aggression against Belarus or Russia. He said Russian tactical nuclear weapons and the Oreshnik system are stationed in Belarus, and claimed the country has about 100,000 troops and could mobilise up to 700,000. His remarks came a day after US envoys Steve Witkoff and Jared Kushner visited Belarus, where Russia and Ukraine each swapped 502 prisoners of war.",
+      "source": "Fox News",
+      "lean": "right",
+      "url": "https://www.foxnews.com/world/lukashenko-threatens-fire-russian-oreshnik-missile-hours-us-envoys-belarus-exit",
+      "published_at": "2026-12-18T00:57:37.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
-        "alt": "Sara Duterte ousted as Philippines vice-president and banned from holding public office",
-        "credit": "BBC News"
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/07/931/523/Belarus-Prisoners.jpg?ve=1&tl=1",
+        "alt": "Lukashenko says he would fire Russian Oreshnik missile if NATO attacks, after US envoys' Belarus visit",
+        "credit": "Fox News"
       }
     },
     {
-      "id": "world-4-israeli-police-use-water-cannons-on-protesters-as",
+      "id": "world-4-us-commerce-secretary-rejects-blame-for-nvidia-chips",
       "category": "world",
       "category_label": "International",
       "rank": 3,
       "role": "card",
-      "headline": "Israeli police use water cannons on protesters as Netanyahu calls to bring down government",
-      "summary": "Israeli police used water cannons and stun grenades on Thursday to disperse protests blocking the entrance to Jerusalem near the Chords Bridge. Protests took place at 42 locations across Israel, and at least 15 demonstrators were arrested, according to The Jerusalem Post. Former Prime Minister Benjamin Netanyahu condemned the violence and urged supporters to attend a protest in Tel Aviv on Saturday against Gadi Eisenkot's government. National Security Minister Yair Golan blamed Netanyahu, saying the unrest resulted from incitement by Netanyahu and his supporters.",
-      "source": "Fox News",
-      "lean": "right",
-      "url": "https://www.foxnews.com/world/israeli-police-blast-protesters-water-cannons-netanyahu-calls-bring-down-government",
-      "published_at": "2026-12-17T22:21:46.000Z",
+      "headline": "US commerce secretary rejects blame for Nvidia chips going to China in Senate hearing",
+      "summary": "US Commerce Secretary Howard Lutnick rejected blame over smuggling of AI chips into China during a three-hour Senate Banking Committee hearing where he faced calls to resign. He disputed allegations he was too slow to blacklist Megaspeed, a Singaporean company suspected of funnelling Nvidia chips to China, and said he had worked to close loopholes. Lutnick said he expected former Megaspeed head Alice Huang to be charged soon, while Attorney General Todd Blanche gave no indication of pending charges.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T23:22:33.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/gadi-eisenkot-israeli-pm.jpg?ve=1&tl=1",
-        "alt": "Israeli police use water cannons on protesters as Netanyahu calls to bring down government",
-        "credit": "Fox News"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+        "alt": "US commerce secretary rejects blame for Nvidia chips going to China in Senate hearing",
+        "credit": "BBC News"
       }
     },
     {
@@ -420,7 +420,7 @@
       "rank": 4,
       "role": "card",
       "headline": "Museveni's son calls for repeal of Uganda's anti-gay laws",
-      "summary": "Gen Muhoozi Kainerugaba, Uganda's army chief and son of President Yoweri Museveni, has called for repeal of the country's Anti-Homosexuality Act. On X this week, the 52-year-old called it impractical, said Jesus Christ had told him to remove it, and said he would first consult religious leaders. The law, signed in 2023, prescribes the death penalty for 'aggravated homosexuality' and remains in force after a constitutional court challenge was rejected in 2024. Critics said the call reflects Kainerugaba's presidential ambitions.",
+      "summary": "Gen. Muhoozi Kainerugaba, Uganda's army chief and son of President Yoweri Museveni, has called for repeal of the Anti-Homosexuality Act in posts on X this week. The 52-year-old described the law as impractical, said Jesus Christ had told him to remove it and said he would first consult religious leaders, while critics linked the comments to presidential ambitions. The law, signed in 2023 and still in force, prescribes the death penalty for 'aggravated homosexuality'.",
       "source": "The Guardian",
       "lean": "left",
       "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
@@ -432,193 +432,193 @@
       }
     },
     {
-      "id": "world-6-palestinians-and-israeli-peace-groups-criticise-israel-s",
+      "id": "world-6-pentagon-to-send-hundreds-of-us-troops-to",
       "category": "world",
       "category_label": "International",
       "rank": 5,
       "role": "card",
-      "headline": "Palestinians and Israeli peace groups criticise Israel's new government over 3,000 settler homes",
-      "summary": "Palestinians and Israeli peace groups have criticised Israel's new government for allowing plans for more than 3,000 settler homes in the occupied West Bank to advance. Defence Minister Avigdor Lieberman welcomed the Higher Planning Council's steps on Wednesday and said the government was committed to strengthening settlements and meeting residents' housing needs. Prime Minister Gadi Eisenkot's government took office last week and is under pressure to change West Bank policies. Settlements are illegal under international law and widely seen as a major obstacle to peace.",
-      "source": "BBC News",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T15:55:52.000Z",
+      "headline": "Pentagon to send hundreds of US troops to Guantánamo Bay amid pressure on Cuba",
+      "summary": "The Pentagon is preparing to deploy hundreds of US troops to Naval Station Guantánamo Bay in the coming weeks for training exercises, officials said, as President Donald Trump increases pressure on Cuba's leadership. No military operation against Cuba has been ordered, officials said, and the exercises are intended partly to show the US is positioned to act if ordered. The base houses about 3,000 US military personnel, and equipment could be left there after the exercises for a future mission.",
+      "source": "Fox News",
+      "lean": "right",
+      "url": "https://www.foxnews.com/world/pentagon-poised-send-hundreds-us-troops-guantanamo-bay-rising-cuba-pressure",
+      "published_at": "2026-12-17T23:43:47.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
-        "alt": "Palestinians and Israeli peace groups criticise Israel's new government over 3,000 settler homes",
-        "credit": "BBC News"
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/naval-station-guantanamo-bay.jpg?ve=1&tl=1",
+        "alt": "Pentagon to send hundreds of US troops to Guantánamo Bay amid pressure on Cuba",
+        "credit": "Fox News"
       }
     },
     {
-      "id": "sports-1-asa-tribe-scores-56-on-test-debut-for",
+      "id": "sports-1-how-debutant-asa-tribe-seized-the-day-in",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Asa Tribe scores 56 on Test debut for England in Johannesburg",
-      "summary": "Asa Tribe scored 56 on his Test debut for England against South Africa in Johannesburg, little more than 24 hours after being outside the squad. The 22-year-old was a late call-up for the injured Ben McKinney and was then selected to replace the ill Jamie Smith. He was hit on the shoulder by his first delivery from Anrich Nortje. England reached 342-9, after an opening stand of 173.",
+      "headline": "How debutant Asa Tribe seized the day in the Bullring",
+      "summary": "Asa Tribe scored 56 on his Test debut for England against South Africa in Johannesburg, little more than 24 hours after being outside the squad. The 22-year-old was a late call-up for the injured Ben McKinney and then replaced the ill Jamie Smith in the team for the first Test. His innings came after an England opening stand of 173, with the team reaching 342-9, and his first delivery from Anrich Nortje hit him on the shoulder.",
       "source": "BBC Sport",
       "lean": "center",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T19:32:40.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/16c2/live/10ef85a0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
-        "alt": "Asa Tribe scores 56 on Test debut for England in Johannesburg",
+        "alt": "How debutant Asa Tribe seized the day in the Bullring",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-manchester-city-to-face-everton-liverpool-to-face",
+      "id": "sports-2-manchester-city-to-face-everton-liverpool-to-play",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Manchester City to face Everton, Liverpool to face Crystal Palace in EFL Cup semi-finals",
-      "summary": "Holders Manchester City will face Everton in the Carabao Cup semi-finals, while Liverpool will play Crystal Palace in the other two-legged tie. City beat Bradford 5-0 on Tuesday and Everton defeated Fleetwood 4-0 on Thursday to reach the last four. Liverpool beat Bournemouth 4-2, and Crystal Palace reached the semi-finals for the first time since 2012 with a 1-0 win over Sunderland. The draw creates the possibility of a Liverpool-Everton final, the first all-Merseyside major cup final since 1989.",
+      "headline": "Manchester City to face Everton, Liverpool to play Crystal Palace in EFL Cup semi-finals",
+      "summary": "Holders Manchester City will face Everton in the Carabao Cup semi-finals, while Liverpool will play Crystal Palace in the other two-legged tie. City beat Bradford 5-0 on Tuesday and Everton defeated Fleetwood 4-0 on Thursday, while Liverpool beat Bournemouth 4-2 and Palace won 1-0 against Sunderland. The draw creates the possibility of an all-Merseyside final between Liverpool and Everton, which would be the first in a major cup competition since the 1989 FA Cup final.",
       "source": "BBC Sport",
       "lean": "center",
       "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T22:30:26.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg",
-        "alt": "Manchester City to face Everton, Liverpool to face Crystal Palace in EFL Cup semi-finals",
+        "alt": "Manchester City to face Everton, Liverpool to play Crystal Palace in EFL Cup semi-finals",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-3-10-years-of-kyle-shanahan-john-lynch-brock",
+      "id": "sports-3-judge-grants-temporary-restraining-order-to-castellanos-clearing",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "10 years of Kyle Shanahan: John Lynch, Brock Purdy and others share memories from his 49ers tenure",
-      "summary": "Kyle Shanahan is in his 10th season as San Francisco 49ers head coach, and 10 players and staffers shared memories from his tenure. He recently passed Bill Walsh for the second-most wins in franchise history, reaching 103 against the Rams on 13 December. Shanahan has yet to win AP Coach of the Year or the Lombardi Trophy, and needs six more victories to pass George Seifert as the franchise's winningest coach.",
+      "headline": "Judge grants temporary restraining order to Castellanos, clearing Texas Tech QB to play in CFP",
+      "summary": "A Texas judge granted Texas Tech quarterback Thomas Castellanos a temporary restraining order on Thursday night, clearing him to play in the College Football Playoff. Judge John Grace issued the order after an emergency hearing lasting more than two hours, making Castellanos eligible for Saturday's first-round game against Miami and any remaining playoff games. His attorneys argued he had been unfairly deemed ineligible as a member of the Class of 2022 under the NCAA's revamped eligibility rule.",
       "source": "ESPN",
       "lean": "center",
-      "url": "https://www.espn.com/nfl/story/_/id/50799583/san-francisco-49ers-kyle-shanahan-10-years-anecdotes",
-      "published_at": "2026-12-18T00:30:57.000Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+      "published_at": "2026-12-18T03:30:35.000Z",
       "image": null
     },
     {
-      "id": "sports-4-third-seed-gerwyn-price-knocked-out-of-pdc",
+      "id": "sports-4-third-seed-gerwyn-price-knocked-out-of-world",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "Third seed Gerwyn Price knocked out of PDC World Championship",
-      "summary": "Third seed Gerwyn Price lost 3-2 to Australian Raymond Smith in the opening round of the PDC World Championship. Price, the 2021 champion, had won the Grand Slam in late November to end a four-year wait for a major PDC title. He claimed the first set with a 167 checkout but lost the second in a decider after going six darts into a perfect leg. He regained the lead in the third set, where both players struggled for fluency.",
+      "headline": "Third seed Gerwyn Price knocked out of World Championship",
+      "summary": "Third seed Gerwyn Price lost 3-2 to Australian Raymond Smith in the opening round of the PDC World Championship. Price, the 2021 world champion, won the first set with a 167 checkout but could not build momentum and lost the second set in a decider before regaining the lead in the third. He had won the Grand Slam at the end of November to end a four-year wait for a major PDC title.",
       "source": "BBC Sport",
       "lean": "center",
       "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T23:16:12.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a7bc/live/0439ddc0-fa68-11f1-857b-116d6e26972c.jpg",
-        "alt": "Third seed Gerwyn Price knocked out of PDC World Championship",
+        "alt": "Third seed Gerwyn Price knocked out of World Championship",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-5-los-angeles-chargers-look-to-maintain-offensive-form",
+      "id": "sports-5-sportsbooks-face-uncertainty-over-castellanos-eligibility-and-texas",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Los Angeles Chargers look to maintain offensive form under Shane Day after Mike McDaniel firing",
-      "summary": "Shane Day led the one-win Los Angeles Chargers' offense to a season-high 41 points against the Las Vegas Raiders in his debut as interim offensive coordinator and playcaller. Day took over after Mike McDaniel was fired and simplified McDaniel's offense, beginning with a highlight reel of its best plays. The Chargers next play the San Francisco 49ers on Thursday. McDaniel was hired to improve quarterback Justin Herbert and an offense that reached the playoffs in 2024 and 2025 after back-to-back 11-6 seasons.",
+      "headline": "Sportsbooks face uncertainty over Castellanos eligibility and Texas Tech bets",
+      "summary": "Thomas Castellanos's eligibility dispute has created uncertainty for sportsbooks over betting lines and futures bets involving Texas Tech and Miami. After a Kentucky judge ruled on Tuesday that the Texas Tech quarterback was ineligible in his fifth year, the spread reached +9.5 before settling at +8.5 on Thursday afternoon at DraftKings. Castellanos has sued the NCAA, while the College Football Playoff would require Texas Tech to forfeit if it chose to play him.",
       "source": "ESPN",
       "lean": "center",
-      "url": "https://www.espn.com/nfl/story/_/id/50800762/los-angeles-chargers-justin-herbert-shane-day-first-game",
-      "published_at": "2026-12-18T00:30:57.000Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50812306/texas-tech-miami-cfp-forfeit-betting-sportsbooks",
+      "published_at": "2026-12-18T03:30:35.000Z",
       "image": null
     },
     {
-      "id": "sports-6-vrancken-s-hearts-secure-conference-league-play-off",
+      "id": "sports-6-vrancken-s-hearts-secure-landmark-win-to-reach",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Vrancken's Hearts secure Conference League play-off place with win over Pafos",
-      "summary": "Hearts secured a Conference League play-off tie in February with a 2-0 victory over Pafos in Cyprus. Wouter Vrancken's side needed to win and hope results elsewhere favoured them, and Rogers Mato's 86th-minute goal ensured they finished above Mjallby on goals scored. Vrancken said his staff first told players to push for a third goal, then instructed them to control the game when two goals were enough. He praised his players' belief after the result.",
+      "headline": "Vrancken's Hearts secure landmark win to reach Conference League play-off",
+      "summary": "Hearts beat Pafos 2-0 in Cyprus to secure a Conference League play-off tie in February. Rogers Mato's 86th-minute goal ensured Hearts finished above Mjallby on goals scored, after the team had needed both a win and favourable results elsewhere. Head coach Wouter Vrancken said Hearts were briefly told they needed a third goal before learning two would be enough, and praised his players' belief.",
       "source": "BBC Sport",
       "lean": "center",
       "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T23:14:55.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
-        "alt": "Vrancken's Hearts secure Conference League play-off place with win over Pafos",
+        "alt": "Vrancken's Hearts secure landmark win to reach Conference League play-off",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "tech-1-hacking-surge-hits-government-services-and-major-brands",
+      "id": "tech-1-anthropic-publishes-hundreds-of-potential-biological-discoveries-generated",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
-      "headline": "Hacking surge hits government services and major brands in past two months",
-      "summary": "Hacking has increased sharply in the past two months, affecting organisations since the start of November. Targets include the UK Department for Work and Pensions, big brands, travel and transport firms, financial and medical organisations, and cyber-security companies, with varying damage, disruption or data stolen. Podcaster Patrick Gray said he had never seen anything like it in 25 years reporting on cyber security. It comes amid growing fears that more powerful AI systems will strengthen hacking.",
+      "headline": "Anthropic publishes hundreds of potential biological discoveries generated with AI",
+      "summary": "Anthropic has published hundreds of potential biological discoveries generated with the help of its AI model Claude and is offering scientists up to $100m in grants to investigate them. The company said thousands of Claude agents analysed publicly available genomic data over two months and identified tens of thousands of potential discoveries. The unverified findings, spanning microbes to animals, include unconventional genetic codes and natural gene-editing tools that could potentially be developed for medical use.",
       "source": "BBC News",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T00:32:48.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T03:17:44.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-        "alt": "Hacking surge hits government services and major brands in past two months",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+        "alt": "Anthropic publishes hundreds of potential biological discoveries generated with AI",
         "credit": "BBC News"
       }
     },
     {
-      "id": "tech-2-openai-reportedly-delays-smart-speaker-release",
+      "id": "tech-2-openai-reportedly-delays-smart-speaker",
       "category": "tech",
       "category_label": "Tech",
       "rank": 1,
       "role": "card",
-      "headline": "OpenAI reportedly delays smart speaker release",
-      "summary": "OpenAI has delayed the release of its smart speaker, according to The Information, citing an anonymous person with knowledge of the device. The device, rumoured for over a year, is expected to be doughnut-shaped, about the size of a hockey puck, battery-powered and similar to ChatGPT's voice mode with support for more advanced models. It is expected to cost more than $300 and use moving parts of unknown purpose. A release previously expected in February 2027 has been pushed to March or April at the earliest, reportedly because of supply chain complexities.",
+      "headline": "OpenAI reportedly delays smart speaker",
+      "summary": "OpenAI has delayed the release of its smart speaker to March or April at the earliest, according to The Information, which cited a person with knowledge of the device. The report said the delay is connected to supply chain complexities, after an earlier report pointed to February 2027. The device is expected to be doughnut-shaped, about the size of a hockey puck, battery-powered and likely to cost more than $300, according to previous reporting.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
       "published_at": "2026-12-17T21:45:45.000Z",
       "image": {
         "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
-        "alt": "OpenAI reportedly delays smart speaker release",
+        "alt": "OpenAI reportedly delays smart speaker",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-3-chinese-ai-companies-concerned-about-being-cut-off",
+      "id": "tech-3-crypto-thefts-rise-past-9bn-to-record-high",
       "category": "tech",
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "Chinese AI companies concerned about being cut off from Nvidia",
-      "summary": "Businesspeople in China have raised concerns about new US restrictions on chip exports that cut off access to Nvidia. Domestic chip design and manufacture are falling short.",
+      "headline": "Crypto thefts rise past $9bn to record high, researchers say",
+      "summary": "Cryptocurrency thefts more than doubled in 2026 to at least $9bn (£7bn), a record level, according to two market intelligence firms. Part of the total was linked to a $6.3bn heist on the Binance exchange in October, believed to be the biggest crypto hack ever. Chainalysis said hackers linked to North Korea were believed to be behind nearly $8bn stolen across more than 40 attacks, an involvement Pyongyang has repeatedly denied.",
+      "source": "BBC News",
+      "lean": "center",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T02:13:28.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+        "alt": "Crypto thefts rise past $9bn to record high, researchers say",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "tech-4-cut-off-from-nvidia-china-s-ai-companies",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 3,
+      "role": "card",
+      "headline": "Cut off from Nvidia, China's AI companies express concern",
+      "summary": "Businesspeople in China are expressing concern about new U.S. restrictions on exporting chips as the country's AI companies face being cut off from Nvidia. Domestic chip design and manufacture are falling short.",
       "source": "The New York Times",
       "lean": "lean-left",
       "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
       "published_at": "2026-12-17T02:54:58.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg",
-        "alt": "Chinese AI companies concerned about being cut off from Nvidia",
+        "alt": "Cut off from Nvidia, China's AI companies express concern",
         "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "tech-4-amazon-and-walmart-compete-on-faster-delivery",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 3,
-      "role": "card",
-      "headline": "Amazon and Walmart compete on faster delivery",
-      "summary": "Amazon and Walmart are investing billions of dollars to speed up delivery as part of a broader competition for retail dominance, promoting faster services on a wider range of goods during holiday shopping. Amazon ranks first in US online retail with an estimated 40% share, ahead of Walmart at 9%, although Walmart is the country's largest physical retailer. In March, Amazon announced one-hour delivery in hundreds of US cities and towns and three-hour delivery in more than 2,000.",
-      "source": "BBC News",
-      "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T00:02:50.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
-        "alt": "Amazon and Walmart compete on faster delivery",
-        "credit": "BBC News"
       }
     },
     {
@@ -628,7 +628,7 @@
       "rank": 4,
       "role": "card",
       "headline": "Physicists create nanoscale Christmas tree from 39 carbon atoms",
-      "summary": "Physicists have created a Christmas tree-shaped molecule from 39 carbon atoms, naming the structure \"Christmascene\". The idea began a year ago when Joao Henriques and Joaquín Fernández-Rossier at the International Iberian Nanotechnology Laboratory in Portugal designed a Christmas card inspired by nanographenes. Collaborators at TU Dresden, the Max Planck Institute of Microstructure Physics and Empa then synthesized a precursor, deposited it on a metallic nano-surface and heated it in an ultra-high vacuum to form the final molecule.",
+      "summary": "Physicists have created a Christmas tree-shaped molecule from 39 carbon atoms, which they have dubbed 'Christmascene'. The idea began a year ago when researchers at the International Iberian Nanotechnology Laboratory in Portugal designed a Christmas card inspired by nanographenes. Collaborators at TU Dresden, the Max Planck Institute of Microstructure Physics and Empa then synthesized a precursor, deposited it on a metallic nano-surface and heated it in an ultra-high vacuum to form the molecule.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
@@ -640,38 +640,38 @@
       }
     },
     {
-      "id": "tech-6-lutnick-rejects-blame-for-nvidia-chip-smuggling-and",
+      "id": "tech-6-cyber-attacks-increase-in-past-two-months-amid",
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
       "role": "card",
-      "headline": "Lutnick rejects blame for Nvidia chip smuggling and faces calls to resign",
-      "summary": "US Commerce Secretary Howard Lutnick rejected blame over smuggling of advanced AI chips into China during a three-hour Senate Banking Committee hearing where he faced calls to resign. He pushed back on allegations he was too slow to blacklist Megaspeed, a Singaporean company suspected of funnelling Nvidia chips to China, while acknowledging smuggling happens and saying he had worked to close loopholes. Lutnick said he expected former Megaspeed head Alice Huang to be indicted very soon. Attorney General Todd Blanche gave no indication of pending charges.",
+      "headline": "Cyber-attacks increase in past two months amid concerns about AI",
+      "summary": "There has been an increase in hacking in the last two months, affecting organisations since the start of November, including the UK's Department for Work and Pensions. Big brands, travel and transport firms, financial and medical organisations and cyber-security companies have been hit, with varying damage, disruption or data theft. Podcaster Patrick Gray said he had not seen a comparable period in 25 years reporting on cyber security, amid growing fears that more powerful AI systems will increase hacking.",
       "source": "BBC News",
       "lean": "center",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T23:22:33.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:32:48.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-        "alt": "Lutnick rejects blame for Nvidia chip smuggling and faces calls to resign",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+        "alt": "Cyber-attacks increase in past two months amid concerns about AI",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-1-michigan-passes-bill-requiring-politicians-to-disclose-payments",
+      "id": "business-1-japan-says-its-deflationary-period-is-over",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Michigan passes bill requiring politicians to disclose payments to influencers",
-      "summary": "Michigan has passed a bill that would require politicians to disclose payments to influencers. The law would add Michigan to a growing list of states seeking to increase transparency in campaign finance practices on social media.",
+      "headline": "Japan says its deflationary period is over",
+      "summary": "The Bank of Japan raised interest rates on Friday. A sustained wave of higher prices has ended the country's long battle with falling prices.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
-      "published_at": "2026-12-17T21:25:22.000Z",
+      "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+      "published_at": "2026-12-18T03:04:31.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-paid-influence-1-qfvz/17biz-paid-influence-1-qfvz-mediumSquareAt3X.jpg",
-        "alt": "Michigan passes bill requiring politicians to disclose payments to influencers",
+        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18Biz-Japan-BOJ-01-vkgb/18Biz-Japan-BOJ-01-vkgb-mediumSquareAt3X.jpg",
+        "alt": "Japan says its deflationary period is over",
         "credit": "The New York Times"
       }
     },
@@ -682,7 +682,7 @@
       "rank": 1,
       "role": "card",
       "headline": "Why some cyclists run red lights and what could stop them",
-      "summary": "Near a south London junction named by the London Cycling Campaign as the capital's most dangerous for cyclists for the past four years, cyclists were repeatedly seen ignoring a red light at a nearby crossroads. Shanice Khan described it as an everyday occurrence, while other road users, including some cyclists, expressed frustration. An estimated three million bicycle journeys are made in the UK each day, more than half in the capital. Evidence on tackling the issue includes a potential role for behavioural science.",
+      "summary": "At a crossroads near Upper Tooting Road in south London, cyclists were repeatedly seen ignoring red traffic lights, close to a junction named by the London Cycling Campaign as the capital's most dangerous for cyclists. Shanice Khan described it as an everyday occurrence, while other road users expressed frustration. Bicycle journeys are estimated at three million a day in the UK, more than half in London, and evidence including behavioural science is being considered to tackle the problem.",
       "source": "BBC News",
       "lean": "center",
       "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
@@ -700,7 +700,7 @@
       "rank": 2,
       "role": "card",
       "headline": "Kelly and Ossoff introduce bill to ban stock trading by government officials",
-      "summary": "Democratic Senators Mark Kelly and Jon Ossoff have introduced legislation to ban government officials from trading stocks, which Democrats say they will prioritize when they take over Congress in January. Their Restore Trust in Government Act would prohibit members of Congress, the president, vice president, Supreme Court justices, and their spouses and dependent children from owning or trading stocks or cryptocurrency, while exempting diversified mutual funds and exchange-traded funds. The House earlier passed a separate bill, by 296-126, barring stock purchases but allowing officials to retain existing holdings.",
+      "summary": "Democratic Senators Mark Kelly and Jon Ossoff have introduced legislation to ban government officials from owning or trading stocks and cryptocurrency. Their Restore Trust in Government Act would cover members of Congress, the president, vice president and Supreme Court justices, as well as spouses and dependent children, while exempting diversified mutual funds and exchange-traded funds. Democrats say they will prioritize the issue when they take over Congress in January.",
       "source": "The Hill",
       "lean": "center",
       "url": "https://thehill.com/homenews/senate/6289545-kelly-ossoff-stock-trading-ban/",
@@ -712,52 +712,56 @@
       }
     },
     {
-      "id": "business-4-at-t-to-pay-59-million-to-states",
+      "id": "business-4-elizabeth-holmes-files-motion-to-vacate-theranos-fraud",
       "category": "business",
       "category_label": "Business",
       "rank": 3,
       "role": "card",
-      "headline": "AT&T to pay $59 million to states in data breach settlement",
-      "summary": "AT&T has agreed to pay $59 million to settle lawsuits with 43 state attorneys general over accusations it failed to protect customers' personal information in two major data breaches. The lawsuits said more than 70 million records were released, including 39 million Social Security numbers and logs of calls and texts from June 2019 to May 2020. New York's attorney general said AT&T lacked common security enhancements and gave late notice of one breach; AT&T said in 2024 the data did not come from its network.",
+      "headline": "Elizabeth Holmes files motion to vacate Theranos fraud conviction",
+      "summary": "Elizabeth Holmes, who founded the blood-testing start-up Theranos, has filed a motion to vacate her fraud conviction. She was convicted in 2022 of four counts of defrauding investors.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+      "published_at": "2026-12-18T03:32:43.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg",
+        "alt": "Elizabeth Holmes files motion to vacate Theranos fraud conviction",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-5-at-t-agrees-59-million-settlement-with-states",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 4,
+      "role": "card",
+      "headline": "AT&T agrees $59 million settlement with states over data breaches",
+      "summary": "AT&T has agreed to a $59 million settlement with 43 state attorneys general over allegations it failed to protect customers' information following two data breaches. Lawsuits said the breaches released more than 70 million records, including 39 million Social Security numbers and logs of calls and texts. New York's attorney general said AT&T had not implemented commonly used security enhancements or given timely notice of one breach, while AT&T said that the data did not come from its network.",
       "source": "The Hill",
       "lean": "center",
       "url": "https://thehill.com/regulation/court-battles/6289030-att-data-breach-settlement/",
       "published_at": "2026-12-17T21:59:19.000Z",
       "image": {
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25238492454936-e1797543777531.jpg?w=900",
-        "alt": "AT&T to pay $59 million to states in data breach settlement",
+        "alt": "AT&T agrees $59 million settlement with states over data breaches",
         "credit": "The Hill"
       }
     },
     {
-      "id": "business-5-stocks-rally-after-weeks-of-steep-losses",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
-      "role": "card",
-      "headline": "Stocks rally after weeks of steep losses",
-      "summary": "Stocks have rallied after weeks of steep losses. The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
-      "published_at": "2026-12-17T21:13:52.000Z",
-      "image": null
-    },
-    {
-      "id": "business-6-epstein-victims-sue-justice-department-to-slow-release",
+      "id": "business-6-michigan-passes-bill-requiring-politicians-to-disclose-payments",
       "category": "business",
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "Epstein victims sue Justice Department to slow release of more files",
-      "summary": "Victims of Epstein have sued the Justice Department seeking to slow down the release of more files. The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump's veto.",
+      "headline": "Michigan passes bill requiring politicians to disclose payments to influencers",
+      "summary": "Michigan has passed a bill requiring politicians to disclose payments to influencers. The law would add to a growing list of states seeking to increase transparency into campaign finance practices on social media.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
-      "published_at": "2026-12-17T20:30:58.000Z",
+      "url": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
+      "published_at": "2026-12-17T21:25:22.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17epstein-live-lawsuit-topart-fphg/17epstein-live-lawsuit-topart-fphg-mediumSquareAt3X.jpg",
-        "alt": "Epstein victims sue Justice Department to slow release of more files",
+        "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-paid-influence-1-qfvz/17biz-paid-influence-1-qfvz-mediumSquareAt3X.jpg",
+        "alt": "Michigan passes bill requiring politicians to disclose payments to influencers",
         "credit": "The New York Times"
       }
     }

@@ -1,6 +1,6 @@
 {
   "schema": "trending/v1",
-  "generated_at": "2026-12-19T00:41:39Z",
+  "generated_at": "2026-12-19T00:44:14Z",
   "edition_date": "2026-12-18",
   "timezone": "America/Los_Angeles",
   "edition_as_of": "2026-12-19T00:41:36.279Z",
@@ -80,7 +80,7 @@
       "role": "Public TikTok trend tracker"
     }
   ],
-  "attribution": "Video metadata and metrics are as reported by Virlo/Revid at fetch time. Playback uses the official Instagram or TikTok embed for each public video; videos are not downloaded or rehosted. Titles or categories supplied by a tracker may be generic or imperfect, and some highly viewed items may be older than the current edition.",
+  "attribution": "Video metadata and metrics are as reported by Virlo/Revid at fetch time. Playback uses the official Instagram or TikTok embed for each public video; videos are not downloaded or rehosted. Thumbnail cover images are published alongside this file under thumbnails/trending/ and referenced by thumbnail.public_url. Titles or categories supplied by a tracker may be generic or imperfect, and some highly viewed items may be older than the current edition.",
   "videos": [
     {
       "id": "instagram:Dg7_lbrtqw7",
@@ -127,7 +127,7 @@
       "embed_url": "https://www.instagram.com/reel/Dg-gK4itKqL/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dg-gK4itKqL.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnLWdLNGl0S3FM",
         "aspect_ratio": "9:16"
       },
@@ -214,7 +214,7 @@
       "embed_url": "https://www.instagram.com/reel/Dg81W7jkyoL/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dg81W7jkyoL.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnODFXN2preW9M",
         "aspect_ratio": "9:16"
       },
@@ -243,7 +243,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7717374943079583007?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40halina_valynets%2Fvideo%2F7717374943079583007",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7717374943079583007.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTczNzQ5NDMwNzk1ODMwMDc",
         "aspect_ratio": "9:16"
       },
@@ -272,7 +272,7 @@
       "embed_url": "https://www.instagram.com/reel/Dg553lIN2I6/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dg553lIN2I6.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnNTUzbElOMkk2",
         "aspect_ratio": "9:16"
       },
@@ -330,7 +330,7 @@
       "embed_url": "https://www.instagram.com/reel/Dg9UzXNKC9h/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dg9UzXNKC9h.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnOVV6WE5LQzlo",
         "aspect_ratio": "9:16"
       },
@@ -359,7 +359,7 @@
       "embed_url": "https://www.instagram.com/reel/DhDvBS_Idpc/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhDvBS_Idpc.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoRHZCU19JZHBj",
         "aspect_ratio": "9:16"
       },
@@ -388,7 +388,7 @@
       "embed_url": "https://www.instagram.com/reel/Dg6x99WzwX5/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dg6x99WzwX5.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnNng5OVd6d1g1",
         "aspect_ratio": "9:16"
       },
@@ -417,7 +417,7 @@
       "embed_url": "https://www.instagram.com/reel/Dg7vXPoxqel/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dg7vXPoxqel.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnN3ZYUG94cWVs",
         "aspect_ratio": "9:16"
       },
@@ -446,7 +446,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7719669799869107470?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40ms.janetteok%2Fvideo%2F7719669799869107470",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719669799869107470.jpg",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTk2Njk3OTk4NjkxMDc0NzA",
         "aspect_ratio": "9:16"
       },
@@ -475,7 +475,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7719860284050902294?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40daisywilsono%2Fvideo%2F7719860284050902294",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719860284050902294.jpg",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTk4NjAyODQwNTA5MDIyOTQ",
         "aspect_ratio": "9:16"
       },
@@ -504,7 +504,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7719087926948269325?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40mcclimensannita%2Fvideo%2F7719087926948269325",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719087926948269325.webp",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTkwODc5MjY5NDgyNjkzMjU",
         "aspect_ratio": "9:16"
       },
@@ -533,7 +533,7 @@
       "embed_url": "https://www.instagram.com/reel/Dg6zyEDNKXQ/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dg6zyEDNKXQ.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnNnp5RUROS1hR",
         "aspect_ratio": "9:16"
       },
@@ -562,7 +562,7 @@
       "embed_url": "https://www.instagram.com/reel/Dg994xOTnnq/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dg994xOTnnq.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnOTk0eE9Ubm5x",
         "aspect_ratio": "9:16"
       },
@@ -591,7 +591,7 @@
       "embed_url": "https://www.instagram.com/reel/DhDbkzhILk3/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhDbkzhILk3.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoRGJremhJTGsz",
         "aspect_ratio": "9:16"
       },
@@ -620,7 +620,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7718898194826022158?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40mkiatipis%2Fvideo%2F7718898194826022158",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7718898194826022158.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTg4OTgxOTQ4MjYwMjIxNTg",
         "aspect_ratio": "9:16"
       },
@@ -649,7 +649,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7718453646614187294?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40cookwithhali%2Fvideo%2F7718453646614187294",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7718453646614187294.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTg0NTM2NDY2MTQxODcyOTQ",
         "aspect_ratio": "9:16"
       },
@@ -678,7 +678,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7719563792522185997?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40mamadebtslayer%2Fvideo%2F7719563792522185997",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719563792522185997.jpg",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTk1NjM3OTI1MjIxODU5OTc",
         "aspect_ratio": "9:16"
       },
@@ -707,7 +707,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7716757681435938068?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40daigotrend%2Fvideo%2F7716757681435938068",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7716757681435938068.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTY3NTc2ODE0MzU5MzgwNjg",
         "aspect_ratio": "9:16"
       },
@@ -736,7 +736,7 @@
       "embed_url": "https://www.instagram.com/reel/Dg-u1Gpx6l0/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dg-u1Gpx6l0.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnLXUxR3B4Nmww",
         "aspect_ratio": "9:16"
       },
@@ -765,7 +765,7 @@
       "embed_url": "https://www.instagram.com/reel/Dg8mcHlNmyi/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dg8mcHlNmyi.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnOG1jSGxObXlp",
         "aspect_ratio": "9:16"
       },
@@ -794,7 +794,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7718227353310219541?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40extrawindframe%2Fvideo%2F7718227353310219541",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7718227353310219541.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTgyMjczNTMzMTAyMTk1NDE",
         "aspect_ratio": "9:16"
       },
@@ -823,7 +823,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7719653519262862606?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40sarahklait%2Fvideo%2F7719653519262862606",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719653519262862606.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTk2NTM1MTkyNjI4NjI2MDY",
         "aspect_ratio": "9:16"
       },
@@ -852,7 +852,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7711508281142955295?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40probablyprisma%2Fvideo%2F7711508281142955295",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7711508281142955295.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTE1MDgyODExNDI5NTUyOTU",
         "aspect_ratio": "9:16"
       },
@@ -881,7 +881,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7718210924082924813?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40xxx_com558%2Fvideo%2F7718210924082924813",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7718210924082924813.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTgyMTA5MjQwODI5MjQ4MTM",
         "aspect_ratio": "9:16"
       },
@@ -910,7 +910,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7713486626244037940?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40isabella.raso%2Fvideo%2F7713486626244037940",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7713486626244037940.jpg",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTM0ODY2MjYyNDQwMzc5NDA",
         "aspect_ratio": "9:16"
       },
@@ -939,7 +939,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7713389443331132685?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40queenandreale%2Fvideo%2F7713389443331132685",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7713389443331132685.jpg",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTMzODk0NDMzMzExMzI2ODU",
         "aspect_ratio": "9:16"
       },
@@ -968,7 +968,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7716267867079068936?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40pleumschool%2Fvideo%2F7716267867079068936",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7716267867079068936.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTYyNjc4NjcwNzkwNjg5MzY",
         "aspect_ratio": "9:16"
       },
@@ -997,7 +997,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7715359025654746398?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40bdoliver7%2Fvideo%2F7715359025654746398",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7715359025654746398.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTUzNTkwMjU2NTQ3NDYzOTg",
         "aspect_ratio": "9:16"
       },
@@ -1026,7 +1026,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7717694232026189063?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40sebbythesausage%2Fvideo%2F7717694232026189063",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7717694232026189063.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTc2OTQyMzIwMjYxODkwNjM",
         "aspect_ratio": "9:16"
       },
@@ -1055,7 +1055,7 @@
       "embed_url": "https://www.instagram.com/reel/Dgf9UrAo8iD/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dgf9UrAo8iD.jpg",
         "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnZjlVckFvOGlE",
         "aspect_ratio": "9:16"
       },
@@ -1084,7 +1084,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7718569274683493638?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40camidalp%2Fvideo%2F7718569274683493638",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7718569274683493638.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTg1NjkyNzQ2ODM0OTM2Mzg",
         "aspect_ratio": "9:16"
       },
@@ -1113,7 +1113,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7717944750300564767?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40luka.maverick%2Fvideo%2F7717944750300564767",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7717944750300564767.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTc5NDQ3NTAzMDA1NjQ3Njc",
         "aspect_ratio": "9:16"
       },
@@ -1142,7 +1142,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7719188248974691598?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40dailyrbxlmail%2Fvideo%2F7719188248974691598",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719188248974691598.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTkxODgyNDg5NzQ2OTE1OTg",
         "aspect_ratio": "9:16"
       },
@@ -1171,7 +1171,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7715995744305532191?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40jaquelinearagonn%2Fvideo%2F7715995744305532191",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7715995744305532191.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTU5OTU3NDQzMDU1MzIxOTE",
         "aspect_ratio": "9:16"
       },
@@ -1200,7 +1200,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7717860836173270286?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40eze.see%2Fvideo%2F7717860836173270286",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7717860836173270286.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTc4NjA4MzYxNzMyNzAyODY",
         "aspect_ratio": "9:16"
       },
@@ -1229,7 +1229,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7719974711383297311?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40dugli8386%2Fvideo%2F7719974711383297311",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719974711383297311.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTk5NzQ3MTEzODMyOTczMTE",
         "aspect_ratio": "9:16"
       },
@@ -1258,7 +1258,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7718627773962652941?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40ariisaysso%2Fvideo%2F7718627773962652941",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7718627773962652941.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTg2Mjc3NzM5NjI2NTI5NDE",
         "aspect_ratio": "9:16"
       },
@@ -1287,7 +1287,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7712481991366642964?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40asep.junaedi58%2Fvideo%2F7712481991366642964",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7712481991366642964.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTI0ODE5OTEzNjY2NDI5NjQ",
         "aspect_ratio": "9:16"
       },
@@ -1316,7 +1316,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7718619261698182414?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40the.wahab.familyy%2Fvideo%2F7718619261698182414",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7718619261698182414.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTg2MTkyNjE2OTgxODI0MTQ",
         "aspect_ratio": "9:16"
       },
@@ -1345,7 +1345,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7717130237296807199?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40bleacherreport%2Fvideo%2F7717130237296807199",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7717130237296807199.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTcxMzAyMzcyOTY4MDcxOTk",
         "aspect_ratio": "9:16"
       },
@@ -1374,7 +1374,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7717442881979485454?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40mmmdidju%2Fvideo%2F7717442881979485454",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7717442881979485454.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTc0NDI4ODE5Nzk0ODU0NTQ",
         "aspect_ratio": "9:16"
       },
@@ -1403,7 +1403,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7717981143458467103?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40reuters%2Fvideo%2F7717981143458467103",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7717981143458467103.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTc5ODExNDM0NTg0NjcxMDM",
         "aspect_ratio": "9:16"
       },
@@ -1432,7 +1432,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7711373131264445729?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40paramountpicturesuk%2Fvideo%2F7711373131264445729",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7711373131264445729.png",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTEzNzMxMzEyNjQ0NDU3Mjk",
         "aspect_ratio": "9:16"
       },
@@ -1461,7 +1461,7 @@
       "embed_url": "https://www.tiktok.com/player/v1/7719593008529722638?autoplay=1&music_info=1&description=1",
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40twill.3%2Fvideo%2F7719593008529722638",
       "thumbnail": {
-        "public_url": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719593008529722638.jpg",
         "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTk1OTMwMDg1Mjk3MjI2Mzg",
         "aspect_ratio": "9:16"
       },

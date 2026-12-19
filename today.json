@@ -1,6 +1,6 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-18T23:39:43.279Z",
+  "generated_at": "2026-12-19T00:06:41.653Z",
   "edition_date": "2026-12-18",
   "timezone": "America/Los_Angeles",
   "edition_as_of": "2026-12-18T23:09:20.940Z",
@@ -144,7 +144,8 @@
         "name": "Brooklyn, New York",
         "latitude": 40.6501,
         "longitude": -73.94958,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
       "published_at": "2026-12-18T21:22:35.000Z",
@@ -169,7 +170,8 @@
         "name": "New York City",
         "latitude": 40.7128,
         "longitude": -74.006,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T22:41:40.000Z",
@@ -189,8 +191,14 @@
       "summary": "Renewable energy groups allege in court that the Trump administration is reversing some wind projects it claimed to advance and freezing others despite a court order to halt the freeze. The Pentagon said last week 33 proposed projects had moved to Federal Aviation Administration review and 77 others could also advance. The groups said the limited clearances and reopened reviews do not meet the court's requirements. The industry says military national-security review of wind projects has become a chokepoint.",
       "source": "The Hill",
       "lean": "center",
-      "location_name": null,
-      "location": null,
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
       "url": "https://thehill.com/policy/energy-environment/6292079-dod-wind-energy-trump-freeze/",
       "published_at": "2026-12-18T22:36:39.000Z",
       "image": {
@@ -214,7 +222,8 @@
         "name": "Oleshky, Ukraine",
         "latitude": 46.62553,
         "longitude": 32.72426,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://www.foxnews.com/media/exclusive-melania-trump-earns-rare-new-york-times-praise-top-advisor-details-how-shes-redefining-her-role",
       "published_at": "2026-12-18T22:54:43.000Z",
@@ -239,7 +248,8 @@
         "name": "Brooklyn, New York",
         "latitude": 40.6501,
         "longitude": -73.94958,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html",
       "published_at": "2026-12-18T21:41:30.000Z",
@@ -264,7 +274,8 @@
         "name": "Washington, D.C.",
         "latitude": 38.8951,
         "longitude": -77.0364,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
       "published_at": "2026-12-18T15:53:15.000Z",
@@ -285,7 +296,8 @@
         "name": "Texas, United States",
         "latitude": 31.48,
         "longitude": -99.33,
-        "precision": "region"
+        "precision": "region",
+        "basis": "event"
       },
       "url": "https://www.nytimes.com/2026/12/18/us/hinojosa-ice-agent-extradition-alex-pretti.html",
       "published_at": "2026-12-18T22:12:14.000Z",
@@ -305,8 +317,14 @@
       "summary": "Kentucky Governor Andrew Beshear compared ICE-involved shootings with Iran's killing of protesters on his podcast. He said both were wrong and that a government should not kill protesters and then cover up or condone the action. At least 7,007 protesters and children died in Iran during the first 50 days of protests starting December 28, 2025, according to the Human Rights Activists News Agency. The comments by Beshear, considered a potential 2028 Democratic contender, drew swift reaction in Kentucky.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": null,
-      "location": null,
+      "location_name": "Frankfort, Kentucky, United States",
+      "location": {
+        "name": "Frankfort, Kentucky",
+        "latitude": 38.1867,
+        "longitude": -84.8753,
+        "precision": "city",
+        "basis": "institution"
+      },
       "url": "https://www.foxnews.com/politics/potential-2028-dem-compares-ice-involved-shootings-iran-regime-slaughter-protesters",
       "published_at": "2026-12-18T21:49:39.000Z",
       "image": {
@@ -330,7 +348,8 @@
         "name": "California, United States",
         "latitude": 37.2,
         "longitude": -119.61,
-        "precision": "region"
+        "precision": "region",
+        "basis": "event"
       },
       "url": "https://www.washingtonexaminer.com/news/crime/4840086/california-seeks-workaround-state-supreme-court-block-newsom-death-row-commutation/",
       "published_at": "2026-12-18T22:56:26.000Z",
@@ -355,7 +374,8 @@
         "name": "New York City",
         "latitude": 40.7128,
         "longitude": -74.006,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T21:40:14.000Z",
@@ -375,8 +395,14 @@
       "summary": "Representative Hakeem Jeffries, the incoming speaker, said Democrats' first three bills will roll back Medicaid cuts and repeal President Trump's tariffs. He said the third bill will direct Trump to end the Iran war.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": null,
-      "location": null,
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
       "url": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
       "published_at": "2026-12-18T21:37:43.000Z",
       "image": {
@@ -400,7 +426,8 @@
         "name": "Washington, D.C.",
         "latitude": 38.8951,
         "longitude": -77.0364,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
       "published_at": "2026-12-18T22:28:42.000Z",
@@ -425,7 +452,8 @@
         "name": "Malabo, Equatorial Guinea",
         "latitude": 3.75578,
         "longitude": 8.78166,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
       "published_at": "2026-12-18T20:06:26.000Z",
@@ -450,7 +478,8 @@
         "name": "Crimea",
         "latitude": 45.3,
         "longitude": 34.4,
-        "precision": "region"
+        "precision": "region",
+        "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T21:45:15.000Z",
@@ -475,7 +504,8 @@
         "name": "Belarus",
         "latitude": 53,
         "longitude": 28,
-        "precision": "country"
+        "precision": "country",
+        "basis": "event"
       },
       "url": "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal",
       "published_at": "2026-12-18T14:28:07.000Z",
@@ -500,7 +530,8 @@
         "name": "Brooklyn, New York",
         "latitude": 40.6501,
         "longitude": -73.94958,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T19:55:02.000Z",
@@ -520,8 +551,14 @@
       "summary": "Cristian Terheș, a Romanian member of the European Parliament, said Christmas markets across Europe now resemble fortresses, with barriers and armed police. He said the United States and United Kingdom have warned the markets could be targets for terrorist attacks. Terheș argued for more European funds to protect the European Union's external borders, saying stronger borders would make people safer. He referred to a 2016 truck attack at a Berlin Christmas market that killed 11 people.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": null,
-      "location": null,
+      "location_name": "Brussels, Belgium",
+      "location": {
+        "name": "Brussels, Belgium",
+        "latitude": 50.8503,
+        "longitude": 4.3517,
+        "precision": "city",
+        "basis": "institution"
+      },
       "url": "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member",
       "published_at": "2026-12-18T14:06:50.000Z",
       "image": {
@@ -545,7 +582,8 @@
         "name": "Gaza Strip",
         "latitude": 31.42,
         "longitude": 34.35,
-        "precision": "region"
+        "precision": "region",
+        "basis": "event"
       },
       "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
       "published_at": "2026-12-17T21:58:47.000Z",
@@ -570,7 +608,8 @@
         "name": "Johannesburg, South Africa",
         "latitude": -26.2041,
         "longitude": 28.0473,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T19:41:25.000Z",
@@ -595,7 +634,8 @@
         "name": "Newcastle, England",
         "latitude": 54.97328,
         "longitude": -1.61396,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T23:07:20.000Z",
@@ -620,7 +660,8 @@
         "name": "Provo, Utah",
         "latitude": 40.23384,
         "longitude": -111.65853,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://www.espn.com/college-football/story/_/id/50785348/indiana-hoosiers-qb-josh-hoover-cfp",
       "published_at": "2026-12-18T22:39:43.000Z",
@@ -636,8 +677,14 @@
       "summary": "Liverpool midfielder Trey Nyoni, 19, scored his first goal at Anfield in Wednesday's 4-2 Carabao Cup quarter-final win over Bournemouth, running past three players before finishing. Nyoni said he has exceeded his own expectations this season and described the strike as the 'perfect goal'. He is playing with maturity beyond his years under head coach Andoni Iraola. Liverpool must rotate during a busy schedule, but are described as better and more balanced with Nyoni in midfield.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": null,
-      "location": null,
+      "location_name": "Liverpool, England",
+      "location": {
+        "name": "Liverpool, England",
+        "latitude": 53.4084,
+        "longitude": -2.9916,
+        "precision": "city",
+        "basis": "event"
+      },
       "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T17:19:03.000Z",
       "image": {
@@ -661,7 +708,8 @@
         "name": "Texas",
         "latitude": 31.48,
         "longitude": -99.33,
-        "precision": "region"
+        "precision": "region",
+        "basis": "event"
       },
       "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
       "published_at": "2026-12-18T22:54:18.000Z",
@@ -682,7 +730,8 @@
         "name": "United States",
         "latitude": 39.8283,
         "longitude": -98.5795,
-        "precision": "country"
+        "precision": "country",
+        "basis": "event"
       },
       "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T20:14:31.000Z",
@@ -702,8 +751,14 @@
       "summary": "Nvidia's board explained in a letter to Senator Cory Booker why executive Jensen Huang quickly returned to the company. The letter also detailed some of the company's interactions with Trump administration officials.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": null,
-      "location": null,
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
       "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
       "published_at": "2026-12-18T20:11:03.000Z",
       "image": {
@@ -722,8 +777,14 @@
       "summary": "IO Interactive is developing a sequel to its James Bond video game 007 First Light in collaboration with Amazon MGM Studios, chief executive Hakan Abrak said. The first game, starring Patrick Gibson as a young Bond in an origin story, sold five million copies after its May launch and was nominated for game of the year. Abrak said he hoped Gibson would return and that the original sequel story would feature more spectacular action set pieces.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": null,
-      "location": null,
+      "location_name": "Copenhagen, Denmark",
+      "location": {
+        "name": "Copenhagen, Denmark",
+        "latitude": 55.6761,
+        "longitude": 12.5683,
+        "precision": "city",
+        "basis": "organization"
+      },
       "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T18:08:57.000Z",
       "image": {
@@ -747,7 +808,8 @@
         "name": "St. Louis",
         "latitude": 38.62727,
         "longitude": -90.19789,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "published_at": "2026-12-18T22:55:08.000Z",
@@ -767,8 +829,14 @@
       "summary": "CoreWeave's founders built what one called a “hobby” into a network of data centers serving Microsoft, OpenAI, Nvidia and other companies. The company is now described as carrying a large amount of debt, raising questions about whether it could collapse.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": null,
-      "location": null,
+      "location_name": "Livingston, New Jersey, United States",
+      "location": {
+        "name": "Livingston, New Jersey",
+        "latitude": 40.79593,
+        "longitude": -74.31487,
+        "precision": "city",
+        "basis": "organization"
+      },
       "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
       "published_at": "2026-12-18T11:54:02.000Z",
       "image": {
@@ -792,7 +860,8 @@
         "name": "United Kingdom",
         "latitude": 54,
         "longitude": -2.5,
-        "precision": "country"
+        "precision": "country",
+        "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T16:25:48.000Z",
@@ -817,7 +886,8 @@
         "name": "Silver Spring, Maryland",
         "latitude": 38.99067,
         "longitude": -77.02609,
-        "precision": "city"
+        "precision": "city",
+        "basis": "event"
       },
       "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "published_at": "2026-12-18T21:59:31.000Z",
@@ -837,8 +907,14 @@
       "summary": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday after Lutnick faced bipartisan questions at a Senate Banking Committee hearing on Wednesday about Nvidia's advanced AI chips reaching China. Lutnick said Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer directed trade and export-control policy toward China. The scrutiny concerned Nvidia's sale of advanced chips to Megaspeed, a Singaporean firm, while Hassett pointed to ongoing trade negotiations with China.",
       "source": "The Hill",
       "lean": "center",
-      "location_name": null,
-      "location": null,
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
       "url": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
       "published_at": "2026-12-18T21:37:30.000Z",
       "image": {
@@ -862,7 +938,8 @@
         "name": "United Kingdom",
         "latitude": 54,
         "longitude": -2.5,
-        "precision": "country"
+        "precision": "country",
+        "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T12:20:42.000Z",
@@ -882,8 +959,14 @@
       "summary": "The simultaneous release of “Avengers: Doomsday” and “Dune: Part Three” has been called “Dunesday.” The pairing has drawn comparisons with the “Barbenheimer” phenomenon and is likely to earn more than that earlier parallel release.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": null,
-      "location": null,
+      "location_name": "Hollywood, Los Angeles, California, United States",
+      "location": {
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
+        "precision": "city",
+        "basis": "organization"
+      },
       "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
       "published_at": "2026-12-18T20:36:27.000Z",
       "image": null
@@ -898,8 +981,14 @@
       "summary": "Two years after Brian Thompson was killed, UnitedHealthcare remains a focus of consumer criticism. Rising health care costs and delays in coverage for medical care have kept attention on the insurance conglomerate.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": null,
-      "location": null,
+      "location_name": "Minnetonka, Minnesota, United States",
+      "location": {
+        "name": "Minnetonka, Minnesota",
+        "latitude": 44.9133,
+        "longitude": -93.4687,
+        "precision": "city",
+        "basis": "organization"
+      },
       "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
       "published_at": "2026-12-18T18:13:57.000Z",
       "image": {
@@ -923,7 +1012,8 @@
         "name": "United States",
         "latitude": 39.8283,
         "longitude": -98.5795,
-        "precision": "country"
+        "precision": "country",
+        "basis": "event"
       },
       "url": "https://thehill.com/policy/energy-environment/6291023-trump-epa-truck-pollution-rules/",
       "published_at": "2026-12-18T19:09:54.000Z",
@@ -948,7 +1038,8 @@
         "name": "United Kingdom",
         "latitude": 54,
         "longitude": -2.5,
-        "precision": "country"
+        "precision": "country",
+        "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-18T10:28:56.000Z",
@@ -1011,5 +1102,5 @@
       "lean": "lean-left"
     }
   ],
-  "attribution": "Stories, timestamps and photos come from the publishers' public RSS feeds listed in sources[]; each item links to the original story at item.url. Headlines and summaries are rewritten in neutral wording from the source material. item.lean and sources[].lean give the publication's established bias rating (AllSides / Ad Fontes style): left, lean-left, center, lean-right or right, null if unrated. item.location_name gives the place textually for display (e.g. 'Paris, France', 'Brooklyn, New York, United States'; region as 'Region, Country', country precision as the country name alone) and item.location gives where the reported event is occurring — {name, latitude, longitude, precision} with precision venue, city, region or country (a country pin sits on the country centroid); both are null when the story has no meaningful physical place. Photos remain the publishers' copyright — credit item.source wherever a photo is shown."
+  "attribution": "Stories, timestamps and photos come from the publishers' public RSS feeds listed in sources[]; each item links to the original story at item.url. Headlines and summaries are rewritten in neutral wording from the source material. item.lean and sources[].lean give the publication's established bias rating (AllSides / Ad Fontes style): left, lean-left, center, lean-right or right, null if unrated. Every item carries a location: item.location_name gives the place textually for display (e.g. 'Paris, France', 'Brooklyn, New York, United States'; region as 'Region, Country', country precision as the country name alone) and item.location gives {name, latitude, longitude, precision, basis} with precision venue, city, region or country (region/country pins sit on centroids). Neither is ever null: basis 'event' is where the event occurred; when no strong event place exists the closest defensible place is used instead, labeled basis 'affected', 'institution', 'organization', 'market' or 'country-fallback'. Photos remain the publishers' copyright — credit item.source wherever a photo is shown."
 }

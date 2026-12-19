@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-19T06:46:17.985Z",
-  "edition_date": "2026-12-18",
+  "generated_at": "2026-12-19T09:42:17.680Z",
+  "edition_date": "2026-12-19",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-19T06:46:14.443Z",
+  "edition_as_of": "2026-12-19T09:42:14.090Z",
   "story_count": 36,
-  "lead_story_id": "top-1-trump-was-not-the-only-president-jensen-huang",
+  "lead_story_id": "top-1-jensen-huang-pushed-biden-as-well-as-trump",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -56,10 +56,10 @@
       "story_count": 5,
       "story_ids": [
         "top-2-cambridge-chancellor-denies-misconduct-towards-students-after-university",
-        "top-3-ben-sasse-says-college-sports-bill-will-not",
-        "top-4-trump-threatens-to-pull-u-s-troops-from",
+        "top-3-ben-sasse-college-sports-bill-won-t-be",
+        "top-4-mlb-commissioner-rob-manfred-sends-memo-to-clubs",
         "top-5-u-s-adds-dozens-of-companies-to-trade",
-        "top-6-house-ethics-panel-refers-rep-cory-mills-for"
+        "top-6-sir-ranulph-fiennes-sister-in-law-says-power"
       ]
     },
     {
@@ -69,10 +69,10 @@
       "story_ids": [
         "us-1-luigi-mangione-sentenced-to-more-than-35-years",
         "us-2-judge-orders-trump-administration-to-restore-billions-in",
-        "us-3-minnesota-legislature-drops-easter-from-official-calendar-while",
-        "us-4-oklahoma-s-republican-attorney-general-sues-justice-department",
-        "us-5-state-department-moves-to-deport-thousands-of-somali",
-        "us-6-brian-thompson-s-family-addresses-luigi-mangione-in"
+        "us-3-oklahoma-s-gop-attorney-general-sues-doj-over",
+        "us-4-state-department-moves-to-deport-thousands-of-somali",
+        "us-5-brian-thompson-s-family-members-address-luigi-mangione",
+        "us-6-trump-ndaa-needed-to-finish-the-job-in"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-un-warns-equatorial-guinea-could-send-man-deported",
-        "world-2-us-soldier-found-guilty-of-wire-fraud-in",
-        "world-3-trump-administration-imposes-new-round-of-sanctions-on",
-        "world-4-ukraine-strikes-russian-bridge-to-crimea-russia-says",
-        "world-5-release-of-new-epstein-files-faces-uncertain-path",
-        "world-6-egypt-to-train-new-police-force-for-gaza"
+        "world-1-trump-threatens-to-pull-us-troops-from-south",
+        "world-2-chinese-premiere-of-dune-part-three-cancelled",
+        "world-3-equatorial-guinea-could-send-man-deported-by-us",
+        "world-4-us-says-thousands-of-somali-refugees-could-be",
+        "world-5-trump-administration-announces-new-sanctions-targeting-cuba",
+        "world-6-ukraine-strikes-russian-bridge-to-crimea-russia-says"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-england-show-glimpses-of-new-era-on-day",
-        "sports-2-russell-leads-bath-to-record-away-win-at",
-        "sports-3-breaking-down-each-first-round-college-football-playoff",
-        "sports-4-van-gerwen-through-and-coates-beats-wright",
+        "sports-1-muller-helps-vancouver-whitecaps-win-first-mls-cup",
+        "sports-2-breaking-down-each-first-round-college-football-playoff",
+        "sports-3-russell-leads-bath-to-record-away-win-at",
+        "sports-4-fernandez-v-cherki-man-city-s-revolving-door",
         "sports-5-byu-ends-indiana-s-title-defense-secures-date",
-        "sports-6-cignetti-laments-goal-line-sequence-on-opening-drive"
+        "sports-6-cignetti-reflects-on-goal-line-sequence-in-indiana"
       ]
     },
     {
@@ -107,11 +107,11 @@
       "story_count": 6,
       "story_ids": [
         "tech-1-nvidia-s-board-tells-congress-it-had-to",
-        "tech-2-james-bond-game-sequel-to-007-first-light",
+        "tech-2-007-will-return-james-bond-game-sequel-in",
         "tech-3-chemists-turn-carbon-dioxide-from-the-air-into",
-        "tech-4-coreweave-supports-the-a-i-boom-while-carrying",
-        "tech-5-pbs-station-learned-important-lessons-after-losing-access",
-        "tech-6-uk-cyber-attack-reports-set-to-reach-record"
+        "tech-4-coreweave-data-centers-support-the-a-i-boom",
+        "tech-5-pbs-station-recovers-access-to-50tb-of-data",
+        "tech-6-cyber-attacks-surge-as-u-k-reports-approach"
       ]
     },
     {
@@ -120,23 +120,23 @@
       "story_count": 6,
       "story_ids": [
         "business-1-f-a-a-officials-privately-push-for-a",
-        "business-2-commerce-department-adds-dozens-of-foreign-firms-including",
-        "business-3-regulator-says-cartel-of-building-firms-overcharged-for",
-        "business-4-trump-economic-adviser-says-lutnick-spoke-truthfully-for",
-        "business-5-grand-theft-auto-vi-demand-helps-drive-up",
+        "business-2-commerce-department-blacklists-dozens-of-foreign-firms-including",
+        "business-3-regulator-says-building-firms-cartel-overcharged-for-schools",
+        "business-4-trump-economic-adviser-lutnick-spoke-truthfully-for-himself",
+        "business-5-demand-for-grand-theft-auto-vi-drives-up",
         "business-6-trump-administration-loosens-truck-pollution-rules"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-trump-was-not-the-only-president-jensen-huang",
+      "id": "top-1-jensen-huang-pushed-biden-as-well-as-trump",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Trump was not the only president Jensen Huang pushed on China",
-      "summary": "New accounts describe Nvidia chief Jensen Huang's campaign against export controls during the Biden administration, in addition to his efforts under President Trump regarding China. The accounts show how strongly he pushed back against national security concerns about chip sales abroad.",
+      "headline": "Jensen Huang Pushed Biden as Well as Trump on China, Accounts Say",
+      "summary": "New accounts describe Nvidia chief Jensen Huang's campaign against export controls during the Biden administration, in addition to his efforts under President Trump. They portray him as pushing back against national security concerns about selling chips abroad, particularly regarding China.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -151,7 +151,7 @@
       "published_at": "2026-12-18T23:41:05.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-biden-huang-top-cvfz/18dc-biden-huang-top-cvfz-mediumSquareAt3X.jpg",
-        "alt": "Trump was not the only president Jensen Huang pushed on China",
+        "alt": "Jensen Huang Pushed Biden as Well as Trump on China, Accounts Say",
         "credit": "The New York Times"
       }
     },
@@ -162,7 +162,7 @@
       "rank": 1,
       "role": "card",
       "headline": "Cambridge chancellor denies misconduct towards students after university investigation",
-      "summary": "The University of Cambridge said Chancellor Lord Chris Smith, 75, has stepped back from some duties while it investigates allegations of serious misconduct involving inappropriate staff-student relationships during his time as master of Pembroke College from 2015 to 2025. Smith denied misconduct in the strongest terms and said he regretted a consensual kiss almost a decade ago. He said the university was acting because he had criticised its response to the controversy involving Prof Jason Arday.",
+      "summary": "The University of Cambridge said it investigated its chancellor, Labour peer Lord Chris Smith, over allegations involving inappropriate staff-student relationships during his time as master of Pembroke College from 2015 to 2025. Smith, 75, has temporarily stepped back from some official duties on an interim basis, denied misconduct in the strongest terms, and said he regretted a consensual kiss almost a decade ago. He described the university's response as grossly disproportionate.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Cambridge, United Kingdom",
@@ -182,13 +182,13 @@
       }
     },
     {
-      "id": "top-3-ben-sasse-says-college-sports-bill-will-not",
+      "id": "top-3-ben-sasse-college-sports-bill-won-t-be",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Ben Sasse says college sports bill will not be enough to fix problems",
-      "summary": "Former Sen. Ben Sasse said he is mildly in favor of the Protect College Sports Act, which passed the House 218-205 on Tuesday and awaits a Senate vote, but said it will not be enough to heal college sports. The bill would limit student athletes' name, image and likeness earnings, grant the NCAA antitrust protection, cap coach buyout payments and limit international athletes' participation to 20 percent. Sasse said the NCAA needs replacement or massive structural change to bring stability.",
+      "headline": "Ben Sasse: College sports bill 'won't be enough' to fix problems",
+      "summary": "Former Senator Ben Sasse said he is mildly in favor of the Protect College Sports Act but believes it will not be enough to address problems in college sports. The House passed the bill 218-205 on Tuesday, and it awaits another Senate vote after House amendments. It would limit athletes' name, image and likeness earnings, give the NCAA antitrust protection, cap coach buyouts, limit international athletes to 20 percent, and allow Power 4 conferences to reach 22 teams.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -203,35 +203,31 @@
       "published_at": "2026-12-19T04:24:43.000Z",
       "image": {
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP22075476918761-e1797654263783.jpg?w=900",
-        "alt": "Ben Sasse says college sports bill will not be enough to fix problems",
+        "alt": "Ben Sasse: College sports bill 'won't be enough' to fix problems",
         "credit": "The Hill"
       }
     },
     {
-      "id": "top-4-trump-threatens-to-pull-u-s-troops-from",
+      "id": "top-4-mlb-commissioner-rob-manfred-sends-memo-to-clubs",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "Trump threatens to pull U.S. troops from South Korea over trade and military costs",
-      "summary": "President Donald Trump told South Korean President Lee Jae Myung that the United States would withdraw troops from South Korea unless Seoul reduces its trade surplus and pays more for military protection. Trump cited a $90 billion trade deficit and said both sides were working on an agreement for troops to remain. Congressional summaries put the U.S. presence at roughly 28,500 troops, not the 45,000 Trump cited. Lee said South Korea is raising defense spending toward 3.5% of GDP.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "South Korea",
+      "headline": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+      "summary": "MLB Commissioner Rob Manfred told all 30 team owners and executives Friday that clubs may no longer wear special Pride Night uniforms or hats, though the events can continue without altered gear. Manfred said previous exceptions, used by the Los Angeles Dodgers and San Francisco Giants since 2023, had caused controversy among players and the public. In June, several Giants players added Bible verses to rainbow-themed caps during San Francisco's annual LGBTQ+ fan celebration.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "New York City, New York, United States",
       "location": {
-        "name": "South Korea",
-        "latitude": 36.5,
-        "longitude": 127.9,
-        "precision": "country",
-        "basis": "affected"
+        "name": "New York City, New York",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city",
+        "basis": "organization"
       },
-      "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
-      "published_at": "2026-12-19T04:56:30.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-south-korea-troop-withdrawal-1.jpg?ve=1&tl=1",
-        "alt": "Trump threatens to pull U.S. troops from South Korea over trade and military costs",
-        "credit": "Fox News"
-      }
+      "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+      "published_at": "2026-12-19T07:29:05.000Z",
+      "image": null
     },
     {
       "id": "top-5-u-s-adds-dozens-of-companies-to-trade",
@@ -239,8 +235,8 @@
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
-      "headline": "U.S. adds dozens of companies to trade blacklist",
-      "summary": "The Trump administration restricted 47 targets by adding them to a trade blacklist, amid criticism that it was not policing artificial intelligence exports. The targets included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
+      "headline": "U.S. Adds Dozens of Companies to Trade Blacklist",
+      "summary": "The Trump administration restricted 47 targets in a trade blacklist action, amid criticism that it was not policing artificial intelligence exports. The targets included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -255,31 +251,35 @@
       "published_at": "2026-12-18T23:48:00.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
-        "alt": "U.S. adds dozens of companies to trade blacklist",
+        "alt": "U.S. Adds Dozens of Companies to Trade Blacklist",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-6-house-ethics-panel-refers-rep-cory-mills-for",
+      "id": "top-6-sir-ranulph-fiennes-sister-in-law-says-power",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 5,
       "role": "card",
-      "headline": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-      "summary": "The House Ethics Committee referred Rep. Cory Mills to the Justice Department to investigate potential criminal activity related to more than $450,000 in cash from an unknown source. The committee also voted to require Mills to pay just over $11,000 to the Treasury for improper gifts and correct his financial disclosures. Lawmakers said they made the referral because Mills, who lost his November primary, will soon leave Congress.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
+      "headline": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+      "summary": "Arabella McIntyre-Brown, Sir Ranulph Fiennes' sister-in-law, said a Court of Protection decision suspending his wife's power of attorney was a massive relief and raised hopes relatives could visit him before Christmas. The court ruled Friday there were sufficient grounds to intervene after family members raised welfare concerns about the 82-year-old explorer, who lives with Parkinson's disease. He has not been seen in public in nearly two years, and family and friends say they have been unable to visit him.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "London, United Kingdom",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
+        "name": "London, England",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-      "published_at": "2026-12-18T23:47:40.000Z",
-      "image": null
+      "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T04:28:08.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg",
+        "alt": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+        "credit": "BBC News"
+      }
     },
     {
       "id": "us-1-luigi-mangione-sentenced-to-more-than-35-years",
@@ -288,7 +288,7 @@
       "rank": 0,
       "role": "card",
       "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "Luigi Mangione was sentenced in New York to more than 35 years in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson. The 28-year-old pleaded guilty in August to stalking charges in the 2024 killing. Before sentencing, Thompson's family gave testimony and Mangione gave a detailed apology. Judge Margaret Garnett also imposed five years of supervised release and required mental health treatment, after prosecutors and the family sought life and defense attorneys sought 25 years.",
+      "summary": "Luigi Mangione was sentenced in New York to more than 35 years in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson in 2024. US District Judge Margaret Garnett also imposed five years of supervised release and required mental health treatment after hearing testimony from Thompson's family and an apology from Mangione, 28. Prosecutors and Thompson's family had sought life in prison, while Mangione's attorneys requested 25 years.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "New York City, New York, United States",
@@ -314,7 +314,7 @@
       "rank": 1,
       "role": "card",
       "headline": "Judge orders Trump administration to restore billions in grants to blue states",
-      "summary": "A judge ordered the Trump administration to restore grants worth over $7 billion to blue states. The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump.",
+      "summary": "A judge has ordered the Trump administration to restore grants worth more than $7 billion to states that did not vote for President Trump. In court filings, the Energy Department said the funding was cut because it was going to those states.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -334,39 +334,13 @@
       }
     },
     {
-      "id": "us-3-minnesota-legislature-drops-easter-from-official-calendar-while",
+      "id": "us-3-oklahoma-s-gop-attorney-general-sues-doj-over",
       "category": "us",
       "category_label": "US",
       "rank": 2,
       "role": "card",
-      "headline": "Minnesota Legislature drops Easter from official calendar while keeping Eid and Passover breaks",
-      "summary": "Minnesota's 2027 legislative calendar labels the recess around Easter Sunday, March 28, as a 'legislative break' from March 19 to 29, while separately naming an Eid break on March 9-10 and a Passover break on April 21-23. The 2026 schedule had identified an 'Easter/Passover break.' House Republican Leader Harry Niska said Democrats ignored Republican objections to the omission. Catholic Bishop Robert Barron questioned why Easter was not mentioned while Eid and Passover were retained.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Saint Paul, Minnesota, United States",
-      "location": {
-        "name": "Saint Paul, Minnesota",
-        "latitude": 44.94441,
-        "longitude": -93.09327,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks",
-      "published_at": "2026-12-19T00:15:34.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Minnesota-Legislature-replaces-Easter_-chooses-Eid.jpg?ve=1&tl=1",
-        "alt": "Minnesota Legislature drops Easter from official calendar while keeping Eid and Passover breaks",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-4-oklahoma-s-republican-attorney-general-sues-justice-department",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Oklahoma's Republican attorney general sues Justice Department over Epstein files",
-      "summary": "Oklahoma Attorney General Gentner Drummond sued the Trump administration for Justice Department files on Jeffrey Epstein, making Oklahoma the first state to use the Epstein Files Transparency Act II. Congress passed the law, which bars the department from using legal privileges to withhold records, and overrode President Trump's veto. Drummond seeks unredacted Oklahoma-related files and said they include reports of serious crimes against Oklahoma women. The administration said disclosure could expose sensitive information about victims and innocent people.",
+      "headline": "Oklahoma’s GOP attorney general sues DOJ over Epstein files",
+      "summary": "Oklahoma Attorney General Gentner Drummond has sued the US Justice Department for unredacted Epstein files related to Oklahoma, with Oklahoma becoming the first state to use the Epstein Files Transparency Act II. Drummond said the records include reports of serious crimes against Oklahoma women and that witnesses' and victims' names are needed to assess them. The Trump administration argued the law would force disclosure of sensitive personal information and harm victims and innocent witnesses, while President Trump said every permissible document had already been released.",
       "source": "Washington Examiner",
       "lean": "lean-right",
       "location_name": "Oklahoma, United States",
@@ -381,17 +355,17 @@
       "published_at": "2026-12-19T04:31:10.000Z",
       "image": {
         "url": "https://www.washingtonexaminer.com/wp-content/uploads/2024/04/AP24093682735530-scaled-e1797654526637.jpg?w=1024",
-        "alt": "Oklahoma's Republican attorney general sues Justice Department over Epstein files",
+        "alt": "Oklahoma’s GOP attorney general sues DOJ over Epstein files",
         "credit": "Washington Examiner"
       }
     },
     {
-      "id": "us-5-state-department-moves-to-deport-thousands-of-somali",
+      "id": "us-4-state-department-moves-to-deport-thousands-of-somali",
       "category": "us",
       "category_label": "US",
-      "rank": 4,
+      "rank": 3,
       "role": "card",
-      "headline": "State Department moves to deport thousands of Somali refugees it calls a threat",
+      "headline": "State Department moves to deport thousands of Somali refugees, calling them a threat",
       "summary": "The State Department is moving to deport thousands of Somali refugees, describing them as a threat. More than 4,400 Somalis without green cards could be forced to leave the country.",
       "source": "The New York Times",
       "lean": "lean-left",
@@ -407,18 +381,18 @@
       "published_at": "2026-12-19T04:05:07.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-somalis-wkzp/18dc-somalis-wkzp-mediumSquareAt3X.jpg",
-        "alt": "State Department moves to deport thousands of Somali refugees it calls a threat",
+        "alt": "State Department moves to deport thousands of Somali refugees, calling them a threat",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-6-brian-thompson-s-family-addresses-luigi-mangione-in",
+      "id": "us-5-brian-thompson-s-family-members-address-luigi-mangione",
       "category": "us",
       "category_label": "US",
-      "rank": 5,
+      "rank": 4,
       "role": "card",
-      "headline": "Brian Thompson's family addresses Luigi Mangione in court at sentencing hearing",
-      "summary": "Paulette Thompson, widow of UnitedHealthcare CEO Brian Thompson, gave a victim impact statement in a New York City courtroom on Friday as Luigi Mangione sat nearby. She described telling their two sons that their father had been killed, calling Thompson the center of their family. Thompson was killed outside a hotel in midtown Manhattan in December 2024, when his sons were teenagers. The sentencing hearing ended with Mangione receiving a prison sentence of more than 35 years.",
+      "headline": "Brian Thompson's family members address Luigi Mangione in court",
+      "summary": "Paulette Thompson, widow of UnitedHealthcare CEO Brian Thompson, gave a victim impact statement in a New York City courtroom on Friday as Luigi Mangione sat nearby. She described telling their two sons, who were teenagers when Thompson was killed outside a midtown Manhattan hotel in December 2024, that their father had been murdered. The sentencing hearing ended with Mangione receiving a prison sentence of more than 35 years.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "New York City, New York, United States",
@@ -433,18 +407,96 @@
       "published_at": "2026-12-18T21:40:14.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2829/live/bf2e7e20-fb1b-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Brian Thompson's family addresses Luigi Mangione in court at sentencing hearing",
+        "alt": "Brian Thompson's family members address Luigi Mangione in court",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-1-un-warns-equatorial-guinea-could-send-man-deported",
+      "id": "us-6-trump-ndaa-needed-to-finish-the-job-in",
+      "category": "us",
+      "category_label": "US",
+      "rank": 5,
+      "role": "card",
+      "headline": "Trump: NDAA needed to 'finish the job' in Iran",
+      "summary": "President Trump said on Friday that Congress needs to pass the $1.15 trillion National Defense Authorization Act to allow the US military to, in his words, 'finish the job' against Iran. His comments came after the House rejected the defense policy bill for a third time this week, raising the possibility of ending Congress's 65-year streak of passing the annual legislation. Senate Democrats are seeking language restricting offensive US military operations against Iran, a demand that remains a sticking point in negotiations.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://thehill.com/newsletters/defense-national-security/6292420-trump-ndaa-needed-to-finish-the-job-in-iran/",
+      "published_at": "2026-12-19T01:45:34.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344516583293-e1797050562985.jpg?w=900",
+        "alt": "Trump: NDAA needed to 'finish the job' in Iran",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "world-1-trump-threatens-to-pull-us-troops-from-south",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "UN warns Equatorial Guinea could send man deported by US back to Eritrea",
-      "summary": "United Nations experts said authorities in Equatorial Guinea told Eritrean man Filimon Ghirmay a flight is booked on Sunday to deport him to Eritrea, despite a US judge granting him protection against removal there over persecution risks. Ghirmay sought refuge in the US in 2024 and was deported to Equatorial Guinea in November 2025, where he has been detained at a hotel in Malabo. The experts urged Equatorial Guinea to suspend the deportation and facilitate his departure to a willing third country.",
+      "headline": "Trump threatens to pull US troops from South Korea over trade and military costs",
+      "summary": "President Donald Trump told South Korean President Lee Jae Myung at Mar-a-Lago on Friday that US troops would be withdrawn from South Korea unless Seoul reduced what he described as a $90 billion trade deficit and paid more for defense. Trump put the number of US troops there at 45,000, while congressional summaries indicate about 28,500. Lee said South Korea was increasing its defense budget, aiming for 3.5% of GDP in the long term.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "South Korea",
+      "location": {
+        "name": "South Korea",
+        "latitude": 36.5,
+        "longitude": 127.9,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+      "published_at": "2026-12-19T04:56:30.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-south-korea-troop-withdrawal-1.jpg?ve=1&tl=1",
+        "alt": "Trump threatens to pull US troops from South Korea over trade and military costs",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-2-chinese-premiere-of-dune-part-three-cancelled",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
+      "role": "card",
+      "headline": "Chinese premiere of Dune: Part Three cancelled",
+      "summary": "An announcement on Weibo said a Beijing screening of Dune: Part Three and related activities scheduled for Monday and Tuesday were cancelled because of adjustments to arrangements, without further explanation. Cinemas in several Chinese cities also pulled advance screenings, although tickets remained available after the official release date. Reports linked the decision to costume designer Jacqueline West's comments that an outfit worn by Timothée Chalamet was inspired by the Dalai Lama.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Beijing, China",
+      "location": {
+        "name": "Beijing, China",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T08:04:25.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+        "alt": "Chinese premiere of Dune: Part Three cancelled",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-3-equatorial-guinea-could-send-man-deported-by-us",
+      "category": "world",
+      "category_label": "International",
+      "rank": 2,
+      "role": "card",
+      "headline": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "summary": "UN experts said on Friday that Equatorial Guinea had told Eritrean Filimon Ghirmay a flight was booked for Sunday to deport him to Eritrea, despite a US judge granting him protection against removal there over religious and political persecution. Ghirmay sought refuge in the United States in 2024 and was deported to Equatorial Guinea in November 2025, despite having no connection there. The UN said he is detained at a hotel in Malabo and urged that the deportation be suspended.",
       "source": "The Guardian",
       "lean": "left",
       "location_name": "Malabo, Equatorial Guinea",
@@ -459,44 +511,44 @@
       "published_at": "2026-12-18T20:06:26.000Z",
       "image": {
         "url": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=700&quality=85&auto=format&fit=max&s=0075f295cc08cd2ed4e8158716f86d31",
-        "alt": "UN warns Equatorial Guinea could send man deported by US back to Eritrea",
+        "alt": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
         "credit": "The Guardian"
       }
     },
     {
-      "id": "world-2-us-soldier-found-guilty-of-wire-fraud-in",
+      "id": "world-4-us-says-thousands-of-somali-refugees-could-be",
       "category": "world",
       "category_label": "International",
-      "rank": 1,
+      "rank": 3,
       "role": "card",
-      "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "summary": "A jury in New York found US special forces soldier Gannon Ken Van Dyke, 38, guilty of wire fraud after he made more than $400,000 betting on the ousting of former Venezuelan leader Nicolás Maduro. Prosecutors accused him of exploiting information from his involvement in a January raid on Maduro's compound to place bets on Polymarket. He was acquitted of four other charges, including unlawful use of confidential government information, and his lawyers argued he used publicly available reporting.",
+      "headline": "US says thousands of Somali refugees could be deported",
+      "summary": "Secretary of State Marco Rubio issued an order on Friday that could allow thousands of Somali refugees in the United States who lack permanent resident status to be deported. The State Department said they presented serious adverse foreign policy consequences, and Dylan Johnson described Somalia as a persistent terrorist threat to the United States. Johnson said the order would allow the Department of Homeland Security to begin removals. A non-profit said about 8,600 Somali refugees resettled since October 2022 would be unaffected.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "New York City, New York, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "New York City, New York",
-        "latitude": 40.7128,
-        "longitude": -74.006,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
-        "basis": "event"
+        "basis": "institution"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T00:12:39.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T07:27:23.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-        "alt": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+        "alt": "US says thousands of Somali refugees could be deported",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-3-trump-administration-imposes-new-round-of-sanctions-on",
+      "id": "world-5-trump-administration-announces-new-sanctions-targeting-cuba",
       "category": "world",
       "category_label": "International",
-      "rank": 2,
+      "rank": 4,
       "role": "card",
-      "headline": "Trump administration imposes new round of sanctions on Cuba",
-      "summary": "Secretary of State Marco Rubio announced sanctions on five individuals and 11 entities in Cuba's financial services, industrial manufacturing and energy sectors. Those targeted include a UK-based bank majority-owned by Cuba's central bank, financial advisory firms, state-owned manufacturers, and entities linked to Russian and Chinese investment in Cuba's energy sector. President Donald Trump said something \"very dramatic and positive\" would happen in Cuba within two years, but declined to discuss a potential operation regarding its leadership.",
+      "headline": "Trump administration announces new sanctions targeting Cuba",
+      "summary": "Secretary of State Marco Rubio announced sanctions on Friday against five individuals and 11 entities in Cuba's financial services, industrial manufacturing and energy sectors. Those targeted included a UK-based bank majority-owned by Cuba's central bank, financial advisory firms, state-owned manufacturers and entities linked to Russian investment and a China-based energy joint venture. Rubio said the United States would continue cutting off financial channels sustaining what he described as a threat. President Donald Trump predicted something very dramatic and positive would happen in Cuba within two years, without giving details.",
       "source": "Fox News",
       "lean": "right",
       "location_name": "Cuba",
@@ -511,18 +563,18 @@
       "published_at": "2026-12-19T01:41:23.000Z",
       "image": {
         "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/df4be4f0-rubio-trump-august-2026.jpg?ve=1&tl=1",
-        "alt": "Trump administration imposes new round of sanctions on Cuba",
+        "alt": "Trump administration announces new sanctions targeting Cuba",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-4-ukraine-strikes-russian-bridge-to-crimea-russia-says",
+      "id": "world-6-ukraine-strikes-russian-bridge-to-crimea-russia-says",
       "category": "world",
       "category_label": "International",
-      "rank": 3,
+      "rank": 5,
       "role": "card",
       "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Russia said Ukraine attacked the Crimean Bridge connecting Russia to Crimea overnight with drones, temporarily halting train services before they resumed, according to Russia's transport ministry. Deputy Prime Minister Marat Khusnullin said no critical damage was caused, and no injuries were reported. The attack came a month after Ukraine destroyed a road section and one of two arches of the 19km bridge, which opened in 2018.",
+      "summary": "Ukraine attacked the Crimean Bridge connecting Russia to Crimea overnight with drones, according to Russian officials, temporarily halting train services. Russia's transport ministry later said services had resumed, Deputy Prime Minister Marat Khusnullin said there was no critical damage, and no injuries were reported. The 19km bridge was opened in 2018, four years after Russia annexed Crimea. It comes a month after Ukraine destroyed a road section and one of the bridge's two arches.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Crimea",
@@ -542,91 +594,61 @@
       }
     },
     {
-      "id": "world-5-release-of-new-epstein-files-faces-uncertain-path",
-      "category": "world",
-      "category_label": "International",
-      "rank": 4,
-      "role": "card",
-      "headline": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "summary": "Legal experts said a possible court challenge by the Trump administration could delay or block release of additional Jeffrey Epstein files, despite Congress overriding President Donald Trump's veto to enact a law requiring more records. Blanche told reporters the law could jeopardise victims' privacy and suggested challenging provisions exposing FBI and Justice Department officials to criminal liability over disclosure disputes. The Epstein Files Transparency Act II aims to strengthen survivors' ability to obtain records and enforce a late-2025 transparency act.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T03:33:24.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
-        "alt": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-6-egypt-to-train-new-police-force-for-gaza",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "Egypt to train new police force for Gaza after deal with Trump's Board of Peace",
-      "summary": "Donald Trump's Board of Peace and the US-backed National Committee for the Administration of Gaza signed an agreement with Egypt to train a new civilian police force for Gaza, a step toward security arrangements to replace Hamas rule. Recruitment opened in February drew about 2,000 applications within hours, but questions remain over who will serve, how the force will operate and Hamas's role. Hamas officials said they are ready to hand over administration but want Hamas-appointed employees, including dozens of police officers, retained.",
-      "source": "The Guardian",
-      "lean": "left",
-      "location_name": "Gaza Strip",
-      "location": {
-        "name": "Gaza Strip",
-        "latitude": 31.42,
-        "longitude": 34.35,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "published_at": "2026-12-17T21:58:47.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=700&quality=85&auto=format&fit=max&s=9190e82e327dd497036a1642b79a85fb",
-        "alt": "Egypt to train new police force for Gaza after deal with Trump's Board of Peace",
-        "credit": "The Guardian"
-      }
-    },
-    {
-      "id": "sports-1-england-show-glimpses-of-new-era-on-day",
+      "id": "sports-1-muller-helps-vancouver-whitecaps-win-first-mls-cup",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "England show glimpses of new era on day two against South Africa",
-      "summary": "England showed signs of change under coach Stephen Fleming and captain Joe Root on day two of the first Test against South Africa in Johannesburg. After a first day described as typical of the previous Bazball approach, England bowled South Africa out for 150 and built a lead of 310 runs. Before play, Fleming and Root gathered the five bowlers on the outfield to discuss last-minute plans, a meeting approach noted as less common under Ben Stokes and Brendon McCullum.",
+      "headline": "Muller helps Vancouver Whitecaps win first MLS Cup",
+      "summary": "Former Germany forward Thomas Muller helped Vancouver Whitecaps win their first MLS Cup with a 1-0 victory over New England Revolution at BC Place. Mathias Laborda scored in the 62nd minute before 54,620 fans, while Revolution goalkeeper Matt Turner made a series of saves, including one from Muller. The result meant New England lost a sixth final, while Vancouver became the second Canadian side to lift the trophy, after Toronto FC in 2017.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Johannesburg, South Africa",
+      "location_name": "Vancouver",
       "location": {
-        "name": "Johannesburg, South Africa",
-        "latitude": -26.2041,
-        "longitude": 28.0473,
+        "name": "Vancouver",
+        "latitude": 49.24966,
+        "longitude": -123.11934,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T19:41:25.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T07:34:41.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2f29/live/2b632350-fb32-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "England show glimpses of new era on day two against South Africa",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/daac/live/9412fbd0-fb7a-11f1-867e-272f5974891f.jpg",
+        "alt": "Muller helps Vancouver Whitecaps win first MLS Cup",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-russell-leads-bath-to-record-away-win-at",
+      "id": "sports-2-breaking-down-each-first-round-college-football-playoff",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
+      "headline": "Breaking down each first-round College Football Playoff game",
+      "summary": "The College Football Playoff first round began in Provo, Utah, where BYU beat Indiana 31-21, ending the possibility of a national title repeat in 2026. Faletau Satuala returned an interception 100 yards for a touchdown after Indiana's opening drive, and BYU led 14-0 after the first quarter. Indiana three times cut the lead to seven points, but BYU responded with a score each time. Saturday's other first-round games were scheduled in Knoxville, Tennessee; Austin, Texas; and Miami.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Provo, Utah, United States",
+      "location": {
+        "name": "Provo, Utah",
+        "latitude": 40.23384,
+        "longitude": -111.65853,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+      "published_at": "2026-12-19T05:43:22.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-3-russell-leads-bath-to-record-away-win-at",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
       "headline": "Russell leads Bath to record away win at Newcastle",
-      "summary": "Finn Russell scored two tries and kicked 11 conversions as Bath beat Newcastle Red Bulls in the Prem, scoring 11 tries and a record away total of 77 points. Russell contributed 32 points with a 100% conversion rate, a record for a Bath player in a Prem game. Bath scored nine tries and 63 points in the second half, moving up to second, while Newcastle were left four points adrift at the bottom after a sixth loss in seven.",
+      "summary": "Finn Russell scored two tries and kicked 11 conversions as Bath beat Newcastle Red Bulls away, scoring 11 tries and a Prem-record away total of 77 points. Russell contributed 32 points with a 100% conversion rate, a record for a Bath player in a Prem game. Bath scored nine tries and 63 points in the second half. The five points moved Bath up to second, while Newcastle remained bottom after a sixth loss in seven games.",
       "source": "BBC Sport",
       "lean": "center",
       "location_name": "Newcastle, England, United Kingdom",
@@ -646,50 +668,28 @@
       }
     },
     {
-      "id": "sports-3-breaking-down-each-first-round-college-football-playoff",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "Breaking down each first-round College Football Playoff game",
-      "summary": "BYU beat Indiana 31-21 in Provo, Utah, as the College Football Playoff first round began, ending the possibility of a national title repeat in 2026. Faletau Satuala returned an interception 100 yards for a touchdown after Indiana's opening drive, helping BYU lead 14-0 after the first quarter. Indiana three times cut the lead to seven points, but BYU responded with a score each time. Saturday's other first-round games were scheduled in Knoxville, Tennessee; Austin, Texas; and Miami.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Provo, Utah, United States",
-      "location": {
-        "name": "Provo, Utah",
-        "latitude": 40.23384,
-        "longitude": -111.65853,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
-      "published_at": "2026-12-19T05:43:22.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-4-van-gerwen-through-and-coates-beats-wright",
+      "id": "sports-4-fernandez-v-cherki-man-city-s-revolving-door",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "Van Gerwen through and Coates beats Wright",
-      "summary": "Three-time champion Michael van Gerwen beat Portugal's Jose Marques 3-0 to reach the second round of the PDC World Championship. Van Gerwen won the first two sets in final-leg deciders, including a 149 checkout in the second, before taking the third set 3-0 with help from a 160 checkout. He will next face Ireland's Keane Barry, who beat Fallon Sherrock 3-1. In another match, 20-year-old Henry Coates knocked out two-time champion Peter Wright.",
+      "headline": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "summary": "Manchester City manager Enzo Maresca began the season with Elliot Anderson at the base of midfield, Enzo Fernandez in a box-to-box role, and Phil Foden or Rayan Cherki in attacking midfield. Ayyoub Bouaddi became a mainstay as a natural holding midfielder, freeing Anderson and allowing Fernandez to move into attacking midfield. Fernandez and Cherki have since alternated in the number 10 position. Cherki was dropped against Arsenal after Maresca questioned his commitment in training, and Fernandez scored in that game.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "London, United Kingdom",
+      "location_name": "Manchester, England, United Kingdom",
       "location": {
-        "name": "London, England",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
+        "name": "Manchester, England",
+        "latitude": 53.4808,
+        "longitude": -2.2426,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T21:14:45.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T07:39:44.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9e4c/live/ecbfaa00-fb2d-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Van Gerwen through and Coates beats Wright",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg",
+        "alt": "Fernandez v Cherki - Man City's revolving door at number 10",
         "credit": "BBC Sport"
       }
     },
@@ -700,7 +700,7 @@
       "rank": 4,
       "role": "card",
       "headline": "BYU ends Indiana's title defense, secures date with Georgia in CFP quarters",
-      "summary": "No. 8 BYU defeated No. 9 Indiana 31-21 at LaVell Edwards Stadium on Friday night, ending the defending national champions' season in the College Football Playoff. BYU never trailed and advanced to a quarterfinal against Georgia. Players said the result responded to questions about the Big 12's quality relative to the Big Ten, with receiver Kyler Kasper saying the conference had shown its strength and defensive tackle Keanu Tanuvasa citing BYU's brand of football.",
+      "summary": "No. 8 BYU defeated No. 9 Indiana 31-21 at LaVell Edwards Stadium in Provo, Utah, ending the defending national champion's season in the College Football Playoff. The win set up a quarterfinal matchup with Georgia for the Big 12 Cougars, who never trailed. Players said the result responded to perceptions that the Big 12 was inferior to the Big Ten, despite the conference placing three teams in the playoff field.",
       "source": "ESPN",
       "lean": "center",
       "location_name": "Provo, Utah, United States",
@@ -716,13 +716,13 @@
       "image": null
     },
     {
-      "id": "sports-6-cignetti-laments-goal-line-sequence-on-opening-drive",
+      "id": "sports-6-cignetti-reflects-on-goal-line-sequence-in-indiana",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Cignetti laments goal-line sequence on opening drive in Indiana's CFP loss to BYU",
-      "summary": "Indiana coach Curt Cignetti lamented a goal-line sequence on the Hoosiers' opening drive in their 31-21 College Football Playoff loss at BYU. After reaching the BYU 1-yard line, Indiana lost five yards on a flip pitch to Turbo Richard, who suffered a foot injury and missed the rest of the game. Two plays later, Josh Hoover's pass was intercepted by Faletau Satuala and returned 100 yards for a touchdown, giving BYU a 7-0 lead it never relinquished.",
+      "headline": "Cignetti reflects on goal-line sequence in Indiana's CFP loss to BYU",
+      "summary": "Indiana coach Curt Cignetti pointed to a goal-line sequence on the opening drive of a 31-21 College Football Playoff loss at BYU in Provo, Utah. After reaching the BYU 1-yard line, Indiana lost five yards on a flip pitch to Turbo Richard, who suffered a foot injury and missed the rest of the game. Two plays later, Josh Hoover threw an interception that Faletau Satuala returned 100 yards for a touchdown and a 7-0 lead BYU never relinquished.",
       "source": "ESPN",
       "lean": "center",
       "location_name": "Provo, Utah, United States",
@@ -744,7 +744,7 @@
       "rank": 0,
       "role": "card",
       "headline": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-      "summary": "Nvidia’s board wrote to Senator Cory Booker explaining why Jensen Huang was brought back. The letter also detailed some of the company’s interactions with Trump administration officials.",
+      "summary": "Nvidia’s board wrote to Senator Cory Booker explaining why Jensen Huang quickly returned to the company. The letter also detailed some of the company’s interactions with Trump administration officials.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -764,13 +764,13 @@
       }
     },
     {
-      "id": "tech-2-james-bond-game-sequel-to-007-first-light",
+      "id": "tech-2-007-will-return-james-bond-game-sequel-in",
       "category": "tech",
       "category_label": "Tech",
       "rank": 1,
       "role": "card",
-      "headline": "James Bond Game Sequel to 007 First Light in Development",
-      "summary": "IO Interactive is developing a sequel to its James Bond game 007 First Light with Amazon MGM Studios. Chief executive Hakan Abrak said the original story will continue First Light in “many ways” and that the studio would love Patrick Gibson, who played young Bond, to return. First Light has sold five million copies since May and was nominated for game of the year at this year’s Game Awards, losing to Grand Theft Auto 6.",
+      "headline": "007 Will Return: James Bond Game Sequel in the Works",
+      "summary": "IO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios. Chief executive Hakan Abrak said the new game would continue First Light in many ways while telling another original story, and that he hoped Patrick Gibson would return as Bond. First Light has sold five million copies since its launch in May and was nominated for game of the year. Bond fans previously waited 14 years for a new game after 2012’s 007 Legends.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Copenhagen, Denmark",
@@ -785,7 +785,7 @@
       "published_at": "2026-12-18T18:08:57.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
-        "alt": "James Bond Game Sequel to 007 First Light in Development",
+        "alt": "007 Will Return: James Bond Game Sequel in the Works",
         "credit": "BBC News"
       }
     },
@@ -796,7 +796,7 @@
       "rank": 2,
       "role": "card",
       "headline": "Chemists Turn Carbon Dioxide From the Air Into Recyclable Plastic",
-      "summary": "A Science study led by Takuzo Aida of the RIKEN Center for Emergent Matter Science and the University of Tokyo found a reaction that forms plastic within seconds at room temperature, without a catalyst, heat or pressure, using carbon dioxide pulled directly from ordinary air. The plastic’s units are held by reversible salt bridges, so it can be taken apart and its ingredients recovered. When no longer needed, a simple bath can turn the trapped carbon dioxide into limestone.",
+      "summary": "A study led by Takuzo Aida of the RIKEN Center for Emergent Matter Science and the University of Tokyo found a reaction that forms plastic within seconds at room temperature. The process needs no catalyst, heat or pressure and can take carbon dioxide directly from ordinary air; afterwards, a simple bath can turn the trapped carbon dioxide into limestone. The material is a supramolecular plastic held together by reversible salt bridges, allowing it to be taken apart and its ingredients recovered.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "location_name": "Tokyo, Japan",
@@ -816,13 +816,13 @@
       }
     },
     {
-      "id": "tech-4-coreweave-supports-the-a-i-boom-while-carrying",
+      "id": "tech-4-coreweave-data-centers-support-the-a-i-boom",
       "category": "tech",
       "category_label": "Tech",
       "rank": 3,
       "role": "card",
-      "headline": "CoreWeave Supports the A.I. Boom While Carrying Large Debt",
-      "summary": "CoreWeave’s founders turned what one described as a “hobby” into a network of data centers serving Microsoft, OpenAI, Nvidia and others. The company now carries a large amount of debt, leaving its position precarious.",
+      "headline": "CoreWeave Data Centers Support the A.I. Boom Amid Large Debt",
+      "summary": "CoreWeave’s founders built what one described as a “hobby” into a large network of data centers serving Microsoft, OpenAI, Nvidia and others. The company is now carrying a large amount of debt.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Livingston, New Jersey, United States",
@@ -837,18 +837,18 @@
       "published_at": "2026-12-18T11:54:02.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg",
-        "alt": "CoreWeave Supports the A.I. Boom While Carrying Large Debt",
+        "alt": "CoreWeave Data Centers Support the A.I. Boom Amid Large Debt",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "tech-5-pbs-station-learned-important-lessons-after-losing-access",
+      "id": "tech-5-pbs-station-recovers-access-to-50tb-of-data",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
       "role": "card",
-      "headline": "PBS Station Learned “Important Lessons” After Losing Access to 50TB of Data",
-      "summary": "St. Louis affiliate Nine PBS has retrieved decades’ worth of data it was about to lose after its cloud service provider went out of business. In July, it sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos and other data, some 70 years old. Nine PBS said it could not contact former provider Open Source Storage to renew its contract or retrieve the data, and the company was no longer operating.",
+      "headline": "PBS Station Recovers Access to 50TB of Data",
+      "summary": "St. Louis affiliate Nine PBS has retrieved decades’ worth of data after its cloud provider, Open Source Storage, stopped operating and could not be contacted to renew its contract or return the material. In July, Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos and other data, some 70 years old. A judge ruled that Nine PBS had the immediate right to possess the data, although Iron Mountain said it did not have access because the hardware in its facilities belonged to customers.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "location_name": "St. Louis, Missouri, United States",
@@ -863,18 +863,18 @@
       "published_at": "2026-12-18T22:55:08.000Z",
       "image": {
         "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
-        "alt": "PBS Station Learned “Important Lessons” After Losing Access to 50TB of Data",
+        "alt": "PBS Station Recovers Access to 50TB of Data",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-6-uk-cyber-attack-reports-set-to-reach-record",
+      "id": "tech-6-cyber-attacks-surge-as-u-k-reports-approach",
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
       "role": "card",
-      "headline": "UK Cyber-Attack Reports Set to Reach Record in 2026, ICO Says",
-      "summary": "Organisations including the UK Department for Work and Pensions, major brands, travel and transport firms, and financial, medical and cyber-security organisations have been affected by cyber-attacks since the start of November. The Information Commissioner’s Office said it is set to receive more cyber-incident reports in 2026 than ever before, after receiving 3,270 in the months leading up to September, 49 fewer than the full-year record in 2023. Ian Hulme of the ICO called the figures “a wake-up call for organisations”.",
+      "headline": "Cyber-Attacks Surge as U.K. Reports Approach a Record High",
+      "summary": "Cyber-attacks have increased sharply over the last two months, affecting organisations including the U.K. Department for Work and Pensions, major brands, and travel, transport, financial, medical and cyber-security firms. The Information Commissioner's Office said it was set to receive more reports of cyber incidents in 2026 than ever before, with 3,270 reports in the months leading up to September. That was just 49 fewer than the record for a full year, set in 2023. The ICO’s Ian Hulme described the figures as a wake-up call for organisations.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "United Kingdom",
@@ -889,7 +889,7 @@
       "published_at": "2026-12-18T16:25:48.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-        "alt": "UK Cyber-Attack Reports Set to Reach Record in 2026, ICO Says",
+        "alt": "Cyber-Attacks Surge as U.K. Reports Approach a Record High",
         "credit": "BBC News"
       }
     },
@@ -920,13 +920,13 @@
       }
     },
     {
-      "id": "business-2-commerce-department-adds-dozens-of-foreign-firms-including",
+      "id": "business-2-commerce-department-blacklists-dozens-of-foreign-firms-including",
       "category": "business",
       "category_label": "Business",
       "rank": 1,
       "role": "card",
-      "headline": "Commerce Department adds dozens of foreign firms, including Megaspeed unit, to trade blacklist",
-      "summary": "The Trump administration on Friday added Megaspeed International Indonesia and 46 other foreign firms to the Commerce Department's entity list, citing significant risk of diversion of advanced computing commodities to concerning end uses and users. Almost half are based in Singapore and Malaysia. The move followed Senate questioning of Commerce Secretary Howard Lutnick on semiconductor export controls and diversion of Nvidia chips to China. Megaspeed, a Singaporean cloud computing firm, has been investigated since 2024 over alleged help diverting AI chips.",
+      "headline": "Commerce Department Blacklists Dozens of Foreign Firms, Including Megaspeed Unit",
+      "summary": "The Trump administration added Megaspeed International Indonesia and 46 other foreign firms to the Commerce Department's entity list on Friday, citing risk of diversion of advanced computing commodities to concerning end users. Almost half the firms are based in Singapore and Malaysia. The action followed Senate questioning of Commerce Secretary Howard Lutnick over semiconductor export controls and diversion of Nvidia chips to China. Megaspeed, a Singaporean cloud company, has been investigated since 2024 over alleged AI chip smuggling.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -941,18 +941,18 @@
       "published_at": "2026-12-19T01:07:31.000Z",
       "image": {
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/GettyImages-2303986706-e1794406198818.jpg?w=900",
-        "alt": "Commerce Department adds dozens of foreign firms, including Megaspeed unit, to trade blacklist",
+        "alt": "Commerce Department Blacklists Dozens of Foreign Firms, Including Megaspeed Unit",
         "credit": "The Hill"
       }
     },
     {
-      "id": "business-3-regulator-says-cartel-of-building-firms-overcharged-for",
+      "id": "business-3-regulator-says-building-firms-cartel-overcharged-for-schools",
       "category": "business",
       "category_label": "Business",
       "rank": 2,
       "role": "card",
-      "headline": "Regulator says cartel of building firms overcharged for schools and hospitals",
-      "summary": "The Competition and Markets Authority said provisional findings show an illegal construction cartel rigged bids for public projects, causing taxpayers to be overcharged by millions of pounds. The regulator said more than 1,100 tenders were affected, including work on hospitals, schools, care homes, universities, shopping centres and housing. It said firms used trips abroad, sports events and steakhouse lunches to support the network, and encrypted messaging and burner phones to conceal activity. The CMA said hundreds of schools and other public bodies may have overpaid.",
+      "headline": "Regulator Says Building Firms' Cartel Overcharged for Schools and Hospitals",
+      "summary": "The Competition and Markets Authority said provisional findings show an illegal construction cartel rigged bids for public projects, causing taxpayers to be overcharged by millions of pounds for work including hospitals and schools. The regulator said more than 1,100 tenders were affected, including care homes, universities, shopping centres and housing. It said firms concealed activity using encrypted messaging and burner phones, and hundreds of schools and other public bodies may have overpaid.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "United Kingdom",
@@ -967,18 +967,18 @@
       "published_at": "2026-12-18T12:20:42.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-        "alt": "Regulator says cartel of building firms overcharged for schools and hospitals",
+        "alt": "Regulator Says Building Firms' Cartel Overcharged for Schools and Hospitals",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-4-trump-economic-adviser-says-lutnick-spoke-truthfully-for",
+      "id": "business-4-trump-economic-adviser-lutnick-spoke-truthfully-for-himself",
       "category": "business",
       "category_label": "Business",
       "rank": 3,
       "role": "card",
-      "headline": "Trump economic adviser says Lutnick 'spoke truthfully for himself'",
-      "summary": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, saying Lutnick “spoke truthfully for himself” after a Senate hearing on Nvidia's advanced AI chips reaching China. Hassett pointed to ongoing trade negotiations with China. In testimony to the Senate Banking Committee on Wednesday, Lutnick said Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer were responsible for directing trade and export-control policy toward China. The hearing examined Nvidia's sale of chips to firm Megaspeed.",
+      "headline": "Trump Economic Adviser: Lutnick 'Spoke Truthfully for Himself'",
+      "summary": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday after Lutnick faced Senate questions over Nvidia's advanced AI chips reaching China. Hassett said Lutnick had “spoke truthfully for himself” and pointed to ongoing trade negotiations with China. During Senate Banking Committee testimony, Lutnick said Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer were responsible for directing trade and export-control policy toward China.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -993,18 +993,18 @@
       "published_at": "2026-12-18T21:37:30.000Z",
       "image": {
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Photo_Split-40.png?w=900",
-        "alt": "Trump economic adviser says Lutnick 'spoke truthfully for himself'",
+        "alt": "Trump Economic Adviser: Lutnick 'Spoke Truthfully for Himself'",
         "credit": "The Hill"
       }
     },
     {
-      "id": "business-5-grand-theft-auto-vi-demand-helps-drive-up",
+      "id": "business-5-demand-for-grand-theft-auto-vi-drives-up",
       "category": "business",
       "category_label": "Business",
       "rank": 4,
       "role": "card",
-      "headline": "Grand Theft Auto VI demand helps drive up British shop sales",
-      "summary": "British retail sales volumes rose 0.3% in November from the previous month, helped by Black Friday discounts and demand for Grand Theft Auto VI, the Office for National Statistics said. Retailers reported strong sales of games and consoles after recent releases. The game recorded $3.8 billion (£2.9 billion) in sales in its first full day, described as the biggest entertainment launch in history. A remake of The Legend of Zelda: Ocarina of Time also contributed, while electronic sales rose 35% year on year, RSM UK said.",
+      "headline": "Demand for Grand Theft Auto VI Drives Up Shop Sales",
+      "summary": "British retail sales volumes rose 0.3% in November from the previous month, helped by Black Friday discounts and the release of Grand Theft Auto VI, according to the Office for National Statistics. The game recorded $3.8bn (£2.9bn) in retail sales in its first full day, described as the biggest entertainment launch in history. A remake of The Legend of Zelda: Ocarina of Time also contributed. RSM UK said electronic sales rose 35% year-on-year as consumers bought consoles, controllers and headsets.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "United Kingdom",
@@ -1019,7 +1019,7 @@
       "published_at": "2026-12-18T10:28:56.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
-        "alt": "Grand Theft Auto VI demand helps drive up British shop sales",
+        "alt": "Demand for Grand Theft Auto VI Drives Up Shop Sales",
         "credit": "BBC News"
       }
     },
@@ -1029,8 +1029,8 @@
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "Trump administration loosens truck pollution rules",
-      "summary": "The Trump administration is loosening smog-forming pollution rules for heavy-duty trucks, with EPA Administrator Lee Zeldin due to sign the rule Friday. Zeldin said it would retain nearly 90% of the Biden rule's projected pollution reductions through 2055 at about half the cost and make new trucks $6,000 cheaper. The 2023 nitrogen oxide standards were projected to cut releases nearly 50%, prevent up to 2,900 premature deaths and avert 18,000 childhood asthma cases by 2045. A truck-engine trade group had called them difficult to meet.",
+      "headline": "Trump Administration Loosens Truck Pollution Rules",
+      "summary": "EPA Administrator Lee Zeldin said he would sign a final rule Friday loosening smog-forming pollution rules for heavy-duty trucks, following complaints from the trucking industry and others about the Biden administration rule. Zeldin said the changes would retain nearly 90% of projected pollution reductions through 2055 at about half the cost, and trucks could be $6,000 cheaper per vehicle. The Biden administration said its 2023 nitrogen oxide standards would cut releases nearly 50% and prevent up to 2,900 premature deaths by 2045.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "United States",
@@ -1045,7 +1045,7 @@
       "published_at": "2026-12-18T19:09:54.000Z",
       "image": {
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26247695383639-e1789129000946.jpg?w=900",
-        "alt": "Trump administration loosens truck pollution rules",
+        "alt": "Trump Administration Loosens Truck Pollution Rules",
         "credit": "The Hill"
       }
     }

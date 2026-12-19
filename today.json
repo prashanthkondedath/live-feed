@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-19T18:44:45.810Z",
+  "generated_at": "2026-12-19T21:42:48.209Z",
   "edition_date": "2026-12-19",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-19T18:44:38.775Z",
+  "edition_as_of": "2026-12-19T21:42:45.524Z",
   "story_count": 36,
-  "lead_story_id": "top-1-u-s-said-to-blame-russian-spies-for",
+  "lead_story_id": "top-1-u-s-is-said-to-blame-russian-spies",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-romania-accuses-russia-of-drone-attacks-on-three",
-        "top-3-booker-s-stand-on-trump-judicial-nominee-could",
-        "top-4-fanatics-sportsbook-promo-code-foxnews-offers-up-to",
-        "top-5-poland-says-russia-paid-teenagers-to-deface-monuments",
-        "top-6-in-kenya-widows-face-loss-of-property-to"
+        "top-2-romania-accuses-russia-of-attacking-three-cargo-ships",
+        "top-3-vance-responds-to-hecklers-at-turning-point-usa",
+        "top-4-fbi-director-kash-patel-vows-crackdown-on-violent",
+        "top-5-rubio-order-labels-somali-refugees-a-foreign-policy",
+        "top-6-poland-says-russia-paid-teenagers-to-deface-monuments"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-stephen-and-katie-miller-host-the-trump-elite",
-        "us-2-luigi-mangione-sentenced-to-more-than-35-years",
-        "us-3-hawley-secures-fda-concession-on-abortion-pill-challenges",
-        "us-4-how-randy-villegas-won-in-california-by-defying",
-        "us-5-burchett-if-texas-can-go-blue-tennessee-can",
-        "us-6-brian-thompson-s-family-address-luigi-mangione-at"
+        "us-1-democratic-senator-criticizes-us-plan-to-ship-6bn",
+        "us-2-vance-is-jeered-during-speech-at-conservative-conference",
+        "us-3-vance-challenges-americafest-heckler-to-take-the-stage",
+        "us-4-vance-s-speech-at-tpusa-americafest-disrupted-by",
+        "us-5-lake-superior-shipwreck-from-1880-is-found-intact",
+        "us-6-thune-calls-heritage-foundation-president-ill-informed-and"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-romanian-president-blames-russia-for-drone-strikes-on",
-        "world-2-ukraine-says-it-has-identified-suspect-in-kyiv",
-        "world-3-equatorial-guinea-could-send-man-deported-by-us",
-        "world-4-bts-pay-tribute-to-nyc-chef-jie-cai",
-        "world-5-how-finland-trains-its-citizens-to-survive-days",
-        "world-6-some-cubans-increasingly-welcome-possible-us-military-action"
+        "world-1-sweden-sees-historic-low-asylum-applications-after-policy",
+        "world-2-equatorial-guinea-could-send-man-deported-by-us",
+        "world-3-romanian-president-blames-russia-for-black-sea-drone",
+        "world-4-ukraine-says-it-has-identified-suspect-in-kyiv",
+        "world-5-anglo-american-copper-mine-in-chile-ordered-to",
+        "world-6-bts-mourn-new-york-chef-jie-cai-jacky"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-brook-defended-after-dismissal-in-first-test",
-        "sports-2-greaves-last-woman-remaining-as-chisnall-beats-ashton",
-        "sports-3-a-ja-wilson-and-bam-adebayo-engaged-and",
-        "sports-4-jaissle-s-improving-newcastle-are-premier-league-s",
-        "sports-5-tennessee-running-back-bishop-exits-college-football-playoff",
-        "sports-6-root-century-leads-england-before-ackerman-hundred-in"
+        "sports-1-arch-manning-touchdown-pass-puts-texas-ahead-of",
+        "sports-2-iowa-moves-on-in-college-football-playoff-after",
+        "sports-3-thunder-guard-ajay-mitchell-out-for-season-with",
+        "sports-4-emilio-gay-defends-harry-brook-after-dismissal-in",
+        "sports-5-a-ja-wilson-and-bam-adebayo-are-engaged",
+        "sports-6-dolphins-activate-quarterback-malik-willis-from-injured-reserve"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-trump-administration-aims-to-finalize-less-stringent-methane",
-        "tech-2-nvidia-s-board-tells-congress-it-had-to",
-        "tech-3-io-interactive-announces-sequel-to-james-bond-game",
+        "tech-1-trump-administration-aims-to-establish-less-stringent-methane",
+        "tech-2-nvidia-board-tells-congress-it-had-to-bring",
+        "tech-3-007-sequel-to-james-bond-game-first-light",
         "tech-4-chemists-turn-carbon-dioxide-from-the-air-into",
-        "tech-5-coreweave-supports-the-a-i-boom-while-carrying",
-        "tech-6-cyber-attacks-increase-sharply-over-past-two-months"
+        "tech-5-coreweave-supplies-major-ai-companies-while-carrying-large",
+        "tech-6-uk-cyber-incident-reports-near-annual-record-after"
       ]
     },
     {
@@ -119,24 +119,24 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-a-record-el-ni-o-is-here-and",
-        "business-2-dunesday-brings-marvel-and-dune-fans-to-sold",
+        "business-1-avengers-doomsday-on-pace-for-box-office-record",
+        "business-2-a-record-el-ni-o-is-here-and",
         "business-3-commerce-department-blacklists-dozens-of-foreign-firms-including",
         "business-4-cartel-of-building-firms-overcharged-for-schools-and",
-        "business-5-holiday-catalogs-don-t-have-prices-why",
+        "business-5-dunesday-brings-marvel-and-dune-fans-to-sold",
         "business-6-trump-economic-adviser-lutnick-spoke-truthfully-for-himself"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-u-s-said-to-blame-russian-spies-for",
+      "id": "top-1-u-s-is-said-to-blame-russian-spies",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "U.S. Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-      "summary": "The United States is said to blame Russian spies for explosions at a Serbian factory described as one of Europe's largest TNT producers. The disaster killed at least 14 people and injured more than 1,700.",
+      "headline": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "summary": "The United States is said to blame Russian spies for explosions at a Serbian factory. The disaster at one of Europe's largest TNT producers killed at least 16 people and injured more than 1,700.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Serbia",
@@ -148,21 +148,21 @@
         "basis": "event"
       },
       "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-      "published_at": "2026-12-19T18:04:48.000Z",
+      "published_at": "2026-12-19T20:04:12.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
-        "alt": "U.S. Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+        "alt": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-romania-accuses-russia-of-drone-attacks-on-three",
+      "id": "top-2-romania-accuses-russia-of-attacking-three-cargo-ships",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "Romania Accuses Russia of Drone Attacks on Three Cargo Ships in Its Waters",
-      "summary": "Romania's President Nicușor Dan said Russia was responsible for Friday's drone attacks on three cargo ships off Romania's coast in the western Black Sea, saying their flight paths showed they were launched from Crimea. Romanian officials said the attacks, near the border with Ukraine, came in three waves. Russia denies targeting merchant shipping in the corridor used for Ukrainian grain and sunflower oil exports. The Turkish captain of one ship was reported missing after jumping overboard to escape a blaze.",
+      "headline": "Romania Accuses Russia of Attacking Three Cargo Ships in Its Waters",
+      "summary": "President Nicușor Dan said Saturday that flight paths left no doubt drones attacking three cargo ships off Romania on Friday were launched from Crimea. Romanian officials said the western Black Sea attacks, near Ukraine's border, came in three waves, and one ship's Turkish captain was missing after reportedly jumping overboard to escape a fire. Russia denies targeting merchant shipping in the corridor Ukraine uses to export grain and sunflower oil, amid growing European concern over Russian moves against Ukraine's backers.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Romania",
@@ -177,20 +177,72 @@
       "published_at": "2026-12-19T17:22:40.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-        "alt": "Romania Accuses Russia of Drone Attacks on Three Cargo Ships in Its Waters",
+        "alt": "Romania Accuses Russia of Attacking Three Cargo Ships in Its Waters",
         "credit": "BBC News"
       }
     },
     {
-      "id": "top-3-booker-s-stand-on-trump-judicial-nominee-could",
+      "id": "top-3-vance-responds-to-hecklers-at-turning-point-usa",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Booker's Stand on Trump Judicial Nominee Could Keep Congress Working Until Christmas or Beyond",
-      "summary": "Senator Cory Booker is delaying Senate votes on President Trump's agenda, particularly G. Todd Butler's nomination to the 5th Circuit Court of Appeals, which some Republicans worry could keep Congress working until Christmas or beyond. The Senate held a Saturday session on 13 Republican priorities scheduled before Christmas. Butler faces opposition from the NAACP and Alliance for Justice, which criticized his defense of police officers accused of misconduct. Booker said problems with Butler make him unfit for a lifetime appointment.",
+      "headline": "Vance Responds to Hecklers at Turning Point USA Conference in Phoenix",
+      "summary": "Vice President Vance responded to heckling and boos on Saturday while speaking at Turning Point USA's annual AmericaFest conference in Phoenix about the midterms, the Republican Party's future and Charlie Kirk's legacy. Vance, who is publicly weighing a presidential bid, said the midterm result had not gone as he wanted, invited hecklers he called \"ankle biters\" on stage and said he understood frustration over November. He promised to fight alongside attendees as Republicans chart a path forward after the elections.",
       "source": "The Hill",
       "lean": "center",
+      "location_name": "Phoenix, Arizona, United States",
+      "location": {
+        "name": "Phoenix, Arizona",
+        "latitude": 33.4484,
+        "longitude": -112.074,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/",
+      "published_at": "2026-12-19T21:25:37.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/vance_jd_g20_12122026_AP26346802405413-2.jpg?w=900",
+        "alt": "Vance Responds to Hecklers at Turning Point USA Conference in Phoenix",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-4-fbi-director-kash-patel-vows-crackdown-on-violent",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "FBI Director Kash Patel Vows Crackdown on Violent NYC Subway Offenders, Urges Cities to Ask Trump for Help",
+      "summary": "FBI Director Kash Patel said Saturday that Operation Safe Passage will target violent New York City subway offenders, and he urged major cities to request federal help. The initiative pairs federal prosecutors and FBI agents with the NYPD to bring repeat offenders into federal court for potentially tougher penalties. It follows the deadly beating of Jacky Liang in Brooklyn and cases involving a Bronx shooting and a Manhattan hammer attack. Patel cited crime drops after federal deployments in Memphis and Washington, D.C.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "New York City, New York, United States",
+      "location": {
+        "name": "New York City, New York",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/media/fbi-director-kash-patel-vows-crackdown-violent-nyc-subway-offenders-urges-cities-call-trump-help",
+      "published_at": "2026-12-19T21:24:26.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kash-patel-fbi-nyc-fox-news-1.png?ve=1&tl=1",
+        "alt": "FBI Director Kash Patel Vows Crackdown on Violent NYC Subway Offenders, Urges Cities to Ask Trump for Help",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "top-5-rubio-order-labels-somali-refugees-a-foreign-policy",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "Rubio Order Labels Somali Refugees a Foreign Policy Threat, Targets More Than 4,400 for Deportation",
+      "summary": "Secretary of State Marco Rubio issued an order Friday labeling Somali refugees in the United States without green cards as a foreign policy threat, a move the White House says could allow deportation of more than 4,400 people. Assistant Secretary Dylan Johnson cited terrorist safe havens in Somalia and said welfare fraud proceeds are sent there. Laurie Ball Cooper of the International Refugee Assistance Project said the rarely used provisions are typically applied to individuals, not thousands, and criticized the policy as anti-Somali.",
+      "source": "NPR",
+      "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -199,48 +251,18 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
-      "published_at": "2026-12-19T18:27:04.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/01/bookercory_010826gn01_w.jpg?w=900",
-        "alt": "Booker's Stand on Trump Judicial Nominee Could Keep Congress Working Until Christmas or Beyond",
-        "credit": "The Hill"
-      }
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+      "published_at": "2026-12-19T21:00:36.000Z",
+      "image": null
     },
     {
-      "id": "top-4-fanatics-sportsbook-promo-code-foxnews-offers-up-to",
+      "id": "top-6-poland-says-russia-paid-teenagers-to-deface-monuments",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "Fanatics Sportsbook Promo Code FOXNEWS Offers Up to $1,000 in FanCash for Miami vs. Texas Tech",
-      "summary": "New Fanatics Sportsbook users can use promo code FOXNEWS to earn up to $1,000 in FanCash for Saturday's College Football Playoff game between Miami and Texas Tech in Miami Gardens. Betting $1 or more at odds of -200 or longer earns a FanCash match of up to $100 a day for 10 days. Both teams are 11-2, and the pick given is Miami -6.5. Miami was unbeaten in ACC play, while Texas Tech lost the Big 12 title game to Utah.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Miami Gardens, Florida, United States",
-      "location": {
-        "name": "Miami Gardens, Florida",
-        "latitude": 25.94204,
-        "longitude": -80.2456,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-up-1000-fancash-miami-vs-texas-tech",
-      "published_at": "2026-12-19T17:59:19.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/524/Darian-Mensah-Miami-football.jpg?ve=1&tl=1",
-        "alt": "Fanatics Sportsbook Promo Code FOXNEWS Offers Up to $1,000 in FanCash for Miami vs. Texas Tech",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-5-poland-says-russia-paid-teenagers-to-deface-monuments",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
+      "rank": 5,
       "role": "card",
       "headline": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-      "summary": "Polish authorities say Russia paid teenagers to place incendiary graffiti on Polish war monuments. They describe the sudden appearance of the graffiti as an effort by Russia to drive a wedge between Poland and Ukraine.",
+      "summary": "Poland says Russia paid teenagers to deface Polish war monuments with incendiary graffiti. Polish authorities say the sudden appearance of the provocative graffiti is an effort by Russia to drive a wedge between Poland and Ukraine.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Poland",
@@ -260,89 +282,15 @@
       }
     },
     {
-      "id": "top-6-in-kenya-widows-face-loss-of-property-to",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "In Kenya, Widows Face Loss of Property to In-Laws",
-      "summary": "In Kenya, widows may lose land and homes registered to their husbands' families, leaving them without a legal claim even if they helped build the matrimonial home, according to Nairobi-based human rights lawyer Deborah Nyokabi. Widows may also face pressure to marry a husband's relative, known as 'widow inheritance,' or stigma and accusations over their spouse's death. A bill proposed in May 2026, expected to be voted on next year, aims to give widows secure rights.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Nairobi, Kenya",
-      "location": {
-        "name": "Nairobi, Kenya",
-        "latitude": -1.2921,
-        "longitude": 36.8219,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-      "published_at": "2026-12-19T11:58:09.000Z",
-      "image": null
-    },
-    {
-      "id": "us-1-stephen-and-katie-miller-host-the-trump-elite",
+      "id": "us-1-democratic-senator-criticizes-us-plan-to-ship-6bn",
       "category": "us",
       "category_label": "US",
       "rank": 0,
       "role": "card",
-      "headline": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-      "summary": "Attorney General Todd Blanche said, “Probably 60 percent of D.C. affirmatively hates us,” explaining why Stephen and Katie Miller’s military base home has become a social hub and “Trump green zone.”",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
-      "published_at": "2026-12-19T17:01:05.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19dc-millers-02-cjft/19dc-millers-02-cjft-mediumSquareAt3X.jpg",
-        "alt": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-2-luigi-mangione-sentenced-to-more-than-35-years",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "Luigi Mangione, 28, has been sentenced in New York to 35 years and five months in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson in 2024, plus five years of supervised release and required mental health treatment. He had pleaded guilty in August to stalking charges. Judge Margaret Garnett heard testimony from Thompson’s family and a detailed apology from Mangione, after prosecutors sought life and his attorneys sought 25 years.",
+      "headline": "Democratic senator criticizes US plan to ship $6bn in arms to Israel",
+      "summary": "The US State Department confirmed it will sell $7.8bn in weapons to four countries, including Israel; US media identified the others as the United Arab Emirates, El Salvador and Georgia. The department said the arms would replenish stockpiles Israel used against Hamas, Hezbollah and other adversaries. Senator Jeanne Shaheen said it ignored her concerns about a $6bn shipment to Israel and bypassed holds she had placed, and she and Congressman Gregory Meeks condemned the deal. The president can proceed despite objections.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "New York City, New York, United States",
-      "location": {
-        "name": "New York City",
-        "latitude": 40.7128,
-        "longitude": -74.006,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T23:54:54.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-        "alt": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-3-hawley-secures-fda-concession-on-abortion-pill-challenges",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Hawley secures FDA concession on abortion pill challenges, backs year-end health bill",
-      "summary": "Senator Josh Hawley of Missouri said he will support a year-end health care package after receiving assurances that it will protect citizen petitions and pending litigation concerning abortion drugs. Senator Bill Cassidy said Section 603 is not intended to discourage good-faith petitions, limit judicial review or prevent safety concerns about abortion drugs. The provision removes the FDA’s statutory response deadline and creates a 60-day filing window aimed at preventing last-minute petitions from delaying cheaper generics and biosimilars.",
-      "source": "Fox News",
-      "lean": "right",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -351,152 +299,178 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.foxnews.com/politics/hawley-secures-fda-concession-abortion-pill-challenges-backs-year-end-health-bill",
-      "published_at": "2026-12-19T16:42:21.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T19:12:38.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/josh-hawley_001.jpg?ve=1&tl=1",
-        "alt": "Hawley secures FDA concession on abortion pill challenges, backs year-end health bill",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+        "alt": "Democratic senator criticizes US plan to ship $6bn in arms to Israel",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-2-vance-is-jeered-during-speech-at-conservative-conference",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "Vance is jeered during speech at conservative conference",
+      "summary": "Vice President JD Vance spoke on Saturday at Turning Point USA's annual gathering. He was met with repeated interruptions and responded to his Republican critics.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+      "published_at": "2026-12-19T21:31:05.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
+        "alt": "Vance is jeered during speech at conservative conference",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-3-vance-challenges-americafest-heckler-to-take-the-stage",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
+      "role": "card",
+      "headline": "Vance challenges AmericaFest heckler to take the stage",
+      "summary": "Vice President JD Vance challenged hecklers who repeatedly interrupted his speech at Turning Point USA's AmericaFest in Phoenix, Arizona, on Saturday to debate him onstage. Security escorted at least 100 people from the venue as audience members chanted 'USA'. Vance said yelling while refusing to debate insulted the memory of Charlie Kirk and asked organizers to bring some of those removed back at the end of his remarks. No such debate took place.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Phoenix, Arizona, United States",
+      "location": {
+        "name": "Phoenix, Arizona",
+        "latitude": 33.4484,
+        "longitude": -112.074,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here",
+      "published_at": "2026-12-19T20:01:36.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/vance-speech-tpusa.jpg?ve=1&tl=1",
+        "alt": "Vance challenges AmericaFest heckler to take the stage",
         "credit": "Fox News"
       }
     },
     {
-      "id": "us-4-how-randy-villegas-won-in-california-by-defying",
+      "id": "us-4-vance-s-speech-at-tpusa-americafest-disrupted-by",
       "category": "us",
       "category_label": "US",
       "rank": 3,
       "role": "card",
-      "headline": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
-      "summary": "Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "California, United States",
+      "headline": "Vance's speech at TPUSA AmericaFest disrupted by boos and heckles",
+      "summary": "Vice President JD Vance's speech at Turning Point USA's AmericaFest in Phoenix on Saturday was interrupted by hecklers amid uncertainty over the Republican Party's future beyond President Donald Trump. Vance invited a protester to debate him onstage, and when the man did not, Vance said he had lost his nerve and that shouting while avoiding debate insulted Charlie Kirk's memory. Several protesters were escorted out by security. Vance asked organizers to bring some of them back onstage after his remarks.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Phoenix, Arizona, United States",
       "location": {
-        "name": "California, United States",
-        "latitude": 37.2,
-        "longitude": -119.61,
-        "precision": "region",
+        "name": "Phoenix, Arizona",
+        "latitude": 33.4484,
+        "longitude": -112.074,
+        "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
-      "published_at": "2026-12-19T15:34:18.000Z",
+      "url": "https://www.washingtonexaminer.com/news/white-house/4840761/vances-speech-tpusa-amfest-disrupt-boo-heckle/",
+      "published_at": "2026-12-19T21:08:30.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19pol-villegas-vftc/19pol-villegas-vftc-mediumSquareAt3X-v2.jpg",
-        "alt": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
-        "credit": "The New York Times"
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26353742695099-e1797714214156.jpg?w=1024",
+        "alt": "Vance's speech at TPUSA AmericaFest disrupted by boos and heckles",
+        "credit": "Washington Examiner"
       }
     },
     {
-      "id": "us-5-burchett-if-texas-can-go-blue-tennessee-can",
+      "id": "us-5-lake-superior-shipwreck-from-1880-is-found-intact",
       "category": "us",
       "category_label": "US",
       "rank": 4,
       "role": "card",
-      "headline": "Burchett: ‘If Texas can go blue, Tennessee can’",
-      "summary": "Representative Tim Burchett of Tennessee said his home state could turn Democratic, saying, “If Texas can go blue, Tennessee can,” and argued Republicans are failing to reach young voters. He pointed to Democratic victories in Texas Senate and governor races in last month’s midterms, when Democrats also gained control of both chambers of Congress. Republicans retained major Tennessee races, but Burchett said redistricting in the state had helped Democrats grow support.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Tennessee, United States",
+      "headline": "Lake Superior shipwreck from 1880 is found intact",
+      "summary": "A 50-foot schooner that sank in Lake Superior during a storm in 1880 has been found intact at the bottom of the lake. The discovery came 145 years after the sinking, which was the captain's ninth shipwreck.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Lake Superior",
       "location": {
-        "name": "Tennessee, United States",
-        "latitude": 35.86,
-        "longitude": -86.35,
+        "name": "Lake Superior",
+        "latitude": 46.46944,
+        "longitude": -84.35,
         "precision": "region",
-        "basis": "affected"
+        "basis": "event"
       },
-      "url": "https://thehill.com/homenews/state-watch/6292724-burchett-tennessee-gop-shift/",
-      "published_at": "2026-12-19T18:13:38.000Z",
+      "url": "https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html",
+      "published_at": "2026-12-19T20:46:42.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/01/burchetttim_010726gn01_w.jpg?w=900",
-        "alt": "Burchett: ‘If Texas can go blue, Tennessee can’",
-        "credit": "The Hill"
+        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19xp-tomboy/19xp-tomboy-mediumSquareAt3X.png",
+        "alt": "Lake Superior shipwreck from 1880 is found intact",
+        "credit": "The New York Times"
       }
     },
     {
-      "id": "us-6-brian-thompson-s-family-address-luigi-mangione-at",
+      "id": "us-6-thune-calls-heritage-foundation-president-ill-informed-and",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Brian Thompson’s family address Luigi Mangione at sentencing hearing in New York",
-      "summary": "Paulette Thompson, widow of UnitedHealthcare CEO Brian Thompson, gave a victim impact statement on Friday in a New York City courtroom, with Luigi Mangione nearby. She described telling their two sons, teenagers when Thompson was killed outside a midtown Manhattan hotel in December 2024, that their father had been murdered. She called him the centre of their family and played a video of him reading jokes to their children. The hearing ended with Mangione sentenced to more than 35 years.",
-      "source": "BBC News",
+      "headline": "Thune calls Heritage Foundation president 'ill-informed' and 'irrelevant' after criticism",
+      "summary": "Senate Majority Leader John Thune responded to criticism from Heritage Foundation President Kevin Roberts, calling Roberts ill-informed about his leadership record. Roberts wrote on Monday that Thune's Senate leadership had been marked by repeated failures and suggested it contributed to Republican midterm losses. With days left in the 119th Congress, Thune aims to advance judicial nominations, a defense spending bill and a healthcare extenders package. Conservatives have criticized the Senate for not passing the SAVE Act, President Trump's top priority.",
+      "source": "The Hill",
       "lean": "center",
-      "location_name": "New York City, New York, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "New York City",
-        "latitude": 40.7128,
-        "longitude": -74.006,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
-        "basis": "event"
+        "basis": "institution"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T21:40:14.000Z",
+      "url": "https://thehill.com/homenews/senate/6292790-thune-heritage-foundation-roberts-criticism-irrelevant/",
+      "published_at": "2026-12-19T20:53:32.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2829/live/bf2e7e20-fb1b-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Brian Thompson’s family address Luigi Mangione at sentencing hearing in New York",
-        "credit": "BBC News"
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_121126gn06_w.jpg?w=900",
+        "alt": "Thune calls Heritage Foundation president 'ill-informed' and 'irrelevant' after criticism",
+        "credit": "The Hill"
       }
     },
     {
-      "id": "world-1-romanian-president-blames-russia-for-drone-strikes-on",
+      "id": "world-1-sweden-sees-historic-low-asylum-applications-after-policy",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "Romanian president blames Russia for drone strikes on three Black Sea vessels",
-      "summary": "Romanian President Nicușor Dan blamed Russia on Saturday for drone strikes a day earlier on three commercial vessels in the Black Sea near Sulina, saying flight paths showed the drones came from Crimea. Russian authorities have consistently denied responsibility for maritime incidents involving Romania and Bulgaria. Romania's defence ministry said F-16 pilots shot down a drone over the Black Sea on Saturday afternoon. Crew on two vessels were reported safe or accounted for, while the status of 16 crew on the third was unclear.",
+      "headline": "Sweden sees historic low asylum applications after policy tightening",
+      "summary": "Sweden will pay the EU up to $18.1 million in 2027 instead of taking asylum seekers, and its coalition pledged to maintain restrictive asylum policies. The Swedish Migration Agency forecasts about 3,700 first-time protection applications in 2026, compared with nearly 163,000 asylum seekers in 2015. Sweden has introduced border controls and tightened residence permits, family reunification rules and returns of rejected applicants. Prime Minister Ulf Kristersson, who returned after September elections, emphasized integration through work, Swedish language and shared values.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Sulina, Romania",
+      "location_name": "Stockholm, Sweden",
       "location": {
-        "name": "Sulina, Romania",
-        "latitude": 45.15564,
-        "longitude": 29.65403,
+        "name": "Stockholm, Sweden",
+        "latitude": 59.32938,
+        "longitude": 18.06871,
         "precision": "city",
-        "basis": "event"
+        "basis": "institution"
       },
-      "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
-      "published_at": "2026-12-19T17:54:06.000Z",
+      "url": "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies",
+      "published_at": "2026-12-19T18:41:02.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/nicusor-dan-1.jpg?ve=1&tl=1",
-        "alt": "Romanian president blames Russia for drone strikes on three Black Sea vessels",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/sweden-voters-migrants.jpg?ve=1&tl=1",
+        "alt": "Sweden sees historic low asylum applications after policy tightening",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-2-ukraine-says-it-has-identified-suspect-in-kyiv",
+      "id": "world-2-equatorial-guinea-could-send-man-deported-by-us",
       "category": "world",
       "category_label": "International",
       "rank": 1,
       "role": "card",
-      "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "summary": "Ukraine's SBU security service said it has identified a suspect in the 11 December Kyiv car bomb that killed a senior general, two other senior military officials and the driver. It described him as a 66-year-old native of Russia who brought the car to Kyiv and fled before the blast, and said it plans terrorism charges in absentia. President Volodymyr Zelensky said he travelled to Poland and then Belarus. Russia has not responded to the SBU's claim of a Russian 'trap'.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Kyiv, Ukraine",
-      "location": {
-        "name": "Kyiv, Ukraine",
-        "latitude": 50.4501,
-        "longitude": 30.5234,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T15:59:59.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-        "alt": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-3-equatorial-guinea-could-send-man-deported-by-us",
-      "category": "world",
-      "category_label": "International",
-      "rank": 2,
-      "role": "card",
       "headline": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "summary": "UN experts said Equatorial Guinea authorities told Eritrean man Filimon Ghirmay a flight is booked on Sunday to deport him to Eritrea, despite a US judge granting him protection against removal there over persecution risks. Ghirmay sought refuge in the United States in 2024 and was deported to Equatorial Guinea in November 2025, where he has been detained at a hotel in Malabo. The UN urged Equatorial Guinea to suspend the deportation and help him reach a willing third country.",
+      "summary": "UN experts said Equatorial Guinea told Filimon Ghirmay a flight is booked Sunday to return him to Eritrea. He sought U.S. refuge in 2024 and received protection against removal to Eritrea, but was deported to Equatorial Guinea in November 2025. The UN urged suspension, citing a risk of persecution for his Christian faith and political beliefs, and sought his departure to a third country. He is detained in Malabo, where the UN said he faced ill-treatment and inadequate medical care.",
       "source": "The Guardian",
       "lean": "left",
       "location_name": "Malabo, Equatorial Guinea",
@@ -516,13 +490,91 @@
       }
     },
     {
-      "id": "world-4-bts-pay-tribute-to-nyc-chef-jie-cai",
+      "id": "world-3-romanian-president-blames-russia-for-black-sea-drone",
+      "category": "world",
+      "category_label": "International",
+      "rank": 2,
+      "role": "card",
+      "headline": "Romanian president blames Russia for Black Sea drone strikes on three vessels",
+      "summary": "Romanian President Nicușor Dan blamed Russia for Friday drone strikes on three commercial vessels near Sulina in the Black Sea, citing flight paths from the Crimean Peninsula. Russian authorities have denied responsibility for maritime incidents involving Romania and Bulgaria since October. Oris Sofi and Queen B II crews were safe or accounted for, while the status of GMA Sultan's 16 crew was unclear. Romania said its F-16 pilots shot down a drone over the Black Sea on Saturday.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Sulina, Romania",
+      "location": {
+        "name": "Sulina, Romania",
+        "latitude": 45.15564,
+        "longitude": 29.65403,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+      "published_at": "2026-12-19T17:54:06.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/nicusor-dan-1.jpg?ve=1&tl=1",
+        "alt": "Romanian president blames Russia for Black Sea drone strikes on three vessels",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-4-ukraine-says-it-has-identified-suspect-in-kyiv",
       "category": "world",
       "category_label": "International",
       "rank": 3,
       "role": "card",
-      "headline": "BTS pay tribute to NYC chef Jie Cai 'Jacky' Liang after his death in subway attack",
-      "summary": "South Korean group BTS paid tribute on Saturday to chef Jie Cai 'Jacky' Liang, condemning the violence that led to his death and offering condolences to those grieving. All seven members shared the message, with RM adding 'Rest In Peace Jacky'. Liang, 42, was laid to rest on Friday after a Brooklyn funeral, two weeks after dying from injuries sustained in an attack on a Brooklyn subway platform. A GoFundMe for his family had raised more than $12.8 million by Saturday morning.",
+      "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "summary": "Ukraine's SBU said it identified a 66-year-old native of Russia as the suspect in the 11 December Kyiv car bomb that killed a senior general. The blast also killed two senior military officials and the driver; the SBU called it part of a Russian 'trap.' Officials have not released the man's name but want to charge him in absentia with terrorism offences. Volodymyr Zelensky said he left Ukraine for Poland and then Belarus before the attack; Russia has not responded.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Kyiv, Ukraine",
+      "location": {
+        "name": "Kyiv, Ukraine",
+        "latitude": 50.4501,
+        "longitude": 30.5234,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T15:59:59.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+        "alt": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-5-anglo-american-copper-mine-in-chile-ordered-to",
+      "category": "world",
+      "category_label": "International",
+      "rank": 4,
+      "role": "card",
+      "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "summary": "Chile's environmental watchdog ordered the Los Bronces copper mine to suspend operations for 10 days after copper-rich acidic solutions spilled into a tributary of the Mapocho River. The mine, majority-owned by Anglo American and about 65 kilometres east of Santiago, said it would comply and blamed sudden snow thaw for overloading reservoirs. Authorities said the spill affected water quality for some homes in the region. A power failure last month also caused solutions to contaminate the tributary.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Chile",
+      "location": {
+        "name": "Chile",
+        "latitude": -35.6751,
+        "longitude": -71.543,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T19:07:20.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-6-bts-mourn-new-york-chef-jie-cai-jacky",
+      "category": "world",
+      "category_label": "International",
+      "rank": 5,
+      "role": "card",
+      "headline": "BTS mourn New York chef Jie Cai 'Jacky' Liang after Brooklyn subway attack",
+      "summary": "BTS paid tribute to chef Jie Cai 'Jacky' Liang, saying no life should be taken by senseless violence, a day after hundreds mourned him in Brooklyn. All seven members shared the message, with RM adding 'Rest In Peace Jacky.' Liang, 42, was laid to rest on Friday, two weeks after dying from injuries sustained in an attack last month on a Brooklyn subway platform. A GoFundMe set up by his cousin had raised more than $12.8 million by Saturday morning.",
       "source": "Fox News",
       "lean": "right",
       "location_name": "Brooklyn, New York, United States",
@@ -537,70 +589,84 @@
       "published_at": "2026-12-19T13:20:40.000Z",
       "image": {
         "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bts-tonight-show-1.jpg?ve=1&tl=1",
-        "alt": "BTS pay tribute to NYC chef Jie Cai 'Jacky' Liang after his death in subway attack",
+        "alt": "BTS mourn New York chef Jie Cai 'Jacky' Liang after Brooklyn subway attack",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-5-how-finland-trains-its-citizens-to-survive-days",
-      "category": "world",
-      "category_label": "International",
-      "rank": 4,
-      "role": "card",
-      "headline": "How Finland trains its citizens to survive days without power",
-      "summary": "Finland's comprehensive security model shares responsibility for crisis preparedness among authorities, businesses, voluntary organisations and citizens, rather than relying only on the military or government. Its National Emergency Supply Agency groups companies in sectors including energy, banking, telecoms, food and healthcare to coordinate before emergencies. Households are expected to remain self-sufficient for 72 hours without power, water or communications. Finland has more than 50,500 civil defence shelters capable of protecting over 4.8 million people.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Finland",
-      "location": {
-        "name": "Finland",
-        "latitude": 61.9241,
-        "longitude": 25.7482,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.foxnews.com/world/lights-go-out-finland-trains-citizens-survive-days-without-power",
-      "published_at": "2026-12-19T13:00:17.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/finland-defense-national-security-cyber-attacks.jpg?ve=1&tl=1",
-        "alt": "How Finland trains its citizens to survive days without power",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "world-6-some-cubans-increasingly-welcome-possible-us-military-action",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "Some Cubans increasingly welcome possible US military action, opposition leader says",
-      "summary": "Cuban opposition leader José Daniel Ferrer said some Cubans facing hunger, prolonged blackouts and political repression increasingly welcome possible US military action as the Trump administration increases pressure on Cuba. Ferrer, who went into exile in the United States in October 2025, estimated that more than 80% of Cubans might welcome a limited operation like the January removal of Venezuelan leader Nicolás Maduro. He said his estimate was based on contacts and informal activist surveys, not a nationally representative poll.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Cuba",
-      "location": {
-        "name": "Cuba",
-        "latitude": 22,
-        "longitude": -79.5,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows",
-      "published_at": "2026-12-19T11:30:21.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/931/523/free-cuba-rally.jpg?ve=1&tl=1",
-        "alt": "Some Cubans increasingly welcome possible US military action, opposition leader says",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "sports-1-brook-defended-after-dismissal-in-first-test",
+      "id": "sports-1-arch-manning-touchdown-pass-puts-texas-ahead-of",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Brook defended after dismissal in first Test",
-      "summary": "Emilio Gay defended England vice-captain Harry Brook after his dismissal for nine on day three of the first Test against South Africa in Johannesburg. Brook advanced to Kagiso Rabada and edged behind after a golden duck in the first innings, and has no Test hundred since August 2025. His average has fallen below 52 for the first time since his 2022 debut, but remains the highest for an England batter since 1968. Gay said Brook's aggressive approach had produced special innings.",
+      "headline": "Arch Manning touchdown pass puts Texas ahead of Boise State in College Football Playoff",
+      "summary": "Arch Manning threw a touchdown pass to put Texas ahead of Boise State during the first round of the 2026 College Football Playoff. The round began Friday with No. 8 BYU defeating defending champion No. 9 Indiana 31-21, a game in which Indiana never led. BYU, Iowa, Wake Forest and Utah are the playoff's four first-time participants. Texas Tech quarterback Thomas Castellanos was ruled ineligible earlier in the week before receiving a temporary restraining order that allowed him to play.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Austin, Texas, United States",
+      "location": {
+        "name": "Austin, Texas",
+        "latitude": 30.26715,
+        "longitude": -97.74306,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.espn.com/college-football/story/_/id/50819169/cfp-live-highlights-takeaways",
+      "published_at": "2026-12-19T21:29:15.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-2-iowa-moves-on-in-college-football-playoff-after",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 1,
+      "role": "card",
+      "headline": "Iowa moves on in College Football Playoff after late drop by Tennessee",
+      "summary": "Iowa defeated Tennessee 25-24 in Knoxville on Saturday to advance in the College Football Playoff, with Hank Brown scoring on a 17-yard run with 2:35 remaining. Tennessee had a chance to win, but George MacIntyre's third-down pass went off Braylon Staley's hands and his fourth-down pass to Radarious Jackson was overthrown. Iowa (11-2), seeded No. 11, will play No. 3 Notre Dame on January 1 at the Cotton Bowl. Tennessee had rallied from 16-0 down to lead twice after halftime.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Knoxville, Tennessee, United States",
+      "location": {
+        "name": "Knoxville, Tennessee",
+        "latitude": 35.96064,
+        "longitude": -83.92074,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
+      "published_at": "2026-12-19T21:15:56.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-3-thunder-guard-ajay-mitchell-out-for-season-with",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
+      "headline": "Thunder guard Ajay Mitchell out for season with torn ACL and MCL",
+      "summary": "Oklahoma City Thunder guard Ajay Mitchell will miss the rest of the season after tearing the ACL and MCL in his left knee, the team announced Saturday. He was injured when his knee buckled in the second quarter of Friday's 121-109 loss to Charlotte and will undergo surgery that has not yet been scheduled. Mitchell is the fourth key Thunder player to sustain a significant injury this season. The 24-year-old ranks second on the team with 17.2 points and 4.0 assists per game.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Oklahoma City, Oklahoma, United States",
+      "location": {
+        "name": "Oklahoma City, Oklahoma",
+        "latitude": 35.46756,
+        "longitude": -97.51643,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
+      "published_at": "2026-12-19T21:15:56.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-4-emilio-gay-defends-harry-brook-after-dismissal-in",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
+      "role": "card",
+      "headline": "Emilio Gay defends Harry Brook after dismissal in first Test against South Africa",
+      "summary": "Emilio Gay defended England vice-captain Harry Brook after his dismissal on day three of the first Test against South Africa in Johannesburg. Brook scored nine in the second innings, advancing down the pitch to Kagiso Rabada before edging behind, after a golden duck in the first innings. He has not scored a Test hundred since August 2025, and his average is below 52 for the first time since his 2022 debut. Gay said Brook's aggressive approach had produced many special innings.",
       "source": "BBC Sport",
       "lean": "center",
       "location_name": "Johannesburg, South Africa",
@@ -615,44 +681,18 @@
       "published_at": "2026-12-19T18:09:04.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0782/live/50218ec0-fbcd-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "Brook defended after dismissal in first Test",
+        "alt": "Emilio Gay defends Harry Brook after dismissal in first Test against South Africa",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-greaves-last-woman-remaining-as-chisnall-beats-ashton",
+      "id": "sports-5-a-ja-wilson-and-bam-adebayo-are-engaged",
       "category": "sports",
       "category_label": "Sports",
-      "rank": 1,
+      "rank": 4,
       "role": "card",
-      "headline": "Greaves last woman remaining as Chisnall beats Ashton",
-      "summary": "Beau Greaves is the last woman remaining at the PDC World Darts Championship after Lisa Ashton lost 3-0 to Dave Chisnall on Saturday at Alexandra Palace. Ashton, a four-time women's world champion, matched Chisnall's three 180s but hit only two of 12 doubles in her sixth defeat there. Man Lok Leung beat Richard Veenstra 3-0 to make a record five Asian players through to the second round. Krzysztof Ratajski won 3-0 and 15th seed Danny Noppert won 3-2.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "London, United Kingdom",
-      "location": {
-        "name": "London",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T16:55:25.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6a88/live/cbcf0560-fbc4-11f1-9370-d5018922a27d.jpg",
-        "alt": "Greaves last woman remaining as Chisnall beats Ashton",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-3-a-ja-wilson-and-bam-adebayo-engaged-and",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "A'ja Wilson and Bam Adebayo engaged and expecting first child",
-      "summary": "A'ja Wilson of the Las Vegas Aces and Bam Adebayo of the Miami Heat have announced they are engaged and expecting their first child together. The couple shared the news on Saturday in an interview with Vogue. Wilson described learning of the pregnancy as a speechless, exciting moment and said she could create life while continuing in her field. She said they want to teach their child to work hard, know they deserve to be in those rooms, and show up as their true self.",
+      "headline": "A'ja Wilson and Bam Adebayo are engaged and expecting first child",
+      "summary": "A'ja Wilson of the Las Vegas Aces and Bam Adebayo of the Miami Heat have announced they are engaged and expecting their first child together. Wilson called the pregnancy a speechless and exciting moment, saying she could create life while continuing to pursue her career. Adebayo said Wilson felt like his best friend and described their relationship as private. Wilson's agent declined to comment on whether the pregnancy could affect the 2027 WNBA season.",
       "source": "ESPN",
       "lean": "center",
       "location_name": "Las Vegas, Nevada, United States",
@@ -664,91 +704,39 @@
         "basis": "organization"
       },
       "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
-      "published_at": "2026-12-19T17:57:57.000Z",
+      "published_at": "2026-12-19T21:15:56.000Z",
       "image": null
     },
     {
-      "id": "sports-4-jaissle-s-improving-newcastle-are-premier-league-s",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 3,
-      "role": "card",
-      "headline": "Jaissle's improving Newcastle are Premier League's best away team",
-      "summary": "Newcastle won 4-1 at Brentford on Saturday for their fifth away victory, taking their away points total to 16, the most in the Premier League. Brentford led through Dango Ouattara before goalkeeper Caoimhin Kelleher was sent off for fouling Joelinton outside the penalty area. Harvey Barnes scored twice, starting with the resulting free-kick, while Joelinton and Matias Fernandez-Perdo also scored. Newcastle have scored seven goals in seven days on the road, after also winning 3-0 at Ipswich Town.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "London, United Kingdom",
-      "location": {
-        "name": "London",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T17:35:14.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
-        "alt": "Jaissle's improving Newcastle are Premier League's best away team",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-5-tennessee-running-back-bishop-exits-college-football-playoff",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "Tennessee running back Bishop exits College Football Playoff game against Iowa with injury",
-      "summary": "Tennessee running back DeSean Bishop left Saturday's College Football Playoff game against Iowa in the first quarter with an apparent shoulder injury. The SEC's leading rusher with 1,215 yards, Bishop was hurt during Tennessee's first offensive possession and went from the medical tent to the locker room. He had missed the finale against Vanderbilt after a lower-body injury against LSU on November 21, but was cleared to face No. 11 Iowa. Bishop has 13 touchdowns on 248 carries.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Tennessee, United States",
-      "location": {
-        "name": "Tennessee",
-        "latitude": 35.86,
-        "longitude": -86.35,
-        "precision": "region",
-        "basis": "organization"
-      },
-      "url": "https://www.espn.com/college-football/story/_/id/50827088/tennessee-rb-desean-bishop-return-vs-iowa-cfp",
-      "published_at": "2026-12-19T17:57:57.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-6-root-century-leads-england-before-ackerman-hundred-in",
+      "id": "sports-6-dolphins-activate-quarterback-malik-willis-from-injured-reserve",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Root century leads England before Ackerman hundred in first Test",
-      "summary": "Joe Root scored 148 not out as England moved closer to victory in the first Test against South Africa, despite a century from Marques Ackerman in reply. Root's innings, less than a week after his grandfather Don's death, helped England reach 328-8 before declaring at tea on day three at The Wanderers. South Africa were set 551 to win. Root later spent time off the field with an ankle injury sustained retrieving the ball for Ackerman's first boundary.",
-      "source": "BBC Sport",
+      "headline": "Dolphins activate quarterback Malik Willis from injured reserve ahead of Packers game",
+      "summary": "The Dolphins activated quarterback Malik Willis from injured reserve on Saturday, making him available to play Sunday against his former team, the Green Bay Packers. Willis missed five games with a groin injury but participated on a limited basis in all three practices during the week. Coach Jeff Hafley, who also spent the 2024 and 2025 seasons with Green Bay, said Willis would play when healthy. In 11 appearances for the Packers, Willis threw for 972 yards and six touchdowns.",
+      "source": "ESPN",
       "lean": "center",
-      "location_name": "Johannesburg, South Africa",
+      "location_name": "Green Bay, Wisconsin, United States",
       "location": {
-        "name": "Johannesburg",
-        "latitude": -26.2041,
-        "longitude": 28.0473,
+        "name": "Green Bay, Wisconsin",
+        "latitude": 44.51916,
+        "longitude": -88.01983,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T15:53:14.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a60f/live/dabcb860-fba6-11f1-9e45-9b61e08bd868.jpg",
-        "alt": "Root century leads England before Ackerman hundred in first Test",
-        "credit": "BBC Sport"
-      }
+      "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+      "published_at": "2026-12-19T21:15:56.000Z",
+      "image": null
     },
     {
-      "id": "tech-1-trump-administration-aims-to-finalize-less-stringent-methane",
+      "id": "tech-1-trump-administration-aims-to-establish-less-stringent-methane",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
-      "headline": "Trump administration aims to finalize less stringent methane rules for oil and gas",
-      "summary": "The Trump administration aims to finalize federal methane standards for oil and gas that are less stringent than those put forth by the Biden administration. Methane is the main component of natural gas and a significant driver of global warming, and it is routinely released from oilfield infrastructure while remaining effectively unregulated at the federal level. Even oil companies have acknowledged a need for rules on handling methane, which could be good for business if written appropriately.",
+      "headline": "Trump administration aims to establish less stringent methane rules for oil and gas",
+      "summary": "The Trump administration is seeking to establish federal methane standards for oil and gas infrastructure that are less stringent than those proposed under the Biden administration. Methane, the main component of natural gas, is described as a significant driver of global warming and is routinely released from oilfield infrastructure. No federal methane rules have yet taken effect, after a decade in which changing administrations repeatedly altered US policy. Even oil companies have acknowledged a need for such rules.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -763,18 +751,18 @@
       "published_at": "2026-12-19T12:15:32.000Z",
       "image": {
         "url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
-        "alt": "Trump administration aims to finalize less stringent methane rules for oil and gas",
+        "alt": "Trump administration aims to establish less stringent methane rules for oil and gas",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-2-nvidia-s-board-tells-congress-it-had-to",
+      "id": "tech-2-nvidia-board-tells-congress-it-had-to-bring",
       "category": "tech",
       "category_label": "Tech",
       "rank": 1,
       "role": "card",
-      "headline": "Nvidia's board tells Congress it had to bring Jensen Huang back",
-      "summary": "Nvidia's board wrote to Senator Cory Booker explaining why executive Jensen Huang was quickly brought back. The letter also detailed some of the company's interactions with Trump administration officials.",
+      "headline": "Nvidia board tells Congress it had to bring Jensen Huang back",
+      "summary": "Nvidia's board wrote to Senator Cory Booker explaining why executive Jensen Huang quickly returned. The letter also detailed some interactions with Trump administration officials.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -789,18 +777,18 @@
       "published_at": "2026-12-18T20:11:04.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
-        "alt": "Nvidia's board tells Congress it had to bring Jensen Huang back",
+        "alt": "Nvidia board tells Congress it had to bring Jensen Huang back",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "tech-3-io-interactive-announces-sequel-to-james-bond-game",
+      "id": "tech-3-007-sequel-to-james-bond-game-first-light",
       "category": "tech",
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "IO Interactive announces sequel to James Bond game 007 First Light",
-      "summary": "IO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios. Chief executive Hakan Abrak said the new original story will continue the first game in many ways, and he hopes Patrick Gibson, who played a young Bond, will return. First Light has sold five million copies since its May launch and was nominated for game of the year, losing to Grand Theft Auto 6.",
+      "headline": "007 sequel to James Bond game First Light is in development",
+      "summary": "IO Interactive has announced a sequel to its James Bond game 007 First Light, developed in collaboration with Amazon MGM Studios. Chief executive Hakan Abrak said the new original story would continue First Light in many ways and that the studio would like Patrick Gibson, who played a young Bond, to return. First Light has sold five million copies since launching in May, after fans had waited 14 years for a new Bond game following 2012's 007 Legends.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Copenhagen, Denmark",
@@ -815,7 +803,7 @@
       "published_at": "2026-12-18T18:08:57.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
-        "alt": "IO Interactive announces sequel to James Bond game 007 First Light",
+        "alt": "007 sequel to James Bond game First Light is in development",
         "credit": "BBC News"
       }
     },
@@ -826,7 +814,7 @@
       "rank": 3,
       "role": "card",
       "headline": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "summary": "A study led by Takuzo Aida of the RIKEN Center for Emergent Matter Science and the University of Tokyo found a reaction that forms plastic within seconds at room temperature, without a catalyst, heat or pressure. The process can pull carbon dioxide directly from ordinary air, using reversible salt bridges that allow the plastic to be taken apart and its ingredients recovered. When no longer needed, a simple bath turns the trapped carbon dioxide into limestone.",
+      "summary": "A study led by Takuzo Aida of the RIKEN Center for Emergent Matter Science and the University of Tokyo reports a reaction that forms plastic within seconds at room temperature using carbon dioxide from ordinary air. The process needs no catalyst, heat or pressure. The plastic uses reversible salt bridges rather than conventional strong covalent bonds, allowing it to be taken apart and its ingredients recovered. When no longer needed, a bath can turn its trapped carbon dioxide into limestone.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "location_name": "Tokyo, Japan",
@@ -846,13 +834,13 @@
       }
     },
     {
-      "id": "tech-5-coreweave-supports-the-a-i-boom-while-carrying",
+      "id": "tech-5-coreweave-supplies-major-ai-companies-while-carrying-large",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
       "role": "card",
-      "headline": "CoreWeave supports the A.I. boom while carrying large debt",
-      "summary": "CoreWeave's founders turned what one described as a \"hobby\" into a network of data centers that serve Microsoft, OpenAI, Nvidia and others. The company now carries a large amount of debt, prompting questions about the consequences if it were to collapse.",
+      "headline": "CoreWeave supplies major AI companies while carrying large debt",
+      "summary": "CoreWeave's founders built what one called a hobby into a network of data centers supplying Microsoft, OpenAI, Nvidia and others. The company now carries a large amount of debt, raising questions about its future role in the AI expansion.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Livingston, New Jersey, United States",
@@ -867,18 +855,18 @@
       "published_at": "2026-12-18T11:54:02.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg",
-        "alt": "CoreWeave supports the A.I. boom while carrying large debt",
+        "alt": "CoreWeave supplies major AI companies while carrying large debt",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "tech-6-cyber-attacks-increase-sharply-over-past-two-months",
+      "id": "tech-6-uk-cyber-incident-reports-near-annual-record-after",
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
       "role": "card",
-      "headline": "Cyber-attacks increase sharply over past two months",
-      "summary": "Hacking has increased sharply over the past two months, affecting government services including the UK's Department for Work and Pensions, as well as big brands, travel and transport firms, and financial, medical and cyber-security organisations. The Information Commission's Office said it is set to receive more cyber-incident reports in 2026 than ever before. In the months leading up to September it received 3,270 reports, just 49 fewer than the full-year record set in 2023.",
+      "headline": "UK cyber incident reports near annual record after rise in attacks",
+      "summary": "Cyber-attacks have increased over the last two months, affecting UK government services, including the Department for Work and Pensions, as well as travel, transport, financial, medical and cyber-security organisations. The Information Commission's Office said it received 3,270 incident reports in the months leading up to September, only 49 fewer than the full-year record set in 2023. It expects to receive more reports in 2026 than ever before. The ICO's Ian Hulme described the figures as a wake-up call for organisations.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "United Kingdom",
@@ -893,17 +881,43 @@
       "published_at": "2026-12-18T16:25:48.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-        "alt": "Cyber-attacks increase sharply over past two months",
+        "alt": "UK cyber incident reports near annual record after rise in attacks",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-1-a-record-el-ni-o-is-here-and",
+      "id": "business-1-avengers-doomsday-on-pace-for-box-office-record",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+      "headline": "‘Avengers: Doomsday’ on Pace for Box Office Record Despite Poor Reviews",
+      "summary": "The Marvel movie “Avengers: Doomsday” was on pace to collect $380 million in North America, heading for a box office record despite poor reviews. “Dune: Part Three” was also headed for an $80 million debut.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Hollywood, Los Angeles, California, United States",
+      "location": {
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "published_at": "2026-12-19T21:38:35.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
+        "alt": "‘Avengers: Doomsday’ on Pace for Box Office Record Despite Poor Reviews",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-2-a-record-el-ni-o-is-here-and",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 1,
+      "role": "card",
+      "headline": "A Record El Niño Is Here, and It Is Disrupting Global Markets",
       "summary": "A record El Niño is here and is disrupting global markets. The effects of the climate pattern will continue rippling through the economy well into the new year.",
       "source": "The New York Times",
       "lean": "lean-left",
@@ -919,33 +933,7 @@
       "published_at": "2026-12-19T13:00:05.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg",
-        "alt": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-2-dunesday-brings-marvel-and-dune-fans-to-sold",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 1,
-      "role": "card",
-      "headline": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
-      "summary": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.” The combined release, referred to as “Dunesday,” brought Marvel and Dune fans to sold-out screenings.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Hollywood, Los Angeles, California, United States",
-      "location": {
-        "name": "Hollywood, Los Angeles, California",
-        "latitude": 34.0928,
-        "longitude": -118.3287,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
-      "published_at": "2026-12-19T10:02:02.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19ST-DUNESDAY-01-tcmj/19ST-DUNESDAY-01-tcmj-mediumSquareAt3X.jpg",
-        "alt": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+        "alt": "A Record El Niño Is Here, and It Is Disrupting Global Markets",
         "credit": "The New York Times"
       }
     },
@@ -956,7 +944,7 @@
       "rank": 2,
       "role": "card",
       "headline": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
-      "summary": "The Trump administration added Megaspeed International Indonesia and 46 other foreign firms to the Commerce Department's entity list on Friday, citing significant risk of diversion of advanced computing commodities to end uses and end users of concern. Almost half the firms are based in Singapore and Malaysia. The move followed Senate questioning of Commerce Secretary Howard Lutnick over semiconductor export controls and diversion of advanced Nvidia chips to China. Megaspeed has been under Commerce investigation since 2024 and is accused of helping smuggle AI chips.",
+      "summary": "The Trump administration on Friday added Megaspeed International Indonesia and 46 other foreign firms to the Commerce Department’s entity list, citing a significant risk of diversion of advanced computing commodities. Almost half are based in Singapore and Malaysia. The move came a day after senators questioned Commerce Secretary Howard Lutnick over semiconductor export controls and diversion of Nvidia chips to China. Megaspeed, a Singaporean cloud computing company accused of helping smuggle AI chips, has been under Commerce investigation since 2024.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -982,7 +970,7 @@
       "rank": 3,
       "role": "card",
       "headline": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "summary": "The Competition and Markets Authority has provisionally found that an illegal construction cartel rigged bids for public projects, overcharging taxpayers for hospitals, schools and other work costing millions of pounds. It said more than 1,100 tenders were affected, including care homes, universities, shopping centres and housing. It said firms used encrypted messaging and burner phones to conceal activities. CMA executive Juliette Enser said hundreds of schools and many other public bodies may have overpaid for essential building work.",
+      "summary": "The Competition and Markets Authority said provisional findings show an illegal construction cartel rigged bids for projects, overcharging taxpayers by millions of pounds for work including hospitals and schools. The regulator said more than 1,100 tenders were affected, including care homes, universities, shopping centres and housing. It said firms concealed activity with encrypted messaging and burner phones, and bolstered their network with trips abroad, sports events and steakhouse lunches. Juliette Enser said hundreds of schools and public bodies may have overpaid.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "United Kingdom",
@@ -1002,28 +990,28 @@
       }
     },
     {
-      "id": "business-5-holiday-catalogs-don-t-have-prices-why",
+      "id": "business-5-dunesday-brings-marvel-and-dune-fans-to-sold",
       "category": "business",
       "category_label": "Business",
       "rank": 4,
       "role": "card",
-      "headline": "Holiday Catalogs Don’t Have Prices. Why?",
-      "summary": "Retailers including Amazon and Target are printing QR codes rather than prices in holiday catalogs. The material says this makes it difficult for shoppers to know whether they are getting a bargain.",
+      "headline": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+      "summary": "‘Dunesday’ screenings were selling out as “Avengers: Doomsday” and “Dune: Part Three” were released simultaneously. The two blockbusters drew Marvel and Dune fans to the sold-out screenings.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "United States",
+      "location_name": "Hollywood, Los Angeles, California, United States",
       "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
+        "precision": "city",
+        "basis": "organization"
       },
-      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-      "published_at": "2026-12-19T15:23:08.000Z",
+      "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+      "published_at": "2026-12-19T10:02:02.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19Biz-Catalog-Prices-01-bpcq/19Biz-Catalog-Prices-01-bpcq-mediumSquareAt3X.jpg",
-        "alt": "Holiday Catalogs Don’t Have Prices. Why?",
+        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19ST-DUNESDAY-01-tcmj/19ST-DUNESDAY-01-tcmj-mediumSquareAt3X.jpg",
+        "alt": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
         "credit": "The New York Times"
       }
     },
@@ -1033,8 +1021,8 @@
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
-      "summary": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday after Lutnick faced questions at a Senate hearing about Nvidia's advanced AI chips reaching China. Hassett said Lutnick “spoke truthfully for himself” and pointed to ongoing trade negotiations with China. During Senate Banking Committee testimony on Wednesday, Lutnick said Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer were responsible for directing trade and export control policy toward China.",
+      "headline": "Trump economic adviser: Lutnick ‘spoke truthfully for himself’",
+      "summary": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, saying Lutnick “spoke truthfully for himself.” At Wednesday’s Senate Banking Committee hearing, Lutnick faced bipartisan scrutiny over Nvidia’s sale of advanced AI chips to Megaspeed and chips reaching China. Lutnick said Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer were responsible for trade and export-control policy toward China. Hassett said his job was to keep an eye on the horizon, pointing to ongoing trade negotiations with China.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -1049,7 +1037,7 @@
       "published_at": "2026-12-18T21:37:30.000Z",
       "image": {
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Photo_Split-40.png?w=900",
-        "alt": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
+        "alt": "Trump economic adviser: Lutnick ‘spoke truthfully for himself’",
         "credit": "The Hill"
       }
     }

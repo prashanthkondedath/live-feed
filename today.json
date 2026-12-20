@@ -1,9 +1,9 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-20T03:54:21.558Z",
+  "generated_at": "2026-12-20T04:01:21.937Z",
   "edition_date": "2026-12-19",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-20T03:54:07.457Z",
+  "edition_as_of": "2026-12-20T04:01:15.133Z",
   "story_count": 36,
   "lead_story_id": "top-1-downing-street-says-briefings-against-king-over-lords",
   "refresh": {
@@ -69,7 +69,7 @@
       "story_ids": [
         "us-1-somali-refugees-fear-deportation-after-threat-from-rubio",
         "us-2-democratic-lawmakers-criticize-us-plan-to-ship-6bn",
-        "us-3-ohio-supreme-court-upholds-ban-on-puberty-blockers",
+        "us-3-thune-predicts-socialist-wing-will-harm-democrats-in",
         "us-4-automatic-draft-registration-to-begin-for-millions-of",
         "us-5-tulsi-gabbard-says-biden-era-air-marshals-tracked",
         "us-6-luigi-mangione-sentenced-to-more-than-35-years"
@@ -334,28 +334,28 @@
       }
     },
     {
-      "id": "us-3-ohio-supreme-court-upholds-ban-on-puberty-blockers",
+      "id": "us-3-thune-predicts-socialist-wing-will-harm-democrats-in",
       "category": "us",
       "category_label": "US",
       "rank": 2,
       "role": "card",
-      "headline": "Ohio Supreme Court Upholds Ban on Puberty Blockers and Hormone Therapy for Transgender Youth",
-      "summary": "Ohio's Supreme Court voted 6-1 on Saturday to uphold a ban on hormone therapy and puberty blockers for transgender people under 18 seeking gender transition care. It rejected a challenge by two transgender youths and their parents, saying citizens have a right to equal healthcare access but the state can decide what constitutes care. The ACLU of Ohio said families and doctors should make such decisions, while the Center for Christian Virtue welcomed the ruling.",
+      "headline": "Thune predicts socialist wing will harm Democrats in 2028",
+      "summary": "Senate Majority Leader John Thune said Saturday he believes the Democratic Socialists of America wing of the Democratic Party will harm its candidates in the 2028 presidential election. Thune, set to become Senate minority leader in January, said Republicans must draw contrasts with Democrats and offer what he described as better solutions to regain the majority. He predicted Democrats would overreach and move far left, while noting areas for cooperation. No candidates from either party have declared intentions to run.",
       "source": "Washington Examiner",
       "lean": "lean-right",
-      "location_name": "Columbus, Ohio, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Columbus, Ohio",
-        "latitude": 39.96118,
-        "longitude": -82.99879,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-transgender-youth/",
-      "published_at": "2026-12-20T02:50:57.000Z",
+      "url": "https://www.washingtonexaminer.com/news/senate/4840817/thune-predicts-socialists-harm-democrats-2028/",
+      "published_at": "2026-12-20T03:54:04.000Z",
       "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26353766917561-e1797730321509.jpg?w=962",
-        "alt": "Ohio Supreme Court Upholds Ban on Puberty Blockers and Hormone Therapy for Transgender Youth",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26314805367812-e1797605330464.jpg?w=1024",
+        "alt": "Thune predicts socialist wing will harm Democrats in 2028",
         "credit": "Washington Examiner"
       }
     },

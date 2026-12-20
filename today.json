@@ -1,9 +1,9 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-20T12:42:19.148Z",
+  "generated_at": "2026-12-20T15:42:23.287Z",
   "edition_date": "2026-12-20",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-20T12:42:16.653Z",
+  "edition_as_of": "2026-12-20T15:42:20.589Z",
   "story_count": 36,
   "lead_story_id": "top-1-lost-grants-changed-rules-cancer-research-has-been",
   "refresh": {
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-downing-street-says-briefings-against-king-over-lords",
-        "top-3-minnesota-prosecution-in-pretti-killing-likely-to-spark",
-        "top-4-experts-say-kate-middleton-leads-behind-palace-doors",
-        "top-5-10-ways-american-science-has-been-affected-under",
-        "top-6-what-to-know-about-trump-accounts-and-the"
+        "top-2-tens-of-thousands-of-hezbollah-supporters-stage-mass",
+        "top-3-hinojosa-dispute-with-musk-over-proposed-boca-chica",
+        "top-4-new-robot-could-deliver-your-dinner-without-delivery",
+        "top-5-senate-finishes-year-with-overnight-session-approves-college",
+        "top-6-10-ways-american-science-has-been-affected-under"
       ]
     },
     {
@@ -69,10 +69,10 @@
       "story_ids": [
         "us-1-senate-approves-surveillance-extension-but-defense-bill-stalls",
         "us-2-democratic-lawmakers-criticize-us-plan-to-ship-6bn",
-        "us-3-border-patrol-agent-s-murder-case-tests-where",
-        "us-4-nvidia-ceo-jensen-huang-s-brief-departure-raises",
+        "us-3-lawmakers-override-trump-s-veto-of-epstein-files",
+        "us-4-senate-confirms-over-100-trump-nominees-before-democrats",
         "us-5-man-faked-stabbing-to-avoid-revealing-he-was",
-        "us-6-senate-wraps-up-2026-session-with-late-night"
+        "us-6-trump-submits-report-on-election-fraud"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-dozens-injured-as-israel-anti-government-protests-turn",
-        "world-2-huckabee-predicts-productive-trump-eisenkot-ties-highlights-us",
-        "world-3-kenya-s-ogiek-people-accuse-scientists-of-robbery",
-        "world-4-serbia-seeks-international-help-to-investigate-factory-explosion",
-        "world-5-jordan-executes-three-men-over-deadly-church-shooting",
-        "world-6-thousands-rally-in-tel-aviv-against-israel-s"
+        "world-1-huckabee-predicts-productive-trump-eisenkot-ties-highlights-us",
+        "world-2-kenya-s-ogiek-people-accuse-scientists-of-robbery",
+        "world-3-fresh-strikes-on-putin-s-crimean-bridge-halt",
+        "world-4-dozens-injured-as-israel-anti-government-protests-turn",
+        "world-5-thousands-rally-in-tel-aviv-against-israel-s",
+        "world-6-france-arrests-hundreds-of-protesters-as-70-000"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-manchester-united-s-january-signings-need-relegation-battle",
-        "sports-2-new-zealand-declare-to-set-australia-351-to",
-        "sports-3-senate-passes-college-sports-bill-ncaa-calls-it",
-        "sports-4-castellanos-season-ends-as-texas-tech-loses-35",
-        "sports-5-pochettino-was-once-arteta-s-protection-now-arteta",
-        "sports-6-from-achilles-rupture-to-gold-sawyers-targets-la"
+        "sports-1-england-begin-fleming-era-with-statement-win-in",
+        "sports-2-has-tribe-created-selection-decision-sa-england-player",
+        "sports-3-connelly-how-iowa-iowa-d-things-and-the",
+        "sports-4-manchester-united-s-january-signings-need-relegation-battle",
+        "sports-5-college-football-playoff-preview-of-all-four-quarterfinal",
+        "sports-6-new-zealand-declare-to-set-australia-351-to"
       ]
     },
     {
@@ -156,91 +156,113 @@
       }
     },
     {
-      "id": "top-2-downing-street-says-briefings-against-king-over-lords",
+      "id": "top-2-tens-of-thousands-of-hezbollah-supporters-stage-mass",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "Downing Street says briefings against King over Lords plan must stop",
-      "summary": "Downing Street said unauthorised briefings against King Charles must stop immediately after Prime Minister Andy Burnham announced plans to scrap the House of Lords. A newspaper quoted an unnamed senior government source questioning sympathy for an unelected monarch defending unelected peers, prompting Conservative leader Kemi Badenoch to call for a leak inquiry. Buckingham Palace thanked Burnham after No 10 distanced itself from the comments. He said legislation this parliamentary term would replace the Lords with an indirectly elected Senate of the regions and nations.",
+      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "Tens of thousands of Hezbollah supporters protested in central Beirut near the government headquarters, carrying pictures of late leader Hassan Nasrallah. AFP reported, citing an unnamed security source, that more than 150,000 took part, and at least one person was killed after shots were fired near the rally. The protest followed the government's decision to disarm Hezbollah under a US-brokered Lebanon-Israel deal, which Hezbollah condemned as capitulation. It came amid the group's worst confrontation with the Lebanese state in almost two decades.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "London, United Kingdom",
+      "location_name": "Beirut, Lebanon",
       "location": {
-        "name": "London, United Kingdom",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
+        "name": "Beirut, Lebanon",
+        "latitude": 33.89332,
+        "longitude": 35.50157,
         "precision": "city",
-        "basis": "institution"
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T11:56:22.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T14:38:23.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg",
-        "alt": "Downing Street says briefings against King over Lords plan must stop",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+        "alt": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
         "credit": "BBC News"
       }
     },
     {
-      "id": "top-3-minnesota-prosecution-in-pretti-killing-likely-to-spark",
+      "id": "top-3-hinojosa-dispute-with-musk-over-proposed-boca-chica",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Minnesota Prosecution in Pretti Killing Likely to Spark Legal Battle With Trump Administration",
-      "summary": "Minnesota has charged 44-year-old Border Patrol agent Jesus Ochoa with two counts of second-degree murder over the alleged killing of Alex Pretti during an immigration crackdown in Minneapolis in January. Legal experts said the state has a solid case on use of force. The Department of Homeland Security said federal officers can only be investigated and charged by federal agencies. The federal government is signaling it will seek to move the case to federal court, before a presidentially appointed judge.",
+      "headline": "Hinojosa dispute with Musk over proposed Boca Chica State Park sale to SpaceX",
+      "summary": "Gina Hinojosa, due to be sworn in as Texas governor on Jan. 19, asked to pause the proposed sale of about 1,300 acres of Boca Chica State Park to Starbase, SpaceX's South Texas launch site, but the state parks department has started the process, according to the Texas Tribune. SpaceX wants to expand and increase security, promising to keep 600 acres pristine and buy land elsewhere for a new state park. Public comment will precede a final ruling, and the author argues the dispute may foreshadow tense relations with Elon Musk.",
       "source": "The Hill",
       "lean": "center",
-      "location_name": "Minneapolis, Minnesota, United States",
+      "location_name": "Boca Chica State Park, Texas, United States",
       "location": {
-        "name": "Minneapolis, Minnesota",
-        "latitude": 44.97997,
-        "longitude": -93.26384,
-        "precision": "city",
-        "basis": "event"
+        "name": "Boca Chica State Park, Texas",
+        "latitude": 25.99,
+        "longitude": -97.16,
+        "precision": "region",
+        "basis": "affected"
       },
-      "url": "https://thehill.com/regulation/court-battles/6291586-trump-administration-pretti-killing-charge-battle/",
-      "published_at": "2026-12-20T11:00:00.000Z",
+      "url": "https://thehill.com/opinion/technology/6290703-hinojosa-musk-boka-chica-standoff/",
+      "published_at": "2026-12-20T15:00:00.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Minnesota_Beitsch-Brams_AP_EllenSchmidt.jpg?w=900",
-        "alt": "Minnesota Prosecution in Pretti Killing Likely to Spark Legal Battle With Trump Administration",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/hinojosa_gina_11052026_AP26309770819271-2.jpg?w=900",
+        "alt": "Hinojosa dispute with Musk over proposed Boca Chica State Park sale to SpaceX",
         "credit": "The Hill"
       }
     },
     {
-      "id": "top-4-experts-say-kate-middleton-leads-behind-palace-doors",
+      "id": "top-4-new-robot-could-deliver-your-dinner-without-delivery",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "Experts Say Kate Middleton Leads Behind Palace Doors as Prince William Learns From Parents' Marriage",
-      "summary": "Royal experts said Kate Middleton, Princess of Wales, has become a powerful influence in her marriage, with Prince William relying on her judgment at home and behind the scenes. Ingrid Seward said William lets her take the lead and described the couple and their children as a tight family unit. Kinsey Schofield said William takes pride in Middleton's popularity and that witnessing his parents' unhappy marriage influenced the husband and father he wanted to become.",
+      "headline": "New robot could deliver your dinner without delivery fees",
+      "summary": "San Francisco company HYPRLABS has unveiled Roobot!, an AI-powered delivery robot that travels up to 25 mph, climbs curbs into restaurants, and could cut delivery costs to roughly 20 cents per delivery. Co-founder and CEO Tim Kentley Klay previously co-founded self-driving taxi company Zoox. HYPRLABS says customers would pay no delivery fee and restaurants would pay a flat 10% fee, compared with DoorDash commissions of 15% to 30%, and any tip would go to restaurant staff.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "London, United Kingdom",
+      "location_name": "San Francisco, California, United States",
       "location": {
-        "name": "London, United Kingdom",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
+        "name": "San Francisco, California",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.foxnews.com/entertainment/kate-middleton-calls-shots-behind-palace-doors-prince-william-rejects-parents-mistakes-experts",
-      "published_at": "2026-12-20T12:00:47.000Z",
+      "url": "https://www.foxnews.com/tech/new-robot-could-deliver-dinner-without-delivery-fees",
+      "published_at": "2026-12-20T15:23:38.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/Prince-William-Kate-Middleton-Red-Dress.jpg?ve=1&tl=1",
-        "alt": "Experts Say Kate Middleton Leads Behind Palace Doors as Prince William Learns From Parents' Marriage",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/03/1200/675/gettyimages-1421456329.jpg?ve=1&tl=1",
+        "alt": "New robot could deliver your dinner without delivery fees",
         "credit": "Fox News"
       }
     },
     {
-      "id": "top-5-10-ways-american-science-has-been-affected-under",
+      "id": "top-5-senate-finishes-year-with-overnight-session-approves-college",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
+      "headline": "Senate finishes year with overnight session, approves college sports overhaul but not defense bill",
+      "summary": "The Senate ended work for the year early Sunday after an overnight session, confirming more than 100 of President Trump's executive branch nominees, including U.S. marshals, attorneys and ambassadors, for a total of over 700. It approved a federal college sports overhaul, sending it to Trump for his signature, and a six-month extension of a foreign surveillance measure. It did not pass the annual defense authorization bill, ending a 65-year streak, largely amid an impasse over Iran war funding restrictions.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+      "published_at": "2026-12-20T15:23:20.000Z",
+      "image": null
+    },
+    {
+      "id": "top-6-10-ways-american-science-has-been-affected-under",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
       "headline": "10 Ways American Science Has Been Affected Under President Trump",
-      "summary": "A review outlines 10 ways American science and research have been affected during President Trump's administration.",
+      "summary": "The New York Times reviews 10 ways American science and research have been affected under President Trump. The article is presented as a set of takeaways on the current state of U.S. research.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -252,34 +274,12 @@
         "basis": "institution"
       },
       "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-      "published_at": "2026-12-20T10:38:02.000Z",
+      "published_at": "2026-12-20T13:41:48.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif",
         "alt": "10 Ways American Science Has Been Affected Under President Trump",
         "credit": "The New York Times"
       }
-    },
-    {
-      "id": "top-6-what-to-know-about-trump-accounts-and-the",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "What to Know About Trump Accounts and the $1,000 Gift",
-      "summary": "The U.S. government is offering $1,000 invested in the stock market for every child born from 2025 through 2028 under Trump Accounts, created by last year's One Big Beautiful Bill Act and launched over the summer. About 1.7 million children with Social Security numbers in the qualifying years have been automatically enrolled, according to Treasury figures. Some parents are leaving accounts unclaimed, citing privacy concerns, distrust of the Trump brand, and the association with President Trump.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-      "published_at": "2026-12-20T10:00:00.000Z",
-      "image": null
     },
     {
       "id": "us-1-senate-approves-surveillance-extension-but-defense-bill-stalls",
@@ -300,7 +300,7 @@
         "basis": "institution"
       },
       "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-      "published_at": "2026-12-20T10:05:08.000Z",
+      "published_at": "2026-12-20T14:30:55.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-cong-surveillance-law-01-lhvm/20dc-cong-surveillance-law-01-lhvm-mediumSquareAt3X.jpg",
         "alt": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
@@ -334,54 +334,54 @@
       }
     },
     {
-      "id": "us-3-border-patrol-agent-s-murder-case-tests-where",
+      "id": "us-3-lawmakers-override-trump-s-veto-of-epstein-files",
       "category": "us",
       "category_label": "US",
       "rank": 2,
       "role": "card",
-      "headline": "Border Patrol agent's murder case tests where deadly force becomes criminal conduct",
-      "summary": "Border Patrol agent Jesus Ochoa has been charged by Hennepin County with two counts of second-degree murder over the fatal shooting of Alex Pretti in Minnesota in January. Legal experts said the case will test whether Supremacy Clause immunity shields federal officers from state prosecution and where an unreasonable use of force becomes a criminal act. Department of Homeland Security officials called the charges politically motivated retaliation and said federal officers should be investigated and charged only by federal agencies.",
+      "headline": "Lawmakers override Trump's veto of Epstein Files Transparency Act II, 415-5 in House and 98-1 in Senate",
+      "summary": "Lawmakers voted 415-5 in the House and 98-1 in the Senate on Thursday to override President Donald Trump's veto of the Epstein Files Transparency Act II, the first successful override by a Congress controlled by the president's own party since 1980. It came weeks before Democrats take control of Congress, after other setbacks for Trump. Marc Short, Trump's former legislative affairs director, called the vote a troubling sign, while Republican strategist Mark Bednar argued it did not show broader erosion of Trump's influence.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Minnesota, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Minnesota",
-        "latitude": 46.39,
-        "longitude": -93.1,
-        "precision": "region",
-        "basis": "event"
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
       },
-      "url": "https://www.foxnews.com/politics/border-patrol-agent-murder-case-tests-deadly-force-crosses-line-criminal-conduct",
-      "published_at": "2026-12-20T12:00:04.000Z",
+      "url": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress",
+      "published_at": "2026-12-20T14:00:31.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/1200/675/alex-pretti-minneapolis-shooting.jpg?ve=1&tl=1",
-        "alt": "Border Patrol agent's murder case tests where deadly force becomes criminal conduct",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/president-donald-trump-filibuster.jpg?ve=1&tl=1",
+        "alt": "Lawmakers override Trump's veto of Epstein Files Transparency Act II, 415-5 in House and 98-1 in Senate",
         "credit": "Fox News"
       }
     },
     {
-      "id": "us-4-nvidia-ceo-jensen-huang-s-brief-departure-raises",
+      "id": "us-4-senate-confirms-over-100-trump-nominees-before-democrats",
       "category": "us",
       "category_label": "US",
       "rank": 3,
       "role": "card",
-      "headline": "Nvidia CEO Jensen Huang's brief departure raises questions about AI safety assurances",
-      "summary": "Two months before losing his job over an extramarital affair with a suspected Chinese spy, Nvidia CEO Jensen Huang said AI safety was an engineering problem and products should be developed until safe. Huang lost and regained control of Nvidia within 11 days, partly with President Donald Trump's intervention, while the board investigated whether Chinese intelligence had targeted him. The episode renewed debate over whether Washington or Silicon Valley would slow AI development despite financial costs or competition with China.",
+      "headline": "Senate confirms over 100 Trump nominees before Democrats take majority",
+      "summary": "The Senate confirmed 103 of President Donald Trump's executive branch nominees in a package approved shortly after midnight Saturday, before Democrats take control of the chamber in January. Those confirmed included Brian Johnson to lead the Consumer Financial Protection Bureau, five U.S. attorneys and about two dozen ambassadors. In separate votes, the Senate confirmed judges including Gregory Todd Butler to the 5th Circuit, but rejected Christopher Mufarrige for the Federal Trade Commission and Nathaniel Morris as ambassador to Colombia.",
       "source": "Washington Examiner",
       "lean": "lean-right",
-      "location_name": "Santa Clara, California, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Santa Clara, California",
-        "latitude": 37.35411,
-        "longitude": -121.95524,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
-        "basis": "organization"
+        "basis": "institution"
       },
-      "url": "https://www.washingtonexaminer.com/policy/technology/4830301/jensen-huang-ai-doomers-scandal-prove-their-point/",
-      "published_at": "2026-12-20T12:00:00.000Z",
+      "url": "https://www.washingtonexaminer.com/news/senate/4840896/senate-confirms-over-100-trump-nominees/",
+      "published_at": "2026-12-20T14:34:34.000Z",
       "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26337580286360_6dabf5.jpg?w=1024",
-        "alt": "Nvidia CEO Jensen Huang's brief departure raises questions about AI safety assurances",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26335743228044_8db396-e1796409150995.jpg?w=1024",
+        "alt": "Senate confirms over 100 Trump nominees before Democrats take majority",
         "credit": "Washington Examiner"
       }
     },
@@ -412,13 +412,13 @@
       }
     },
     {
-      "id": "us-6-senate-wraps-up-2026-session-with-late-night",
+      "id": "us-6-trump-submits-report-on-election-fraud",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Senate wraps up 2026 session with late-night votes on remaining Trump priorities",
-      "summary": "Senators voted through the night into early Sunday to finish the 119th Congress, holding 12 straight votes after reaching a deal following Democratic floor speeches protesting President Trump's agenda. They passed the House-amended Protect College Sports Act, a long-stalled extension of lapsed Foreign Intelligence Surveillance Act authorities, and a bipartisan health-care policy package. They also confirmed several Trump nominees, including Gregory Todd Butler for the 5th Circuit Court of Appeals, before adjourning until January 3.",
+      "headline": "Trump submits report on election fraud",
+      "summary": "President Trump on Sunday said his administration has submitted a report on alleged election fraud and foreign election interference, without giving further details about either. \"We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner. It is both comprehensive and highly accurate and, it is also, at this moment,...",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -429,45 +429,19 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
-      "published_at": "2026-12-20T11:00:00.000Z",
+      "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/",
+      "published_at": "2026-12-20T14:56:31.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26336844012096-1-e1797754421395.jpg?w=900",
-        "alt": "Senate wraps up 2026 session with late-night votes on remaining Trump priorities",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26350007947783-e1797631563266.jpg?w=900",
+        "alt": "Trump submits report on election fraud",
         "credit": "The Hill"
       }
     },
     {
-      "id": "world-1-dozens-injured-as-israel-anti-government-protests-turn",
+      "id": "world-1-huckabee-predicts-productive-trump-eisenkot-ties-highlights-us",
       "category": "world",
       "category_label": "International",
       "rank": 0,
-      "role": "card",
-      "headline": "Dozens injured as Israel anti-government protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Tel Aviv, Israel",
-      "location": {
-        "name": "Tel Aviv",
-        "latitude": 32.0853,
-        "longitude": 34.7818,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T11:14:22.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
-        "alt": "Dozens injured as Israel anti-government protests turn violent",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-2-huckabee-predicts-productive-trump-eisenkot-ties-highlights-us",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
       "role": "card",
       "headline": "Huckabee predicts productive Trump-Eisenkot ties, highlights US-Israel alliance and Christians in Israel",
       "summary": "In an interview in Jerusalem, US Ambassador to Israel Mike Huckabee said Israel's Christian population had grown from 34,000 in 1948 to almost 200,000 and was the only one expanding in the region. He condemned attacks on two Catholic churches and an Orthodox monastery in the West Bank, called for severe consequences for those responsible, and welcomed reinstated administrative detention. Huckabee had met Prime Minister Gadi Eisenkot before Eisenkot's planned US visit and first face-to-face meeting with President Donald Trump.",
@@ -490,10 +464,10 @@
       }
     },
     {
-      "id": "world-3-kenya-s-ogiek-people-accuse-scientists-of-robbery",
+      "id": "world-2-kenya-s-ogiek-people-accuse-scientists-of-robbery",
       "category": "world",
       "category_label": "International",
-      "rank": 2,
+      "rank": 1,
       "role": "card",
       "headline": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
       "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper…",
@@ -516,62 +490,62 @@
       }
     },
     {
-      "id": "world-4-serbia-seeks-international-help-to-investigate-factory-explosion",
+      "id": "world-3-fresh-strikes-on-putin-s-crimean-bridge-halt",
+      "category": "world",
+      "category_label": "International",
+      "rank": 2,
+      "role": "card",
+      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Ukraine says fresh strikes on the Crimean Bridge halted rail traffic across the structure. Services across the bridge have been suspended while officials inspect it for damage, according to the BBC report.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Crimean Bridge, Kerch Strait",
+      "location": {
+        "name": "Crimean Bridge, Kerch Strait",
+        "latitude": 45.31,
+        "longitude": 36.51,
+        "precision": "region",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T14:42:11.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+        "alt": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-4-dozens-injured-as-israel-anti-government-protests-turn",
       "category": "world",
       "category_label": "International",
       "rank": 3,
       "role": "card",
-      "headline": "Serbia seeks international help to investigate factory explosion",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "headline": "Dozens injured as Israel anti-government protests turn violent",
+      "summary": "Dozens of people were injured as anti-government protests in Israel turned violent, the BBC reports. Thousands of people took to the streets in Tel Aviv following calls from former prime minister Benjamin Netanyahu.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Serbia",
+      "location_name": "Tel Aviv, Israel",
       "location": {
-        "name": "Serbia",
-        "latitude": 44.0165,
-        "longitude": 20.9679,
-        "precision": "country",
+        "name": "Tel Aviv",
+        "latitude": 32.0853,
+        "longitude": 34.7818,
+        "precision": "city",
         "basis": "affected"
       },
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T02:00:53.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T11:14:22.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
-        "alt": "Serbia seeks international help to investigate factory explosion",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+        "alt": "Dozens injured as Israel anti-government protests turn violent",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-5-jordan-executes-three-men-over-deadly-church-shooting",
+      "id": "world-5-thousands-rally-in-tel-aviv-against-israel-s",
       "category": "world",
       "category_label": "International",
       "rank": 4,
-      "role": "card",
-      "headline": "Jordan executes three men over deadly church shooting",
-      "summary": "Jordan has executed three men convicted over a 23 October shooting at St George's Greek Orthodox church in Hmoud, Karak governorate, which killed 10 people and injured dozens attending a Christian funeral. The two Jordanian brothers and their brother-in-law were arrested three days after fleeing and were sentenced to death by hanging last month. They were executed at dawn on Sunday alongside six others convicted of terrorist offences in separate cases, in Jordan's largest mass execution in nearly a decade.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Jordan",
-      "location": {
-        "name": "Jordan",
-        "latitude": 31,
-        "longitude": 36,
-        "precision": "country",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T11:32:25.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
-        "alt": "Jordan executes three men over deadly church shooting",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-6-thousands-rally-in-tel-aviv-against-israel-s",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
       "role": "card",
       "headline": "Thousands rally in Tel Aviv against Israel's new government as protesters clash with police",
       "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu protested in Tel Aviv on Saturday against Prime Minister Gadi Eisenkot's government, which took office just over a week earlier. Demonstrators blocked the Ayalon Highway and railway tracks, lit fires and threw stones, while police used water cannons, tear gas and stun grenades. More than 20 protesters were arrested, 29 officers were injured, and 34 people were taken to hospitals. Netanyahu urged supporters to continue protesting but not attack police.",
@@ -594,10 +568,110 @@
       }
     },
     {
-      "id": "sports-1-manchester-united-s-january-signings-need-relegation-battle",
+      "id": "world-6-france-arrests-hundreds-of-protesters-as-70-000",
+      "category": "world",
+      "category_label": "International",
+      "rank": 5,
+      "role": "card",
+      "headline": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+      "summary": "France arrested 662 protesters as 70,000 officers policed cost-of-living protests on the last Saturday before Christmas, with 5,500 gathering in Paris.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Paris, France",
+      "location": {
+        "name": "Paris",
+        "latitude": 48.8566,
+        "longitude": 2.3522,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
+      "published_at": "2026-12-20T01:48:46.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/paris-protests-christmas.jpg?ve=1&tl=1",
+        "alt": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "sports-1-england-begin-fleming-era-with-statement-win-in",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
+      "role": "card",
+      "headline": "England begin Fleming era with statement win in South Africa",
+      "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "Johannesburg, South Africa",
+      "location": {
+        "name": "Johannesburg",
+        "latitude": -26.2041,
+        "longitude": 28.0473,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T14:42:37.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5c3b/live/142cade0-fc7d-11f1-a601-dfcf3c550564.jpg",
+        "alt": "England begin Fleming era with statement win in South Africa",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-2-has-tribe-created-selection-decision-sa-england-player",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 1,
+      "role": "card",
+      "headline": "Has Tribe created selection decision? SA-England player ratings",
+      "summary": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "South Africa",
+      "location": {
+        "name": "South Africa",
+        "latitude": -30.5595,
+        "longitude": 22.9375,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T15:04:09.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/184a/live/53653d40-fc6b-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "Has Tribe created selection decision? SA-England player ratings",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-3-connelly-how-iowa-iowa-d-things-and-the",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
+      "headline": "Connelly: How Iowa Iowa'd things and the chaotic Texas Tech-Miami finish",
+      "summary": "ESPN's Bill Connelly analyses the first round of the College Football Playoff, including Iowa's performance and the finish between Texas Tech and Miami. The piece reviews the key plays from each game and projections for what follows.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Miami, Florida, United States",
+      "location": {
+        "name": "Miami",
+        "latitude": 25.7617,
+        "longitude": -80.1918,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+      "published_at": "2026-12-20T14:27:11.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-4-manchester-united-s-january-signings-need-relegation-battle",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
       "role": "card",
       "headline": "Manchester United's January signings need relegation-battle mentality, says Tony Pulis",
       "summary": "Tony Pulis said Manchester United's January signings will need the mentality to handle a relegation battle, comparing the requirement to players joining a struggling club. He argued Mauricio Pochettino's open, possession-based approach will not work with the current squad after five Premier League games in charge. United had conceded 46 goals in all competitions by the start of the weekend, more than any side in Europe's top-five leagues, before facing champions Arsenal on Sunday.",
@@ -620,10 +694,32 @@
       }
     },
     {
-      "id": "sports-2-new-zealand-declare-to-set-australia-351-to",
+      "id": "sports-5-college-football-playoff-preview-of-all-four-quarterfinal",
       "category": "sports",
       "category_label": "Sports",
-      "rank": 1,
+      "rank": 4,
+      "role": "card",
+      "headline": "College Football Playoff: Preview of all four quarterfinal games",
+      "summary": "Miami, Texas, Iowa and BYU advanced to the College Football Playoff quarterfinals. Miami beat Texas Tech in double overtime and will play No. 2 Utah in the Fiesta Bowl on Dec. 30. Texas beat Boise State 44-18 and will face No. 4 Wake Forest in the Rose Bowl on Jan. 1, when Iowa plays No. 3 Notre Dame in the Cotton Bowl and BYU, which beat defending champion Indiana 31-21, plays No. 1 Georgia in the Peach Bowl.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
+      "published_at": "2026-12-20T14:27:11.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-6-new-zealand-declare-to-set-australia-351-to",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 5,
       "role": "card",
       "headline": "New Zealand declare to set Australia 351 to win in Adelaide Test",
       "summary": "New Zealand declared on 329-8 late on day four of the second Test in Adelaide, setting Australia a target of 351 on the final day. Openers Travis Head and Matt Renshaw reached 9-0 in three overs, after Devon Conway made 86 and Glenn Phillips 65 for New Zealand. The visitors are seeking their first Test win in Australia since 2011, while Mitchell Starc had a hamstring scan and Alex Carey injured an index finger.",
@@ -642,102 +738,6 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
         "alt": "New Zealand declare to set Australia 351 to win in Adelaide Test",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-3-senate-passes-college-sports-bill-ncaa-calls-it",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "Senate passes college sports bill; NCAA calls it a 'huge win' for athletes",
-      "summary": "The U.S. Senate voted 71-27 early Sunday to approve the Protect College Sports Act, sending it to President Donald Trump, who White House officials indicated plans to sign it. The law would give the NCAA an antitrust exemption to enforce nationwide rules on eligibility, transfers and athlete pay, alongside changes affecting coaching, international athletes, realignment and television contracts. NCAA president Charlie Baker called it a major win for student-athletes, while critics said lawsuits had driven positive change for athletes.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
-      "published_at": "2026-12-20T12:20:05.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-4-castellanos-season-ends-as-texas-tech-loses-35",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 3,
-      "role": "card",
-      "headline": "Castellanos' season ends as Texas Tech loses 35-33 to Miami in double overtime",
-      "summary": "Texas Tech quarterback Thomas Castellanos, who needed another injunction to play against Miami in the College Football Playoff, came within one play of an upset at Hard Rock Stadium in Miami Gardens. His 30-yard fourth-and-goal throw was caught by Terrance Carter Jr., but his pass to Coy Eakin on the deciding 2-point conversion fell incomplete. Miami won 35-33 in double overtime, the first College Football Playoff game decided that way. Coach Joey McGuire said he was heartbroken for his team.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Miami Gardens, Florida, United States",
-      "location": {
-        "name": "Miami Gardens, Florida",
-        "latitude": 25.94204,
-        "longitude": -80.2456,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.espn.com/college-football/story/_/id/50836154/thomas-castellanos-texas-tech-suffer-heartbreak-cfp-loss-miami",
-      "published_at": "2026-12-20T12:20:05.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-5-pochettino-was-once-arteta-s-protection-now-arteta",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "Pochettino was once Arteta's 'protection', now Arteta is the benchmark",
-      "summary": "Mikel Arteta has overseen a major transformation at Arsenal since taking charge in his first managerial role seven years ago, and his defending champions are seeking to re-establish a six-point lead at the top this Sunday. He also has an opportunity to leave Mauricio Pochettino's side bottom of the Premier League at Christmas. Pochettino became Arteta's room-mate and, in Arteta's words, his 'protection' after both joined Paris St-Germain in 2001, guiding him during 18 months in France.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "London, United Kingdom",
-      "location": {
-        "name": "London, England",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T22:30:48.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg",
-        "alt": "Pochettino was once Arteta's 'protection', now Arteta is the benchmark",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-6-from-achilles-rupture-to-gold-sawyers-targets-la",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "From Achilles rupture to gold: Sawyers targets LA 2028 podium",
-      "summary": "British long jumper Jazmin Sawyers has returned from a ruptured Achilles tendon in her take-off leg to win major medals this year. The injury occurred during a routine training drill in April 2024, when Sawyers was 30 and initially thought a hurdle had struck her leg. She said coach Aston Moore reassured her they would get through it, and she is now targeting the Olympic podium at LA 2028.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "United Kingdom",
-      "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T09:03:42.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/73f1/live/52d2f930-fac7-11f1-ae35-e9a3296410f4.jpg",
-        "alt": "From Achilles rupture to gold: Sawyers targets LA 2028 podium",
         "credit": "BBC Sport"
       }
     },
@@ -942,7 +942,7 @@
         "basis": "country-fallback"
       },
       "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-      "published_at": "2026-12-20T12:10:36.000Z",
+      "published_at": "2026-12-20T14:15:01.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg",
         "alt": "After food stamp cuts, grocer Mario Berlanga is asked for help",

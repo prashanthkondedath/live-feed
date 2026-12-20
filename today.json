@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-20T04:01:21.937Z",
+  "generated_at": "2026-12-20T06:43:25.604Z",
   "edition_date": "2026-12-19",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-20T04:01:15.133Z",
+  "edition_as_of": "2026-12-20T06:43:14.163Z",
   "story_count": 36,
-  "lead_story_id": "top-1-downing-street-says-briefings-against-king-over-lords",
+  "lead_story_id": "top-1-supreme-court-memo-on-dobbs-leak-inquiry-shows",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-supreme-court-memo-on-dobbs-leak-inquiry-shows",
-        "top-3-us-intelligence-sees-russian-involvement-in-serbian-factory",
-        "top-4-brandon-tatum-criticizes-groypers-and-woke-right-in",
-        "top-5-jd-vance-jeered-during-speech-at-conservative-conference",
-        "top-6-u-s-soldier-convicted-of-fraud-over-bets"
+        "top-2-downing-street-says-briefings-against-king-over-lords",
+        "top-3-homan-vows-ice-will-step-up-arrests-next",
+        "top-4-miami-hurricanes-overcome-controversial-calls-to-pull-off",
+        "top-5-thousands-gather-for-israel-s-biggest-protest-yet",
+        "top-6-jd-vance-jeered-during-speech-at-conservative-conference"
       ]
     },
     {
@@ -69,10 +69,10 @@
       "story_ids": [
         "us-1-somali-refugees-fear-deportation-after-threat-from-rubio",
         "us-2-democratic-lawmakers-criticize-us-plan-to-ship-6bn",
-        "us-3-thune-predicts-socialist-wing-will-harm-democrats-in",
-        "us-4-automatic-draft-registration-to-begin-for-millions-of",
-        "us-5-tulsi-gabbard-says-biden-era-air-marshals-tracked",
-        "us-6-luigi-mangione-sentenced-to-more-than-35-years"
+        "us-3-minnesota-lawmakers-restore-easter-to-legislative-calendar-after",
+        "us-4-thune-predicts-socialist-wing-will-harm-democrats-in",
+        "us-5-senate-confirms-final-trump-district-court-judge-of",
+        "us-6-brandon-tatum-criticizes-groypers-and-woke-right-in"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-romania-accuses-russia-of-attacking-three-cargo-ships",
-        "world-2-thousands-rally-in-tel-aviv-against-israel-s",
-        "world-3-france-arrests-662-protesters-as-70-000-officers",
-        "world-4-equatorial-guinea-could-send-man-deported-by-us",
-        "world-5-ukraine-says-it-has-identified-suspect-in-kyiv",
-        "world-6-sweden-expects-historic-low-in-asylum-applications-after"
+        "world-1-dozens-injured-as-israel-anti-government-protests-turn",
+        "world-2-kenya-s-ogiek-people-accuse-scientists-of-robbery",
+        "world-3-thousands-rally-in-tel-aviv-against-israel-s",
+        "world-4-serbia-seeks-international-help-to-investigate-factory-explosion",
+        "world-5-france-arrests-662-protesters-as-70-000-officers",
+        "world-6-australia-s-home-affairs-department-hit-in-latest"
       ]
     },
     {
@@ -94,11 +94,11 @@
       "story_count": 6,
       "story_ids": [
         "sports-1-nba-strips-bucks-of-two-first-round-picks",
-        "sports-2-texas-beats-boise-state-44-18-sets-up",
-        "sports-3-iowa-beats-tennessee-25-24-to-advance-in",
-        "sports-4-pochettino-was-once-arteta-s-protection-now-arteta",
-        "sports-5-montana-quarterback-keali-i-ah-yat-with-9",
-        "sports-6-a-ja-wilson-and-bam-adebayo-engaged-and"
+        "sports-2-mensah-miami-complete-comeback-to-stun-texas-tech",
+        "sports-3-seahawks-find-ways-to-win-take-1-game",
+        "sports-4-in-final-outing-as-teenager-flagg-pours-in",
+        "sports-5-pochettino-was-once-arteta-s-protection-now-arteta",
+        "sports-6-texas-beats-boise-state-44-18-sets-up"
       ]
     },
     {
@@ -130,11 +130,37 @@
   ],
   "items": [
     {
-      "id": "top-1-downing-street-says-briefings-against-king-over-lords",
+      "id": "top-1-supreme-court-memo-on-dobbs-leak-inquiry-shows",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
+      "headline": "Supreme Court memo on Dobbs leak inquiry shows dispute with Justice Department",
+      "summary": "A Supreme Court memo on the Dobbs leak inquiry shows a dispute with the Justice Department. Concern at the court was so great that it pushed prosecutors to limit questions and hired its own outside lawyer.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+      "published_at": "2026-12-20T04:07:34.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/17/us/00dc-scotus-justice-promo/00dc-scotus-justice-promo-mediumSquareAt3X.jpg",
+        "alt": "Supreme Court memo on Dobbs leak inquiry shows dispute with Justice Department",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "top-2-downing-street-says-briefings-against-king-over-lords",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 1,
+      "role": "card",
       "headline": "Downing Street says briefings against King over Lords plan must stop",
       "summary": "Downing Street said unauthorised briefings against King Charles must stop immediately after Prime Minister Andy Burnham announced plans to scrap the House of Lords. A newspaper quoted an unnamed senior government source questioning sympathy for an unelected monarch defending unelected peers, prompting Conservative leader Kemi Badenoch to call for a leak inquiry. Buckingham Palace thanked Burnham after No 10 distanced itself from the comments. He said legislation this parliamentary term would replace the Lords with an indirectly elected Senate of the regions and nations.",
       "source": "BBC News",
@@ -156,15 +182,15 @@
       }
     },
     {
-      "id": "top-2-supreme-court-memo-on-dobbs-leak-inquiry-shows",
+      "id": "top-3-homan-vows-ice-will-step-up-arrests-next",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 1,
+      "rank": 2,
       "role": "card",
-      "headline": "Supreme Court memo on Dobbs leak inquiry shows dispute with Justice Department",
-      "summary": "A Supreme Court memo on the Dobbs leak inquiry shows a dispute with the Justice Department. Concern at the court was so great that it pushed prosecutors to limit questions and hired its own outside lawyer.",
-      "source": "The New York Times",
-      "lean": "lean-left",
+      "headline": "Homan vows ICE will step up arrests next year: 'You ain't seen s--- yet'",
+      "summary": "White House border czar Tom Homan vowed Saturday that Immigration and Customs Enforcement (ICE) would only increase its arrests in the new year even as Democrats say they will fight the administration’s deportation campaign when they take control of Congress. Speaking in Phoenix for conservative youth organization Turning Point USA's annual conference, Homan blasted ICE’s...",
+      "source": "The Hill",
+      "lean": "center",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -173,71 +199,67 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-      "published_at": "2026-12-19T13:31:33.000Z",
+      "url": "https://thehill.com/homenews/administration/6293007-tom-homan-tpusa-ice-more-arrests/",
+      "published_at": "2026-12-20T04:15:50.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/17/us/00dc-scotus-justice-promo/00dc-scotus-justice-promo-mediumSquareAt3X.jpg",
-        "alt": "Supreme Court memo on Dobbs leak inquiry shows dispute with Justice Department",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-3-us-intelligence-sees-russian-involvement-in-serbian-factory",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "US intelligence sees Russian involvement in Serbian factory explosion, report says",
-      "summary": "U.S. officials suspect Russian operatives were responsible for explosions on Dec. 12 at the Prva Iskra Baric explosives factory in Baric, Serbia, according to a report citing U.S. and allied officials. The blasts killed at least 16 people, injured more than 1,700 others, damaged homes and registered a 2.8 magnitude tremor. The report said officials believe Russia's GRU intelligence service may have been involved. Serbian authorities did not rule out sabotage but cautioned against speculation before completing an investigation.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Baric, Serbia",
-      "location": {
-        "name": "Baric, Serbia",
-        "latitude": 44.6507,
-        "longitude": 20.25941,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
-      "published_at": "2026-12-20T02:56:06.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26349500555138-e1797733417309.jpg?w=900",
-        "alt": "US intelligence sees Russian involvement in Serbian factory explosion, report says",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26353666163690-e1797740130775.jpg?w=900",
+        "alt": "Homan vows ICE will step up arrests next year: 'You ain't seen s--- yet'",
         "credit": "The Hill"
       }
     },
     {
-      "id": "top-4-brandon-tatum-criticizes-groypers-and-woke-right-in",
+      "id": "top-4-miami-hurricanes-overcome-controversial-calls-to-pull-off",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "Brandon Tatum criticizes 'groypers' and 'woke right' in AmericaFest speech in Phoenix",
-      "summary": "Conservative commentator Brandon Tatum criticized 'groypers' and the 'woke right' on Saturday at Turning Point USA's AmericaFest in Phoenix, Arizona, and defended Erika Kirk against critics. His speech came hours after hecklers repeatedly interrupted Vice President JD Vance's address, during which at least 100 people were escorted out by security, according to the report. Tatum said conservatives could disagree in good faith over Israel and President Donald Trump's policies without undermining the movement built by late founder Charlie Kirk.",
+      "headline": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
+      "summary": "Darian Mensah and the Miami Hurricanes survived wild controversy, a fair catch call and double overtime to punch their Fiesta Bowl ticket against Utah.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Phoenix, Arizona, United States",
+      "location_name": "Miami, Florida, United States",
       "location": {
-        "name": "Phoenix, Arizona",
-        "latitude": 33.4484,
-        "longitude": -112.074,
+        "name": "Miami",
+        "latitude": 25.7617,
+        "longitude": -80.1918,
         "precision": "city",
-        "basis": "event"
+        "basis": "affected"
       },
-      "url": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting",
-      "published_at": "2026-12-20T03:19:41.000Z",
+      "url": "https://www.foxnews.com/outkick-sports/miami-hurricanes-overcome-controversial-calls-pull-off-dramatic-cfp-win-texas-tech",
+      "published_at": "2026-12-20T05:50:09.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brandon-tpusa.png?ve=1&tl=1",
-        "alt": "Brandon Tatum criticizes 'groypers' and 'woke right' in AmericaFest speech in Phoenix",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/mensah-1.png?ve=1&tl=1",
+        "alt": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
         "credit": "Fox News"
       }
     },
     {
-      "id": "top-5-jd-vance-jeered-during-speech-at-conservative-conference",
+      "id": "top-5-thousands-gather-for-israel-s-biggest-protest-yet",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
+      "role": "card",
+      "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "Israel",
+      "location": {
+        "name": "Israel",
+        "latitude": 31,
+        "longitude": 34.85,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "published_at": "2026-12-20T06:27:11.000Z",
+      "image": null
+    },
+    {
+      "id": "top-6-jd-vance-jeered-during-speech-at-conservative-conference",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
       "role": "card",
       "headline": "JD Vance jeered during speech at conservative conference",
       "summary": "Vice President JD Vance spoke on Saturday at Turning Point USA's annual gathering. He was met with repeated interruptions and responded to his Republican critics.",
@@ -252,34 +274,12 @@
         "basis": "country-fallback"
       },
       "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
-      "published_at": "2026-12-20T02:11:34.000Z",
+      "published_at": "2026-12-20T05:02:02.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
         "alt": "JD Vance jeered during speech at conservative conference",
         "credit": "The New York Times"
       }
-    },
-    {
-      "id": "top-6-u-s-soldier-convicted-of-fraud-over-bets",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "U.S. soldier convicted of fraud over bets on Maduro raid",
-      "summary": "Army soldier Gannon Van Dyke, 38, was convicted on Friday of one count of wire fraud after placing prediction-market bets based on foreknowledge of the capture of former Venezuelan President Nicolás Maduro, federal prosecutors said. He faces up to 20 years in federal prison. Van Dyke is the first person to face criminal charges for allegedly using inside information to bet on a prediction market. His conviction comes as Congress seeks to restrict market use by elected officials and staff.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-      "published_at": "2026-12-20T00:38:41.000Z",
-      "image": null
     },
     {
       "id": "us-1-somali-refugees-fear-deportation-after-threat-from-rubio",
@@ -334,10 +334,36 @@
       }
     },
     {
-      "id": "us-3-thune-predicts-socialist-wing-will-harm-democrats-in",
+      "id": "us-3-minnesota-lawmakers-restore-easter-to-legislative-calendar-after",
       "category": "us",
       "category_label": "US",
       "rank": 2,
+      "role": "card",
+      "headline": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
+      "summary": "Minnesota restored Easter to the 2027 legislative calendar after backlash, with Rep. Harry Niska crediting public outcry for the welcome reversal.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Minnesota, United States",
+      "location": {
+        "name": "Minnesota",
+        "latitude": 46.39,
+        "longitude": -93.1,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash",
+      "published_at": "2026-12-20T05:09:47.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/minnesota-state-capitol.jpg?ve=1&tl=1",
+        "alt": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-4-thune-predicts-socialist-wing-will-harm-democrats-in",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
       "role": "card",
       "headline": "Thune predicts socialist wing will harm Democrats in 2028",
       "summary": "Senate Majority Leader John Thune said Saturday he believes the Democratic Socialists of America wing of the Democratic Party will harm its candidates in the 2028 presidential election. Thune, set to become Senate minority leader in January, said Republicans must draw contrasts with Democrats and offer what he described as better solutions to regain the majority. He predicted Democrats would overreach and move far left, while noting areas for cooperation. No candidates from either party have declared intentions to run.",
@@ -360,13 +386,13 @@
       }
     },
     {
-      "id": "us-4-automatic-draft-registration-to-begin-for-millions-of",
+      "id": "us-5-senate-confirms-final-trump-district-court-judge-of",
       "category": "us",
       "category_label": "US",
-      "rank": 3,
+      "rank": 4,
       "role": "card",
-      "headline": "Automatic Draft Registration to Begin for Millions of Young Men",
-      "summary": "Effective Friday, millions of young men will be automatically registered for the military draft, although conscription has not occurred since 1973. The 2026 defense authorization law, signed by President Trump last December, shifts registration to the federal government after more than 20 percent failed to self-register last year. Previously, most men aged 18 to 25 had to register within 30 days of turning 18. Officials have not explained how the system will work, and registration is not conscription.",
+      "headline": "Senate confirms final Trump district court judge of 119th Congress",
+      "summary": "The Senate in a rare Saturday night session voted to confirm Brian Meyers to be the U.S. district judge for the Eastern District of North Carolina, marking the 64th Trump appointed district court judge confirmed by the GOP-controlled Senate during the 119th Congress. The Senate confirmed Meyers by a vote of 51 to 47 several...",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -377,22 +403,22 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/",
-      "published_at": "2026-12-20T00:56:21.000Z",
+      "url": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/",
+      "published_at": "2026-12-20T03:54:27.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Draft-five-things_121826_Mitchell_AP_Mindaugas-Kulbis.jpg?w=900",
-        "alt": "Automatic Draft Registration to Begin for Millions of Young Men",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26342743731214-e1796836661197.jpg?w=900",
+        "alt": "Senate confirms final Trump district court judge of 119th Congress",
         "credit": "The Hill"
       }
     },
     {
-      "id": "us-5-tulsi-gabbard-says-biden-era-air-marshals-tracked",
+      "id": "us-6-brandon-tatum-criticizes-groypers-and-woke-right-in",
       "category": "us",
       "category_label": "US",
-      "rank": 4,
+      "rank": 5,
       "role": "card",
-      "headline": "Tulsi Gabbard Says Biden-Era Air Marshals Tracked Her Without a Warrant Because of Her Politics",
-      "summary": "Former Director of National Intelligence Tulsi Gabbard said Saturday in Phoenix that air marshals followed her on every flight under the Biden administration's Quiet Skies program. She said agents monitored her at airports and searched her luggage, despite her not being suspected of or charged with a crime. Gabbard said no warrant authorized the surveillance and attributed it to her politics. She said the 15-year program was shut down last year and, according to Homeland Security, thwarted no terrorist attacks.",
+      "headline": "Brandon Tatum criticizes 'groypers' and 'woke right' in AmericaFest speech in Phoenix",
+      "summary": "Conservative commentator Brandon Tatum criticized 'groypers' and the 'woke right' on Saturday at Turning Point USA's AmericaFest in Phoenix, Arizona, and defended Erika Kirk against critics. His speech came hours after hecklers repeatedly interrupted Vice President JD Vance's address, during which at least 100 people were escorted out by security, according to the report. Tatum said conservatives could disagree in good faith over Israel and President Donald Trump's policies without undermining the movement built by late founder Charlie Kirk.",
       "source": "Fox News",
       "lean": "right",
       "location_name": "Phoenix, Arizona, United States",
@@ -403,71 +429,71 @@
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/politics/tulsi-gabbard-says-biden-era-air-marshals-tracked-her-without-warrant-because-my-politics",
-      "published_at": "2026-12-20T02:56:48.000Z",
+      "url": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting",
+      "published_at": "2026-12-20T03:19:41.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/tulsi-gabbard-tpusa-dec-19-1.jpg?ve=1&tl=1",
-        "alt": "Tulsi Gabbard Says Biden-Era Air Marshals Tracked Her Without a Warrant Because of Her Politics",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brandon-tpusa.png?ve=1&tl=1",
+        "alt": "Brandon Tatum criticizes 'groypers' and 'woke right' in AmericaFest speech in Phoenix",
         "credit": "Fox News"
       }
     },
     {
-      "id": "us-6-luigi-mangione-sentenced-to-more-than-35-years",
-      "category": "us",
-      "category_label": "US",
-      "rank": 5,
-      "role": "card",
-      "headline": "Luigi Mangione Sentenced to More Than 35 Years in Prison for Killing Healthcare CEO",
-      "summary": "Luigi Mangione, 28, has been sentenced in New York to 35 years and five months in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson in 2024. He will also serve five years of supervised release and receive required mental health treatment. Mangione pleaded guilty in August to stalking charges, apologized in court, and heard testimony from Thompson's family. Prosecutors and Thompson's family had sought life in prison, while his attorneys sought 25 years.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "New York City, New York, United States",
-      "location": {
-        "name": "New York City, New York",
-        "latitude": 40.7128,
-        "longitude": -74.006,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T23:54:54.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-        "alt": "Luigi Mangione Sentenced to More Than 35 Years in Prison for Killing Healthcare CEO",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-1-romania-accuses-russia-of-attacking-three-cargo-ships",
+      "id": "world-1-dozens-injured-as-israel-anti-government-protests-turn",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "Romania accuses Russia of attacking three cargo ships off its coast",
-      "summary": "Romanian President Nicușor Dan said Russia was responsible for Friday's drone attacks on three cargo ships off Romania's coast, saying flight paths showed the drones were launched from Crimea. Romanian officials said the attacks in the western Black Sea, near Ukraine, came in three waves, and a Turkish captain was reported missing after jumping overboard to escape a fire. Russia denies targeting merchant shipping in the corridor used for Ukrainian grain and sunflower oil exports.",
+      "headline": "Dozens injured as Israel anti-government protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Romania",
+      "location_name": "Tel Aviv, Israel",
       "location": {
-        "name": "Romania",
-        "latitude": 45.9432,
-        "longitude": 24.9668,
-        "precision": "country",
-        "basis": "event"
+        "name": "Tel Aviv",
+        "latitude": 32.0853,
+        "longitude": 34.7818,
+        "precision": "city",
+        "basis": "affected"
       },
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T17:22:40.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T05:48:41.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-        "alt": "Romania accuses Russia of attacking three cargo ships off its coast",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+        "alt": "Dozens injured as Israel anti-government protests turn violent",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-2-thousands-rally-in-tel-aviv-against-israel-s",
+      "id": "world-2-kenya-s-ogiek-people-accuse-scientists-of-robbery",
       "category": "world",
       "category_label": "International",
       "rank": 1,
+      "role": "card",
+      "headline": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper…",
+      "source": "The Guardian",
+      "lean": "left",
+      "location_name": "Kenya",
+      "location": {
+        "name": "Kenya",
+        "latitude": 0.0236,
+        "longitude": 37.9062,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "published_at": "2026-12-20T06:00:59.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=700&quality=85&auto=format&fit=max&s=4bc7eaa1b3146e71dacba5f85f822dd3",
+        "alt": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+        "credit": "The Guardian"
+      }
+    },
+    {
+      "id": "world-3-thousands-rally-in-tel-aviv-against-israel-s",
+      "category": "world",
+      "category_label": "International",
+      "rank": 2,
       "role": "card",
       "headline": "Thousands rally in Tel Aviv against Israel's new government as protesters clash with police",
       "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu protested in Tel Aviv on Saturday against Prime Minister Gadi Eisenkot's government, which took office just over a week earlier. Demonstrators blocked the Ayalon Highway and railway tracks, lit fires and threw stones, while police used water cannons, tear gas and stun grenades. More than 20 protesters were arrested, 29 officers were injured, and 34 people were taken to hospitals. Netanyahu urged supporters to continue protesting but not attack police.",
@@ -490,10 +516,36 @@
       }
     },
     {
-      "id": "world-3-france-arrests-662-protesters-as-70-000-officers",
+      "id": "world-4-serbia-seeks-international-help-to-investigate-factory-explosion",
       "category": "world",
       "category_label": "International",
-      "rank": 2,
+      "rank": 3,
+      "role": "card",
+      "headline": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Serbia",
+      "location": {
+        "name": "Serbia",
+        "latitude": 43.9159,
+        "longitude": 20.8958,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T02:00:53.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+        "alt": "Serbia seeks international help to investigate factory explosion",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-5-france-arrests-662-protesters-as-70-000-officers",
+      "category": "world",
+      "category_label": "International",
+      "rank": 4,
       "role": "card",
       "headline": "France arrests 662 protesters as 70,000 officers deployed for pre-Christmas demonstrations",
       "summary": "France arrested 662 people on Saturday as 70,000 officers policed cost-of-living protests on the last Saturday before Christmas. About 73,000 protesters gathered in cities including Marseille, Lyon, Bordeaux, Rennes and Montpellier, with 5,500 in Paris, where storefronts were boarded up. Police used tear gas to disperse demonstrators who lit fires and marched into the evening, and Christmas markets were disrupted. The protests have continued since October but were smaller than that month's demonstrations.",
@@ -516,81 +568,29 @@
       }
     },
     {
-      "id": "world-4-equatorial-guinea-could-send-man-deported-by-us",
-      "category": "world",
-      "category_label": "International",
-      "rank": 3,
-      "role": "card",
-      "headline": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "summary": "UN experts said Equatorial Guinea told Filimon Ghirmay, an Eritrean man deported from the United States in November 2025, that a flight was booked to return him to Eritrea on Sunday. Ghirmay had been granted US protection against removal to Eritrea because of religious and political persecution. The UN said he was detained at a hotel in Malabo and faced ill-treatment and inadequate medical care. Experts urged Equatorial Guinea to suspend the deportation and facilitate departure to a third country.",
-      "source": "The Guardian",
-      "lean": "left",
-      "location_name": "Malabo, Equatorial Guinea",
-      "location": {
-        "name": "Malabo, Equatorial Guinea",
-        "latitude": 3.75578,
-        "longitude": 8.78166,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "published_at": "2026-12-18T20:06:26.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=700&quality=85&auto=format&fit=max&s=0075f295cc08cd2ed4e8158716f86d31",
-        "alt": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-        "credit": "The Guardian"
-      }
-    },
-    {
-      "id": "world-5-ukraine-says-it-has-identified-suspect-in-kyiv",
-      "category": "world",
-      "category_label": "International",
-      "rank": 4,
-      "role": "card",
-      "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "summary": "Ukraine's security service, the SBU, said it had identified a 66-year-old native of Russia as the suspect in the 11 December Kyiv car bomb that killed a senior general. Officials have not released his name but want to charge him in absentia with terrorism offences. The SBU said he took the car to Kyiv and fled abroad before the blast, which also killed two other senior military officials and the driver. Russia has not yet responded.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Kyiv, Ukraine",
-      "location": {
-        "name": "Kyiv, Ukraine",
-        "latitude": 50.4501,
-        "longitude": 30.5234,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T15:59:59.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-        "alt": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-6-sweden-expects-historic-low-in-asylum-applications-after",
+      "id": "world-6-australia-s-home-affairs-department-hit-in-latest",
       "category": "world",
       "category_label": "International",
       "rank": 5,
       "role": "card",
-      "headline": "Sweden expects historic low in asylum applications after policy tightening",
-      "summary": "Sweden expects a historic low of about 3,700 first-time applications for international protection in 2026, according to the Swedish Migration Agency, down from nearly 163,000 asylum applications in 2015. The country will pay the EU up to $18.1 million in 2027 instead of taking asylum seekers. Prime Minister Ulf Kristersson's new center-right coalition, which took office on Dec. 4, has pledged to maintain restrictive asylum rules while emphasizing integration through work, Swedish language learning and shared values.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Stockholm, Sweden",
+      "headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Australia",
       "location": {
-        "name": "Stockholm, Sweden",
-        "latitude": 59.32938,
-        "longitude": 18.06871,
-        "precision": "city",
-        "basis": "institution"
+        "name": "Australia",
+        "latitude": -25.2744,
+        "longitude": 133.7751,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies",
-      "published_at": "2026-12-19T18:41:02.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T05:26:43.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/sweden-voters-migrants.jpg?ve=1&tl=1",
-        "alt": "Sweden expects historic low in asylum applications after policy tightening",
-        "credit": "Fox News"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+        "alt": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+        "credit": "BBC News"
       }
     },
     {
@@ -612,58 +612,80 @@
         "basis": "organization"
       },
       "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
-      "published_at": "2026-12-20T01:44:07.000Z",
+      "published_at": "2026-12-20T06:18:30.000Z",
       "image": null
     },
     {
-      "id": "sports-2-texas-beats-boise-state-44-18-sets-up",
+      "id": "sports-2-mensah-miami-complete-comeback-to-stun-texas-tech",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Texas beats Boise State 44-18, sets up Rose Bowl quarterfinal against Wake",
-      "summary": "Texas beat Boise State 44-18 in Austin on Saturday in the first round of the College Football Playoff, advancing to a Rose Bowl quarterfinal against Wake. Arch Manning, who had been shut down during the week after wearing a sling on his throwing shoulder, completed 22 of 31 passes for 248 yards and three touchdowns to Ryan Wingo. Derrek Cooper ran for 143 yards and a long score for a Texas team that rallied from a 4-2 start to reach the Rose Bowl.",
+      "headline": "Mensah, Miami complete comeback to stun Texas Tech in 2OT CFP classic",
+      "summary": "Darian Mensah connected with Cooper Barkate on a 3-yard scoring pass in the second overtime, and Miami beat Texas Tech 35-33 in a College Football Playoff first-round game Saturday night.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Austin, Texas, United States",
+      "location_name": "Miami, Florida, United States",
       "location": {
-        "name": "Austin, Texas",
-        "latitude": 30.26715,
-        "longitude": -97.74306,
+        "name": "Miami",
+        "latitude": 25.7617,
+        "longitude": -80.1918,
         "precision": "city",
-        "basis": "event"
+        "basis": "affected"
       },
-      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
-      "published_at": "2026-12-20T01:44:07.000Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot",
+      "published_at": "2026-12-20T06:18:30.000Z",
       "image": null
     },
     {
-      "id": "sports-3-iowa-beats-tennessee-25-24-to-advance-in",
+      "id": "sports-3-seahawks-find-ways-to-win-take-1-game",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "Iowa beats Tennessee 25-24 to advance in College Football Playoff",
-      "summary": "Iowa beat No. 6 Tennessee 25-24 in Knoxville on Saturday in its first College Football Playoff appearance, advancing to face No. 3 Notre Dame on Jan. 1 in the Goodyear Cotton Bowl Classic quarterfinal. The 11th-seeded Hawkeyes lost a 16-point lead before rallying late, with quarterback Hank Brown recovering his own fumble across the goal line on a 17-yard run with 2:35 left. Coach Kirk Ferentz cried after the win in his 28th year with Iowa.",
+      "headline": "Seahawks find 'ways to win,' take 1½-game lead over Rams in NFC wild-card race",
+      "summary": "Despite being heavily favored over the four-win Philadelphia Eagles, the Seattle Seahawks needed a second-half rally and an interception on a Hail Mary attempt in the closing seconds to escape Lincoln Financial Field with a 25-17 victory Saturday night.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Knoxville, Tennessee, United States",
+      "location_name": "Seattle, Washington, United States",
       "location": {
-        "name": "Knoxville, Tennessee",
-        "latitude": 35.96064,
-        "longitude": -83.92074,
+        "name": "Seattle",
+        "latitude": 47.6062,
+        "longitude": -122.3321,
         "precision": "city",
-        "basis": "event"
+        "basis": "affected"
       },
-      "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
-      "published_at": "2026-12-20T01:44:07.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
+      "published_at": "2026-12-20T06:18:30.000Z",
       "image": null
     },
     {
-      "id": "sports-4-pochettino-was-once-arteta-s-protection-now-arteta",
+      "id": "sports-4-in-final-outing-as-teenager-flagg-pours-in",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
+      "role": "card",
+      "headline": "In final outing as teenager, Flagg pours in 48 points in Mavericks' victory",
+      "summary": "Dallas star Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks Saturday night, helping the Mavericks to a 128-107 victory over the Chicago Bulls at American Airlines Center.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Dallas, Texas, United States",
+      "location": {
+        "name": "Dallas",
+        "latitude": 32.7767,
+        "longitude": -96.797,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
+      "published_at": "2026-12-20T06:18:30.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-5-pochettino-was-once-arteta-s-protection-now-arteta",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 4,
       "role": "card",
       "headline": "Pochettino was once Arteta's 'protection', now Arteta is the benchmark",
       "summary": "Mikel Arteta has overseen a major transformation at Arsenal since taking charge in his first managerial role seven years ago, and his defending champions are seeking to re-establish a six-point lead at the top this Sunday. He also has an opportunity to leave Mauricio Pochettino's side bottom of the Premier League at Christmas. Pochettino became Arteta's room-mate and, in Arteta's words, his 'protection' after both joined Paris St-Germain in 2001, guiding him during 18 months in France.",
@@ -686,47 +708,25 @@
       }
     },
     {
-      "id": "sports-5-montana-quarterback-keali-i-ah-yat-with-9",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "Montana quarterback Keali'i Ah Yat, with 9,509 passing yards and 96 touchdowns, to enter transfer portal",
-      "summary": "Montana quarterback Keali'i Ah Yat announced Saturday that he plans to enter the transfer portal, with one year of eligibility remaining at his next school. The senior from Hawaii has 9,509 career passing yards, the second most among active FCS passers, with 77 passing touchdowns and 19 rushing touchdowns over four seasons. He earned AP second-team All-America honors after leading FCS with 4,047 passing yards this season, his second consecutive 4,000-yard season.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Missoula, Montana, United States",
-      "location": {
-        "name": "Missoula, Montana",
-        "latitude": 46.87215,
-        "longitude": -113.994,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.espn.com/college-football/story/_/id/50829758/montana-qb-kealii-ah-yat-enter-transfer-portal",
-      "published_at": "2026-12-20T01:44:07.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-6-a-ja-wilson-and-bam-adebayo-engaged-and",
+      "id": "sports-6-texas-beats-boise-state-44-18-sets-up",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "A'ja Wilson and Bam Adebayo engaged and expecting first child",
-      "summary": "Las Vegas Aces player A'ja Wilson and Miami Heat player Bam Adebayo told Vogue in a story published Saturday that they are engaged and expecting their first child together. Wilson described learning of the pregnancy as an exciting, speechless moment and said she could create life while still continuing in her field. Wilson's agent declined to comment on whether the pregnancy could affect the 2027 WNBA season, while an Aces spokeswoman said the organization was happy for the couple.",
+      "headline": "Texas beats Boise State 44-18, sets up Rose Bowl quarterfinal against Wake",
+      "summary": "Texas beat Boise State 44-18 in Austin on Saturday in the first round of the College Football Playoff, advancing to a Rose Bowl quarterfinal against Wake. Arch Manning, who had been shut down during the week after wearing a sling on his throwing shoulder, completed 22 of 31 passes for 248 yards and three touchdowns to Ryan Wingo. Derrek Cooper ran for 143 yards and a long score for a Texas team that rallied from a 4-2 start to reach the Rose Bowl.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Las Vegas, Nevada, United States",
+      "location_name": "Austin, Texas, United States",
       "location": {
-        "name": "Las Vegas, Nevada",
-        "latitude": 36.1699,
-        "longitude": -115.1398,
+        "name": "Austin, Texas",
+        "latitude": 30.26715,
+        "longitude": -97.74306,
         "precision": "city",
-        "basis": "organization"
+        "basis": "event"
       },
-      "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
-      "published_at": "2026-12-20T01:44:07.000Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+      "published_at": "2026-12-20T06:18:30.000Z",
       "image": null
     },
     {

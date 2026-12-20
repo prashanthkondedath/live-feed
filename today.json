@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-20T00:43:03.062Z",
+  "generated_at": "2026-12-20T03:54:21.558Z",
   "edition_date": "2026-12-19",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-20T00:42:58.588Z",
+  "edition_as_of": "2026-12-20T03:54:07.457Z",
   "story_count": 36,
-  "lead_story_id": "top-1-no-10-says-briefings-against-king-over-lords",
+  "lead_story_id": "top-1-downing-street-says-briefings-against-king-over-lords",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -56,10 +56,10 @@
       "story_count": 5,
       "story_ids": [
         "top-2-supreme-court-memo-on-dobbs-leak-inquiry-shows",
-        "top-3-sunday-shows-preview-congress-stays-past-holiday-exit",
-        "top-4-saquon-barkley-ruled-out-of-eagles-game-against",
-        "top-5-u-s-soldier-convicted-of-wire-fraud-over",
-        "top-6-jd-vance-faces-repeated-interruptions-during-speech-at"
+        "top-3-us-intelligence-sees-russian-involvement-in-serbian-factory",
+        "top-4-brandon-tatum-criticizes-groypers-and-woke-right-in",
+        "top-5-jd-vance-jeered-during-speech-at-conservative-conference",
+        "top-6-u-s-soldier-convicted-of-fraud-over-bets"
       ]
     },
     {
@@ -67,11 +67,11 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-top-democrat-criticizes-us-plan-to-ship-6bn",
-        "us-2-vp-vance-honors-charlie-kirk-s-legacy-at",
-        "us-3-three-survive-us-strike-on-alleged-drug-smuggling",
-        "us-4-lake-superior-shipwreck-from-1880-is-found-intact",
-        "us-5-carlson-says-trump-and-miller-betrayed-voters",
+        "us-1-somali-refugees-fear-deportation-after-threat-from-rubio",
+        "us-2-democratic-lawmakers-criticize-us-plan-to-ship-6bn",
+        "us-3-ohio-supreme-court-upholds-ban-on-puberty-blockers",
+        "us-4-automatic-draft-registration-to-begin-for-millions-of",
+        "us-5-tulsi-gabbard-says-biden-era-air-marshals-tracked",
         "us-6-luigi-mangione-sentenced-to-more-than-35-years"
       ]
     },
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-romania-a-nato-member-accuses-russia-of-attacking",
-        "world-2-sweden-s-restrictive-immigration-policies-coincide-with-historic",
-        "world-3-equatorial-guinea-could-send-man-deported-by-us",
-        "world-4-romanian-president-blames-russia-for-black-sea-drone",
+        "world-1-romania-accuses-russia-of-attacking-three-cargo-ships",
+        "world-2-thousands-rally-in-tel-aviv-against-israel-s",
+        "world-3-france-arrests-662-protesters-as-70-000-officers",
+        "world-4-equatorial-guinea-could-send-man-deported-by-us",
         "world-5-ukraine-says-it-has-identified-suspect-in-kyiv",
-        "world-6-anglo-american-copper-mine-in-chile-ordered-to"
+        "world-6-sweden-expects-historic-low-in-asylum-applications-after"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-iowa-advances-in-college-football-playoff-with-25",
-        "sports-2-montana-quarterback-ah-yat-with-9-509-passing",
-        "sports-3-a-ja-wilson-and-bam-adebayo-are-engaged",
+        "sports-1-nba-strips-bucks-of-two-first-round-picks",
+        "sports-2-texas-beats-boise-state-44-18-sets-up",
+        "sports-3-iowa-beats-tennessee-25-24-to-advance-in",
         "sports-4-pochettino-was-once-arteta-s-protection-now-arteta",
-        "sports-5-tennessee-players-defend-staley-after-crucial-drop-in",
-        "sports-6-kentucky-keeps-building-tops-north-carolina-at-madison"
+        "sports-5-montana-quarterback-keali-i-ah-yat-with-9",
+        "sports-6-a-ja-wilson-and-bam-adebayo-engaged-and"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-ai-bots-are-making-millions-of-phone-calls",
-        "tech-2-review-dune-part-iii-completes-a-sci-fi",
-        "tech-3-exam-coach-lee-jin-woo-found-dead-after",
+        "tech-1-testing-an-ai-bot-that-makes-phone-calls",
+        "tech-2-review-dune-part-three-completes-denis-villeneuve-s",
+        "tech-3-south-korean-exam-coach-lee-jin-woo-found",
         "tech-4-nvidia-s-board-tells-congress-it-had-to",
-        "tech-5-trump-administration-aims-to-set-less-stringent-methane",
-        "tech-6-coreweave-supports-the-ai-boom-while-carrying-substantial"
+        "tech-5-trump-administration-aims-to-finalize-less-stringent-methane",
+        "tech-6-coreweave-supports-the-ai-boom-while-carrying-large"
       ]
     },
     {
@@ -130,13 +130,13 @@
   ],
   "items": [
     {
-      "id": "top-1-no-10-says-briefings-against-king-over-lords",
+      "id": "top-1-downing-street-says-briefings-against-king-over-lords",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "No 10 says briefings against King over Lords plan must stop",
-      "summary": "Downing Street said unauthorised briefings against King Charles must stop immediately after Prime Minister Andy Burnham announced plans to scrap the House of Lords. The Times quoted an unnamed government source criticising the monarch, prompting Conservative leader Kemi Badenoch to call for a leak inquiry. After No 10 distanced itself, Buckingham Palace thanked Burnham for his support. Burnham said legislation this parliamentary term would replace the Lords with an indirectly elected Senate of the regions and nations.",
+      "headline": "Downing Street says briefings against King over Lords plan must stop",
+      "summary": "Downing Street said unauthorised briefings against King Charles must stop immediately after Prime Minister Andy Burnham announced plans to scrap the House of Lords. A newspaper quoted an unnamed senior government source questioning sympathy for an unelected monarch defending unelected peers, prompting Conservative leader Kemi Badenoch to call for a leak inquiry. Buckingham Palace thanked Burnham after No 10 distanced itself from the comments. He said legislation this parliamentary term would replace the Lords with an indirectly elected Senate of the regions and nations.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "London, United Kingdom",
@@ -151,7 +151,7 @@
       "published_at": "2026-12-19T23:21:26.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg",
-        "alt": "No 10 says briefings against King over Lords plan must stop",
+        "alt": "Downing Street says briefings against King over Lords plan must stop",
         "credit": "BBC News"
       }
     },
@@ -162,7 +162,7 @@
       "rank": 1,
       "role": "card",
       "headline": "Supreme Court memo on Dobbs leak inquiry shows dispute with Justice Department",
-      "summary": "A Supreme Court memo on the Dobbs leak inquiry shows a dispute with the Justice Department. Concern at the court pushed prosecutors to limit questions, and the court hired its own outside lawyer.",
+      "summary": "A Supreme Court memo on the Dobbs leak inquiry shows a dispute with the Justice Department. Concern at the court was so great that it pushed prosecutors to limit questions and hired its own outside lawyer.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -182,65 +182,91 @@
       }
     },
     {
-      "id": "top-3-sunday-shows-preview-congress-stays-past-holiday-exit",
+      "id": "top-3-us-intelligence-sees-russian-involvement-in-serbian-factory",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Sunday shows preview: Congress stays past holiday exit date as veto override affects Trump",
-      "summary": "Congress remained in session into the weekend before the Christmas holiday as lawmakers worked on unfinished business before Democrats take over in January. Senate Majority Leader John Thune sought to confirm six district judges and more than 100 administration appointees, and to pass the Protect College Sports Act and an extension of the Foreign Intelligence Surveillance Act. Democrats sought to slow confirmation of President Trump's nominees, including through Senator Cory Booker's effort to block a judicial nominee they described as unqualified.",
+      "headline": "US intelligence sees Russian involvement in Serbian factory explosion, report says",
+      "summary": "U.S. officials suspect Russian operatives were responsible for explosions on Dec. 12 at the Prva Iskra Baric explosives factory in Baric, Serbia, according to a report citing U.S. and allied officials. The blasts killed at least 16 people, injured more than 1,700 others, damaged homes and registered a 2.8 magnitude tremor. The report said officials believe Russia's GRU intelligence service may have been involved. Serbian authorities did not rule out sabotage but cautioned against speculation before completing an investigation.",
       "source": "The Hill",
       "lean": "center",
-      "location_name": "Washington, D.C., United States",
+      "location_name": "Baric, Serbia",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
+        "name": "Baric, Serbia",
+        "latitude": 44.6507,
+        "longitude": 20.25941,
         "precision": "city",
-        "basis": "institution"
+        "basis": "event"
       },
-      "url": "https://thehill.com/homenews/sunday-talk-shows/6292911-sunday-shows-trump-epstein-congress-votes/",
-      "published_at": "2026-12-20T00:12:45.000Z",
+      "url": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
+      "published_at": "2026-12-20T02:56:06.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/SundayShows_Dec19.jpg?w=900",
-        "alt": "Sunday shows preview: Congress stays past holiday exit date as veto override affects Trump",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26349500555138-e1797733417309.jpg?w=900",
+        "alt": "US intelligence sees Russian involvement in Serbian factory explosion, report says",
         "credit": "The Hill"
       }
     },
     {
-      "id": "top-4-saquon-barkley-ruled-out-of-eagles-game-against",
+      "id": "top-4-brandon-tatum-criticizes-groypers-and-woke-right-in",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "Saquon Barkley ruled out of Eagles game against Seahawks with stinger",
-      "summary": "Philadelphia Eagles running back Saquon Barkley was ruled out of Saturday's game against the Seattle Seahawks after leaving in the first half with a stinger. He had 11 carries for 37 yards before landing on his shoulder and head when tackled, and was ruled out at the start of the second half. It was his second stinger exit this season, after earlier hamstring and back issues. He entered leading Philadelphia with 521 rushing yards and six rushing touchdowns.",
+      "headline": "Brandon Tatum criticizes 'groypers' and 'woke right' in AmericaFest speech in Phoenix",
+      "summary": "Conservative commentator Brandon Tatum criticized 'groypers' and the 'woke right' on Saturday at Turning Point USA's AmericaFest in Phoenix, Arizona, and defended Erika Kirk against critics. His speech came hours after hecklers repeatedly interrupted Vice President JD Vance's address, during which at least 100 people were escorted out by security, according to the report. Tatum said conservatives could disagree in good faith over Israel and President Donald Trump's policies without undermining the movement built by late founder Charlie Kirk.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Philadelphia, Pennsylvania, United States",
+      "location_name": "Phoenix, Arizona, United States",
       "location": {
-        "name": "Philadelphia, Pennsylvania",
-        "latitude": 39.95238,
-        "longitude": -75.16362,
+        "name": "Phoenix, Arizona",
+        "latitude": 33.4484,
+        "longitude": -112.074,
         "precision": "city",
-        "basis": "organization"
+        "basis": "event"
       },
-      "url": "https://www.foxnews.com/outkick-sports/saquon-barkley-ruled-out-eagles-game-recurring-injury-star-rb",
-      "published_at": "2026-12-20T00:18:51.000Z",
+      "url": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting",
+      "published_at": "2026-12-20T03:19:41.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/saquon-barkley-eagles-seahawks-nfl-fox-news_.jpg?ve=1&tl=1",
-        "alt": "Saquon Barkley ruled out of Eagles game against Seahawks with stinger",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brandon-tpusa.png?ve=1&tl=1",
+        "alt": "Brandon Tatum criticizes 'groypers' and 'woke right' in AmericaFest speech in Phoenix",
         "credit": "Fox News"
       }
     },
     {
-      "id": "top-5-u-s-soldier-convicted-of-wire-fraud-over",
+      "id": "top-5-jd-vance-jeered-during-speech-at-conservative-conference",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
-      "headline": "U.S. soldier convicted of wire fraud over bets on Maduro capture",
-      "summary": "U.S. Army soldier Gannon Van Dyke, who was involved in the capture of former Venezuelan President Nicolás Maduro, was convicted on Friday of one count of wire fraud. Federal prosecutors said Van Dyke, 38, profited from prediction-market bets based on foreknowledge that the capture was planned. He faces up to 20 years in federal prison. He is the first person to face federal criminal charges for allegedly using inside information for such bets, as Congress seeks restrictions for elected officials and staff.",
+      "headline": "JD Vance jeered during speech at conservative conference",
+      "summary": "Vice President JD Vance spoke on Saturday at Turning Point USA's annual gathering. He was met with repeated interruptions and responded to his Republican critics.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+      "published_at": "2026-12-20T02:11:34.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
+        "alt": "JD Vance jeered during speech at conservative conference",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "top-6-u-s-soldier-convicted-of-fraud-over-bets",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "U.S. soldier convicted of fraud over bets on Maduro raid",
+      "summary": "Army soldier Gannon Van Dyke, 38, was convicted on Friday of one count of wire fraud after placing prediction-market bets based on foreknowledge of the capture of former Venezuelan President Nicolás Maduro, federal prosecutors said. He faces up to 20 years in federal prison. Van Dyke is the first person to face criminal charges for allegedly using inside information to bet on a prediction market. His conviction comes as Congress seeks to restrict market use by elected officials and staff.",
       "source": "NPR",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -256,39 +282,39 @@
       "image": null
     },
     {
-      "id": "top-6-jd-vance-faces-repeated-interruptions-during-speech-at",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "JD Vance faces repeated interruptions during speech at Turning Point USA gathering",
-      "summary": "Vice President JD Vance spoke on Saturday at Turning Point USA's annual gathering, where he was met with repeated interruptions. He also responded to his Republican critics.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
-      "published_at": "2026-12-20T00:28:47.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
-        "alt": "JD Vance faces repeated interruptions during speech at Turning Point USA gathering",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-1-top-democrat-criticizes-us-plan-to-ship-6bn",
+      "id": "us-1-somali-refugees-fear-deportation-after-threat-from-rubio",
       "category": "us",
       "category_label": "US",
       "rank": 0,
       "role": "card",
-      "headline": "Top Democrat criticizes US plan to ship $6bn in arms to Israel",
-      "summary": "The US Department of State said it will sell $7.8bn in weapons to four allies, including Israel and, according to US media, the United Arab Emirates, El Salvador and Georgia. The department said the arms would replenish Israeli stockpiles used against Hamas, Hezbollah and other adversaries. Democratic Senator Jeanne Shaheen and Congressman Gregory Meeks criticized the deal, with Shaheen saying her concerns about a $6bn shipment to Israel were ignored. Lawmakers may object, but the president can ship the arms anyway.",
+      "headline": "Somali Refugees Fear Deportation After Threat From Rubio",
+      "summary": "Thousands of Somalis admitted to the United States after rigorous screening have been deemed a threat to the country by the U.S. State Department. The development follows a deportation threat from Rubio and has prompted fresh fear among Somali refugees.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html",
+      "published_at": "2026-12-20T01:56:58.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19NAT-SOMALIS-01-pmtk/19NAT-SOMALIS-01-pmtk-mediumSquareAt3X.jpg",
+        "alt": "Somali Refugees Fear Deportation After Threat From Rubio",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-2-democratic-lawmakers-criticize-us-plan-to-ship-6bn",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "Democratic Lawmakers Criticize US Plan to Ship $6bn in Arms to Israel",
+      "summary": "The US Department of State said it will sell $7.8bn (£6.1bn) in weapons to four allies, including Israel, the United Arab Emirates, El Salvador and Georgia. It said the arms would replenish stockpiles Israel used in military action against Hamas, Hezbollah and other adversaries. Senator Jeanne Shaheen and Congressman Gregory Meeks, both Democrats, condemned the deal, with Shaheen describing a $6bn shipment to Israel and criticizing a lack of transparency. Lawmakers may object, but the president can ship the arms.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -303,96 +329,44 @@
       "published_at": "2026-12-19T19:12:38.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
-        "alt": "Top Democrat criticizes US plan to ship $6bn in arms to Israel",
+        "alt": "Democratic Lawmakers Criticize US Plan to Ship $6bn in Arms to Israel",
         "credit": "BBC News"
       }
     },
     {
-      "id": "us-2-vp-vance-honors-charlie-kirk-s-legacy-at",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "VP Vance honors Charlie Kirk's legacy at AmericaFest with message on restoring the American dream",
-      "summary": "Vice President JD Vance spoke on Saturday at Turning Point USA's AmericaFest in Phoenix, Arizona, invoking Charlie Kirk's legacy and pledging to restore the promise of the American dream. He acknowledged the Republican Party's November midterm setbacks and urged conservatives to keep the faith. Vance recalled friends cutting ties after he joined President Donald Trump's ticket in 2024. He also criticized GOP establishment members who, he said, had criticized his emphasis on affordable housing and healthcare for young Americans.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Phoenix, Arizona, United States",
-      "location": {
-        "name": "Phoenix, Arizona",
-        "latitude": 33.4484,
-        "longitude": -112.074,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
-      "published_at": "2026-12-19T22:32:26.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/vance-turning-point-usa-americafest-1.jpg?ve=1&tl=1",
-        "alt": "VP Vance honors Charlie Kirk's legacy at AmericaFest with message on restoring the American dream",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-3-three-survive-us-strike-on-alleged-drug-smuggling",
+      "id": "us-3-ohio-supreme-court-upholds-ban-on-puberty-blockers",
       "category": "us",
       "category_label": "US",
       "rank": 2,
       "role": "card",
-      "headline": "Three survive US strike on alleged drug-smuggling boat near Colombia",
-      "summary": "Three people survived a US strike on Friday on an alleged drug-smuggling boat off Colombia's coast, according to US officials. Southern Command said the December 18 strike targeted a low-profile vessel in the Eastern Pacific that intelligence showed was involved in narco-trafficking. The Coast Guard was notified for search and rescue, the three were stable, and Colombian authorities took over the operation. Democrats have questioned the legality of the strikes; more than 250 people have died in them since September 2025.",
+      "headline": "Ohio Supreme Court Upholds Ban on Puberty Blockers and Hormone Therapy for Transgender Youth",
+      "summary": "Ohio's Supreme Court voted 6-1 on Saturday to uphold a ban on hormone therapy and puberty blockers for transgender people under 18 seeking gender transition care. It rejected a challenge by two transgender youths and their parents, saying citizens have a right to equal healthcare access but the state can decide what constitutes care. The ACLU of Ohio said families and doctors should make such decisions, while the Center for Christian Virtue welcomed the ruling.",
       "source": "Washington Examiner",
       "lean": "lean-right",
-      "location_name": "Colombia",
+      "location_name": "Columbus, Ohio, United States",
       "location": {
-        "name": "Colombia",
-        "latitude": 4.5709,
-        "longitude": -74.2973,
-        "precision": "country",
-        "basis": "event"
+        "name": "Columbus, Ohio",
+        "latitude": 39.96118,
+        "longitude": -82.99879,
+        "precision": "city",
+        "basis": "institution"
       },
-      "url": "https://www.washingtonexaminer.com/news/world/4840785/three-survive-strikes-alleged-drug-smuggling-boat-colombia/",
-      "published_at": "2026-12-20T00:27:17.000Z",
+      "url": "https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-transgender-youth/",
+      "published_at": "2026-12-20T02:50:57.000Z",
       "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/09/Screenshot-2026-09-10-at-12.55.47-AM-e1789016221682.png?w=1023",
-        "alt": "Three survive US strike on alleged drug-smuggling boat near Colombia",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26353766917561-e1797730321509.jpg?w=962",
+        "alt": "Ohio Supreme Court Upholds Ban on Puberty Blockers and Hormone Therapy for Transgender Youth",
         "credit": "Washington Examiner"
       }
     },
     {
-      "id": "us-4-lake-superior-shipwreck-from-1880-is-found-intact",
+      "id": "us-4-automatic-draft-registration-to-begin-for-millions-of",
       "category": "us",
       "category_label": "US",
       "rank": 3,
       "role": "card",
-      "headline": "Lake Superior shipwreck from 1880 is found intact",
-      "summary": "A 50-foot schooner that sank in Lake Superior during a storm in 1880 has been found intact at the bottom of the lake. The discovery came 145 years after the sinking, which was the captain's ninth shipwreck.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Lake Superior",
-      "location": {
-        "name": "Lake Superior",
-        "latitude": 46.46944,
-        "longitude": -84.35,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html",
-      "published_at": "2026-12-19T20:46:42.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19xp-tomboy/19xp-tomboy-mediumSquareAt3X.png",
-        "alt": "Lake Superior shipwreck from 1880 is found intact",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-5-carlson-says-trump-and-miller-betrayed-voters",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Carlson says Trump and Miller 'betrayed' voters",
-      "summary": "Tucker Carlson said on his Friday podcast that President Trump and chief of staff Stephen Miller had betrayed voters and 'only cared about Israel.' The war in Iran, launched by the US alongside Israel in February, was blamed by GOP leaders for November midterm losses. A Reuters/Ipsos poll before Election Day found 71% of Americans supported legislation to end the Middle East conflict. Reports later said the administration moved to advance over $6bn in weapons to Israel despite congressional opposition.",
+      "headline": "Automatic Draft Registration to Begin for Millions of Young Men",
+      "summary": "Effective Friday, millions of young men will be automatically registered for the military draft, although conscription has not occurred since 1973. The 2026 defense authorization law, signed by President Trump last December, shifts registration to the federal government after more than 20 percent failed to self-register last year. Previously, most men aged 18 to 25 had to register within 30 days of turning 18. Officials have not explained how the system will work, and registration is not conscription.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -403,12 +377,38 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/homenews/administration/6292859-carlson-accuses-trump-miller-betrayal/",
-      "published_at": "2026-12-19T22:50:44.000Z",
+      "url": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/",
+      "published_at": "2026-12-20T00:56:21.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/06/AP25264750566776-e1781267502552.jpg?w=900",
-        "alt": "Carlson says Trump and Miller 'betrayed' voters",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Draft-five-things_121826_Mitchell_AP_Mindaugas-Kulbis.jpg?w=900",
+        "alt": "Automatic Draft Registration to Begin for Millions of Young Men",
         "credit": "The Hill"
+      }
+    },
+    {
+      "id": "us-5-tulsi-gabbard-says-biden-era-air-marshals-tracked",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Tulsi Gabbard Says Biden-Era Air Marshals Tracked Her Without a Warrant Because of Her Politics",
+      "summary": "Former Director of National Intelligence Tulsi Gabbard said Saturday in Phoenix that air marshals followed her on every flight under the Biden administration's Quiet Skies program. She said agents monitored her at airports and searched her luggage, despite her not being suspected of or charged with a crime. Gabbard said no warrant authorized the surveillance and attributed it to her politics. She said the 15-year program was shut down last year and, according to Homeland Security, thwarted no terrorist attacks.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Phoenix, Arizona, United States",
+      "location": {
+        "name": "Phoenix, Arizona",
+        "latitude": 33.4484,
+        "longitude": -112.074,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/politics/tulsi-gabbard-says-biden-era-air-marshals-tracked-her-without-warrant-because-my-politics",
+      "published_at": "2026-12-20T02:56:48.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/tulsi-gabbard-tpusa-dec-19-1.jpg?ve=1&tl=1",
+        "alt": "Tulsi Gabbard Says Biden-Era Air Marshals Tracked Her Without a Warrant Because of Her Politics",
+        "credit": "Fox News"
       }
     },
     {
@@ -417,8 +417,8 @@
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "Luigi Mangione, 28, was sentenced in New York to 35 years and five months in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson. He pleaded guilty in August to stalking charges in the 2024 killing, a focal point in debate over US healthcare costs. Thompson's family described their heartbreak before sentencing, and Mangione gave a detailed apology. Prosecutors sought life imprisonment and his attorneys 25 years; Mangione also received five years of supervised release and required mental health treatment.",
+      "headline": "Luigi Mangione Sentenced to More Than 35 Years in Prison for Killing Healthcare CEO",
+      "summary": "Luigi Mangione, 28, has been sentenced in New York to 35 years and five months in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson in 2024. He will also serve five years of supervised release and receive required mental health treatment. Mangione pleaded guilty in August to stalking charges, apologized in court, and heard testimony from Thompson's family. Prosecutors and Thompson's family had sought life in prison, while his attorneys sought 25 years.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "New York City, New York, United States",
@@ -433,18 +433,18 @@
       "published_at": "2026-12-18T23:54:54.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-        "alt": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+        "alt": "Luigi Mangione Sentenced to More Than 35 Years in Prison for Killing Healthcare CEO",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-1-romania-a-nato-member-accuses-russia-of-attacking",
+      "id": "world-1-romania-accuses-russia-of-attacking-three-cargo-ships",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "Romania, a NATO member, accuses Russia of attacking three cargo ships in its waters",
-      "summary": "Romania's President Nicușor Dan said Russia was responsible for Friday drone attacks on three cargo ships off Romania's coast in the western Black Sea, near the border with Ukraine. He said flight paths showed the drones were launched from Crimea, while Russia denies targeting merchant shipping in the corridor. Romanian officials said the attacks came in three waves, and the Turkish captain of one ship was reported missing after jumping overboard to escape a fire.",
+      "headline": "Romania accuses Russia of attacking three cargo ships off its coast",
+      "summary": "Romanian President Nicușor Dan said Russia was responsible for Friday's drone attacks on three cargo ships off Romania's coast, saying flight paths showed the drones were launched from Crimea. Romanian officials said the attacks in the western Black Sea, near Ukraine, came in three waves, and a Turkish captain was reported missing after jumping overboard to escape a fire. Russia denies targeting merchant shipping in the corridor used for Ukrainian grain and sunflower oil exports.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Romania",
@@ -459,44 +459,70 @@
       "published_at": "2026-12-19T17:22:40.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-        "alt": "Romania, a NATO member, accuses Russia of attacking three cargo ships in its waters",
+        "alt": "Romania accuses Russia of attacking three cargo ships off its coast",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-2-sweden-s-restrictive-immigration-policies-coincide-with-historic",
+      "id": "world-2-thousands-rally-in-tel-aviv-against-israel-s",
       "category": "world",
       "category_label": "International",
       "rank": 1,
       "role": "card",
-      "headline": "Sweden's restrictive immigration policies coincide with historic low asylum applications",
-      "summary": "Sweden is expected to receive about 3,700 first-time applications for international protection in 2026, according to the Swedish Migration Agency, down from nearly 163,000 asylum applications in 2015. The country tightened border controls, residence permits, family reunification rules and returns of rejected applicants, and will pay the EU up to $18.1 million in 2027 instead of taking asylum seekers. Prime Minister Ulf Kristersson's new coalition has pledged to maintain the restrictive approach while emphasizing integration.",
+      "headline": "Thousands rally in Tel Aviv against Israel's new government as protesters clash with police",
+      "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu protested in Tel Aviv on Saturday against Prime Minister Gadi Eisenkot's government, which took office just over a week earlier. Demonstrators blocked the Ayalon Highway and railway tracks, lit fires and threw stones, while police used water cannons, tear gas and stun grenades. More than 20 protesters were arrested, 29 officers were injured, and 34 people were taken to hospitals. Netanyahu urged supporters to continue protesting but not attack police.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Stockholm, Sweden",
+      "location_name": "Tel Aviv, Israel",
       "location": {
-        "name": "Stockholm, Sweden",
-        "latitude": 59.32938,
-        "longitude": 18.06871,
+        "name": "Tel Aviv, Israel",
+        "latitude": 32.0853,
+        "longitude": 34.7818,
         "precision": "city",
-        "basis": "institution"
+        "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies",
-      "published_at": "2026-12-19T18:41:02.000Z",
+      "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+      "published_at": "2026-12-20T01:56:42.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/sweden-voters-migrants.jpg?ve=1&tl=1",
-        "alt": "Sweden's restrictive immigration policies coincide with historic low asylum applications",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/israel-tel-aviv-violent-protests-1.jpg?ve=1&tl=1",
+        "alt": "Thousands rally in Tel Aviv against Israel's new government as protesters clash with police",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-3-equatorial-guinea-could-send-man-deported-by-us",
+      "id": "world-3-france-arrests-662-protesters-as-70-000-officers",
       "category": "world",
       "category_label": "International",
       "rank": 2,
       "role": "card",
+      "headline": "France arrests 662 protesters as 70,000 officers deployed for pre-Christmas demonstrations",
+      "summary": "France arrested 662 people on Saturday as 70,000 officers policed cost-of-living protests on the last Saturday before Christmas. About 73,000 protesters gathered in cities including Marseille, Lyon, Bordeaux, Rennes and Montpellier, with 5,500 in Paris, where storefronts were boarded up. Police used tear gas to disperse demonstrators who lit fires and marched into the evening, and Christmas markets were disrupted. The protests have continued since October but were smaller than that month's demonstrations.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Paris, France",
+      "location": {
+        "name": "Paris, France",
+        "latitude": 48.8566,
+        "longitude": 2.3522,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
+      "published_at": "2026-12-20T01:48:46.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/paris-protests-christmas.jpg?ve=1&tl=1",
+        "alt": "France arrests 662 protesters as 70,000 officers deployed for pre-Christmas demonstrations",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-4-equatorial-guinea-could-send-man-deported-by-us",
+      "category": "world",
+      "category_label": "International",
+      "rank": 3,
+      "role": "card",
       "headline": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "summary": "UN experts said authorities in Equatorial Guinea told Eritrean man Filimon Ghirmay that a flight had been booked to deport him to Eritrea on Sunday, despite a US judge granting him protection against removal. Ghirmay sought refuge in the United States in 2024, was deported to Equatorial Guinea in November 2025, and has been detained at a hotel in Malabo. The experts urged Equatorial Guinea to suspend the deportation, saying he faces persecution for his Christian faith and political beliefs.",
+      "summary": "UN experts said Equatorial Guinea told Filimon Ghirmay, an Eritrean man deported from the United States in November 2025, that a flight was booked to return him to Eritrea on Sunday. Ghirmay had been granted US protection against removal to Eritrea because of religious and political persecution. The UN said he was detained at a hotel in Malabo and faced ill-treatment and inadequate medical care. Experts urged Equatorial Guinea to suspend the deportation and facilitate departure to a third country.",
       "source": "The Guardian",
       "lean": "left",
       "location_name": "Malabo, Equatorial Guinea",
@@ -516,39 +542,13 @@
       }
     },
     {
-      "id": "world-4-romanian-president-blames-russia-for-black-sea-drone",
-      "category": "world",
-      "category_label": "International",
-      "rank": 3,
-      "role": "card",
-      "headline": "Romanian president blames Russia for Black Sea drone strikes, calling them part of wider war against Europe",
-      "summary": "Romanian President Nicușor Dan blamed Russia on Saturday for drone strikes a day earlier on three commercial vessels in the Black Sea near Sulina, saying flight paths showed they came from the Crimean Peninsula. Russian authorities have denied responsibility for maritime incidents involving NATO members Romania and Bulgaria since October. Two vessels' crews were reported safe or accounted for, but it was unclear whether 16 crew members aboard the third had been accounted for.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Sulina, Romania",
-      "location": {
-        "name": "Sulina, Romania",
-        "latitude": 45.15564,
-        "longitude": 29.65403,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
-      "published_at": "2026-12-19T17:54:06.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/nicusor-dan-1.jpg?ve=1&tl=1",
-        "alt": "Romanian president blames Russia for Black Sea drone strikes, calling them part of wider war against Europe",
-        "credit": "Fox News"
-      }
-    },
-    {
       "id": "world-5-ukraine-says-it-has-identified-suspect-in-kyiv",
       "category": "world",
       "category_label": "International",
       "rank": 4,
       "role": "card",
       "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "summary": "Ukraine's SBU said it has identified the suspect in an 11 December car bomb in Kyiv that killed a senior general, two other senior military officials and the car's driver. It described him as a 66-year-old native of Russia who brought the car to Kyiv and fled abroad before the blast, and said it wants to charge him in absentia with terrorism offences. President Volodymyr Zelensky said the man travelled to Poland and then Belarus, and Russia has not responded.",
+      "summary": "Ukraine's security service, the SBU, said it had identified a 66-year-old native of Russia as the suspect in the 11 December Kyiv car bomb that killed a senior general. Officials have not released his name but want to charge him in absentia with terrorism offences. The SBU said he took the car to Kyiv and fled abroad before the blast, which also killed two other senior military officials and the driver. Russia has not yet responded.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Kyiv, Ukraine",
@@ -568,39 +568,83 @@
       }
     },
     {
-      "id": "world-6-anglo-american-copper-mine-in-chile-ordered-to",
+      "id": "world-6-sweden-expects-historic-low-in-asylum-applications-after",
       "category": "world",
       "category_label": "International",
       "rank": 5,
       "role": "card",
-      "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "summary": "Chile's environmental watchdog ordered the Los Bronces copper mine, about 65 kilometres east of Santiago, to suspend operations for 10 days after copper-rich acidic solutions spilled into a tributary of the Mapocho River. Majority owner Anglo American said it would comply and blamed sudden snow thawing for overloading reservoirs storing the solutions. Authorities said the spill affected water quality supplied to some homes in the region, following a similar contamination last month after a power failure affected pumps.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Chile",
+      "headline": "Sweden expects historic low in asylum applications after policy tightening",
+      "summary": "Sweden expects a historic low of about 3,700 first-time applications for international protection in 2026, according to the Swedish Migration Agency, down from nearly 163,000 asylum applications in 2015. The country will pay the EU up to $18.1 million in 2027 instead of taking asylum seekers. Prime Minister Ulf Kristersson's new center-right coalition, which took office on Dec. 4, has pledged to maintain restrictive asylum rules while emphasizing integration through work, Swedish language learning and shared values.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Stockholm, Sweden",
       "location": {
-        "name": "Chile",
-        "latitude": -35.6751,
-        "longitude": -71.543,
-        "precision": "country",
-        "basis": "event"
+        "name": "Stockholm, Sweden",
+        "latitude": 59.32938,
+        "longitude": 18.06871,
+        "precision": "city",
+        "basis": "institution"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T19:07:20.000Z",
+      "url": "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies",
+      "published_at": "2026-12-19T18:41:02.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-        "credit": "BBC News"
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/sweden-voters-migrants.jpg?ve=1&tl=1",
+        "alt": "Sweden expects historic low in asylum applications after policy tightening",
+        "credit": "Fox News"
       }
     },
     {
-      "id": "sports-1-iowa-advances-in-college-football-playoff-with-25",
+      "id": "sports-1-nba-strips-bucks-of-two-first-round-picks",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Iowa advances in College Football Playoff with 25-24 win over Tennessee",
-      "summary": "No. 11 seed Iowa beat No. 6 Tennessee 25-24 in Knoxville in the first round of the College Football Playoff, the Hawkeyes' first playoff appearance. Iowa lost a 16-point lead before quarterback Hank Brown scored the game-winning touchdown on a 17-yard run with 2:35 left, recovering his own fumble across the goal line. Coach Kirk Ferentz, in his 28th year, cried after the win. Iowa will face No. 3 Notre Dame on Jan. 1 in the Cotton Bowl quarterfinal.",
+      "headline": "NBA strips Bucks of two first-round picks over Gary Trent Jr. deal",
+      "summary": "The NBA found the Milwaukee Bucks guilty of salary-cap circumvention over an illegal future contract with Gary Trent Jr., stripping two first-round picks in 2031 and 2032, suspending general manager Jon Horst for nine months and fining the team $15 million. Trent's four-year, $64 million deal will become a one-year, $15.2 million contract, though the full amount will count against Milwaukee's cap through 2029-30. His representative Lucas Newton was suspended six months, and Klutch Sports was fined $750,000.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Milwaukee, Wisconsin, United States",
+      "location": {
+        "name": "Milwaukee, Wisconsin",
+        "latitude": 43.0389,
+        "longitude": -87.90647,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
+      "published_at": "2026-12-20T01:44:07.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-2-texas-beats-boise-state-44-18-sets-up",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 1,
+      "role": "card",
+      "headline": "Texas beats Boise State 44-18, sets up Rose Bowl quarterfinal against Wake",
+      "summary": "Texas beat Boise State 44-18 in Austin on Saturday in the first round of the College Football Playoff, advancing to a Rose Bowl quarterfinal against Wake. Arch Manning, who had been shut down during the week after wearing a sling on his throwing shoulder, completed 22 of 31 passes for 248 yards and three touchdowns to Ryan Wingo. Derrek Cooper ran for 143 yards and a long score for a Texas team that rallied from a 4-2 start to reach the Rose Bowl.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Austin, Texas, United States",
+      "location": {
+        "name": "Austin, Texas",
+        "latitude": 30.26715,
+        "longitude": -97.74306,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+      "published_at": "2026-12-20T01:44:07.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-3-iowa-beats-tennessee-25-24-to-advance-in",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
+      "headline": "Iowa beats Tennessee 25-24 to advance in College Football Playoff",
+      "summary": "Iowa beat No. 6 Tennessee 25-24 in Knoxville on Saturday in its first College Football Playoff appearance, advancing to face No. 3 Notre Dame on Jan. 1 in the Goodyear Cotton Bowl Classic quarterfinal. The 11th-seeded Hawkeyes lost a 16-point lead before rallying late, with quarterback Hank Brown recovering his own fumble across the goal line on a 17-yard run with 2:35 left. Coach Kirk Ferentz cried after the win in his 28th year with Iowa.",
       "source": "ESPN",
       "lean": "center",
       "location_name": "Knoxville, Tennessee, United States",
@@ -612,51 +656,7 @@
         "basis": "event"
       },
       "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
-      "published_at": "2026-12-20T00:29:34.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-2-montana-quarterback-ah-yat-with-9-509-passing",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 1,
-      "role": "card",
-      "headline": "Montana quarterback Ah Yat, with 9,509 passing yards and 96 touchdowns, to enter transfer portal",
-      "summary": "Montana quarterback Keali'i Ah Yat announced Saturday that he plans to enter the transfer portal when it opens in January, with one year of eligibility remaining. The senior from Hawaii earned AP second-team All-America honors after leading the FCS with 4,047 passing yards this season, his second consecutive 4,000-yard season. Over four seasons at Montana, Ah Yat has 9,509 career passing yards, the second most among active FCS passers, with 77 passing touchdowns and 19 rushing touchdowns.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Missoula, Montana, United States",
-      "location": {
-        "name": "Missoula, Montana",
-        "latitude": 46.87215,
-        "longitude": -113.994,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.espn.com/college-football/story/_/id/50829758/montana-qb-kealii-ah-yat-enter-transfer-portal",
-      "published_at": "2026-12-20T00:29:34.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-3-a-ja-wilson-and-bam-adebayo-are-engaged",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "A'ja Wilson and Bam Adebayo are engaged and expecting first child",
-      "summary": "A'ja Wilson of the Las Vegas Aces and Bam Adebayo of the Miami Heat told Vogue, in a story published Saturday, that they are engaged and expecting their first child together. Wilson said the news was exciting and that she can carry a child while continuing to compete in her field. Adebayo described Wilson as his best friend and said their relationship has been private. Wilson's agent declined to comment on whether the pregnancy could affect the 2027 WNBA season.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Las Vegas, Nevada, United States",
-      "location": {
-        "name": "Las Vegas, Nevada",
-        "latitude": 36.1699,
-        "longitude": -115.1398,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
-      "published_at": "2026-12-20T00:29:34.000Z",
+      "published_at": "2026-12-20T01:44:07.000Z",
       "image": null
     },
     {
@@ -666,7 +666,7 @@
       "rank": 3,
       "role": "card",
       "headline": "Pochettino was once Arteta's 'protection', now Arteta is the benchmark",
-      "summary": "Mikel Arteta has overseen a major transformation at Arsenal in seven years in his first managerial role, with the defending champions seeking to re-establish a six-point lead at the top this Sunday. Arteta recalled Mauricio Pochettino, now Manchester United manager, greeting him at Paris St-Germain in 2001 and acting as his room-mate and 'protection' during their 18 months together in France. Arteta, who had joined on loan from Barcelona, said Pochettino guided and inspired him. Arteta also has an opportunity on Sunday to leave Pochettino's team bottom of the Premier League at Christmas.",
+      "summary": "Mikel Arteta has overseen a major transformation at Arsenal since taking charge in his first managerial role seven years ago, and his defending champions are seeking to re-establish a six-point lead at the top this Sunday. He also has an opportunity to leave Mauricio Pochettino's side bottom of the Premier League at Christmas. Pochettino became Arteta's room-mate and, in Arteta's words, his 'protection' after both joined Paris St-Germain in 2001, guiding him during 18 months in France.",
       "source": "BBC Sport",
       "lean": "center",
       "location_name": "London, United Kingdom",
@@ -686,57 +686,57 @@
       }
     },
     {
-      "id": "sports-5-tennessee-players-defend-staley-after-crucial-drop-in",
+      "id": "sports-5-montana-quarterback-keali-i-ah-yat-with-9",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Tennessee players defend Staley after crucial drop in College Football Playoff loss",
-      "summary": "Tennessee receiver Braylon Staley dropped a wide-open go-ahead touchdown pass with 1:07 remaining in Saturday's 25-24 College Football Playoff loss to Iowa in Knoxville. Staley had caught a team-high nine passes for 79 yards, including a 22-yard touchdown midway through the fourth quarter, before the late drop ended Tennessee's comeback chance. Teammates and staff consoled him afterward. Coach Josh Heupel said many plays affected the result, while offensive coordinator Joey Halzle said Tennessee would not be there without Staley.",
+      "headline": "Montana quarterback Keali'i Ah Yat, with 9,509 passing yards and 96 touchdowns, to enter transfer portal",
+      "summary": "Montana quarterback Keali'i Ah Yat announced Saturday that he plans to enter the transfer portal, with one year of eligibility remaining at his next school. The senior from Hawaii has 9,509 career passing yards, the second most among active FCS passers, with 77 passing touchdowns and 19 rushing touchdowns over four seasons. He earned AP second-team All-America honors after leading FCS with 4,047 passing yards this season, his second consecutive 4,000-yard season.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Knoxville, Tennessee, United States",
+      "location_name": "Missoula, Montana, United States",
       "location": {
-        "name": "Knoxville, Tennessee",
-        "latitude": 35.96064,
-        "longitude": -83.92074,
+        "name": "Missoula, Montana",
+        "latitude": 46.87215,
+        "longitude": -113.994,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
-      "url": "https://www.espn.com/college-football/story/_/id/50831842/vols-back-wr-staley-crucial-drop-cfp-loss-iowa",
-      "published_at": "2026-12-20T00:29:33.000Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50829758/montana-qb-kealii-ah-yat-enter-transfer-portal",
+      "published_at": "2026-12-20T01:44:07.000Z",
       "image": null
     },
     {
-      "id": "sports-6-kentucky-keeps-building-tops-north-carolina-at-madison",
+      "id": "sports-6-a-ja-wilson-and-bam-adebayo-engaged-and",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Kentucky keeps building, tops North Carolina at Madison Square Garden for 5th straight win",
-      "summary": "Kentucky beat North Carolina 105-74 at Madison Square Garden in New York on Saturday for its fifth straight win. After a competitive first half, Kentucky scored 63 second-half points and outscored North Carolina by 31, with Malachi Moreno receiving a standing ovation as he checked out late. Coach Mark Pope said Kentucky is focused on daily habits and building. North Carolina coach Michael Malone said his team did not respond after halftime and that it started with him.",
+      "headline": "A'ja Wilson and Bam Adebayo engaged and expecting first child",
+      "summary": "Las Vegas Aces player A'ja Wilson and Miami Heat player Bam Adebayo told Vogue in a story published Saturday that they are engaged and expecting their first child together. Wilson described learning of the pregnancy as an exciting, speechless moment and said she could create life while still continuing in her field. Wilson's agent declined to comment on whether the pregnancy could affect the 2027 WNBA season, while an Aces spokeswoman said the organization was happy for the couple.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "New York City, New York, United States",
+      "location_name": "Las Vegas, Nevada, United States",
       "location": {
-        "name": "New York City, New York",
-        "latitude": 40.7128,
-        "longitude": -74.006,
+        "name": "Las Vegas, Nevada",
+        "latitude": 36.1699,
+        "longitude": -115.1398,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50832333/malachi-moreno-leads-kentucky-rout-north-carolina-msg",
-      "published_at": "2026-12-20T00:29:33.000Z",
+      "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
+      "published_at": "2026-12-20T01:44:07.000Z",
       "image": null
     },
     {
-      "id": "tech-1-ai-bots-are-making-millions-of-phone-calls",
+      "id": "tech-1-testing-an-ai-bot-that-makes-phone-calls",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
-      "headline": "AI bots are making millions of phone calls for people, with some pitfalls",
-      "summary": "AI firms large and small now offer bots that call customer service lines and numbers on behalf of users, using a synthetic voice and responding based on the other person's replies and the user's initial instructions. Security company Pindrop said more than 2.6 million AI-made calls had been made since July to businesses it monitors in the US alone. A trial with one service, beginning with a call to a local barbecue restaurant, found potential benefits as well as pitfalls.",
+      "headline": "Testing an AI bot that makes phone calls on behalf of users",
+      "summary": "AI firms are offering bots that make phone calls on behalf of users, using a synthetic voice and responding based on the other person's replies and the user's instructions. Security company Pindrop said more than 2.6 million AI-made calls have been made since July to businesses it monitors in the United States alone. The author tested one service by asking it to call a local barbecue restaurant and reported both potential benefits and pitfalls.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "United States",
@@ -751,18 +751,18 @@
       "published_at": "2026-12-20T00:40:33.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-        "alt": "AI bots are making millions of phone calls for people, with some pitfalls",
+        "alt": "Testing an AI bot that makes phone calls on behalf of users",
         "credit": "BBC News"
       }
     },
     {
-      "id": "tech-2-review-dune-part-iii-completes-a-sci-fi",
+      "id": "tech-2-review-dune-part-three-completes-denis-villeneuve-s",
       "category": "tech",
       "category_label": "Tech",
       "rank": 1,
       "role": "card",
-      "headline": "Review: Dune Part III completes a sci-fi trilogy",
-      "summary": "Director Denis Villeneuve, who read Frank Herbert's Dune at 14, adapted the novel into two critically acclaimed films that received a few Oscar nominations. He considered Paul Atreides's story incomplete without a third film based on Dune: Messiah, a dense novel in which little happens until more than halfway through. Rather than adapting it faithfully, Villeneuve drew on it only occasionally for Paul's final chapter. The review describes Dune: Part Three as imperfect but improved by that approach.",
+      "headline": "Review: Dune Part Three completes Denis Villeneuve's sci-fi trilogy",
+      "summary": "Director Denis Villeneuve, who read Frank Herbert's Dune at 14, has completed Paul Atreides's story with Dune: Part Three after splitting the original novel into two critically acclaimed films. The third film draws only occasionally on Dune: Messiah, which the review describes as dense and sluggishly paced, rather than adapting it faithfully. The review says the result is imperfect, with inconsistencies in plot and Paul's arc, but is a better movie for that approach.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "location_name": "Hollywood, Los Angeles, California, United States",
@@ -777,18 +777,18 @@
       "published_at": "2026-12-19T21:46:30.000Z",
       "image": {
         "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
-        "alt": "Review: Dune Part III completes a sci-fi trilogy",
+        "alt": "Review: Dune Part Three completes Denis Villeneuve's sci-fi trilogy",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-3-exam-coach-lee-jin-woo-found-dead-after",
+      "id": "tech-3-south-korean-exam-coach-lee-jin-woo-found",
       "category": "tech",
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "Exam coach Lee Jin-woo found dead after suspicions of AI cheating",
-      "summary": "Lee Jin-woo, a dentistry student and exam coach in South Korea, gained a place at Korea University after the 2023 university entrance exam and in July became one of few people to score perfectly on LEET, the five-hour law school admission test. He denied cheating amid a growing scandal over AI use in exams, which police are investigating. Police said his death appeared to be suicide. His death has highlighted the role exams play in determining young South Koreans' futures.",
+      "headline": "South Korean exam coach Lee Jin-woo found dead after AI cheating suspicions",
+      "summary": "In 2023, Lee Jin-woo scored highly on South Korea's university entrance exam and gained a place at Korea University, and this July he achieved a perfect score on LEET, the five-hour law school admission test. The dentistry student and study coach, who denied cheating, had become embroiled in a growing scandal over AI use in exams. Police investigating the claims said his death appeared to be suicide. His death has highlighted the role exams play in determining young South Koreans' futures.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "South Korea",
@@ -803,7 +803,7 @@
       "published_at": "2026-12-19T23:05:29.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-        "alt": "Exam coach Lee Jin-woo found dead after suspicions of AI cheating",
+        "alt": "South Korean exam coach Lee Jin-woo found dead after AI cheating suspicions",
         "credit": "BBC News"
       }
     },
@@ -814,7 +814,7 @@
       "rank": 3,
       "role": "card",
       "headline": "Nvidia's board tells Congress it had to bring Jensen Huang back",
-      "summary": "Nvidia's board wrote in a letter to Senator Cory Booker explaining why executive Jensen Huang quickly returned. The letter also detailed some interactions with Trump administration officials.",
+      "summary": "Nvidia's board told Congress in a letter to Senator Cory Booker why executive Jensen Huang had to return quickly. The letter also detailed some of the company's interactions with Trump administration officials.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -834,13 +834,13 @@
       }
     },
     {
-      "id": "tech-5-trump-administration-aims-to-set-less-stringent-methane",
+      "id": "tech-5-trump-administration-aims-to-finalize-less-stringent-methane",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
       "role": "card",
-      "headline": "Trump administration aims to set less stringent methane rules for oil and gas",
-      "summary": "The Trump administration aims to establish methane standards for oil and gas much less stringent than those put forth by the Biden administration, seeking to end a dispute over oilfield infrastructure emissions. Methane, the main component of natural gas and a significant driver of global warming, remains effectively unregulated at the federal level and is routinely released by the ton. Oil companies have acknowledged a need for rules, but the US government has not delivered a policy in a decade.",
+      "headline": "Trump administration aims to finalize less stringent methane rules for oil and gas",
+      "summary": "Methane, the main component of natural gas and a significant driver of global warming, remains effectively unregulated at the US federal level despite oil companies acknowledging a need for handling rules. No durable federal policy has taken effect over the past decade, as priorities have changed between presidential administrations. The Trump administration now aims to finalize standards that are much less stringent than those put forth by the Biden administration.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -855,18 +855,18 @@
       "published_at": "2026-12-19T12:15:32.000Z",
       "image": {
         "url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
-        "alt": "Trump administration aims to set less stringent methane rules for oil and gas",
+        "alt": "Trump administration aims to finalize less stringent methane rules for oil and gas",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-6-coreweave-supports-the-ai-boom-while-carrying-substantial",
+      "id": "tech-6-coreweave-supports-the-ai-boom-while-carrying-large",
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
       "role": "card",
-      "headline": "CoreWeave supports the AI boom while carrying substantial debt",
-      "summary": "CoreWeave's founders turned what one described as a \"hobby\" into a network of data centers serving Microsoft, OpenAI, Nvidia and others. The company now carries a large amount of debt, raising questions about what would happen if it collapsed.",
+      "headline": "CoreWeave supports the AI boom while carrying large debt",
+      "summary": "CoreWeave's founders turned what one called a \"hobby\" into a network of data centers serving Microsoft, OpenAI, Nvidia and others. The company is now described as carrying a large amount of debt, raising questions about what would happen if it collapsed.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Livingston, New Jersey, United States",
@@ -881,7 +881,7 @@
       "published_at": "2026-12-18T11:54:02.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg",
-        "alt": "CoreWeave supports the AI boom while carrying substantial debt",
+        "alt": "CoreWeave supports the AI boom while carrying large debt",
         "credit": "The New York Times"
       }
     },
@@ -891,8 +891,8 @@
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "‘Avengers: Doomsday’ heads for a box office record despite poor reviews",
-      "summary": "The Marvel film “Avengers: Doomsday” was on pace to collect $380 million in North America, heading for a box office record despite poor reviews. “Dune: Part Three” was also headed for an $80 million debut.",
+      "headline": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "summary": "The Marvel movie “Avengers: Doomsday” was on pace to collect $380 million in North America and head for a box office record despite poor reviews. “Dune: Part Three” was headed for an $80 million debut of its own.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Hollywood, Los Angeles, California, United States",
@@ -907,7 +907,7 @@
       "published_at": "2026-12-19T21:38:35.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
-        "alt": "‘Avengers: Doomsday’ heads for a box office record despite poor reviews",
+        "alt": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
         "credit": "The New York Times"
       }
     },
@@ -917,8 +917,8 @@
       "category_label": "Business",
       "rank": 1,
       "role": "card",
-      "headline": "A record El Niño is here, and it is disrupting global markets",
-      "summary": "A record El Niño is disrupting global markets. The effects of the climate pattern are expected to continue rippling through the economy well into the new year.",
+      "headline": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+      "summary": "A record El Niño has arrived and is disrupting global markets. The effects of the climate pattern will continue rippling through the economy well into the new year.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "New York City, New York, United States",
@@ -933,7 +933,7 @@
       "published_at": "2026-12-19T13:00:05.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg",
-        "alt": "A record El Niño is here, and it is disrupting global markets",
+        "alt": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
         "credit": "The New York Times"
       }
     },
@@ -944,7 +944,7 @@
       "rank": 2,
       "role": "card",
       "headline": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
-      "summary": "The Trump administration added Megaspeed International Indonesia and 46 other firms to the Commerce Department's entity list on Friday, citing a significant risk they could divert advanced computing products to end uses and users of concern. Almost half are based in Singapore and Malaysia. The move followed Senate questioning of Commerce Secretary Howard Lutnick over semiconductor export controls and Nvidia chips reaching China. Megaspeed, a Singaporean cloud company, has been investigated since 2024 over allegations it helped divert AI chips.",
+      "summary": "The Trump administration on Friday added Megaspeed International Indonesia and 46 other firms to the Commerce Department's entity list, citing, according to a Federal Register notice, a significant risk of diversion of advanced computing commodities to end users of concern. Almost half of the firms are based in Singapore and Malaysia. The move followed Senate questioning of Commerce Secretary Howard Lutnick about semiconductor export controls and diversion of Nvidia chips to China, for which Megaspeed has been under investigation since 2024.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -970,7 +970,7 @@
       "rank": 3,
       "role": "card",
       "headline": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "summary": "The Competition and Markets Authority provisionally found that an illegal construction cartel rigged bids for public projects, causing taxpayers to overpay by millions of pounds. Its investigation identified more than 1,100 affected tenders, including hospitals, schools, care homes, universities, shopping centres and housing. The regulator said firms used trips abroad, sports events and lunches to support the network and concealed activity with encrypted messaging and burner phones. It said hundreds of schools and public bodies may have overpaid for building work.",
+      "summary": "The Competition and Markets Authority said provisional findings show an illegal construction cartel rigged bids for public projects, affecting more than 1,100 tenders for schools, hospitals, care homes, universities, shopping centres and housing. The regulator said taxpayers were overcharged by millions of pounds and that firms concealed activity using encrypted messaging and burner phones. Executive director Juliette Enser said hundreds of schools and many other public bodies may have overpaid for essential building work.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "United Kingdom",
@@ -995,8 +995,8 @@
       "category_label": "Business",
       "rank": 4,
       "role": "card",
-      "headline": "‘Dunesday’ brings Marvel and Dune fans to sold-out screenings",
-      "summary": "Screenings were selling out for the simultaneous release of two films, “Avengers: Doomsday” and “Dune: Part Three.” The joint release brought Marvel and Dune fans to the sold-out screenings.",
+      "headline": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+      "summary": "“Dunesday” brought Marvel and Dune fans to sold-out screenings. The screenings were for the simultaneous release of “Avengers: Doomsday” and “Dune: Part Three.”",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Hollywood, Los Angeles, California, United States",
@@ -1011,7 +1011,7 @@
       "published_at": "2026-12-19T10:02:02.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19ST-DUNESDAY-01-tcmj/19ST-DUNESDAY-01-tcmj-mediumSquareAt3X.jpg",
-        "alt": "‘Dunesday’ brings Marvel and Dune fans to sold-out screenings",
+        "alt": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
         "credit": "The New York Times"
       }
     },
@@ -1021,8 +1021,8 @@
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "Trump economic adviser: Lutnick ‘spoke truthfully for himself’",
-      "summary": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, saying he had spoken truthfully for himself. Lutnick had faced Senate Banking Committee questioning on Wednesday over his handling of Nvidia's sale of AI chips to Megaspeed and their movement to China. He told lawmakers Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer were responsible for trade and export control policy toward China. Hassett said his focus was the horizon, pointing to trade negotiations with China.",
+      "headline": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
+      "summary": "White House economic adviser Kevin Hassett on Thursday defended Commerce Secretary Howard Lutnick, saying Lutnick “spoke truthfully for himself” after a Senate hearing on Nvidia's AI chips reaching China. Lutnick had faced bipartisan scrutiny before the Senate Banking Committee on Wednesday over his handling of Nvidia's sale of advanced chips to Megaspeed. He said Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer were responsible for directing trade and export-control policy toward China. Hassett pointed to trade negotiations with China.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -1037,7 +1037,7 @@
       "published_at": "2026-12-18T21:37:30.000Z",
       "image": {
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Photo_Split-40.png?w=900",
-        "alt": "Trump economic adviser: Lutnick ‘spoke truthfully for himself’",
+        "alt": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
         "credit": "The Hill"
       }
     }

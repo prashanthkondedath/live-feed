@@ -1,20 +1,20 @@
 {
   "schema": "trending/v1",
-  "generated_at": "2026-12-20T03:42:39Z",
+  "generated_at": "2026-12-20T06:42:37Z",
   "edition_date": "2026-12-19",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-20T03:42:25.435Z",
+  "edition_as_of": "2026-12-20T06:42:23.226Z",
   "video_count": 48,
   "platform_counts": {
-    "instagram": 16,
-    "tiktok": 32
+    "instagram": 15,
+    "tiktok": 33
   },
   "refresh": {
     "cadence": "every 3 hours",
     "interval_hours": 3,
-    "last_attempted_at": "2026-12-20T03:42:09.578Z",
-    "last_success_at": "2026-12-20T03:42:25.435Z",
-    "next_scheduled_at": "2026-12-20T06:40:55Z",
+    "last_attempted_at": "2026-12-20T06:42:10.287Z",
+    "last_success_at": "2026-12-20T06:42:23.226Z",
+    "next_scheduled_at": "2026-12-20T09:40:55Z",
     "error": null
   },
   "ranking": {
@@ -108,7 +108,7 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
@@ -137,12 +137,41 @@
         "comments": null
       },
       "posted_at": "2026-12-15T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
+      "source": "Virlo"
+    },
+    {
+      "id": "instagram:DhGo5WNyPGu",
+      "rank": 3,
+      "platform": "instagram",
+      "platform_label": "Instagram",
+      "format": "Reel",
+      "video_id": "DhGo5WNyPGu",
+      "creator": "@jordan_the_stallion8",
+      "creator_handle": "jordan_the_stallion8",
+      "category": "Tech",
+      "title": "Tech and AI — trending this week",
+      "description": null,
+      "url": "https://www.instagram.com/reel/DhGo5WNyPGu/",
+      "embed_url": "https://www.instagram.com/reel/DhGo5WNyPGu/embed/",
+      "oembed_url": null,
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhGo5WNyPGu.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoR281V055UEd1",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 13349088,
+        "likes": null,
+        "comments": null
+      },
+      "posted_at": "2026-12-18T00:00:00.000Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
       "id": "instagram:Dg-Evvyyfzd",
-      "rank": 3,
+      "rank": 4,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -166,12 +195,12 @@
         "comments": null
       },
       "posted_at": "2026-12-15T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
       "id": "instagram:Dg9PjzPh3jB",
-      "rank": 4,
+      "rank": 5,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -195,12 +224,12 @@
         "comments": null
       },
       "posted_at": "2026-12-15T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
       "id": "instagram:Dg81W7jkyoL",
-      "rank": 5,
+      "rank": 6,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -224,12 +253,12 @@
         "comments": null
       },
       "posted_at": "2026-12-15T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
       "id": "instagram:DhDClSVATin",
-      "rank": 6,
+      "rank": 7,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -253,12 +282,12 @@
         "comments": null
       },
       "posted_at": "2026-12-17T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
       "id": "instagram:DhDuDVAznRT",
-      "rank": 7,
+      "rank": 8,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -282,12 +311,12 @@
         "comments": null
       },
       "posted_at": "2026-12-17T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
       "id": "instagram:DhBQ9wKJKVS",
-      "rank": 8,
+      "rank": 9,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -311,12 +340,12 @@
         "comments": null
       },
       "posted_at": "2026-12-16T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
       "id": "instagram:DhBwLxjObWK",
-      "rank": 9,
+      "rank": 10,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -340,12 +369,12 @@
         "comments": null
       },
       "posted_at": "2026-12-16T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7717374943079583007",
-      "rank": 10,
+      "rank": 11,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -369,12 +398,12 @@
         "comments": 812
       },
       "posted_at": "2026-12-09T18:36:28.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
       "id": "instagram:Dg553lIN2I6",
-      "rank": 11,
+      "rank": 12,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -398,36 +427,7 @@
         "comments": null
       },
       "posted_at": "2026-12-08T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
-      "source": "Virlo"
-    },
-    {
-      "id": "instagram:DhDvBS_Idpc",
-      "rank": 12,
-      "platform": "instagram",
-      "platform_label": "Instagram",
-      "format": "Reel",
-      "video_id": "DhDvBS_Idpc",
-      "creator": "@itsolelehmann",
-      "creator_handle": "itsolelehmann",
-      "category": "Tech",
-      "title": "Tech and AI — trending this week",
-      "description": null,
-      "url": "https://www.instagram.com/reel/DhDvBS_Idpc/",
-      "embed_url": "https://www.instagram.com/reel/DhDvBS_Idpc/embed/",
-      "oembed_url": null,
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhDvBS_Idpc.jpg",
-        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoRHZCU19JZHBj",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 3455319,
-        "likes": null,
-        "comments": null
-      },
-      "posted_at": "2026-12-17T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
@@ -456,7 +456,7 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
@@ -485,7 +485,7 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
@@ -514,7 +514,7 @@
         "comments": null
       },
       "posted_at": "2026-12-15T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
@@ -543,41 +543,12 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
-      "source": "Virlo"
-    },
-    {
-      "id": "instagram:DhDqzJbOoQ1",
-      "rank": 17,
-      "platform": "instagram",
-      "platform_label": "Instagram",
-      "format": "Reel",
-      "video_id": "DhDqzJbOoQ1",
-      "creator": "@babeydrew",
-      "creator_handle": "babeydrew",
-      "category": "Trends",
-      "title": "Cars — trending this week",
-      "description": null,
-      "url": "https://www.instagram.com/reel/DhDqzJbOoQ1/",
-      "embed_url": "https://www.instagram.com/reel/DhDqzJbOoQ1/embed/",
-      "oembed_url": null,
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhDqzJbOoQ1.jpg",
-        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoRHF6SmJPb1Ex",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 2084337,
-        "likes": null,
-        "comments": null
-      },
-      "posted_at": "2026-12-17T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7711497257857666318",
-      "rank": 18,
+      "rank": 17,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -601,12 +572,12 @@
         "comments": null
       },
       "posted_at": "2026-12-17T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
       "id": "instagram:Dg6zyEDNKXQ",
-      "rank": 19,
+      "rank": 18,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -630,7 +601,36 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
+      "source": "Virlo"
+    },
+    {
+      "id": "tiktok:7718951674802474253",
+      "rank": 19,
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "format": "TikTok",
+      "video_id": "7718951674802474253",
+      "creator": "@murphys_diesel",
+      "creator_handle": "murphys_diesel",
+      "category": "Trends",
+      "title": "Cars — trending this week",
+      "description": null,
+      "url": "https://www.tiktok.com/@murphys_diesel/video/7718951674802474253",
+      "embed_url": "https://www.tiktok.com/player/v1/7718951674802474253?autoplay=1&music_info=1&description=1",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40murphys_diesel%2Fvideo%2F7718951674802474253",
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7718951674802474253.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTg5NTE2NzQ4MDI0NzQyNTM",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 2393096,
+        "likes": null,
+        "comments": null
+      },
+      "posted_at": "2026-12-14T00:00:00.000Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
@@ -659,7 +659,7 @@
         "comments": null
       },
       "posted_at": "2026-12-17T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
@@ -688,7 +688,7 @@
         "comments": 361
       },
       "posted_at": "2026-12-13T21:07:41.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -717,7 +717,7 @@
         "comments": 628
       },
       "posted_at": "2026-12-12T16:22:29.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -746,7 +746,7 @@
         "comments": 1147
       },
       "posted_at": "2026-12-08T02:41:07.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -775,7 +775,7 @@
         "comments": 245
       },
       "posted_at": "2026-12-12T01:44:12.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -804,7 +804,7 @@
         "comments": null
       },
       "posted_at": "2026-12-08T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
@@ -833,7 +833,7 @@
         "comments": 1022
       },
       "posted_at": "2026-12-15T21:58:31.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -862,7 +862,7 @@
         "comments": 6679
       },
       "posted_at": "2026-11-23T23:10:55.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -891,7 +891,7 @@
         "comments": 343
       },
       "posted_at": "2026-12-12T00:40:24.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -920,7 +920,7 @@
         "comments": null
       },
       "posted_at": "2026-12-02T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
@@ -949,7 +949,7 @@
         "comments": null
       },
       "posted_at": "2026-12-02T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
@@ -978,7 +978,7 @@
         "comments": 1099
       },
       "posted_at": "2026-12-06T19:00:31.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1007,7 +1007,7 @@
         "comments": 754
       },
       "posted_at": "2026-12-05T22:25:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1036,7 +1036,7 @@
         "comments": 411
       },
       "posted_at": "2026-12-10T15:15:28.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1065,7 +1065,7 @@
         "comments": null
       },
       "posted_at": "2026-12-05T00:00:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Virlo"
     },
     {
@@ -1094,7 +1094,7 @@
         "comments": 125
       },
       "posted_at": "2026-12-12T23:50:59.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1123,7 +1123,7 @@
         "comments": 369
       },
       "posted_at": "2026-12-11T07:27:58.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1152,7 +1152,7 @@
         "comments": 3719
       },
       "posted_at": "2026-12-14T15:53:37.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1181,7 +1181,7 @@
         "comments": 570
       },
       "posted_at": "2026-12-06T01:24:31.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1210,7 +1210,7 @@
         "comments": 1260
       },
       "posted_at": "2026-12-11T02:02:01.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1239,7 +1239,7 @@
         "comments": 17
       },
       "posted_at": "2026-12-16T18:44:51.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1268,7 +1268,7 @@
         "comments": 211
       },
       "posted_at": "2026-12-13T03:38:19.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1297,7 +1297,7 @@
         "comments": 1547
       },
       "posted_at": "2026-11-26T14:09:12.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1326,7 +1326,7 @@
         "comments": 1652
       },
       "posted_at": "2026-12-13T03:05:13.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1355,7 +1355,7 @@
         "comments": 219
       },
       "posted_at": "2026-12-09T02:46:48.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1384,7 +1384,7 @@
         "comments": 598
       },
       "posted_at": "2026-12-09T23:00:20.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1413,7 +1413,7 @@
         "comments": 1124
       },
       "posted_at": "2026-12-11T09:49:00.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1442,7 +1442,7 @@
         "comments": 4443
       },
       "posted_at": "2026-11-23T14:25:56.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     },
     {
@@ -1471,7 +1471,7 @@
         "comments": 31
       },
       "posted_at": "2026-12-16T13:52:34.000Z",
-      "fetched_at": "2026-12-20T03:42:10.572Z",
+      "fetched_at": "2026-12-20T06:42:11.288Z",
       "source": "Revid"
     }
   ]

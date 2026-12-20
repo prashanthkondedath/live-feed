@@ -1,9 +1,9 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-20T06:43:25.604Z",
-  "edition_date": "2026-12-19",
+  "generated_at": "2026-12-20T09:42:02.789Z",
+  "edition_date": "2026-12-20",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-20T06:43:14.163Z",
+  "edition_as_of": "2026-12-20T09:41:59.424Z",
   "story_count": 36,
   "lead_story_id": "top-1-supreme-court-memo-on-dobbs-leak-inquiry-shows",
   "refresh": {
@@ -56,9 +56,9 @@
       "story_count": 5,
       "story_ids": [
         "top-2-downing-street-says-briefings-against-king-over-lords",
-        "top-3-homan-vows-ice-will-step-up-arrests-next",
-        "top-4-miami-hurricanes-overcome-controversial-calls-to-pull-off",
-        "top-5-thousands-gather-for-israel-s-biggest-protest-yet",
+        "top-3-senate-fails-to-advance-1-15-trillion-defense",
+        "top-4-senate-passes-protect-college-sports-act-sending-it",
+        "top-5-congress-approves-college-sports-overhaul-sending-it-to",
         "top-6-jd-vance-jeered-during-speech-at-conservative-conference"
       ]
     },
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-somali-refugees-fear-deportation-after-threat-from-rubio",
+        "us-1-congress-gives-final-approval-to-college-sports-bill",
         "us-2-democratic-lawmakers-criticize-us-plan-to-ship-6bn",
         "us-3-minnesota-lawmakers-restore-easter-to-legislative-calendar-after",
-        "us-4-thune-predicts-socialist-wing-will-harm-democrats-in",
-        "us-5-senate-confirms-final-trump-district-court-judge-of",
-        "us-6-brandon-tatum-criticizes-groypers-and-woke-right-in"
+        "us-4-fewer-americans-say-they-can-recount-the-christmas",
+        "us-5-somali-refugees-fear-deportation-after-threat-from-rubio",
+        "us-6-senate-passes-bipartisan-health-care-package"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-nba-strips-bucks-of-two-first-round-picks",
-        "sports-2-mensah-miami-complete-comeback-to-stun-texas-tech",
-        "sports-3-seahawks-find-ways-to-win-take-1-game",
-        "sports-4-in-final-outing-as-teenager-flagg-pours-in",
-        "sports-5-pochettino-was-once-arteta-s-protection-now-arteta",
-        "sports-6-texas-beats-boise-state-44-18-sets-up"
+        "sports-1-manchester-united-s-january-signings-need-relegation-battle",
+        "sports-2-new-zealand-declare-to-set-australia-351-to",
+        "sports-3-senate-passes-college-sports-bill-ncaa-calls-it",
+        "sports-4-pochettino-was-once-arteta-s-protection-now-arteta",
+        "sports-5-from-achilles-rupture-to-gold-sawyers-targets-la",
+        "sports-6-nba-strips-bucks-of-two-first-round-picks"
       ]
     },
     {
@@ -122,9 +122,9 @@
         "business-1-avengers-doomsday-heads-for-a-box-office-record",
         "business-2-a-record-el-ni-o-is-here-and",
         "business-3-commerce-department-blacklists-dozens-of-foreign-firms-including",
-        "business-4-cartel-of-building-firms-overcharged-for-schools-and",
-        "business-5-dunesday-brings-marvel-and-dune-fans-to-sold",
-        "business-6-trump-economic-adviser-lutnick-spoke-truthfully-for-himself"
+        "business-4-dunesday-brings-marvel-and-dune-fans-to-sold",
+        "business-5-trump-economic-adviser-lutnick-spoke-truthfully-for-himself",
+        "business-6-holiday-catalogs-use-qr-codes-instead-of-prices"
       ]
     }
   ],
@@ -148,7 +148,7 @@
         "basis": "institution"
       },
       "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-      "published_at": "2026-12-20T04:07:34.000Z",
+      "published_at": "2026-12-20T07:56:49.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/17/us/00dc-scotus-justice-promo/00dc-scotus-justice-promo-mediumSquareAt3X.jpg",
         "alt": "Supreme Court memo on Dobbs leak inquiry shows dispute with Justice Department",
@@ -182,13 +182,13 @@
       }
     },
     {
-      "id": "top-3-homan-vows-ice-will-step-up-arrests-next",
+      "id": "top-3-senate-fails-to-advance-1-15-trillion-defense",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Homan vows ICE will step up arrests next year: 'You ain't seen s--- yet'",
-      "summary": "White House border czar Tom Homan vowed Saturday that Immigration and Customs Enforcement (ICE) would only increase its arrests in the new year even as Democrats say they will fight the administration’s deportation campaign when they take control of Congress. Speaking in Phoenix for conservative youth organization Turning Point USA's annual conference, Homan blasted ICE’s...",
+      "headline": "Senate fails to advance $1.15 trillion defense bill",
+      "summary": "A procedural vote to advance the $1.15 trillion National Defense Authorization Act failed in the Senate on Sunday morning, 56-42, short of the 60 votes needed. With no more Senate session days scheduled, Congress is poised to break its 65-year streak of passing the annual bill. Negotiations failed after Democrats sought language restricting U.S. military operations against Iran. The bill included a 5 to 6 percent service-member pay raise and nearly $40 billion for munitions and a new Autonomous Warfare Command.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -199,60 +199,60 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/homenews/administration/6293007-tom-homan-tpusa-ice-more-arrests/",
-      "published_at": "2026-12-20T04:15:50.000Z",
+      "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+      "published_at": "2026-12-20T08:38:03.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26353666163690-e1797740130775.jpg?w=900",
-        "alt": "Homan vows ICE will step up arrests next year: 'You ain't seen s--- yet'",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26142615453649-e1797753218929.jpg?w=900",
+        "alt": "Senate fails to advance $1.15 trillion defense bill",
         "credit": "The Hill"
       }
     },
     {
-      "id": "top-4-miami-hurricanes-overcome-controversial-calls-to-pull-off",
+      "id": "top-4-senate-passes-protect-college-sports-act-sending-it",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
-      "summary": "Darian Mensah and the Miami Hurricanes survived wild controversy, a fair catch call and double overtime to punch their Fiesta Bowl ticket against Utah.",
+      "headline": "Senate passes Protect College Sports Act, sending it to Trump for signature",
+      "summary": "The Senate passed the Protect College Sports Act 71-29 on Sunday morning, sending the bill to President Donald Trump for his signature. The House had passed an amended version 218-205 on Tuesday after lawmakers reached agreement on disputed language. Sponsored by Senators Ted Cruz and Maria Cantwell, the legislation creates a five-year eligibility framework, adds transfer-portal restrictions and establishes a $200 million catastrophic injury fund. Supporters sought antitrust protection so governing bodies could enforce rules without frequent athlete lawsuits.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Miami, Florida, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Miami",
-        "latitude": 25.7617,
-        "longitude": -80.1918,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
-        "basis": "affected"
+        "basis": "institution"
       },
-      "url": "https://www.foxnews.com/outkick-sports/miami-hurricanes-overcome-controversial-calls-pull-off-dramatic-cfp-win-texas-tech",
-      "published_at": "2026-12-20T05:50:09.000Z",
+      "url": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature",
+      "published_at": "2026-12-20T07:21:33.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/mensah-1.png?ve=1&tl=1",
-        "alt": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/ted-cruz-maria-cantwell-senate-fox-news-002.jpeg?ve=1&tl=1",
+        "alt": "Senate passes Protect College Sports Act, sending it to Trump for signature",
         "credit": "Fox News"
       }
     },
     {
-      "id": "top-5-thousands-gather-for-israel-s-biggest-protest-yet",
+      "id": "top-5-congress-approves-college-sports-overhaul-sending-it-to",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
-      "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+      "headline": "Congress approves college sports overhaul, sending it to Trump",
+      "summary": "The Senate approved the Protect College Sports Act 71-27 early Sunday, giving final congressional approval and sending the bill to President Donald Trump. Led by Senators Ted Cruz and Maria Cantwell, the legislation establishes national rules for athlete compensation and transfers. It follows a 2025 legal settlement that allowed colleges to pay athletes directly and seeks to limit outside spending on rosters. Cruz said thousands of student athletes were counting on passage, and Trump backed the effort.",
       "source": "NPR",
       "lean": "lean-left",
-      "location_name": "Israel",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Israel",
-        "latitude": 31,
-        "longitude": 34.85,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
       },
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-      "published_at": "2026-12-20T06:27:11.000Z",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+      "published_at": "2026-12-20T08:27:10.000Z",
       "image": null
     },
     {
@@ -282,13 +282,13 @@
       }
     },
     {
-      "id": "us-1-somali-refugees-fear-deportation-after-threat-from-rubio",
+      "id": "us-1-congress-gives-final-approval-to-college-sports-bill",
       "category": "us",
       "category_label": "US",
       "rank": 0,
       "role": "card",
-      "headline": "Somali Refugees Fear Deportation After Threat From Rubio",
-      "summary": "Thousands of Somalis admitted to the United States after rigorous screening have been deemed a threat to the country by the U.S. State Department. The development follows a deportation threat from Rubio and has prompted fresh fear among Somali refugees.",
+      "headline": "Congress gives final approval to college sports bill",
+      "summary": "Congress gave final approval to a college sports bill after the Senate passed the legislation, clearing it for President Trump's signature. Lawmakers described the measure as an effort to address what they called chaos in college sports.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -299,11 +299,11 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html",
-      "published_at": "2026-12-20T01:56:58.000Z",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+      "published_at": "2026-12-20T06:51:42.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19NAT-SOMALIS-01-pmtk/19NAT-SOMALIS-01-pmtk-mediumSquareAt3X.jpg",
-        "alt": "Somali Refugees Fear Deportation After Threat From Rubio",
+        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg",
+        "alt": "Congress gives final approval to college sports bill",
         "credit": "The New York Times"
       }
     },
@@ -360,15 +360,41 @@
       }
     },
     {
-      "id": "us-4-thune-predicts-socialist-wing-will-harm-democrats-in",
+      "id": "us-4-fewer-americans-say-they-can-recount-the-christmas",
       "category": "us",
       "category_label": "US",
       "rank": 3,
       "role": "card",
-      "headline": "Thune predicts socialist wing will harm Democrats in 2028",
-      "summary": "Senate Majority Leader John Thune said Saturday he believes the Democratic Socialists of America wing of the Democratic Party will harm its candidates in the 2028 presidential election. Thune, set to become Senate minority leader in January, said Republicans must draw contrasts with Democrats and offer what he described as better solutions to regain the majority. He predicted Democrats would overreach and move far left, while noting areas for cooperation. No candidates from either party have declared intentions to run.",
+      "headline": "Fewer Americans say they can recount the Christmas story, survey finds",
+      "summary": "Marking 500 years since William Tyndale's English New Testament was first printed, the author argues the Christmas story should be given greater priority. According to Lifeway Research, 9 in 10 Americans say they celebrate Christmas, but only 16% say they could accurately tell the full biblical story of Jesus's birth from memory, down from 22% five years ago. One in five say they could not tell any of it.",
       "source": "Washington Examiner",
       "lean": "lean-right",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.washingtonexaminer.com/op-eds/4838393/christmas-story-bible-tyndale/",
+      "published_at": "2026-12-20T09:00:00.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/iStock-114414239-e1797534182446.jpg?w=1024",
+        "alt": "Fewer Americans say they can recount the Christmas story, survey finds",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-5-somali-refugees-fear-deportation-after-threat-from-rubio",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Somali Refugees Fear Deportation After Threat From Rubio",
+      "summary": "Thousands of Somalis admitted to the United States after rigorous screening have been deemed a threat to the country by the U.S. State Department. The development follows a deportation threat from Rubio and has prompted fresh fear among Somali refugees.",
+      "source": "The New York Times",
+      "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -377,22 +403,22 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.washingtonexaminer.com/news/senate/4840817/thune-predicts-socialists-harm-democrats-2028/",
-      "published_at": "2026-12-20T03:54:04.000Z",
+      "url": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html",
+      "published_at": "2026-12-20T01:56:58.000Z",
       "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26314805367812-e1797605330464.jpg?w=1024",
-        "alt": "Thune predicts socialist wing will harm Democrats in 2028",
-        "credit": "Washington Examiner"
+        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19NAT-SOMALIS-01-pmtk/19NAT-SOMALIS-01-pmtk-mediumSquareAt3X.jpg",
+        "alt": "Somali Refugees Fear Deportation After Threat From Rubio",
+        "credit": "The New York Times"
       }
     },
     {
-      "id": "us-5-senate-confirms-final-trump-district-court-judge-of",
+      "id": "us-6-senate-passes-bipartisan-health-care-package",
       "category": "us",
       "category_label": "US",
-      "rank": 4,
+      "rank": 5,
       "role": "card",
-      "headline": "Senate confirms final Trump district court judge of 119th Congress",
-      "summary": "The Senate in a rare Saturday night session voted to confirm Brian Meyers to be the U.S. district judge for the Eastern District of North Carolina, marking the 64th Trump appointed district court judge confirmed by the GOP-controlled Senate during the 119th Congress. The Senate confirmed Meyers by a vote of 51 to 47 several...",
+      "headline": "Senate passes bipartisan health care package",
+      "summary": "The Senate passed the bipartisan Health Care Extenders & Improvement Act by voice vote Sunday, sending it to President Trump in the final days of the 119th Congress. The package, identical to a version passed by the House on Monday, codifies requirements for hospitals and insurers to post actual prices for certain procedures. It also requires electronic prior authorization, reforms payments to pharmacy benefit managers, funds community health centers and rural hospitals, and increases Medicare payments for doctors throughout 2027.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -403,38 +429,12 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/",
-      "published_at": "2026-12-20T03:54:27.000Z",
+      "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
+      "published_at": "2026-12-20T08:19:38.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26342743731214-e1796836661197.jpg?w=900",
-        "alt": "Senate confirms final Trump district court judge of 119th Congress",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_120926gn06_w.jpg?w=900",
+        "alt": "Senate passes bipartisan health care package",
         "credit": "The Hill"
-      }
-    },
-    {
-      "id": "us-6-brandon-tatum-criticizes-groypers-and-woke-right-in",
-      "category": "us",
-      "category_label": "US",
-      "rank": 5,
-      "role": "card",
-      "headline": "Brandon Tatum criticizes 'groypers' and 'woke right' in AmericaFest speech in Phoenix",
-      "summary": "Conservative commentator Brandon Tatum criticized 'groypers' and the 'woke right' on Saturday at Turning Point USA's AmericaFest in Phoenix, Arizona, and defended Erika Kirk against critics. His speech came hours after hecklers repeatedly interrupted Vice President JD Vance's address, during which at least 100 people were escorted out by security, according to the report. Tatum said conservatives could disagree in good faith over Israel and President Donald Trump's policies without undermining the movement built by late founder Charlie Kirk.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Phoenix, Arizona, United States",
-      "location": {
-        "name": "Phoenix, Arizona",
-        "latitude": 33.4484,
-        "longitude": -112.074,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting",
-      "published_at": "2026-12-20T03:19:41.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brandon-tpusa.png?ve=1&tl=1",
-        "alt": "Brandon Tatum criticizes 'groypers' and 'woke right' in AmericaFest speech in Phoenix",
-        "credit": "Fox News"
       }
     },
     {
@@ -456,7 +456,7 @@
         "basis": "affected"
       },
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T05:48:41.000Z",
+      "published_at": "2026-12-20T09:24:29.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
         "alt": "Dozens injured as Israel anti-government protests turn violent",
@@ -594,98 +594,84 @@
       }
     },
     {
-      "id": "sports-1-nba-strips-bucks-of-two-first-round-picks",
+      "id": "sports-1-manchester-united-s-january-signings-need-relegation-battle",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "NBA strips Bucks of two first-round picks over Gary Trent Jr. deal",
-      "summary": "The NBA found the Milwaukee Bucks guilty of salary-cap circumvention over an illegal future contract with Gary Trent Jr., stripping two first-round picks in 2031 and 2032, suspending general manager Jon Horst for nine months and fining the team $15 million. Trent's four-year, $64 million deal will become a one-year, $15.2 million contract, though the full amount will count against Milwaukee's cap through 2029-30. His representative Lucas Newton was suspended six months, and Klutch Sports was fined $750,000.",
-      "source": "ESPN",
+      "headline": "Manchester United's January signings need relegation-battle mentality, says Tony Pulis",
+      "summary": "Tony Pulis said Manchester United's January signings will need the mentality to handle a relegation battle, comparing the requirement to players joining a struggling club. He argued Mauricio Pochettino's open, possession-based approach will not work with the current squad after five Premier League games in charge. United had conceded 46 goals in all competitions by the start of the weekend, more than any side in Europe's top-five leagues, before facing champions Arsenal on Sunday.",
+      "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Milwaukee, Wisconsin, United States",
+      "location_name": "Manchester, United Kingdom",
       "location": {
-        "name": "Milwaukee, Wisconsin",
-        "latitude": 43.0389,
-        "longitude": -87.90647,
+        "name": "Manchester, United Kingdom",
+        "latitude": 53.4808,
+        "longitude": -2.2426,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
-      "published_at": "2026-12-20T06:18:30.000Z",
-      "image": null
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T06:37:35.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
+        "alt": "Manchester United's January signings need relegation-battle mentality, says Tony Pulis",
+        "credit": "BBC Sport"
+      }
     },
     {
-      "id": "sports-2-mensah-miami-complete-comeback-to-stun-texas-tech",
+      "id": "sports-2-new-zealand-declare-to-set-australia-351-to",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Mensah, Miami complete comeback to stun Texas Tech in 2OT CFP classic",
-      "summary": "Darian Mensah connected with Cooper Barkate on a 3-yard scoring pass in the second overtime, and Miami beat Texas Tech 35-33 in a College Football Playoff first-round game Saturday night.",
-      "source": "ESPN",
+      "headline": "New Zealand declare to set Australia 351 to win in Adelaide Test",
+      "summary": "New Zealand declared on 329-8 late on day four of the second Test in Adelaide, setting Australia a target of 351 on the final day. Openers Travis Head and Matt Renshaw reached 9-0 in three overs, after Devon Conway made 86 and Glenn Phillips 65 for New Zealand. The visitors are seeking their first Test win in Australia since 2011, while Mitchell Starc had a hamstring scan and Alex Carey injured an index finger.",
+      "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Miami, Florida, United States",
+      "location_name": "Adelaide, Australia",
       "location": {
-        "name": "Miami",
-        "latitude": 25.7617,
-        "longitude": -80.1918,
+        "name": "Adelaide, Australia",
+        "latitude": -34.92866,
+        "longitude": 138.59863,
         "precision": "city",
-        "basis": "affected"
+        "basis": "event"
       },
-      "url": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot",
-      "published_at": "2026-12-20T06:18:30.000Z",
-      "image": null
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T09:05:24.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
+        "alt": "New Zealand declare to set Australia 351 to win in Adelaide Test",
+        "credit": "BBC Sport"
+      }
     },
     {
-      "id": "sports-3-seahawks-find-ways-to-win-take-1-game",
+      "id": "sports-3-senate-passes-college-sports-bill-ncaa-calls-it",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "Seahawks find 'ways to win,' take 1½-game lead over Rams in NFC wild-card race",
-      "summary": "Despite being heavily favored over the four-win Philadelphia Eagles, the Seattle Seahawks needed a second-half rally and an interception on a Hail Mary attempt in the closing seconds to escape Lincoln Financial Field with a 25-17 victory Saturday night.",
+      "headline": "Senate passes college sports bill; NCAA calls it a 'huge win' for athletes",
+      "summary": "The U.S. Senate voted 71-27 early Sunday to approve the Protect College Sports Act, sending it to President Donald Trump, who White House officials indicated plans to sign it. The law would give the NCAA an antitrust exemption to enforce nationwide rules on eligibility, transfers and athlete pay, alongside changes affecting coaching, international athletes, realignment and television contracts. NCAA president Charlie Baker called it a major win for student-athletes, while critics said lawsuits had driven positive change for athletes.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Seattle, Washington, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Seattle",
-        "latitude": 47.6062,
-        "longitude": -122.3321,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
-        "basis": "affected"
+        "basis": "institution"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
-      "published_at": "2026-12-20T06:18:30.000Z",
+      "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
+      "published_at": "2026-12-20T07:23:26.000Z",
       "image": null
     },
     {
-      "id": "sports-4-in-final-outing-as-teenager-flagg-pours-in",
+      "id": "sports-4-pochettino-was-once-arteta-s-protection-now-arteta",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
-      "role": "card",
-      "headline": "In final outing as teenager, Flagg pours in 48 points in Mavericks' victory",
-      "summary": "Dallas star Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks Saturday night, helping the Mavericks to a 128-107 victory over the Chicago Bulls at American Airlines Center.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Dallas, Texas, United States",
-      "location": {
-        "name": "Dallas",
-        "latitude": 32.7767,
-        "longitude": -96.797,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
-      "published_at": "2026-12-20T06:18:30.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-5-pochettino-was-once-arteta-s-protection-now-arteta",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
       "role": "card",
       "headline": "Pochettino was once Arteta's 'protection', now Arteta is the benchmark",
       "summary": "Mikel Arteta has overseen a major transformation at Arsenal since taking charge in his first managerial role seven years ago, and his defending champions are seeking to re-establish a six-point lead at the top this Sunday. He also has an opportunity to leave Mauricio Pochettino's side bottom of the Premier League at Christmas. Pochettino became Arteta's room-mate and, in Arteta's words, his 'protection' after both joined Paris St-Germain in 2001, guiding him during 18 months in France.",
@@ -708,25 +694,51 @@
       }
     },
     {
-      "id": "sports-6-texas-beats-boise-state-44-18-sets-up",
+      "id": "sports-5-from-achilles-rupture-to-gold-sawyers-targets-la",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 4,
+      "role": "card",
+      "headline": "From Achilles rupture to gold: Sawyers targets LA 2028 podium",
+      "summary": "British long jumper Jazmin Sawyers has returned from a ruptured Achilles tendon in her take-off leg to win major medals this year. The injury occurred during a routine training drill in April 2024, when Sawyers was 30 and initially thought a hurdle had struck her leg. She said coach Aston Moore reassured her they would get through it, and she is now targeting the Olympic podium at LA 2028.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "United Kingdom",
+      "location": {
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T09:03:42.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/73f1/live/52d2f930-fac7-11f1-ae35-e9a3296410f4.jpg",
+        "alt": "From Achilles rupture to gold: Sawyers targets LA 2028 podium",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-6-nba-strips-bucks-of-two-first-round-picks",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Texas beats Boise State 44-18, sets up Rose Bowl quarterfinal against Wake",
-      "summary": "Texas beat Boise State 44-18 in Austin on Saturday in the first round of the College Football Playoff, advancing to a Rose Bowl quarterfinal against Wake. Arch Manning, who had been shut down during the week after wearing a sling on his throwing shoulder, completed 22 of 31 passes for 248 yards and three touchdowns to Ryan Wingo. Derrek Cooper ran for 143 yards and a long score for a Texas team that rallied from a 4-2 start to reach the Rose Bowl.",
+      "headline": "NBA strips Bucks of two first-round picks over Gary Trent Jr. deal",
+      "summary": "The NBA found the Milwaukee Bucks guilty of salary-cap circumvention over an illegal future contract with Gary Trent Jr., stripping two first-round picks in 2031 and 2032, suspending general manager Jon Horst for nine months and fining the team $15 million. Trent's four-year, $64 million deal will become a one-year, $15.2 million contract, though the full amount will count against Milwaukee's cap through 2029-30. His representative Lucas Newton was suspended six months, and Klutch Sports was fined $750,000.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Austin, Texas, United States",
+      "location_name": "Milwaukee, Wisconsin, United States",
       "location": {
-        "name": "Austin, Texas",
-        "latitude": 30.26715,
-        "longitude": -97.74306,
+        "name": "Milwaukee, Wisconsin",
+        "latitude": 43.0389,
+        "longitude": -87.90647,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
-      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
-      "published_at": "2026-12-20T06:18:30.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
+      "published_at": "2026-12-20T07:23:26.000Z",
       "image": null
     },
     {
@@ -964,36 +976,10 @@
       }
     },
     {
-      "id": "business-4-cartel-of-building-firms-overcharged-for-schools-and",
+      "id": "business-4-dunesday-brings-marvel-and-dune-fans-to-sold",
       "category": "business",
       "category_label": "Business",
       "rank": 3,
-      "role": "card",
-      "headline": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "summary": "The Competition and Markets Authority said provisional findings show an illegal construction cartel rigged bids for public projects, affecting more than 1,100 tenders for schools, hospitals, care homes, universities, shopping centres and housing. The regulator said taxpayers were overcharged by millions of pounds and that firms concealed activity using encrypted messaging and burner phones. Executive director Juliette Enser said hundreds of schools and many other public bodies may have overpaid for essential building work.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "United Kingdom",
-      "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-18T12:20:42.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-        "alt": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-5-dunesday-brings-marvel-and-dune-fans-to-sold",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
       "role": "card",
       "headline": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
       "summary": "“Dunesday” brought Marvel and Dune fans to sold-out screenings. The screenings were for the simultaneous release of “Avengers: Doomsday” and “Dune: Part Three.”",
@@ -1016,10 +1002,10 @@
       }
     },
     {
-      "id": "business-6-trump-economic-adviser-lutnick-spoke-truthfully-for-himself",
+      "id": "business-5-trump-economic-adviser-lutnick-spoke-truthfully-for-himself",
       "category": "business",
       "category_label": "Business",
-      "rank": 5,
+      "rank": 4,
       "role": "card",
       "headline": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
       "summary": "White House economic adviser Kevin Hassett on Thursday defended Commerce Secretary Howard Lutnick, saying Lutnick “spoke truthfully for himself” after a Senate hearing on Nvidia's AI chips reaching China. Lutnick had faced bipartisan scrutiny before the Senate Banking Committee on Wednesday over his handling of Nvidia's sale of advanced chips to Megaspeed. He said Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer were responsible for directing trade and export-control policy toward China. Hassett pointed to trade negotiations with China.",
@@ -1039,6 +1025,32 @@
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Photo_Split-40.png?w=900",
         "alt": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
         "credit": "The Hill"
+      }
+    },
+    {
+      "id": "business-6-holiday-catalogs-use-qr-codes-instead-of-prices",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 5,
+      "role": "card",
+      "headline": "Holiday catalogs use QR codes instead of prices",
+      "summary": "Retailers including Amazon and Target are printing QR codes rather than prices in holiday catalogs. That makes it difficult for shoppers to know whether they are getting a bargain.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "published_at": "2026-12-19T19:20:42.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19Biz-Catalog-Prices-01-bpcq/19Biz-Catalog-Prices-01-bpcq-mediumSquareAt3X.jpg",
+        "alt": "Holiday catalogs use QR codes instead of prices",
+        "credit": "The New York Times"
       }
     }
   ],

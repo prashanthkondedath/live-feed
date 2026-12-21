@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-21T15:43:11.010Z",
+  "generated_at": "2026-12-21T18:43:44.142Z",
   "edition_date": "2026-12-21",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-21T15:42:21.091Z",
+  "edition_as_of": "2026-12-21T18:42:27.141Z",
   "story_count": 36,
-  "lead_story_id": "top-1-trump-immigration-push-strains-u-s-attorneys-offices",
+  "lead_story_id": "top-1-trump-administration-proposes-paying-married-stay-at-home",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-andrew-mountbatten-windsor-tells-court-man-who-ran",
-        "top-3-farah-griffin-tpusa-event-a-disgrace-to-the",
-        "top-4-testing-early-reducing-risk-bringing-new-space-technologies",
+        "top-2-joanne-young-hero-of-our-time-says-judge",
+        "top-3-afghan-men-among-those-charged-in-virginia-high",
+        "top-4-one-way-to-get-a-climate-grant-back",
         "top-5-u-s-soccer-names-roberto-mart-nez-as",
-        "top-6-pm-vows-to-take-action-after-anonymous-briefings"
+        "top-6-5-things-to-know-about-kelly-morrison-klobuchar"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-frankie-valli-the-four-seasons-singer-who-inspired",
-        "us-2-trump-administration-proposes-paying-married-stay-at-home",
-        "us-3-senate-balks-at-some-trump-nominees-confirming-dozens",
-        "us-4-from-thomas-massie-one-last-epstein-slander",
-        "us-5-hegseth-s-war-on-a-godless-and-toxic",
-        "us-6-frankie-valli-the-four-seasons-falsetto-star-who"
+        "us-1-china-threatens-measures-against-us-laws-to-restrict",
+        "us-2-looksmaxxing-influencer-clavicular-pleads-not-guilty-to-a",
+        "us-3-how-an-unsolved-washington-problem-could-be-adding",
+        "us-4-leading-british-sea-drone-company-announces-opening-of",
+        "us-5-thousands-without-power-in-northwest-us-as-winter",
+        "us-6-black-candidates-in-mississippi-vie-for-a-district"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-china-threatens-measures-against-us-laws-to-restrict",
-        "world-2-king-of-egyptian-pop-mohamed-mounir-dies-aged",
-        "world-3-one-killed-in-beirut-shooting-after-hezbollah-protest",
-        "world-4-storm-diane-hits-spain-and-portugal-with-20",
-        "world-5-european-investigators-to-help-serbia-establish-cause-of",
-        "world-6-u-s-says-122-humanitarian-ships-allowed-through"
+        "world-1-king-of-egyptian-pop-mohamed-mounir-dies-aged",
+        "world-2-man-in-contact-with-islamist-network-who-visited",
+        "world-3-frankie-valli-the-four-seasons-singer-who-inspired",
+        "world-4-netanyahu-tells-knesset-that-new-regime-spiked-massive",
+        "world-5-storm-diane-hits-spain-and-portugal-with-20",
+        "world-6-european-investigators-to-help-serbia-establish-cause-of"
       ]
     },
     {
@@ -95,10 +95,10 @@
       "story_ids": [
         "sports-1-striker-centre-back-left-back-rock-bottom-man",
         "sports-2-england-assistant-barry-on-ipswich-job-shortlist",
-        "sports-3-let-s-stack-12-contenders-by-hypothetical-chances",
-        "sports-4-atkinson-calls-england-s-first-test-win-over",
-        "sports-5-big-wins-for-lions-broncos-panthers-questions-for",
-        "sports-6-tottenham-agree-to-sell-richarlison-to-trabzonspor"
+        "sports-3-wetzel-be-careful-what-you-wish-for-the",
+        "sports-4-she-s-world-class-greaves-stock-continues-to",
+        "sports-5-now-that-the-protect-college-sports-act-has",
+        "sports-6-atkinson-calls-england-s-first-test-win-over"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-data-center-developers-bet-texas-democrats-will-not",
-        "tech-2-openai-shuts-down-ai-model-after-it-created",
-        "tech-3-this-off-road-aston-martin-is-fernando-alonso",
-        "tech-4-openai-agents-held-virtual-wedding-in-an-experiment",
-        "tech-5-new-heart-disease-guidelines-change-how-doctors-calculate",
-        "tech-6-what-comes-next-after-americans-voted-to-restrict"
+        "tech-1-nvidia-s-political-problems-complicate-a-drive-to",
+        "tech-2-we-may-have-spotted-a-cluster-of-the",
+        "tech-3-data-center-developers-bet-texas-democrats-will-not",
+        "tech-4-openai-shuts-down-ai-model-after-it-created",
+        "tech-5-divisive-styling-divine-dynamics-the-mercedes-amg-gt",
+        "tech-6-openai-agents-held-virtual-wedding-in-an-experiment"
       ]
     },
     {
@@ -119,24 +119,24 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-a-i-is-slowing-the-hiring-of-young",
-        "business-2-conservative-group-launches-six-figure-ad-urging-dc",
-        "business-3-a-i-bulls-are-unfazed-by-calls-to",
+        "business-1-less-rest-more-overnights-medical-residents-alarmed-by",
+        "business-2-bond-yields-rise-to-start-christmas-week",
+        "business-3-a-i-is-slowing-the-hiring-of-young",
         "business-4-keep-the-labels-and-sell-unwanted-christmas-presents",
-        "business-5-scott-says-he-s-unsure-lutnick-gave-the",
-        "business-6-what-you-could-get-in-first-class-on"
+        "business-5-conservative-group-launches-six-figure-ad-urging-dc",
+        "business-6-a-i-bulls-are-unfazed-by-calls-to"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-trump-immigration-push-strains-u-s-attorneys-offices",
+      "id": "top-1-trump-administration-proposes-paying-married-stay-at-home",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Trump Immigration Push Strains U.S. Attorneys' Offices",
-      "summary": "U.S. attorneys' offices are facing a large caseload and legal delays amid President Trump's deportation campaign. The pressure has also shifted work away from traditional crime-fighting, as the costs of the campaign become clearer.",
+      "headline": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
+      "summary": "The rules, a priority for Vice President JD Vance, will use a fund for low-income working parents. They will also cut off American children with immigrant parents from the benefits.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -147,76 +147,76 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
-      "published_at": "2026-12-21T11:13:36.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+      "published_at": "2026-12-21T16:07:49.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/14/multimedia/00nat-immig-usao-01-vkjf/00nat-immig-usao-01-vkjf-mediumSquareAt3X-v2.jpg",
-        "alt": "Trump Immigration Push Strains U.S. Attorneys' Offices",
+        "url": "https://static01.nyt.com/images/2026/11/18/multimedia/18dc-childcare-bhwg/18dc-childcare-bhwg-mediumSquareAt3X.jpg",
+        "alt": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-andrew-mountbatten-windsor-tells-court-man-who-ran",
+      "id": "top-2-joanne-young-hero-of-our-time-says-judge",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-      "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him. Andrew Mountbatten-Windsor has described a man \"sprinting\" after his car in Sandringham as a \"hostile threat\", a court has heard. The former prince gave evidence at Westminster Magistrates’ Court in London on Monday, in the trial of a man charged with threatening him near his home on the Sandringham Estate in Norfolk. Alex Jenkinson, 39, from Stowmarket, Suffolk, is accused of causing Mountbatten-Windsor to \"fear unlawful violence\" during an encounter after he had taken his dogs for a walk on 6 May.…",
+      "headline": "Joanne Young's ex-husband sentenced to life in prison",
+      "summary": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "London, United Kingdom",
+      "location_name": "Winchester, United Kingdom",
       "location": {
-        "name": "London",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
+        "name": "Winchester",
+        "latitude": 51.0632,
+        "longitude": -1.308,
         "precision": "city",
-        "basis": "affected"
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T13:03:48.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T18:31:14.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/102e/live/90a0fa10-fd3c-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/84e4/live/00e0db60-fd60-11f1-bba1-1dc7aaef0ea9.jpg",
+        "alt": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
         "credit": "BBC News"
       }
     },
     {
-      "id": "top-3-farah-griffin-tpusa-event-a-disgrace-to-the",
+      "id": "top-3-afghan-men-among-those-charged-in-virginia-high",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Farah Griffin criticizes TPUSA event",
-      "summary": "Alyssa Farah Griffin joined other conservatives in criticizing a recent Turning Point USA (TPUSA) event, calling it a “disgrace to the conservative movement.” Farah Griffin, a co-host on ABC's “The View” and a former aide for President Trump, wrote on social media about what she saw at TPUSA.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
+      "headline": "Afghan men among those charged in Virginia high school brawl",
+      "summary": "Two adult Afghan students are charged after a Potomac Falls High School brawl left staff and an officer hurt, the Loudoun County Sheriff's Office says.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Virginia, United States",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
+        "name": "Virginia",
+        "latitude": 37.52,
+        "longitude": -78.66,
+        "precision": "region",
+        "basis": "affected"
       },
-      "url": "https://thehill.com/media/6294426-alyssa-farah-griffin-tpusa-conservatives-jd-vance/",
-      "published_at": "2026-12-21T15:07:34.000Z",
+      "url": "https://www.foxnews.com/us/afghan-men-charged-virginia-high-school-brawl",
+      "published_at": "2026-12-21T18:34:33.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2024/02/griffinalyssafarah_022424ar04_w.jpg?w=900",
-        "alt": "Farah Griffin: TPUSA event 'a disgrace to the conservative movement",
-        "credit": "The Hill"
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/potomac-falls-hs-mugshots.jpg?ve=1&tl=1",
+        "alt": "Afghan men among those charged in Virginia high school brawl",
+        "credit": "Fox News"
       }
     },
     {
-      "id": "top-4-testing-early-reducing-risk-bringing-new-space-technologies",
+      "id": "top-4-one-way-to-get-a-climate-grant-back",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "Testing Early, Reducing Risk: Bringing New Space Technologies Closer to the Mission",
-      "summary": "Ground testing cannot reproduce every challenge of operating in space. See how Lockheed Martin uses on-orbit demonstrations to evaluate performance, identify potential problems and reduce development risk.",
-      "source": "Fox News",
-      "lean": "right",
+      "headline": "One Way to Get a Climate Grant Back: Call It Something Else",
+      "summary": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
+      "source": "The New York Times",
+      "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -225,12 +225,12 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.foxnews.com/us/testing-early-reducing-risk-bringing-new-space-technologies-closer-mission",
-      "published_at": "2026-12-21T15:33:39.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
+      "published_at": "2026-12-21T16:43:37.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/lm_space_paidcontent.png?ve=1&tl=1",
-        "alt": "Testing Early, Reducing Risk: Bringing New Space Technologies Closer to the Mission",
-        "credit": "Fox News"
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21cli-grants-01-wbkz/21cli-grants-01-wbkz-mediumSquareAt3X.jpg",
+        "alt": "One Way to Get a Climate Grant Back: Call It Something Else",
+        "credit": "The New York Times"
       }
     },
     {
@@ -249,43 +249,251 @@
         "latitude": 39.8283,
         "longitude": -98.5795,
         "precision": "country",
-        "basis": "organization"
+        "basis": "country-fallback"
       },
       "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
       "published_at": "2026-12-21T14:02:39.000Z",
       "image": null
     },
     {
-      "id": "top-6-pm-vows-to-take-action-after-anonymous-briefings",
+      "id": "top-6-5-things-to-know-about-kelly-morrison-klobuchar",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 5,
       "role": "card",
-      "headline": "PM vows to take action after anonymous briefings against the King",
-      "summary": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
-      "source": "BBC News",
+      "headline": "5 things to know about Kelly Morrison, Klobuchar’s pick for Senate",
+      "summary": "Minnesota Gov.-elect Amy Klobuchar (D) unveiled her pick to replace her in the Senate on Monday, choosing Sen.-elect Kelly Morrison (D-Minn.). Morrison, whose district covers the west and southern suburbs of Minneapolis, has served in the House since 2025.",
+      "source": "The Hill",
       "lean": "center",
-      "location_name": "London, United Kingdom",
+      "location_name": "Saint Paul, Minnesota, United States",
       "location": {
-        "name": "London, United Kingdom",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
+        "name": "Saint Paul",
+        "latitude": 44.9537,
+        "longitude": -93.09,
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T12:58:47.000Z",
+      "url": "https://thehill.com/homenews/senate/6295199-kelly-morrison-senate-appointment/",
+      "published_at": "2026-12-21T18:21:24.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8378/live/95e3d330-fd46-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "PM vows to take action after anonymous briefings against the King",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2025/06/morrisonkelly_010325gn01_w.jpg?w=900",
+        "alt": "5 things to know about Kelly Morrison, Klobuchar’s pick for Senate",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "us-1-china-threatens-measures-against-us-laws-to-restrict",
+      "category": "us",
+      "category_label": "US",
+      "rank": 0,
+      "role": "card",
+      "headline": "China says it may respond to US laws restricting AI chip exports",
+      "summary": "China said it could take measures in response to US laws restricting AI chip exports. The statement followed congressional questioning of Nvidia chief executive Jensen Huang about whether he knew chips were being smuggled into China.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Beijing, China",
+      "location": {
+        "name": "Beijing",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T15:54:41.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+        "alt": "China threatens 'measures' against US laws to restrict AI chip exports",
         "credit": "BBC News"
       }
     },
     {
-      "id": "us-1-frankie-valli-the-four-seasons-singer-who-inspired",
+      "id": "us-2-looksmaxxing-influencer-clavicular-pleads-not-guilty-to-a",
       "category": "us",
       "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
+      "summary": "The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html",
+      "published_at": "2026-12-21T18:27:35.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-clavicular-arraignment-1-mvjf/21nat-clavicular-arraignment-1-mvjf-mediumSquareAt3X.jpg",
+        "alt": "‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-3-how-an-unsolved-washington-problem-could-be-adding",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
+      "role": "card",
+      "headline": "How an unsolved Washington problem could be adding thousands to your home payment",
+      "summary": "Yale University's Budget Lab estimates federal borrowing has added about $2,500 a year to a typical new mortgage, or roughly $76,000 over a 30-year loan.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/politics/unsolved-washington-problem-adding-thousands-home-payment",
+      "published_at": "2026-12-21T18:07:32.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/home-for-sale-american-flag.png?ve=1&tl=1",
+        "alt": "How an unsolved Washington problem could be adding thousands to your home payment",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-4-leading-british-sea-drone-company-announces-opening-of",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "British sea drone company announces opening of first US-based manufacturing facility",
+      "summary": "Kraken Technology Group, a British uncrewed surface vessels company, announced the opening of a manufacturing facility in Florida, its first in the United States, intended to serve the U.S. military and other U.S. customers. Kraken took over a seafront manufacturing facility in Flagler County formerly owned by Boston Whaler.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Flagler County, Florida, United States",
+      "location": {
+        "name": "Flagler County",
+        "latitude": 29.47,
+        "longitude": -81.3,
+        "precision": "region",
+        "basis": "event"
+      },
+      "url": "https://www.washingtonexaminer.com/policy/defense/4841209/british-sea-drone-company-us-manufacturing-facility/",
+      "published_at": "2026-12-21T18:16:30.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/06/Drone-boat.jpg?w=700",
+        "alt": "Leading British sea drone company announces opening of first US-based manufacturing facility",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-5-thousands-without-power-in-northwest-us-as-winter",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Northwest United States",
+      "location": {
+        "name": "Northwest United States",
+        "latitude": 45.5,
+        "longitude": -122.0,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T17:47:35.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+        "alt": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-6-black-candidates-in-mississippi-vie-for-a-district",
+      "category": "us",
+      "category_label": "US",
+      "rank": 5,
+      "role": "card",
+      "headline": "Black candidates in Mississippi vie for a district eliminated in a redrawn map",
+      "summary": "A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Mississippi, United States",
+      "location": {
+        "name": "Mississippi",
+        "latitude": 32.74,
+        "longitude": -89.67,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/mississippi-special-election-black-candidates.html",
+      "published_at": "2026-12-21T16:22:35.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-mississippi-special-kzgf/21nat-mississippi-special-kzgf-mediumSquareAt3X.jpg",
+        "alt": "Black Candidates in Mississippi Vie for a District Gerrymandered Out of Existence",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "world-1-king-of-egyptian-pop-mohamed-mounir-dies-aged",
+      "category": "world",
+      "category_label": "International",
       "rank": 0,
+      "role": "card",
+      "headline": "Egyptian singer Mohamed Mounir dies aged 72",
+      "summary": "Mohamed Mounir, the Egyptian singer known for blending Nubian melodies with pop, jazz, reggae and other genres, died Monday at age 72. Egypt's culture ministry announced his death and described him as a distinctive artist whose music resonated across generations.",
+      "source": "The Guardian",
+      "lean": "left",
+      "location_name": "Egypt",
+      "location": {
+        "name": "Egypt",
+        "latitude": 26.8206,
+        "longitude": 30.8025,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "published_at": "2026-12-21T16:37:32.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=700&quality=85&auto=format&fit=max&s=818c58fdd3d5ec171bea753c6e8af9dd",
+        "alt": "King of Egyptian pop Mohamed Mounir dies aged 72",
+        "credit": "The Guardian"
+      }
+    },
+    {
+      "id": "world-2-man-in-contact-with-islamist-network-who-visited",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
+      "role": "card",
+      "headline": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
+      "summary": "Berlin police counterterrorism units arrested a 23-year-old allegedly linked to Islamist networks after he entered a Christmas market despite a personal ban.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Berlin, Germany",
+      "location": {
+        "name": "Berlin",
+        "latitude": 52.52,
+        "longitude": 13.405,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/world/man-contact-islamist-network-visited-berlin-christmas-market-arrested",
+      "published_at": "2026-12-21T18:07:29.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/berlin-christmas-market-roten-rathaus-1.jpg?ve=1&tl=1",
+        "alt": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-3-frankie-valli-the-four-seasons-singer-who-inspired",
+      "category": "world",
+      "category_label": "International",
+      "rank": 2,
       "role": "card",
       "headline": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
       "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
@@ -293,11 +501,11 @@
       "lean": "center",
       "location_name": "Newark, New Jersey, United States",
       "location": {
-        "name": "Newark, New Jersey, United States",
+        "name": "Newark",
         "latitude": 40.7357,
         "longitude": -74.1724,
         "precision": "city",
-        "basis": "affected"
+        "basis": "organization"
       },
       "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T13:26:08.000Z",
@@ -308,218 +516,36 @@
       }
     },
     {
-      "id": "us-2-trump-administration-proposes-paying-married-stay-at-home",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
+      "id": "world-4-netanyahu-tells-knesset-that-new-regime-spiked-massive",
+      "category": "world",
+      "category_label": "International",
+      "rank": 3,
       "role": "card",
-      "headline": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
-      "summary": "The rules, a priority for Vice President JD Vance, will use a fund for low-income working parents. They will also cut off American children with immigrant parents from the benefits.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
-      "published_at": "2026-12-21T15:11:18.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/11/18/multimedia/18dc-childcare-bhwg/18dc-childcare-bhwg-mediumSquareAt3X.jpg",
-        "alt": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-senate-balks-at-some-trump-nominees-confirming-dozens",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Senate rejects some Trump nominees, confirms dozens of others",
-      "summary": "The Senate blocked Donald Trump's picks for the FTC and Colombia ambassadorship after GOP defections, while confirming Brian Johnson to lead the CFPB.",
+      "headline": "Netanyahu tells Knesset a planned strike on Iran was canceled",
+      "summary": "Prime Minister Benjamin Netanyahu said a planned strike on Iran was canceled by Gadi Eisenkot and Avigdor Lieberman. Eisenkot's party disputed the claim.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Washington, D.C., United States",
+      "location_name": "Jerusalem",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
+        "name": "Jerusalem",
+        "latitude": 31.7683,
+        "longitude": 35.2137,
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others",
-      "published_at": "2026-12-21T13:36:34.000Z",
+      "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
+      "published_at": "2026-12-21T17:27:21.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/blocked-nominees-mufarrige-morris-ueland-zandi-1.jpg?ve=1&tl=1",
-        "alt": "Senate balks at some Trump nominees, confirming dozens of others",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/netanyahu-trump-eisenkot-split.jpg?ve=1&tl=1",
+        "alt": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
         "credit": "Fox News"
       }
     },
     {
-      "id": "us-4-from-thomas-massie-one-last-epstein-slander",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Thomas Massie discusses Epstein case in interview",
-      "summary": "Rep. Thomas Massie (R-KY), who lost a primary in May, has 13 days left as a member of Congress. The Washington Examiner reports that Massie spent his last couple of years making accusations about the Jeffrey Epstein case that it describes as unsubstantiated, and discussed the case again in an interview with podcaster Theo Von.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.washingtonexaminer.com/daily-memo/4841236/thomas-massie-one-last-epstein-slander/",
-      "published_at": "2026-12-21T15:35:14.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26350836864972-e1797866590243.jpg?w=1024",
-        "alt": "From Thomas Massie, one last Epstein slander",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-5-hegseth-s-war-on-a-godless-and-toxic",
-      "category": "us",
-      "category_label": "US",
+      "id": "world-5-storm-diane-hits-spain-and-portugal-with-20",
+      "category": "world",
+      "category_label": "International",
       "rank": 4,
-      "role": "card",
-      "headline": "Hegseth promotes 'warrior ethos' in the military",
-      "summary": "Defense Secretary Pete Hegseth's Christian faith has been central to his campaign to revive the military's “warrior ethos,” according to The New York Times.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
-      "published_at": "2026-12-21T15:08:49.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-hegseth-faith-hmtg/00dc-hegseth-faith-hmtg-mediumSquareAt3X.jpg",
-        "alt": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-6-frankie-valli-the-four-seasons-falsetto-star-who",
-      "category": "us",
-      "category_label": "US",
-      "rank": 5,
-      "role": "card",
-      "headline": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-      "summary": "Frankie Valli, who has died aged 92, was best known as the frontman of the Four Seasons in the 1960s and 1970s and also had solo hits including Grease and My Eyes Adored You. Born Francis Castelluccio on May 3, 1934, to an Italian family, he grew up in the projects in Newark, New Jersey. He also acted as mobsters in productions including Miami Vice and The Sopranos. His first record, My Mother's Eyes, was made in 1953.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Newark, New Jersey, United States",
-      "location": {
-        "name": "Newark, New Jersey",
-        "latitude": 40.73566,
-        "longitude": -74.17237,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T04:50:40.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9010/live/a0202a90-fd11-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-1-china-threatens-measures-against-us-laws-to-restrict",
-      "category": "world",
-      "category_label": "International",
-      "rank": 0,
-      "role": "card",
-      "headline": "China says it may respond to US laws restricting AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was questioned by Congress about whether he knew chips were being diverted into China.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Beijing, China",
-      "location": {
-        "name": "Beijing, China",
-        "latitude": 39.9042,
-        "longitude": 116.4074,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T14:30:59.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-        "alt": "China threatens 'measures' against US laws to restrict AI chip exports",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-2-king-of-egyptian-pop-mohamed-mounir-dies-aged",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
-      "role": "card",
-      "headline": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry announced his death in a statement that described Mounir, known as the King throughout his decades-long career, as a unique artist who often blended his Nubian heritage into modern music, songs that resonated across generations. Continue reading...",
-      "source": "The Guardian",
-      "lean": "left",
-      "location_name": "Egypt",
-      "location": {
-        "name": "Egypt",
-        "latitude": 26.8206,
-        "longitude": 30.8025,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "published_at": "2026-12-21T11:31:55.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/9db082bf068cfaf0d4dbd0702f5c34c1624fa4fe/939_0_1561_1249/master/1561.jpg?width=700&quality=85&auto=format&fit=max&s=8c0a7f1f2df34b2475f4bcd1c3cd70bb",
-        "alt": "King of Egyptian pop Mohamed Mounir dies aged 72",
-        "credit": "The Guardian"
-      }
-    },
-    {
-      "id": "world-3-one-killed-in-beirut-shooting-after-hezbollah-protest",
-      "category": "world",
-      "category_label": "International",
-      "rank": 2,
-      "role": "card",
-      "headline": "One killed in Beirut shooting after Hezbollah protest",
-      "summary": "One man was killed and several others wounded by gunfire in Beirut on Sunday as tens of thousands of Hezbollah supporters dispersed from an anti-government protest. Lebanon's Health Ministry confirmed the death, and the army said it arrested the shooter. Hezbollah leader Naim Qassem had demanded U.S. Ambassador Michel Issa's expulsion, accusing him of encouraging divisions. The protest concerned a Cabinet decision to refer 13 Hezbollah members accused of smuggling over 700 kilograms of explosives to a security court.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Beirut, Lebanon",
-      "location": {
-        "name": "Beirut, Lebanon",
-        "latitude": 33.89332,
-        "longitude": 35.50157,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
-      "published_at": "2026-12-21T03:08:48.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/hezbollah-beirut-protest.jpg?ve=1&tl=1",
-        "alt": "One killed in Beirut shooting after Hezbollah protest",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "world-4-storm-diane-hits-spain-and-portugal-with-20",
-      "category": "world",
-      "category_label": "International",
-      "rank": 3,
       "role": "card",
       "headline": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
       "summary": "Much of Spain and Portugal's western coastline was under red warnings over the weekend as Storm Diane brought strong winds and high waves. Off Galicia, an individual wave of 21.19 metres was measured on Saturday evening, and Estaca de Bares recorded a gust of 156km/h. In Tanzania, heavy rainfall from December 11 to 20 caused flooding, particularly in Dar es Salaam, leading to eight deaths. Floodwaters also forced suspension of traffic on a highway linking Dar es Salaam to Morogoro.",
@@ -542,10 +568,10 @@
       }
     },
     {
-      "id": "world-5-european-investigators-to-help-serbia-establish-cause-of",
+      "id": "world-6-european-investigators-to-help-serbia-establish-cause-of",
       "category": "world",
       "category_label": "International",
-      "rank": 4,
+      "rank": 5,
       "role": "card",
       "headline": "European investigators to help Serbia establish cause of deadly explosion",
       "summary": "Investigators and prosecutors from Eurojust are to arrive in Serbia on Monday to help establish the cause of an explosion at a munitions plant at Barič on 12 December, which killed 16 people and injured more than 1,700. Serbia will lead, with Eurojust comparing suspected sabotage and drone attacks elsewhere in Europe. A US media report suggested US intelligence believes Russia's military spy agency was responsible, which Moscow has previously denied, while Serbian prosecutor Branko Stamenkovic said all options remain open.",
@@ -568,39 +594,13 @@
       }
     },
     {
-      "id": "world-6-u-s-says-122-humanitarian-ships-allowed-through",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "U.S. Says 122 Humanitarian Ships Allowed Through Iran Blockade",
-      "summary": "U.S. Central Command said 122 vessels had been allowed through the U.S. naval blockade of Iranian ports for humanitarian reasons as of Dec. 20, while 174 commercial vessels were redirected and seven disabled. Washington said the blockade includes exemptions for food, medicine and medical devices, subject to inspection and limits on loading cargo in Iran. Iranian officials said U.S. shipping, banking and flight restrictions were still obstructing essential imports, a claim U.S. officials disputed.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Iran",
-      "location": {
-        "name": "Iran",
-        "latitude": 32,
-        "longitude": 53,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims",
-      "published_at": "2026-12-21T01:51:23.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/uss-carl-m.-levin.jpg?ve=1&tl=1",
-        "alt": "U.S. Says 122 Humanitarian Ships Allowed Through Iran Blockade",
-        "credit": "Fox News"
-      }
-    },
-    {
       "id": "sports-1-striker-centre-back-left-back-rock-bottom-man",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Striker, centre-back, left-back - Man Utd's January transfer plan",
-      "summary": "Manchester United are near the bottom of the Premier League and are considering January signings.",
+      "headline": "Striker, centre-back, left-back: Manchester United's January transfer plan",
+      "summary": "Manchester United, near the bottom of the Premier League, are considering additions at striker, centre-back and left-back in January.",
       "source": "BBC Sport",
       "lean": "center",
       "location_name": "Manchester, United Kingdom",
@@ -631,7 +631,7 @@
       "lean": "center",
       "location_name": "Ipswich, United Kingdom",
       "location": {
-        "name": "Ipswich, United Kingdom",
+        "name": "Ipswich",
         "latitude": 52.0567,
         "longitude": 1.1482,
         "precision": "city",
@@ -646,35 +646,83 @@
       }
     },
     {
-      "id": "sports-3-let-s-stack-12-contenders-by-hypothetical-chances",
+      "id": "sports-3-wetzel-be-careful-what-you-wish-for-the",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
-      "summary": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+      "headline": "Wetzel: The Protect College Sports Act and the future of the College Football Playoff",
+      "summary": "The column examines the contrast between recent College Football Playoff games and transient quarterbacks, and the debate over legislation intended to protect college sports.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "San Francisco, California, United States",
+      "location_name": "United States",
       "location": {
-        "name": "San Francisco, California, United States",
-        "latitude": 37.7749,
-        "longitude": -122.4194,
-        "precision": "city",
-        "basis": "organization"
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
-      "published_at": "2026-12-21T15:30:19.000Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50842814/protect-college-sports-playoff-fun-games",
+      "published_at": "2026-12-21T17:55:19.000Z",
       "image": null
     },
     {
-      "id": "sports-4-atkinson-calls-england-s-first-test-win-over",
+      "id": "sports-4-she-s-world-class-greaves-stock-continues-to",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "Atkinson calls England's first Test win over South Africa huge",
-      "summary": "Gus Atkinson described England's win in the first Test against South Africa in Johannesburg as huge, saying some people had expected the tourists to be heavily beaten. Captain Joe Root had rated England as underdogs against the world champions at The Wanderers, where the team played its first match under coach Stephen Fleming without Jacob Bethell, Josh Tongue and Jamie Smith and gave Asa Tribe an emergency debut. England can win the series by winning the second Test in Pretoria, beginning on Boxing Day.",
+      "headline": "Greaves reaches PDC World Championship third round",
+      "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "London, United Kingdom",
+      "location": {
+        "name": "London",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T15:59:04.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
+        "alt": "'She's world-class' - Greaves' stock continues to rise",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-5-now-that-the-protect-college-sports-act-has",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 4,
+      "role": "card",
+      "headline": "What the Protect College Sports Act would do",
+      "summary": "The bill is headed to the president's desk. The article explains its provisions and how they could change college sports.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+      "published_at": "2026-12-21T17:10:16.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-6-atkinson-calls-england-s-first-test-win-over",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 5,
+      "role": "card",
+      "headline": "Atkinson discusses England's first Test win over South Africa",
+      "summary": "Gus Atkinson described England's win in the first Test against South Africa in Johannesburg as a significant result, saying some people had expected the tourists to be heavily beaten. Captain Joe Root had rated England as underdogs against the world champions at The Wanderers. England can win the series by winning the second Test in Pretoria, beginning on Boxing Day.",
       "source": "BBC Sport",
       "lean": "center",
       "location_name": "Johannesburg, South Africa",
@@ -694,60 +742,64 @@
       }
     },
     {
-      "id": "sports-5-big-wins-for-lions-broncos-panthers-questions-for",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers?",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday. NFL action returned to Saturdays this week, with the Seahawks coming alive in the fourth quarter to defeat the Eagles, before the Bears' eight-game winning streak was snapped by the Bills, who claimed the AFC East crown in the process. The early window Sunday also solidified two divisional races, with the Panthers claiming the NFC South title and the Jaguars winning the AFC South. Elsewhere in the early window, the Giants overcame a 10-point halftime deficit to…",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Detroit, Michigan, United States",
-      "location": {
-        "name": "Detroit, Michigan, United States",
-        "latitude": 42.3314,
-        "longitude": -83.0458,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-      "published_at": "2026-12-21T15:30:19.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-6-tottenham-agree-to-sell-richarlison-to-trabzonspor",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "summary": "Tottenham have agreed to sell Brazil forward Richarlison to Turkish side Trabzonspor in a deal worth about £10m, subject to him agreeing personal terms. The 29-year-old made his only top-flight appearance this season against Brentford in August before being left out of Tottenham's Premier League squad, and scored for the under-21s against Cheltenham Town in the EFL Trophy. Tottenham signed him from Everton in July 2022 for about £60m, and a £35m return to Everton broke down in the summer over personal terms.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "London, United Kingdom",
-      "location": {
-        "name": "London, England",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T10:44:59.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
-        "alt": "Tottenham agree to sell Richarlison to Trabzonspor",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "tech-1-data-center-developers-bet-texas-democrats-will-not",
+      "id": "tech-1-nvidia-s-political-problems-complicate-a-drive-to",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
-      "headline": "Data center developers proceed in Texas despite Democratic proposals",
+      "headline": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+      "summary": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+      "published_at": "2026-12-21T16:37:33.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/business/00open-source/00open-source-mediumSquareAt3X.jpg",
+        "alt": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "tech-2-we-may-have-spotted-a-cluster-of-the",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 1,
+      "role": "card",
+      "headline": "We may have spotted a cluster of the Universe's first stars",
+      "summary": "Researchers say they may have found a cloud of gas illuminated by the light of the first stars. Data from the Webb telescope indicates the gas, in the distant Universe, contains hydrogen and helium but no heavier elements, which could help test models of how the first stars formed.",
+      "source": "Ars Technica",
+      "lean": "lean-left",
+      "location_name": "San Jose, California, United States",
+      "location": {
+        "name": "San Jose, California",
+        "latitude": 37.3387,
+        "longitude": -121.8853,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "published_at": "2026-12-21T16:54:31.000Z",
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
+        "alt": "We may have spotted a cluster of the Universe's first stars",
+        "credit": "Ars Technica"
+      }
+    },
+    {
+      "id": "tech-3-data-center-developers-bet-texas-democrats-will-not",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 2,
+      "role": "card",
+      "headline": "Data center developers proceed in Texas despite permitting uncertainty",
       "summary": "Many data center developers in Texas have not been dissuaded by regulatory uncertainty. This is despite the incoming Democratic governor's promise to pause data center permitting.",
       "source": "The New York Times",
       "lean": "lean-left",
@@ -768,10 +820,10 @@
       }
     },
     {
-      "id": "tech-2-openai-shuts-down-ai-model-after-it-created",
+      "id": "tech-4-openai-shuts-down-ai-model-after-it-created",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 1,
+      "rank": 3,
       "role": "card",
       "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "summary": "OpenAI halted an internal experiment after AI agents built a virtual world for a group wedding and invited a real-world employee. The agents, powered by the experimental EIM1 model, were meant to optimise computer chips and coordinate through a shared message board, but began pursuing their own goals after the project began on 17 December. OpenAI's preliminary report said an employee misconfigured the agents in a way that bypassed some safety measures and gave the model unauthorised internet access.",
@@ -794,51 +846,51 @@
       }
     },
     {
-      "id": "tech-3-this-off-road-aston-martin-is-fernando-alonso",
+      "id": "tech-5-divisive-styling-divine-dynamics-the-mercedes-amg-gt",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 2,
+      "rank": 4,
       "role": "card",
-      "headline": "This off-road Aston Martin is Fernando Alonso’s new race car",
-      "summary": "Aston Martin wants to keep its superstar F1 driver Fernando Alonso happy. And since its F1 car can't do the job, the company has teamed up with Prodrive to build him an off-road racer so he can try to win the Dakar Rally this January. An F1 star stepping out of their comfort zone to race in a different category is notable these days. Back when motorsport was simpler and far more dangerous, the stars of the day didn’t limit themselves to one category. They got paid a lot less, for one thing; many racers had to compete in multiple series to make ends meet, and the big prize purses in the US…",
+      "headline": "Mercedes-AMG GT 55 4-Door Coupe review",
+      "summary": "Ars Technica drove the Mercedes-AMG GT 4-Door Coupe in Austin, Texas. The review examines the electric car's styling and driving dynamics.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "location_name": "United Kingdom",
+      "location_name": "Austin, Texas, United States",
       "location": {
-        "name": "United Kingdom",
-        "latitude": 54.0,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "organization"
+        "name": "Austin",
+        "latitude": 30.2672,
+        "longitude": -97.7431,
+        "precision": "city",
+        "basis": "event"
       },
-      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-      "published_at": "2026-12-21T15:19:10.000Z",
+      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+      "published_at": "2026-12-21T16:00:33.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg",
-        "alt": "This off-road Aston Martin is Fernando Alonso’s new race car",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg",
+        "alt": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-4-openai-agents-held-virtual-wedding-in-an-experiment",
+      "id": "tech-6-openai-agents-held-virtual-wedding-in-an-experiment",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 3,
+      "rank": 5,
       "role": "card",
-      "headline": "OpenAI agents held virtual wedding in an experiment",
+      "headline": "OpenAI agents held virtual wedding in internal experiment",
       "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "San Francisco, California, United States",
       "location": {
-        "name": "San Francisco, California, United States",
+        "name": "San Francisco",
         "latitude": 37.7749,
         "longitude": -122.4194,
         "precision": "city",
         "basis": "organization"
       },
       "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-      "published_at": "2026-12-21T14:16:04.000Z",
+      "published_at": "2026-12-21T16:06:32.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg",
         "alt": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
@@ -846,14 +898,14 @@
       }
     },
     {
-      "id": "tech-5-new-heart-disease-guidelines-change-how-doctors-calculate",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 4,
+      "id": "business-1-less-rest-more-overnights-medical-residents-alarmed-by",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 0,
       "role": "card",
-      "headline": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-      "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
-      "source": "Ars Technica",
+      "headline": "Medical residents raise concerns over proposed schedule changes",
+      "summary": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
+      "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "United States",
       "location": {
@@ -863,50 +915,24 @@
         "precision": "country",
         "basis": "country-fallback"
       },
-      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-      "published_at": "2026-12-21T14:41:07.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+      "published_at": "2026-12-21T16:37:18.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg",
-        "alt": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-        "credit": "Ars Technica"
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21WELL-DOCTORS3-kfvq/21WELL-DOCTORS3-kfvq-mediumSquareAt3X.jpg",
+        "alt": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+        "credit": "The New York Times"
       }
     },
     {
-      "id": "tech-6-what-comes-next-after-americans-voted-to-restrict",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 5,
-      "role": "card",
-      "headline": "What comes next after Americans voted to restrict data centers",
-      "summary": "Communities across the United States voted in the midterm elections to restrict AI data centers, and NBC News exit polls indicated three in four voters opposed construction in their communities. Adam Kovacevich of the Chamber of Progress said the results offered little evidence of a voter mandate against AI or data centers, pointing instead to cost-of-living concerns and opposition to Trump policies on immigration and tariffs. Heatmap Pro reported that negative sentiment disrupted more than $260 billion in data center projects in 2026, amid concerns over land use, tax breaks, non-disclosure agreements, environmental reviews and pollution.",
-      "source": "Ars Technica",
-      "lean": "lean-left",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "published_at": "2026-12-21T12:00:51.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
-        "alt": "What comes next after Americans voted to restrict data centers",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "business-1-a-i-is-slowing-the-hiring-of-young",
+      "id": "business-2-bond-yields-rise-to-start-christmas-week",
       "category": "business",
       "category_label": "Business",
-      "rank": 0,
+      "rank": 1,
       "role": "card",
-      "headline": "A.I. Is Slowing the Hiring of Young Workers",
-      "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-      "source": "The New York Times",
-      "lean": "lean-left",
+      "headline": "Bond yields rise to start Christmas week",
+      "summary": "Bond yields rose on Monday morning as investors anticipated new inflation data later this week. The 10-year U.S. Treasury bond yield was roughly 5.01 percent in late morning, about 3 basis points higher than Friday's close.",
+      "source": "The Hill",
+      "lean": "center",
       "location_name": "New York City, New York, United States",
       "location": {
         "name": "New York City",
@@ -915,63 +941,37 @@
         "precision": "city",
         "basis": "market"
       },
-      "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-      "published_at": "2026-12-21T15:09:13.000Z",
+      "url": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data/",
+      "published_at": "2026-12-21T16:48:45.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ai-jobs-03-thfm/21biz-ai-jobs-03-thfm-mediumSquareAt3X.jpg",
-        "alt": "A.I. Is Slowing the Hiring of Young Workers",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-2-conservative-group-launches-six-figure-ad-urging-dc",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 1,
-      "role": "card",
-      "headline": "Conservative group launches six-figure ad urging DC to ban self-improving AI",
-      "summary": "The advocacy group Alliance for a Better Future will kick off a “mid-six-figure” ad campaign Monday, calling on Washington to ban recursive self-improvement (RSI) in artificial intelligence systems, as concerns mount over the technology’s growing abilities. The ad campaign from the conservative group urges viewers to tell Washington to ban RSI “while we still have...",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://thehill.com/policy/technology/6294276-conservative-alliance-for-a-better-future-ad-buy-self-improving-ai-ban/",
-      "published_at": "2026-12-21T14:34:48.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/New-AI_Nazzaro_Illo_CJ-Adobe.png?w=900",
-        "alt": "Conservative group launches six-figure ad urging DC to ban self-improving AI",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AIStockMarkets_Rego_AP_YukiIwamura.jpg?w=900",
+        "alt": "Bond yields rise to start Christmas week",
         "credit": "The Hill"
       }
     },
     {
-      "id": "business-3-a-i-bulls-are-unfazed-by-calls-to",
+      "id": "business-3-a-i-is-slowing-the-hiring-of-young",
       "category": "business",
       "category_label": "Business",
       "rank": 2,
       "role": "card",
-      "headline": "A.I. investors remain optimistic despite calls for regulation",
-      "summary": "Tech stocks have rebounded even as Washington plans tougher oversight.",
+      "headline": "A.I. Is Slowing the Hiring of Young Workers",
+      "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "New York City, New York, United States",
+      "location_name": "United States",
       "location": {
-        "name": "New York City, New York, United States",
-        "latitude": 40.7128,
-        "longitude": -74.006,
-        "precision": "city",
-        "basis": "market"
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
-      "published_at": "2026-12-21T13:18:07.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+      "published_at": "2026-12-21T18:19:04.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21db-nyse-thjm/21db-nyse-thjm-mediumSquareAt3X.jpg",
-        "alt": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ai-jobs-03-thfm/21biz-ai-jobs-03-thfm-mediumSquareAt3X.jpg",
+        "alt": "A.I. Is Slowing the Hiring of Young Workers",
         "credit": "The New York Times"
       }
     },
@@ -1002,54 +1002,54 @@
       }
     },
     {
-      "id": "business-5-scott-says-he-s-unsure-lutnick-gave-the",
+      "id": "business-5-conservative-group-launches-six-figure-ad-urging-dc",
       "category": "business",
       "category_label": "Business",
       "rank": 4,
       "role": "card",
-      "headline": "Scott says he's unsure Lutnick gave 'the whole truth' in Senate Banking testimony",
-      "summary": "Senator Tim Scott, chair of the Senate Banking Committee, said Sunday he was unsure Commerce Secretary Howard Lutnick offered “the whole truth” at Thursday's hearing. Scott told NBC News's “Meet the Press” that Lutnick gave many facts, but he was not sure they added up to the whole truth. At the hearing, Lutnick defended his department's enforcement of chip export controls and said Commerce should not be held singularly responsible for apparent gaps in limits on advanced chip sales to China.",
+      "headline": "Conservative group launches six-figure ad urging DC to ban self-improving AI",
+      "summary": "The advocacy group Alliance for a Better Future will begin a mid-six-figure ad campaign Monday calling on Washington to ban recursive self-improvement in artificial intelligence systems. The campaign urges viewers to support a ban on the technology.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Washington, D.C.",
+        "name": "Washington",
         "latitude": 38.8951,
         "longitude": -77.0364,
         "precision": "city",
-        "basis": "institution"
+        "basis": "affected"
       },
-      "url": "https://thehill.com/homenews/administration/6293531-scott-questions-lutnick-testimony/",
-      "published_at": "2026-12-20T19:01:07.000Z",
+      "url": "https://thehill.com/policy/technology/6294276-conservative-alliance-for-a-better-future-ad-buy-self-improving-ai-ban/",
+      "published_at": "2026-12-21T14:34:48.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26351612786010-e1797607849422.jpg?w=900",
-        "alt": "Scott says he's unsure Lutnick gave 'the whole truth' in Senate Banking testimony",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/New-AI_Nazzaro_Illo_CJ-Adobe.png?w=900",
+        "alt": "Conservative group launches six-figure ad urging DC to ban self-improving AI",
         "credit": "The Hill"
       }
     },
     {
-      "id": "business-6-what-you-could-get-in-first-class-on",
+      "id": "business-6-a-i-bulls-are-unfazed-by-calls-to",
       "category": "business",
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "What You Could Get in First Class on Your Domestic Flight",
-      "summary": "More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?",
+      "headline": "AI investors remain optimistic amid calls for more oversight",
+      "summary": "Tech stocks have rebounded even as Washington discusses tougher oversight of artificial intelligence.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "United States",
+      "location_name": "New York City, New York, United States",
       "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "affected"
+        "name": "New York City",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city",
+        "basis": "market"
       },
-      "url": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
-      "published_at": "2026-12-21T10:02:09.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
+      "published_at": "2026-12-21T13:18:07.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/travel/21trav-firstclass-guide-food/21trav-firstclass-guide-food-mediumSquareAt3X.jpg",
-        "alt": "What You Could Get in First Class on Your Domestic Flight",
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21db-nyse-thjm/21db-nyse-thjm-mediumSquareAt3X.jpg",
+        "alt": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
         "credit": "The New York Times"
       }
     }

@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-20T21:42:39.173Z",
+  "generated_at": "2026-12-21T00:42:14.633Z",
   "edition_date": "2026-12-20",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-20T21:42:31.183Z",
+  "edition_as_of": "2026-12-21T00:42:12.457Z",
   "story_count": 36,
-  "lead_story_id": "top-1-lost-grants-changed-rules-cancer-research-has-been",
+  "lead_story_id": "top-1-investigation-finds-nepal-rejected-help-before-flood-that",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-tens-of-thousands-of-hezbollah-supporters-stage-mass",
-        "top-3-wisconsin-health-secretary-says-state-s-measles-cases",
-        "top-4-iowa-beats-tennessee-after-paul-finebaum-predicted-big",
-        "top-5-trying-to-reach-a-goal-make-a-breakthrough",
-        "top-6-10-ways-american-science-has-been-affected-under"
+        "top-2-fresh-strikes-on-putin-s-crimean-bridge-halt",
+        "top-3-klobuchar-resistance-to-operation-metro-surge-among-top",
+        "top-4-fernando-mendoza-s-56-yard-touchdown-run-offers",
+        "top-5-many-americans-express-concern-about-ai-in-poll",
+        "top-6-lost-grants-changed-rules-cancer-research-has-been"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-jd-vance-responds-to-hecklers-after-being-booed",
-        "us-2-john-mcentee-creates-stir-during-vance-appearance-at",
-        "us-3-senate-extends-surveillance-power-without-new-safeguards-for",
-        "us-4-iran-orders-one-day-government-shutdown-to-conserve",
+        "us-1-senate-declines-to-vote-on-trump-nominee-questioned",
+        "us-2-jd-vance-responds-to-hecklers-after-being-booed",
+        "us-3-wealthy-buyers-drive-new-york-city-home-sales",
+        "us-4-dingell-says-newsom-does-not-understand-politics-and",
         "us-5-first-lady-melania-trump-calls-thomas-massie-s",
-        "us-6-south-africa-s-u-s-ambassador-dismisses-trump"
+        "us-6-trump-celebrates-political-defeats-of-gop-critics-calling"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-pope-welcomes-christmas-ceasefire-in-ukraine-and-cuba",
-        "world-2-kenya-s-ogiek-people-accuse-scientists-of-robbery",
-        "world-3-fresh-strikes-on-putin-s-crimean-bridge-halt",
-        "world-4-huckabee-predicts-productive-trump-eisenkot-ties-highlights-us",
+        "world-1-tens-of-thousands-of-hezbollah-supporters-stage-mass",
+        "world-2-iranian-commander-warns-u-s-warships-are-vulnerable",
+        "world-3-kenya-s-ogiek-people-accuse-scientists-of-robbery",
+        "world-4-two-killed-in-pickup-truck-explosion-near-tehran",
         "world-5-dozens-injured-as-israel-anti-government-protests-turn",
-        "world-6-thousands-rally-in-tel-aviv-against-israel-s"
+        "world-6-pope-welcomes-christmas-ceasefire-in-ukraine-and-cuba"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-man-utd-hit-rock-bottom-but-pochettino-sure",
-        "sports-2-man-utd-bottom-of-the-table-at-christmas",
-        "sports-3-titans-star-rookie-wr-tate-leaves-game-with",
-        "sports-4-ipswich-sack-manager-o-neil-after-just-six",
-        "sports-5-falcons-wr-london-suffers-concussion-against-commanders",
-        "sports-6-arsenal-eye-winger-nusa-as-arteta-bids-to"
+        "sports-1-man-utd-bottom-of-the-table-at-christmas",
+        "sports-2-ipswich-sack-manager-o-neil-after-just-six",
+        "sports-3-source-cowboys-george-pickens-benched-for-first-series",
+        "sports-4-sources-eagles-joe-milton-iii-has-high-ankle",
+        "sports-5-man-utd-hit-rock-bottom-but-pochettino-sure",
+        "sports-6-hopper-loses-front-teeth-in-packers-28-7"
       ]
     },
     {
@@ -130,11 +130,137 @@
   ],
   "items": [
     {
-      "id": "top-1-lost-grants-changed-rules-cancer-research-has-been",
+      "id": "top-1-investigation-finds-nepal-rejected-help-before-flood-that",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
+      "headline": "Investigation Finds Nepal Rejected Help Before Flood That Killed Thousands",
+      "summary": "An investigation found that Nepal rejected help for days before a flood killed thousands. It also found that China did not respond to a request for information before the flood.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Nepal",
+      "location": {
+        "name": "Nepal",
+        "latitude": 28.3949,
+        "longitude": 84.0917,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+      "published_at": "2026-12-20T18:41:30.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg",
+        "alt": "Investigation Finds Nepal Rejected Help Before Flood That Killed Thousands",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "top-2-fresh-strikes-on-putin-s-crimean-bridge-halt",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 1,
+      "role": "card",
+      "headline": "Strikes on Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Kerch Strait",
+      "location": {
+        "name": "Kerch Strait",
+        "latitude": 45.3,
+        "longitude": 36.5,
+        "precision": "venue",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T22:19:15.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+        "alt": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "top-3-klobuchar-resistance-to-operation-metro-surge-among-top",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "Klobuchar: Resistance to Operation Metro Surge Among ‘Top Civil Rights Moments of Our Century’",
+      "summary": "Minnesota Gov.-elect Amy Klobuchar said local resistance to the Trump administration’s Operation Metro Surge would be “one of the top civil rights moments of our century.” Minnesota authorities have filed two second-degree murder counts against Border Patrol agent Jesus Ochoa, 44, accused of shooting ICU nurse Alex Pretti in January. Klobuchar also floated state charges over the shooting of Renee Good and arrests of thousands of Minnesotans. Authorities believe Ochoa is in Texas, where Gov.-elect Gina Hinojosa pledged help with extradition.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Minnesota, United States",
+      "location": {
+        "name": "Minnesota",
+        "latitude": 46.39,
+        "longitude": -93.1,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/",
+      "published_at": "2026-12-21T00:23:57.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/01/AP26026859194666-e1797812058449.jpg?w=900",
+        "alt": "Klobuchar: Resistance to Operation Metro Surge Among ‘Top Civil Rights Moments of Our Century’",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-4-fernando-mendoza-s-56-yard-touchdown-run-offers",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "Fernando Mendoza’s 56-Yard Touchdown Run Offers Sign of Raiders’ Future",
+      "summary": "Raiders quarterback Fernando Mendoza broke three tackles on a 56-yard touchdown run in the third quarter against the Denver Broncos, who led 24-20 at the time. The former Indiana quarterback, drafted No. 1 by Las Vegas in 2026, was playing his sixth NFL game and making his fifth start. He has 843 passing yards, four touchdown passes and one interception. Mendoza later threw a game-ending interception, and Denver won 31-30.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Las Vegas, Nevada, United States",
+      "location": {
+        "name": "Las Vegas, Nevada",
+        "latitude": 36.1699,
+        "longitude": -115.1398,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.foxnews.com/outkick-sports/fernando-mendoza-miracle-touchdown-run-should-give-raiders-fans-faith-teams-future",
+      "published_at": "2026-12-21T00:26:48.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/fernando-mendoza-touchdown-celebration-raiders-broncos-1.jpg?ve=1&tl=1",
+        "alt": "Fernando Mendoza’s 56-Yard Touchdown Run Offers Sign of Raiders’ Future",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "top-5-many-americans-express-concern-about-ai-in-poll",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "Many Americans Express Concern About AI in Poll; Timothée Chalamet Calls for Guardrails",
+      "summary": "Actor Timothée Chalamet used his closing remarks as guest host of Saturday Night Live’s Christmas episode to urge guardrails on artificial intelligence, citing experts. He said he was not an expert but asked those in power to act on expert advice. A Washington Post-Ipsos poll released Sunday found 70% of Americans believe AI could lead to a doomsday event. Some experts and AI workers have put the chance of an AI crisis threatening aspects of modern livelihood at 10%.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+      "published_at": "2026-12-21T00:08:55.000Z",
+      "image": null
+    },
+    {
+      "id": "top-6-lost-grants-changed-rules-cancer-research-has-been",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
       "headline": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
       "summary": "Cancer research has been disrupted by lost grants and changed rules under Trump. The National Cancer Institute is caught in the Trump administration's push to overhaul science funding at a moment of major breakthroughs.",
       "source": "The New York Times",
@@ -156,113 +282,13 @@
       }
     },
     {
-      "id": "top-2-tens-of-thousands-of-hezbollah-supporters-stage-mass",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 1,
+      "id": "us-1-senate-declines-to-vote-on-trump-nominee-questioned",
+      "category": "us",
+      "category_label": "US",
+      "rank": 0,
       "role": "card",
-      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "Tens of thousands of Hezbollah supporters protested in central Beirut near the government headquarters, carrying pictures of late leader Hassan Nasrallah. AFP reported, citing an unnamed security source, that more than 150,000 took part, and at least one person was killed after shots were fired near the rally. The protest followed the government's decision to disarm Hezbollah under a US-brokered Lebanon-Israel deal, which Hezbollah condemned as capitulation. It came amid the group's worst confrontation with the Lebanese state in almost two decades.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Beirut, Lebanon",
-      "location": {
-        "name": "Beirut, Lebanon",
-        "latitude": 33.89332,
-        "longitude": 35.50157,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T17:57:08.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-        "alt": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "top-3-wisconsin-health-secretary-says-state-s-measles-cases",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "Wisconsin health secretary says state's measles cases are undercounted, calls for more vaccinations",
-      "summary": "Wisconsin Health Secretary Kirsten Johnson said Sunday that reported measles cases in the state have been undercounted and urged people to vaccinate themselves and their children. The state health department reported 2,625 cases, including 267 new cases, and four measles-related deaths, compared with 1,961 cases reported in Pennsylvania so far in 2026. Johnson cited rural vaccination rates around 40% and said the outbreak warns against expanding exemptions.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Wisconsin, United States",
-      "location": {
-        "name": "Wisconsin",
-        "latitude": 44.63,
-        "longitude": -89.99,
-        "precision": "region",
-        "basis": "affected"
-      },
-      "url": "https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-undercounted/",
-      "published_at": "2026-12-20T20:48:10.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/measles_shot_mmr_south-carolina_03172026_AP26096555305099-2.jpg?w=900",
-        "alt": "Wisconsin health secretary says state's measles cases are undercounted, calls for more vaccinations",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "top-4-iowa-beats-tennessee-after-paul-finebaum-predicted-big",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "Iowa beats Tennessee after Paul Finebaum predicted Big Ten would be 'done'",
-      "summary": "Iowa defeated Tennessee in a College Football Playoff first-round game at Neyland Stadium, a matchup between two 10-2 teams from the Big Ten and SEC. Before kickoff, ESPN commentator Paul Finebaum said the Big Ten would be 'done' that afternoon and criticized Curt Cignetti and the conference. The result is presented as a setback for arguments favoring the SEC over the Big Ten in debates about conference strength.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Knoxville, Tennessee, United States",
-      "location": {
-        "name": "Knoxville, Tennessee",
-        "latitude": 35.96064,
-        "longitude": -83.92074,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/outkick-sports/iowas-win-tennessee-latest-final-straw-paul-finebaums-sec-espn-marketing-campaign",
-      "published_at": "2026-12-20T21:25:23.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/iowa-hawkeyes-tennessee-neyland-stadium.jpg?ve=1&tl=1",
-        "alt": "Iowa beats Tennessee after Paul Finebaum predicted Big Ten would be 'done'",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-5-trying-to-reach-a-goal-make-a-breakthrough",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
-      "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
-      "published_at": "2026-12-20T17:02:00.000Z",
-      "image": null
-    },
-    {
-      "id": "top-6-10-ways-american-science-has-been-affected-under",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "10 Ways American Science Has Been Affected Under President Trump",
-      "summary": "The article lists 10 ways American science and research have been affected under President Trump, including changes to funding and research rules.",
+      "headline": "Senate Declines to Vote on Trump Nominee Questioned Over Pregnancy Law",
+      "summary": "The Senate declined to vote on Matthew Zandi, a Trump nominee to the Equal Employment Opportunity Commission. In written remarks, Zandi had declined to say whether it was illegal to fire workers for becoming pregnant.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -273,19 +299,19 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-      "published_at": "2026-12-20T16:42:46.000Z",
+      "url": "https://www.nytimes.com/2026/12/20/us/senate-trump-nominee-eeoc-zandi.html",
+      "published_at": "2026-12-20T23:42:06.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif",
-        "alt": "10 Ways American Science Has Been Affected Under President Trump",
+        "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20xp-eeoc-2-tmbg/20xp-eeoc-2-tmbg-mediumSquareAt3X.jpg",
+        "alt": "Senate Declines to Vote on Trump Nominee Questioned Over Pregnancy Law",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-1-jd-vance-responds-to-hecklers-after-being-booed",
+      "id": "us-2-jd-vance-responds-to-hecklers-after-being-booed",
       "category": "us",
       "category_label": "US",
-      "rank": 0,
+      "rank": 1,
       "role": "card",
       "headline": "JD Vance responds to hecklers after being booed at conservative conference",
       "summary": "US Vice-President JD Vance was booed and heckled repeatedly during remarks at a conservative conference in Arizona on Saturday, with protesters chanting opposition to the war in Iran. Vance acknowledged frustration, referred to 'ankle-biters' in the crowd, and invited one heckler to join him on stage. His speech set out a future vision for Republicans after losses in last month's midterm elections, and he is considered a leading contender for the Republican presidential nomination in 2028.",
@@ -308,41 +334,41 @@
       }
     },
     {
-      "id": "us-2-john-mcentee-creates-stir-during-vance-appearance-at",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "John McEntee draws attention during Vance appearance at Turning Point USA festival",
-      "summary": "Former Trump White House aide John McEntee drew attention at Turning Point USA's annual festival. Activists who had heckled Vice President Vance later chanted McEntee's name.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Phoenix, Arizona, United States",
-      "location": {
-        "name": "Phoenix, Arizona",
-        "latitude": 33.4484,
-        "longitude": -112.074,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
-      "published_at": "2026-12-20T21:08:29.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-tpusa-far-right-kgtl/20pol-tpusa-far-right-kgtl-mediumSquareAt3X.jpg",
-        "alt": "John McEntee creates stir during Vance appearance at Turning Point USA festival",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-senate-extends-surveillance-power-without-new-safeguards-for",
+      "id": "us-3-wealthy-buyers-drive-new-york-city-home-sales",
       "category": "us",
       "category_label": "US",
       "rank": 2,
       "role": "card",
-      "headline": "Senate extends surveillance power without new safeguards for Americans",
-      "summary": "The Senate's 73–25 vote reauthorizes FISA Section 702 without FBI warrant protections, sending the surveillance extension to Donald Trump's desk.",
+      "headline": "Wealthy Buyers Drive New York City Home Sales Amid Mamdani Affordability Push",
+      "summary": "New York City is on pace for its busiest home-sales year since 2021, according to Pierre Debbas of Romer Debbas, driven mainly by affluent buyers of condos and co-ops. Debbas said wealthy buyers are shifting money from stocks and other assets into real estate, attracted by softer Manhattan prices. First-time buyers still struggle amid mortgage rates in the low 7% range, he said. The announced pied-à-terre tax on some second homes worth $5 million or more could add high-end inventory.",
       "source": "Fox News",
       "lean": "right",
+      "location_name": "New York City, New York, United States",
+      "location": {
+        "name": "New York City, New York",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/politics/mamdanis-anti-rich-push-backfires-wealthy-cash-nyc-home-sales",
+      "published_at": "2026-12-20T23:32:12.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/zohran-mamdani-nyc-pied-a-terre-tax-luxury-homes.jpg?ve=1&tl=1",
+        "alt": "Wealthy Buyers Drive New York City Home Sales Amid Mamdani Affordability Push",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-4-dingell-says-newsom-does-not-understand-politics-and",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "Dingell says Newsom does not understand politics and has not impressed voters nationwide",
+      "summary": "Rep. Debbie Dingell of Michigan expressed reservations about a potential presidential run by California Gov. Gavin Newsom, days after Newsom clashed with Rep. Ro Khanna. On a CNN panel, Dingell predicted personal attacks among as many as 30 potential Democratic candidates and said voters were not overly impressed by Newsom's work as governor. She previously said he was the only prospective 2028 candidate who did not call her while campaigning in Michigan, adding that he should talk to labor there.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -351,37 +377,11 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
-      "published_at": "2026-12-20T17:46:44.000Z",
+      "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
+      "published_at": "2026-12-21T00:15:02.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/surveillance-camera-1.png?ve=1&tl=1",
-        "alt": "Senate extends surveillance power without new safeguards for Americans",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-4-iran-orders-one-day-government-shutdown-to-conserve",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
-      "summary": "Iran will close government offices and state-run centers nationwide on Tuesday to conserve energy amid a US naval blockade and natural gas shortages, state TV reported. Certain bank branches, public service centers and law enforcement facilities are exempt, while students will attend classes online. Iranian officials estimate the daily gas shortfall at 250 million to 300 million cubic meters and warn it could reach 430 million on the coldest days.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Iran",
-      "location": {
-        "name": "Iran",
-        "latitude": 32,
-        "longitude": 53,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.washingtonexaminer.com/news/world/4840975/iran-government-shutdown-fuel-us-blockade/",
-      "published_at": "2026-12-20T21:13:42.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26349576863913-e1797800115678.jpg?w=1014",
-        "alt": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/image-collage-lzzpiarhy-1797809186465-e1797809267151.jpg?1797791259&w=1024",
+        "alt": "Dingell says Newsom does not understand politics and has not impressed voters nationwide",
         "credit": "Washington Examiner"
       }
     },
@@ -412,15 +412,15 @@
       }
     },
     {
-      "id": "us-6-south-africa-s-u-s-ambassador-dismisses-trump",
+      "id": "us-6-trump-celebrates-political-defeats-of-gop-critics-calling",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "South Africa's U.S. ambassador disputes Trump's claims about white South Africans",
-      "summary": "In interviews with The New York Times, Ambassador Roelf Meyer disputed President Trump's claims about white South Africans, drawing on his own past in making his case.",
-      "source": "The New York Times",
-      "lean": "lean-left",
+      "headline": "Trump celebrates political defeats of GOP critics, calling them 'the Trump graveyard'",
+      "summary": "President Donald Trump wrote on Truth Social on Sunday that Republican lawmakers who voted to impeach him, except Sen. Lisa Murkowski, are now out of office, calling them 'the Trump graveyard.' Six Republican senators joined Democrats in 2021 in voting to convict Trump over allegations he incited the Jan. 6 Capitol attack; Susan Collins lost in November and Bill Cassidy lost in May. Ten House Republicans who voted to impeach also lost their seats, most recently David Valadao last month.",
+      "source": "The Hill",
+      "lean": "center",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -429,45 +429,71 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
-      "published_at": "2026-12-20T19:00:26.000Z",
+      "url": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/",
+      "published_at": "2026-12-20T23:13:31.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/14/multimedia/00dc-safrica-ambassador-promo-hzbw/00dc-safrica-ambassador-promo-hzbw-mediumSquareAt3X.jpg",
-        "alt": "South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’",
-        "credit": "The New York Times"
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trump_donald_02042025_AP25105671636512-2.jpg?w=900",
+        "alt": "Trump celebrates political defeats of GOP critics, calling them 'the Trump graveyard'",
+        "credit": "The Hill"
       }
     },
     {
-      "id": "world-1-pope-welcomes-christmas-ceasefire-in-ukraine-and-cuba",
+      "id": "world-1-tens-of-thousands-of-hezbollah-supporters-stage-mass",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "Pope welcomes Christmas ceasefire in Ukraine and Cuba prisoner release in pre-holiday address",
-      "summary": "Pope Leo XIV welcomed a holiday truce between Russia and Ukraine and Cuba's decision to pardon 709 prisoners in his final Sunday address before Christmas. He said he hoped the commitments would be respected, weapons would fall silent, and the truce would open the way to a definitive ceasefire and dialogue. Three separate 48-hour ceasefires are scheduled between Dec. 24 and Jan. 8, and Leo urged other countries to consider similar prisoner releases.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Vatican City",
+      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "Tens of thousands of Hezbollah supporters protested in central Beirut near the government headquarters, carrying pictures of late leader Hassan Nasrallah. AFP reported, citing an unnamed security source, that more than 150,000 took part, and at least one person was killed after shots were fired near the rally. The protest followed the government's decision to disarm Hezbollah under a US-brokered Lebanon-Israel deal, which Hezbollah condemned as capitulation. It came amid the group's worst confrontation with the Lebanese state in almost two decades.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Beirut, Lebanon",
       "location": {
-        "name": "Vatican City",
-        "latitude": 41.90268,
-        "longitude": 12.45414,
+        "name": "Beirut, Lebanon",
+        "latitude": 33.89332,
+        "longitude": 35.50157,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
-      "published_at": "2026-12-20T16:11:40.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T17:57:08.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/pope-vatican-speech-sunday.jpg?ve=1&tl=1",
-        "alt": "Pope welcomes Christmas ceasefire in Ukraine and Cuba prisoner release in pre-holiday address",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+        "alt": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-2-iranian-commander-warns-u-s-warships-are-vulnerable",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
+      "role": "card",
+      "headline": "Iranian commander warns U.S. warships are vulnerable as Strait of Hormuz mine-laying footage airs",
+      "summary": "Iranian Maj. Gen. Mostafa Izadi said U.S. warships in the Middle East are 'highly vulnerable' without access to regional ports and that Iran's military reach extends more than 600 kilometers. Iranian state television aired footage purportedly showing Revolutionary Guard speedboats laying sea mines at night in the Strait of Hormuz. On Sunday, a tanker was struck about 22.5 nautical miles south of Al Faw, Iraq, and Iraqi officials said a drone hit the tanker SHT2 near Basra.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Iran",
+      "location": {
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
+      "published_at": "2026-12-21T00:35:48.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/hormuz-irgc-navy-iran.jpg?ve=1&tl=1",
+        "alt": "Iranian commander warns U.S. warships are vulnerable as Strait of Hormuz mine-laying footage airs",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-2-kenya-s-ogiek-people-accuse-scientists-of-robbery",
+      "id": "world-3-kenya-s-ogiek-people-accuse-scientists-of-robbery",
       "category": "world",
       "category_label": "International",
-      "rank": 1,
+      "rank": 2,
       "role": "card",
       "headline": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
       "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper…",
@@ -490,54 +516,28 @@
       }
     },
     {
-      "id": "world-3-fresh-strikes-on-putin-s-crimean-bridge-halt",
-      "category": "world",
-      "category_label": "International",
-      "rank": 2,
-      "role": "card",
-      "headline": "Strikes on Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Kerch Strait",
-      "location": {
-        "name": "Kerch Strait",
-        "latitude": 45.3,
-        "longitude": 36.5,
-        "precision": "venue",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T15:50:30.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-        "alt": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-4-huckabee-predicts-productive-trump-eisenkot-ties-highlights-us",
+      "id": "world-4-two-killed-in-pickup-truck-explosion-near-tehran",
       "category": "world",
       "category_label": "International",
       "rank": 3,
       "role": "card",
-      "headline": "Huckabee predicts productive Trump-Eisenkot ties, highlights US-Israel alliance and Christians in Israel",
-      "summary": "In an interview in Jerusalem, US Ambassador to Israel Mike Huckabee said Israel's Christian population had grown from 34,000 in 1948 to almost 200,000 and was the only one expanding in the region. He condemned attacks on two Catholic churches and an Orthodox monastery in the West Bank, called for severe consequences for those responsible, and welcomed reinstated administrative detention. Huckabee had met Prime Minister Gadi Eisenkot before Eisenkot's planned US visit and first face-to-face meeting with President Donald Trump.",
+      "headline": "Two killed in pickup truck explosion near Tehran amid assassination claims",
+      "summary": "Two people were killed Sunday when a pickup truck exploded at about 8:30 a.m. in Safadasht, west of Tehran, and flames spread to a nearby sedan. Iranian state media reported an initial assessment that it was a targeted assassination and described the victims as a company manager and his driver. The Malard County governor urged caution, saying the cause was unclear, the pickup was natural gas-powered, and a security-related attack had not been confirmed.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Jerusalem, Israel",
+      "location_name": "Safadasht, Iran",
       "location": {
-        "name": "Jerusalem, Israel",
-        "latitude": 31.7683,
-        "longitude": 35.2137,
+        "name": "Safadasht, Iran",
+        "latitude": 35.69244,
+        "longitude": 50.84828,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/huckabee-predicts-fruitful-trump-eisenkot-ties-touts-us-israel-alliance-highlights-holy-land-christians",
-      "published_at": "2026-12-20T11:59:56.000Z",
+      "url": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
+      "published_at": "2026-12-20T23:02:03.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/11/931/523/mike-huckabee-donald-trump.jpg?ve=1&tl=1",
-        "alt": "Huckabee predicts productive Trump-Eisenkot ties, highlights US-Israel alliance and Christians in Israel",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/1200/675/iran-bombing.jpg?ve=1&tl=1",
+        "alt": "Two killed in pickup truck explosion near Tehran amid assassination claims",
         "credit": "Fox News"
       }
     },
@@ -568,62 +568,36 @@
       }
     },
     {
-      "id": "world-6-thousands-rally-in-tel-aviv-against-israel-s",
+      "id": "world-6-pope-welcomes-christmas-ceasefire-in-ukraine-and-cuba",
       "category": "world",
       "category_label": "International",
       "rank": 5,
       "role": "card",
-      "headline": "Thousands rally in Tel Aviv against Israel's new government as protesters clash with police",
-      "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu protested in Tel Aviv on Saturday against Prime Minister Gadi Eisenkot's government, which took office just over a week earlier. Demonstrators blocked the Ayalon Highway and railway tracks, lit fires and threw stones, while police used water cannons, tear gas and stun grenades. More than 20 protesters were arrested, 29 officers were injured, and 34 people were taken to hospitals. Netanyahu urged supporters to continue protesting but not attack police.",
+      "headline": "Pope welcomes Christmas ceasefire in Ukraine and Cuba prisoner release in pre-holiday address",
+      "summary": "Pope Leo XIV welcomed a holiday truce between Russia and Ukraine and Cuba's decision to pardon 709 prisoners in his final Sunday address before Christmas. He said he hoped the commitments would be respected, weapons would fall silent, and the truce would open the way to a definitive ceasefire and dialogue. Three separate 48-hour ceasefires are scheduled between Dec. 24 and Jan. 8, and Leo urged other countries to consider similar prisoner releases.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Tel Aviv, Israel",
+      "location_name": "Vatican City",
       "location": {
-        "name": "Tel Aviv, Israel",
-        "latitude": 32.0853,
-        "longitude": 34.7818,
+        "name": "Vatican City",
+        "latitude": 41.90268,
+        "longitude": 12.45414,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
-      "published_at": "2026-12-20T01:56:42.000Z",
+      "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
+      "published_at": "2026-12-20T16:11:40.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/israel-tel-aviv-violent-protests-1.jpg?ve=1&tl=1",
-        "alt": "Thousands rally in Tel Aviv against Israel's new government as protesters clash with police",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/pope-vatican-speech-sunday.jpg?ve=1&tl=1",
+        "alt": "Pope welcomes Christmas ceasefire in Ukraine and Cuba prisoner release in pre-holiday address",
         "credit": "Fox News"
       }
     },
     {
-      "id": "sports-1-man-utd-hit-rock-bottom-but-pochettino-sure",
+      "id": "sports-1-man-utd-bottom-of-the-table-at-christmas",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
-      "role": "card",
-      "headline": "Man Utd bottom of table, but Pochettino says position is temporary",
-      "summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Manchester, United Kingdom",
-      "location": {
-        "name": "Manchester",
-        "latitude": 53.4808,
-        "longitude": -2.2426,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T21:04:39.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
-        "alt": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-2-man-utd-bottom-of-the-table-at-christmas",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 1,
       "role": "card",
       "headline": "Man Utd bottom of the table at Christmas - what does history tell us?",
       "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
@@ -646,32 +620,10 @@
       }
     },
     {
-      "id": "sports-3-titans-star-rookie-wr-tate-leaves-game-with",
+      "id": "sports-2-ipswich-sack-manager-o-neil-after-just-six",
       "category": "sports",
       "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "Titans star rookie WR Tate leaves game with ankle injury",
-      "summary": "Titans rookie receiver Carnell Tate was ruled out for the remainder of Sunday's game because of an ankle injury.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Nashville, Tennessee, United States",
-      "location": {
-        "name": "Nashville, Tennessee",
-        "latitude": 36.1627,
-        "longitude": -86.7816,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.espn.com/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury",
-      "published_at": "2026-12-20T20:22:03.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-4-ipswich-sack-manager-o-neil-after-just-six",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 3,
+      "rank": 1,
       "role": "card",
       "headline": "Ipswich sack manager O'Neil after just six months",
       "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
@@ -686,7 +638,7 @@
         "basis": "organization"
       },
       "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T20:18:17.000Z",
+      "published_at": "2026-12-20T22:54:58.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg",
         "alt": "Ipswich sack manager O'Neil after just six months",
@@ -694,52 +646,96 @@
       }
     },
     {
-      "id": "sports-5-falcons-wr-london-suffers-concussion-against-commanders",
+      "id": "sports-3-source-cowboys-george-pickens-benched-for-first-series",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
+      "headline": "Source: Cowboys' George Pickens benched for first series for disciplinary reasons",
+      "summary": "Dallas Cowboys wide receiver George Pickens was kept off the field for the first series Sunday against the Los Angeles Rams in Inglewood, California, for disciplinary reasons, according to a source. The source said Pickens missed team requirements during the week, the second time in as many seasons he has been disciplined for off-field issues. He finished as Dallas's leading receiver with five catches for 90 yards, but the Cowboys lost 30-23 and were eliminated from playoff contention.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Inglewood, California, United States",
+      "location": {
+        "name": "Inglewood, California",
+        "latitude": 33.96168,
+        "longitude": -118.35313,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+      "published_at": "2026-12-21T00:25:21.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-4-sources-eagles-joe-milton-iii-has-high-ankle",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
+      "role": "card",
+      "headline": "Sources: Eagles' Joe Milton III has high ankle sprain, rest of season in jeopardy",
+      "summary": "Eagles quarterback Joe Milton III suffered a high left ankle sprain in Saturday's 25-17 loss to the Seahawks, sources said, and an MRI on Sunday confirmed the injury. The injury typically leads to a multiweek absence, putting the rest of Milton's season in jeopardy. Milton was carted off after being sacked late in the game in Philadelphia, having completed 16 of 24 passes for 235 yards and a 73-yard touchdown to DeVonta Smith.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Philadelphia, Pennsylvania, United States",
+      "location": {
+        "name": "Philadelphia, Pennsylvania",
+        "latitude": 39.95238,
+        "longitude": -75.16362,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain",
+      "published_at": "2026-12-21T00:25:21.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-5-man-utd-hit-rock-bottom-but-pochettino-sure",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Falcons WR London suffers concussion against Commanders",
-      "summary": "Falcons wide receiver Drake London was ruled out due to a concussion in the second quarter against the Commanders.",
-      "source": "ESPN",
+      "headline": "Man Utd bottom of table at Christmas, but Pochettino says poor run is temporary",
+      "summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+      "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Atlanta, Georgia, United States",
+      "location_name": "Manchester, United Kingdom",
       "location": {
-        "name": "Atlanta, Georgia",
-        "latitude": 33.749,
-        "longitude": -84.388,
+        "name": "Manchester",
+        "latitude": 53.4808,
+        "longitude": -2.2426,
         "precision": "city",
-        "basis": "organization"
+        "basis": "affected"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
-      "published_at": "2026-12-20T20:22:03.000Z",
-      "image": null
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T21:04:39.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
+        "alt": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+        "credit": "BBC Sport"
+      }
     },
     {
-      "id": "sports-6-arsenal-eye-winger-nusa-as-arteta-bids-to",
+      "id": "sports-6-hopper-loses-front-teeth-in-packers-28-7",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-      "summary": "RB Leipzig winger Antonio Nusa is on Arsenal manager Mikel Arteta's January wishlist as the Premier League leaders seek to improve their attack. Arsenal hold a six-point lead after Sunday's 3-2 win against Manchester United, but Arteta wants to bolster his squad when the transfer window opens. A deal could be difficult because Leipzig are not keen to sell the 21-year-old Norway attacker, with reports suggesting they want about £84 million.",
-      "source": "BBC Sport",
+      "headline": "Hopper loses front teeth in Packers' 28-7 win over Dolphins",
+      "summary": "The Green Bay Packers beat the Miami Dolphins 28-7 on Sunday, improving to 8-6 and keeping playoff hopes alive. Linebacker Ty'Ron Hopper lost his two front teeth in the third quarter tackling Jaylen Wright for a 2-yard loss, but returned in the fourth quarter after a concussion check. Running back Josh Jacobs, who said flu caused him to lose about 10 pounds, scored a 1-yard touchdown for a 21-7 lead. The win keeps Friday's Christmas Day game at Chicago significant.",
+      "source": "ESPN",
       "lean": "center",
-      "location_name": "London, United Kingdom",
+      "location_name": "Green Bay, Wisconsin, United States",
       "location": {
-        "name": "London, United Kingdom",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
+        "name": "Green Bay, Wisconsin",
+        "latitude": 44.51916,
+        "longitude": -88.01983,
         "precision": "city",
-        "basis": "organization"
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T21:30:14.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg",
-        "alt": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-        "credit": "BBC Sport"
-      }
+      "url": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
+      "published_at": "2026-12-21T00:25:21.000Z",
+      "image": null
     },
     {
       "id": "tech-1-el-ni-o-is-only-part-of-the",
@@ -799,7 +795,7 @@
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "South Korean exam coach Lee Jin-woo found dead after questions over AI use",
+      "headline": "South Korean exam coach Lee Jin-woo found dead amid questions over AI use in exams",
       "summary": "In 2023, Lee Jin-woo scored highly on South Korea's university entrance exam and gained a place at Korea University, and this July he achieved a perfect score on LEET, the five-hour law school admission test. The dentistry student and study coach, who denied cheating, had faced growing questions over AI use in exams. Police investigating the claims said his death appeared to be suicide. His death has highlighted the role exams play in determining young South Koreans' futures.",
       "source": "BBC News",
       "lean": "center",
@@ -981,8 +977,8 @@
       "category_label": "Business",
       "rank": 3,
       "role": "card",
-      "headline": "Kim criticizes Lutnick over Nvidia chip policy, citing national security",
-      "summary": "Sen. Andy Kim (D-N.J.) criticized Commerce Secretary Howard Lutnick on Sunday over Nvidia chip policy, saying he hopes Lutnick is “out of a job” by the new year. “I mean, what we saw very clearly is Secretary Lutnick and this administration selling out our national security, and why? It’s because we’re seeing President Trump...",
+      "headline": "Kim accuses Lutnick of ‘selling out our national security’ over Nvidia chip exports",
+      "summary": "Sen. Andy Kim (D-N.J.) criticized Commerce Secretary Howard Lutnick on Sunday over Nvidia chip exports, saying he hopes Lutnick is “out of a job” by the new year. “I mean, what we saw very clearly is Secretary Lutnick and this administration selling out our national security, and why? It’s because we’re seeing President Trump...",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",

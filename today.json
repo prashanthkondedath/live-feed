@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-21T09:42:46.826Z",
+  "generated_at": "2026-12-21T12:42:51.388Z",
   "edition_date": "2026-12-21",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-21T09:42:45.025Z",
+  "edition_as_of": "2026-12-21T12:42:24.089Z",
   "story_count": 36,
-  "lead_story_id": "top-1-trump-officials-welcome-news-more-people-left-u",
+  "lead_story_id": "top-1-trump-immigration-push-strains-u-s-attorneys-offices",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-husband-of-joanne-young-to-be-sentenced-for",
-        "top-3-medicare-will-soon-count-the-nursing-home-falls",
-        "top-4-senate-blocks-trump-eeoc-nominee-matt-zandi-after",
-        "top-5-frankie-valli-frontman-of-four-seasons-and-inspiration",
-        "top-6-trump-calls-lame-duck-period-one-of-history"
+        "top-2-frankie-valli-the-four-seasons-singer-who-inspired",
+        "top-3-turning-point-conference-highlights-2028-challenges-for-republicans",
+        "top-4-leah-o-brien-amico-recalls-teammates-pray-to",
+        "top-5-republican-led-congress-addresses-final-priorities-as-israel",
+        "top-6-government-says-councils-confident-they-can-offer-rough"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-former-l-a-mayor-karen-bass-joins-high",
-        "us-2-spencer-pratt-says-gop-lost-messaging-edge-the",
-        "us-3-frankie-valli-the-four-seasons-falsetto-star-who",
-        "us-4-senate-unanimously-approves-rule-banning-senator-staffer-relationships",
-        "us-5-trump-praises-legislative-record-and-criticizes-republican-lawmakers",
-        "us-6-many-americans-express-concern-about-ai-in-poll"
+        "us-1-tactical-missteps-by-gavin-newsom-put-california-death",
+        "us-2-rep-thomas-massie-says-2028-gop-nominee-needs",
+        "us-3-the-chinese-communist-party-wants-to-steal-american",
+        "us-4-frankie-valli-the-four-seasons-falsetto-star-who",
+        "us-5-young-conservatives-at-turning-point-conference-see-a",
+        "us-6-context-is-king-except-for-when-it-isn"
       ]
     },
     {
@@ -80,11 +80,11 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-frankie-valli-the-four-seasons-singer-who-inspired",
-        "world-2-storm-diane-hits-spain-and-portugal-with-20",
+        "world-1-china-threatens-measures-against-us-laws-to-restrict",
+        "world-2-king-of-egyptian-pop-mohamed-mounir-dies-aged",
         "world-3-one-killed-in-beirut-shooting-after-hezbollah-protest",
-        "world-4-european-investigators-to-help-serbia-establish-cause-of",
-        "world-5-fresh-strikes-on-putin-s-crimean-bridge-halt",
+        "world-4-storm-diane-hits-spain-and-portugal-with-20",
+        "world-5-european-investigators-to-help-serbia-establish-cause-of",
         "world-6-u-s-says-122-humanitarian-ships-allowed-through"
       ]
     },
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-new-zealand-pull-off-last-gasp-win-over",
-        "sports-2-professional-disciplined-england-is-just-what-was-needed",
-        "sports-3-pass-rush-jahmyr-gibbs-buoy-lions-to-key",
-        "sports-4-warren-says-steelers-lacking-game-plan-and-culture",
-        "sports-5-man-utd-bottom-of-the-table-at-christmas",
-        "sports-6-greaves-makes-history-with-comeback-littler-wins"
+        "sports-1-atkinson-calls-england-s-first-test-win-over",
+        "sports-2-new-zealand-pull-off-last-gasp-win-over",
+        "sports-3-tottenham-agree-to-sell-richarlison-to-trabzonspor",
+        "sports-4-pass-rush-jahmyr-gibbs-buoy-lions-to-key",
+        "sports-5-after-fury-joshua-british-boxing-heads-into-new",
+        "sports-6-warren-says-steelers-lacking-game-plan-and-culture"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-el-ni-o-is-only-part-of-the",
-        "tech-2-testing-an-ai-bot-that-makes-phone-calls",
-        "tech-3-south-korean-exam-coach-lee-jin-woo-found",
-        "tech-4-nvidia-s-board-tells-congress-it-had-to",
-        "tech-5-review-dune-part-three-completes-denis-villeneuve-s",
-        "tech-6-trump-administration-aims-to-establish-less-stringent-methane"
+        "tech-1-what-comes-next-after-americans-voted-to-restrict",
+        "tech-2-openai-shuts-down-ai-model-after-it-created",
+        "tech-3-el-ni-o-is-only-part-of-the",
+        "tech-4-data-center-developers-bet-texas-democrats-will-not",
+        "tech-5-nvidia-s-board-tells-congress-it-had-to",
+        "tech-6-testing-an-ai-bot-that-makes-phone-calls"
       ]
     },
     {
@@ -119,24 +119,24 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-hochul-vetoes-plug-in-solar-bill-over-safety",
-        "business-2-keep-the-labels-and-sell-unwanted-christmas-presents",
-        "business-3-scott-says-he-s-unsure-lutnick-gave-the",
-        "business-4-dunesday-helps-smash-us-box-office-record-with",
-        "business-5-advice-on-colleagues-and-health-surprise-days-off",
-        "business-6-kim-accuses-lutnick-of-selling-out-our-national"
+        "business-1-what-you-could-get-in-first-class-on",
+        "business-2-scott-says-he-s-unsure-lutnick-gave-the",
+        "business-3-keep-the-labels-and-sell-unwanted-christmas-presents",
+        "business-4-do-i-have-to-wear-an-ugly-holiday",
+        "business-5-kim-accuses-lutnick-of-selling-out-our-national",
+        "business-6-david-ellison-s-scorched-earth-campaign-to-forge"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-trump-officials-welcome-news-more-people-left-u",
+      "id": "top-1-trump-immigration-push-strains-u-s-attorneys-offices",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Trump officials welcome news more people left U.S. than arrived",
-      "summary": "Officials including Stephen Miller welcomed news that more people had left the United States than arrived. The shift was linked to the recent immigration crackdown, which officials are looking to accelerate.",
+      "headline": "Trump Immigration Push Strains U.S. Attorneys' Offices",
+      "summary": "U.S. attorneys' offices are handling a heavy caseload and court delays amid President Trump's large-scale deportation effort. The pressure has also shifted work away from other crime-fighting priorities, as the costs of the effort become clearer.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -147,297 +147,19 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
-      "published_at": "2026-12-21T01:10:52.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
+      "published_at": "2026-12-21T11:13:36.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-immig-census-fhbp/20dc-immig-census-fhbp-mediumSquareAt3X.jpg",
-        "alt": "Trump officials welcome news more people left U.S. than arrived",
+        "url": "https://static01.nyt.com/images/2026/12/14/multimedia/00nat-immig-usao-01-vkjf/00nat-immig-usao-01-vkjf-mediumSquareAt3X.jpg",
+        "alt": "Trump Immigration Push Strains U.S. Attorneys' Offices",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-husband-of-joanne-young-to-be-sentenced-for",
+      "id": "top-2-frankie-valli-the-four-seasons-singer-who-inspired",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
-      "role": "card",
-      "headline": "Husband of Joanne Young to be sentenced for drugging and raping her over 13 years",
-      "summary": "Former councillor Philip Young and five other men are due to be sentenced over two days at Winchester Crown Court for sexually abusing Philip Young's wife, Joanne Young. Young pleaded guilty earlier this year to 48 offences, including rape and administering a substance with intent to stupefy, after drugging and raping her over 13 years and advertising her for sex online. Joanne, who waived anonymity, said the abuse at the family home in Swindon, Wiltshire, had torn her life apart.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Winchester, United Kingdom",
-      "location": {
-        "name": "Winchester",
-        "latitude": 51.0632,
-        "longitude": -1.308,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T06:16:59.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1958/live/2e152560-fd1e-11f1-857b-116d6e26972c.jpg",
-        "alt": "Husband of Joanne Young to be sentenced for drugging and raping her over 13 years",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "top-3-medicare-will-soon-count-the-nursing-home-falls",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "Medicare will soon count the nursing home falls that end in the hospital, reported or not",
-      "summary": "Starting Jan. 1, CMS will update its nursing home quality measures to include both provider-reported falls and those identified through Medicare and Medicaid claims data, though this new metric will not be publicly available on Care Compare until October 2027.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://thehill.com/opinion/healthcare/6293926-cms-to-update-nursing-home-falls/",
-      "published_at": "2026-12-21T05:30:00.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25188082908295.jpg?w=900",
-        "alt": "Medicare will soon count the nursing home falls that end in the hospital, reported or not",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "top-4-senate-blocks-trump-eeoc-nominee-matt-zandi-after",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "Senate blocks Trump EEOC nominee Matt Zandi after questions on pregnancy protections",
-      "summary": "The Senate early Sunday withdrew by unanimous consent the cloture motion on President Donald Trump's Equal Employment Opportunity Commission nominee, Matt Zandi, effectively ending his confirmation before a floor vote. Zandi, a Justice Department Civil Rights Division official, had declined to state plainly that federal law prohibits firing a worker for being pregnant. The move leaves two commission seats empty, with two Republicans and one Democrat remaining. Critics had warned confirmation could have given Republicans a 3-1 majority.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.foxnews.com/politics/senate-blocks-trump-eeoc-nominee-matt-zandi",
-      "published_at": "2026-12-21T08:46:22.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zandi-eeoc-confirmation-hearing-1.png?ve=1&tl=1",
-        "alt": "Senate blocks Trump EEOC nominee Matt Zandi after questions on pregnancy protections",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-5-frankie-valli-frontman-of-four-seasons-and-inspiration",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92",
-      "summary": "Newark native Frankie Valli, frontman of The Four Seasons, has died at the age of 92. He recorded dozens of hits in the 1960s and inspired the Broadway musical Jersey Boys.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Newark, New Jersey, United States",
-      "location": {
-        "name": "Newark, New Jersey",
-        "latitude": 40.73566,
-        "longitude": -74.17237,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary",
-      "published_at": "2026-12-21T05:25:31.000Z",
-      "image": null
-    },
-    {
-      "id": "top-6-trump-calls-lame-duck-period-one-of-history",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "Trump calls lame-duck period one of history's 'most productive Legislative Sessions'",
-      "summary": "President Trump called this year’s Congressional lame-duck session one of history’s “most productive Legislative Sessions,” after the Senate failed to advance the Republican-backed $1.15 trillion National Defense Authorization Act (NDAA) for the first time in 65 years. “The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been...",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
-      "published_at": "2026-12-21T03:57:05.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26349817039087-e1797427123347.jpg?w=900",
-        "alt": "Trump calls lame-duck period one of history's 'most productive Legislative Sessions'",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "us-1-former-l-a-mayor-karen-bass-joins-high",
-      "category": "us",
-      "category_label": "US",
-      "rank": 0,
-      "role": "card",
-      "headline": "Former L.A. Mayor Karen Bass Joins High-Powered Political Firm",
-      "summary": "Days after leaving office, Ms. Bass joined the consulting firm Actum and plans to work in California and Washington, D.C.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Los Angeles, California, United States",
-      "location": {
-        "name": "Los Angeles, California",
-        "latitude": 34.0522,
-        "longitude": -118.2437,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.nytimes.com/2026/12/21/us/karen-bass-mayor-consultant.html",
-      "published_at": "2026-12-21T06:20:19.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-bass-job-qlzw/21nat-bass-job-qlzw-mediumSquareAt3X.jpg",
-        "alt": "Former L.A. Mayor Karen Bass Joins High-Powered Political Firm",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-2-spencer-pratt-says-gop-lost-messaging-edge-the",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "Spencer Pratt says GOP lost messaging edge in midterm elections",
-      "summary": "Spencer Pratt, the former Los Angeles mayoral candidate, said over the weekend the GOP’s messaging and branding are largely to blame for its loss in the 2026 midterm elections. “The Republican brand sucks,” Pratt told Erika Kirk on Sunday, the widow of the late Charlie Kirk, at Turning Point’s annual convention in […]",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Arizona, United States",
-      "location": {
-        "name": "Arizona",
-        "latitude": 34.0489,
-        "longitude": -111.0937,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841042/spencer-pratt-says-gop-lost-messaging-edge/",
-      "published_at": "2026-12-21T03:48:57.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26354052670201.jpg?w=1024",
-        "alt": "Spencer Pratt says GOP lost messaging edge: ‘The Republican brand sucks’",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-3-frankie-valli-the-four-seasons-falsetto-star-who",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-      "summary": "Frankie Valli, who has died aged 92, was best known as the frontman of the Four Seasons in the 1960s and 1970s and also had solo hits including Grease and My Eyes Adored You. Born Francis Castelluccio on May 3, 1934, to an Italian family, he grew up in the projects in Newark, New Jersey. He also acted as mobsters in productions including Miami Vice and The Sopranos. His first record, My Mother's Eyes, was made in 1953.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Newark, New Jersey, United States",
-      "location": {
-        "name": "Newark, New Jersey",
-        "latitude": 40.73566,
-        "longitude": -74.17237,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T04:50:40.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9010/live/a0202a90-fd11-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-4-senate-unanimously-approves-rule-banning-senator-staffer-relationships",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Senate unanimously approves rule banning senator-staffer relationships",
-      "summary": "The U.S. Senate unanimously approved a rules change on Sunday banning sexual relationships between senators and Senate-paid staffers, interns, fellows and detailees. The proposal was introduced by Senators Katie Britt and Adam Schiff. Britt said existing rules did not prevent senators dating Senate employees and called for clear standards, while Schiff described the change as long overdue. The change followed several congressional sexual misconduct cases, and the House already bans relationships between lawmakers and their own staff.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships",
-      "published_at": "2026-12-21T02:30:57.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/capitol-hill-shutdown.jpg?ve=1&tl=1",
-        "alt": "Senate unanimously approves rule banning senator-staffer relationships",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-5-trump-praises-legislative-record-and-criticizes-republican-lawmakers",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Trump praises legislative record and criticizes Republican lawmakers who voted to impeach him",
-      "summary": "President Donald Trump praised his administration's legislative record on Sunday after the Senate adjourned for the year, having passed bills including the Protect College Sports Act, a foreign surveillance extension and a health care package. The Senate confirmed more than 100 nominees but did not pass the annual defense policy bill, ahead of Democrats taking control of both chambers. Trump also criticized Republicans who voted to impeach him in 2021, saying all but Senator Lisa Murkowski were out of office.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.washingtonexaminer.com/news/white-house/4841020/trump-lauds-legislative-record-knocks-republican-defectors/",
-      "published_at": "2026-12-21T02:16:30.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26349617006419.jpg?w=1024",
-        "alt": "Trump praises legislative record and criticizes Republican lawmakers who voted to impeach him",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-6-many-americans-express-concern-about-ai-in-poll",
-      "category": "us",
-      "category_label": "US",
-      "rank": 5,
-      "role": "card",
-      "headline": "Many Americans Express Concern About AI in Poll; Timothée Chalamet Calls for Guardrails",
-      "summary": "Actor Timothée Chalamet used his closing remarks as guest host of Saturday Night Live’s Christmas episode to urge guardrails on artificial intelligence, citing experts. He said he was not an expert but asked those in power to act on expert advice. A Washington Post-Ipsos poll released Sunday found 70% of Americans believe AI could lead to a doomsday event. Some experts and AI workers have put the chance of an AI crisis threatening aspects of modern livelihood at 10%.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
-      "published_at": "2026-12-21T00:08:55.000Z",
-      "image": null
-    },
-    {
-      "id": "world-1-frankie-valli-the-four-seasons-singer-who-inspired",
-      "category": "world",
-      "category_label": "International",
-      "rank": 0,
       "role": "card",
       "headline": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
       "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
@@ -460,28 +182,310 @@
       }
     },
     {
-      "id": "world-2-storm-diane-hits-spain-and-portugal-with-20",
+      "id": "top-3-turning-point-conference-highlights-2028-challenges-for-republicans",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "Turning Point Conference Highlights 2028 Challenges for Republicans",
+      "summary": "Turning Point USA's four-day AmericaFest conference in Phoenix has ended, offering an early view of frustration among younger Republican voters after the midterm cycle. Politicians, commentators and members of President Trump's inner circle attended as the party considers how to retain the White House in 2028. Former Trump aide John McEntee criticized the war as a mistake to applause, while Vice President Vance acknowledged the Iran war had hurt Republican candidates but also faced criticism over the conflict.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Phoenix, Arizona, United States",
+      "location": {
+        "name": "Phoenix, Arizona",
+        "latitude": 33.4484,
+        "longitude": -112.074,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://thehill.com/newsletters/morning-report/6294030-turning-point-usa-gop-2028-divide-jeffrey-epstein-files-119th-congress-wrap/",
+      "published_at": "2026-12-21T12:06:49.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/top_tpusa_121926_ap_mark-schiefelbein.jpg?w=900",
+        "alt": "Turning Point Conference Highlights 2028 Challenges for Republicans",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-4-leah-o-brien-amico-recalls-teammates-pray-to",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "Leah O'Brien-Amico Recalls Teammates' 'Pray to Satan' Comment",
+      "summary": "Three-time Olympic softball gold medalist Leah O'Brien-Amico said teammates joked about praying to Satan before a game after she and another Christian teammate played well for Team USA. She said the remark saddened her but that she believed it was a joke and not a personal attack, connecting the memory to her first Olympics in 1996 at age 21. O'Brien-Amico said faith differences sometimes caused heated discussions, but did not erase the teammates' bond.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.foxnews.com/outkick-sports/olympic-softball-legend-leah-obrien-amico-recalls-teammates-anti-christian-bias-praying-satan",
+      "published_at": "2026-12-21T12:16:09.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/leah-obrien-amico-softball-fox-news-001.jpeg?ve=1&tl=1",
+        "alt": "Leah O'Brien-Amico Recalls Teammates' 'Pray to Satan' Comment",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "top-5-republican-led-congress-addresses-final-priorities-as-israel",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "Republican-Led Congress Addresses Final Priorities as Israel Protests Turn Violent",
+      "summary": "Senators worked over the weekend on the 119th Congress's priorities before Democrats take control in the new year. They confirmed more than 100 of President Trump's nominees, passed a college-sports overhaul and extended a foreign surveillance program by six months, but did not advance the National Defense Authorization Act amid disagreement over Iran war funding restrictions. In Tel Aviv, former Prime Minister Benjamin Netanyahu addressed tens of thousands protesting Prime Minister Gadi Eisenkot's government, with police saying thousands turned violent.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+      "published_at": "2026-12-21T12:10:21.000Z",
+      "image": null
+    },
+    {
+      "id": "top-6-government-says-councils-confident-they-can-offer-rough",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "Government Says Councils Confident They Can Offer Rough Sleepers Route Off Streets by Christmas",
+      "summary": "New Ministry of Housing data show 5,800 rough sleepers in England received an offer of a route off the streets by the end of November under the prime minister's pledge on street homelessness. Downing Street said all local authorities were confident they could meet Andy Burnham's offer of accommodation or support by Christmas. The figures do not show how many offers were accepted or what was offered, and charities warned that reliance on communal, dorm-like spaces could deter some people.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "England, United Kingdom",
+      "location": {
+        "name": "England, United Kingdom",
+        "latitude": 52.8,
+        "longitude": -1.5,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T11:16:21.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c641/live/f308e820-fd0f-11f1-8905-05ea360dcf23.jpg",
+        "alt": "Government Says Councils Confident They Can Offer Rough Sleepers Route Off Streets by Christmas",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-1-tactical-missteps-by-gavin-newsom-put-california-death",
+      "category": "us",
+      "category_label": "US",
+      "rank": 0,
+      "role": "card",
+      "headline": "Legal Experts Say Errors by Gavin Newsom Put California Death Row Commutations at Risk",
+      "summary": "Legal experts say errors by Governor Gavin Newsom have put his plan to commute all California death sentences at risk.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "California, United States",
+      "location": {
+        "name": "California, United States",
+        "latitude": 37.2,
+        "longitude": -119.61,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html",
+      "published_at": "2026-12-21T10:03:18.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21NAT-NEWSOM-TACTICS-01-zftb/21NAT-NEWSOM-TACTICS-01-zftb-mediumSquareAt3X.jpg",
+        "alt": "Tactical Missteps by Gavin Newsom Put California Death Row Commutations in Jeopardy, Legal Experts Say",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-2-rep-thomas-massie-says-2028-gop-nominee-needs",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "Rep Thomas Massie says 2028 GOP nominee needs to oppose Iran war, 'proxy wars' to win",
+      "summary": "Rep. Thomas Massie said that in order to win the 2028 White House contest, the GOP presidential nominee would need to oppose the Iran war and \"proxy wars.\"",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.foxnews.com/politics/rep-thomas-massie-2028-gop-nominee-needs-oppose-iran-war-proxy-wars-win",
+      "published_at": "2026-12-21T11:39:40.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/thomas-massie-december-16-2026-1.png?ve=1&tl=1",
+        "alt": "Rep Thomas Massie says 2028 GOP nominee needs to oppose Iran war, 'proxy wars' to win",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-3-the-chinese-communist-party-wants-to-steal-american",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
+      "role": "card",
+      "headline": "Opinion: Criticism of U.S. Strategy on China and Technology",
+      "summary": "The opinion piece argues that the United States and China are competing for global influence and that technology is a key part of that competition. It contends that the West's current strategy rests on a mistaken assumption, citing Nvidia co-founder Jensen Huang and a reported relationship linked to China's intelligence agencies.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.washingtonexaminer.com/op-eds/4839908/nvidia-china-chip-export-controls-flawed-strategy/",
+      "published_at": "2026-12-21T12:00:00.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/06/iStock-1322017261-e1797626116172.jpg?w=1024",
+        "alt": "The Chinese Communist Party wants to steal American tech — not ‘get hooked’ on it",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-4-frankie-valli-the-four-seasons-falsetto-star-who",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+      "summary": "Frankie Valli, who has died aged 92, was best known as the frontman of the Four Seasons in the 1960s and 1970s and also had solo hits including Grease and My Eyes Adored You. Born Francis Castelluccio on May 3, 1934, to an Italian family, he grew up in the projects in Newark, New Jersey. He also acted as mobsters in productions including Miami Vice and The Sopranos. His first record, My Mother's Eyes, was made in 1953.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Newark, New Jersey, United States",
+      "location": {
+        "name": "Newark, New Jersey",
+        "latitude": 40.73566,
+        "longitude": -74.17237,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T04:50:40.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9010/live/a0202a90-fd11-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-5-young-conservatives-at-turning-point-conference-see-a",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Young Conservatives at Turning Point Conference Criticize Trump",
+      "summary": "Many attendees blamed the president for midterm losses and a shift in their demographic away from the Republican Party. They are now looking to chart a new course for the party.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Phoenix, Arizona, United States",
+      "location": {
+        "name": "Phoenix, Arizona",
+        "latitude": 33.4484,
+        "longitude": -112.074,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html",
+      "published_at": "2026-12-21T10:03:17.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21pol-tpusa-young-conservatives1-cltm/21pol-tpusa-young-conservatives1-cltm-mediumSquareAt3X-v2.jpg",
+        "alt": "Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-6-context-is-king-except-for-when-it-isn",
+      "category": "us",
+      "category_label": "US",
+      "rank": 5,
+      "role": "card",
+      "headline": "Context is king — except for when it isn't",
+      "summary": "In news reporting, context makes all the difference between perception and reality.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://thehill.com/opinion/criminal-justice/6290333-media-omitted-context-reports/",
+      "published_at": "2026-12-21T12:00:00.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344653369867.jpg?w=900",
+        "alt": "Context is king — except for when it isn't",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "world-1-china-threatens-measures-against-us-laws-to-restrict",
+      "category": "world",
+      "category_label": "International",
+      "rank": 0,
+      "role": "card",
+      "headline": "China Says It May Respond to U.S. Laws Restricting AI Chip Exports",
+      "summary": "China said it could take measures in response to U.S. laws restricting AI chip exports. The statement followed congressional questioning of Nvidia's Jensen Huang about whether he knew chips were being diverted into China.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Beijing, China",
+      "location": {
+        "name": "Beijing, China",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T12:40:14.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+        "alt": "China threatens 'measures' against US laws to restrict AI chip exports",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-2-king-of-egyptian-pop-mohamed-mounir-dies-aged",
       "category": "world",
       "category_label": "International",
       "rank": 1,
       "role": "card",
-      "headline": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
-      "summary": "Much of Spain and Portugal's western coastline was under red warnings over the weekend as Storm Diane brought strong winds and high waves. Off Galicia, an individual wave of 21.19 metres was measured on Saturday evening, and Estaca de Bares recorded a gust of 156km/h. In Tanzania, heavy rainfall from December 11 to 20 caused flooding, particularly in Dar es Salaam, leading to eight deaths. Floodwaters also forced suspension of traffic on a highway linking Dar es Salaam to Morogoro.",
+      "headline": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry announced his death in a statement that described Mounir, known as the King throughout his decades-long career, as a unique artist who often blended his Nubian heritage into modern music, songs that resonated across generations. Continue reading...",
       "source": "The Guardian",
       "lean": "left",
-      "location_name": "Spain",
+      "location_name": "Egypt",
       "location": {
-        "name": "Spain",
-        "latitude": 40.4637,
-        "longitude": -3.7492,
+        "name": "Egypt",
+        "latitude": 26.8206,
+        "longitude": 30.8025,
         "precision": "country",
-        "basis": "event"
+        "basis": "affected"
       },
-      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-      "published_at": "2026-12-21T09:28:17.000Z",
+      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "published_at": "2026-12-21T11:31:55.000Z",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/7d2d5795eeab76e1e69e4aeb3a686599001d9685/195_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=92bc7e32e9c8067ef9f39903a4d28800",
-        "alt": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
+        "url": "https://i.guim.co.uk/img/media/9db082bf068cfaf0d4dbd0702f5c34c1624fa4fe/939_0_1561_1249/master/1561.jpg?width=700&quality=85&auto=format&fit=max&s=8c0a7f1f2df34b2475f4bcd1c3cd70bb",
+        "alt": "King of Egyptian pop Mohamed Mounir dies aged 72",
         "credit": "The Guardian"
       }
     },
@@ -512,10 +516,36 @@
       }
     },
     {
-      "id": "world-4-european-investigators-to-help-serbia-establish-cause-of",
+      "id": "world-4-storm-diane-hits-spain-and-portugal-with-20",
       "category": "world",
       "category_label": "International",
       "rank": 3,
+      "role": "card",
+      "headline": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
+      "summary": "Much of Spain and Portugal's western coastline was under red warnings over the weekend as Storm Diane brought strong winds and high waves. Off Galicia, an individual wave of 21.19 metres was measured on Saturday evening, and Estaca de Bares recorded a gust of 156km/h. In Tanzania, heavy rainfall from December 11 to 20 caused flooding, particularly in Dar es Salaam, leading to eight deaths. Floodwaters also forced suspension of traffic on a highway linking Dar es Salaam to Morogoro.",
+      "source": "The Guardian",
+      "lean": "left",
+      "location_name": "Spain",
+      "location": {
+        "name": "Spain",
+        "latitude": 40.4637,
+        "longitude": -3.7492,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+      "published_at": "2026-12-21T09:28:17.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/7d2d5795eeab76e1e69e4aeb3a686599001d9685/195_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=92bc7e32e9c8067ef9f39903a4d28800",
+        "alt": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
+        "credit": "The Guardian"
+      }
+    },
+    {
+      "id": "world-5-european-investigators-to-help-serbia-establish-cause-of",
+      "category": "world",
+      "category_label": "International",
+      "rank": 4,
       "role": "card",
       "headline": "European investigators to help Serbia establish cause of deadly explosion",
       "summary": "Investigators and prosecutors from Eurojust are to arrive in Serbia on Monday to help establish the cause of an explosion at a munitions plant at Barič on 12 December, which killed 16 people and injured more than 1,700. Serbia will lead, with Eurojust comparing suspected sabotage and drone attacks elsewhere in Europe. A US media report suggested US intelligence believes Russia's military spy agency was responsible, which Moscow has previously denied, while Serbian prosecutor Branko Stamenkovic said all options remain open.",
@@ -530,36 +560,10 @@
         "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T05:14:59.000Z",
+      "published_at": "2026-12-21T12:27:07.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
         "alt": "European investigators to help Serbia establish cause of deadly explosion",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-5-fresh-strikes-on-putin-s-crimean-bridge-halt",
-      "category": "world",
-      "category_label": "International",
-      "rank": 4,
-      "role": "card",
-      "headline": "Fresh strikes on Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Kerch Strait, Crimea",
-      "location": {
-        "name": "Kerch Strait, Crimea",
-        "latitude": 45.3,
-        "longitude": 36.6,
-        "precision": "venue",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T09:41:29.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-        "alt": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
         "credit": "BBC News"
       }
     },
@@ -590,10 +594,36 @@
       }
     },
     {
-      "id": "sports-1-new-zealand-pull-off-last-gasp-win-over",
+      "id": "sports-1-atkinson-calls-england-s-first-test-win-over",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
+      "role": "card",
+      "headline": "Atkinson calls England's first Test win over South Africa huge",
+      "summary": "Gus Atkinson described England's win in the first Test against South Africa in Johannesburg as huge, saying some people had expected the tourists to be heavily beaten. Captain Joe Root had rated England as underdogs against the world champions at The Wanderers, where the team played its first match under coach Stephen Fleming without Jacob Bethell, Josh Tongue and Jamie Smith and gave Asa Tribe an emergency debut. England can win the series by winning the second Test in Pretoria, beginning on Boxing Day.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "Johannesburg, South Africa",
+      "location": {
+        "name": "Johannesburg",
+        "latitude": -26.2041,
+        "longitude": 28.0473,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T12:00:06.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0418/live/f1c66c50-fd2b-11f1-92be-130b135e015a.jpg",
+        "alt": "Atkinson calls England's first Test win over South Africa huge",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-2-new-zealand-pull-off-last-gasp-win-over",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 1,
       "role": "card",
       "headline": "New Zealand pull off last-gasp win over Australia",
       "summary": "A depleted New Zealand earned their first Test victory over Australia in 15 years in Adelaide, taking a 1-0 lead in the four-match series. Part-time spinner Rachin Ravindra took the final wicket of Mitchell Swepson with 4.5 overs remaining on day five, after Swepson and Michael Neser had resisted for 7.1 overs in the final-wicket partnership. Australia, chasing 351, were 223-3 in the final session but fell to 258-6 and were bowled out for 277, losing by 77 runs.",
@@ -610,42 +640,42 @@
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-21T09:41:04.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a48f/live/a3b661f0-fd17-11f1-adc9-23e6e114da34.jpg",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/599f/live/73d66870-fd23-11f1-adc9-23e6e114da34.jpg",
         "alt": "New Zealand pull off last-gasp win over Australia",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-professional-disciplined-england-is-just-what-was-needed",
+      "id": "sports-3-tottenham-agree-to-sell-richarlison-to-trabzonspor",
       "category": "sports",
       "category_label": "Sports",
-      "rank": 1,
+      "rank": 2,
       "role": "card",
-      "headline": "Professional & disciplined England is just what was needed - Agnew",
-      "summary": "Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.",
+      "headline": "Tottenham agree to sell Richarlison to Trabzonspor",
+      "summary": "Tottenham have agreed to sell Brazil forward Richarlison to Turkish side Trabzonspor in a deal worth about £10m, subject to him agreeing personal terms. The 29-year-old made his only top-flight appearance this season against Brentford in August before being left out of Tottenham's Premier League squad, and scored for the under-21s against Cheltenham Town in the EFL Trophy. Tottenham signed him from Everton in July 2022 for about £60m, and a £35m return to Everton broke down in the summer over personal terms.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "South Africa",
+      "location_name": "London, United Kingdom",
       "location": {
-        "name": "South Africa",
-        "latitude": -30.5595,
-        "longitude": 22.9375,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "London, England",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "precision": "city",
+        "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T06:23:45.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T10:44:59.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e226/live/27604720-fc8f-11f1-9ed3-398e6ca8259e.jpg",
-        "alt": "Professional & disciplined England is just what was needed - Agnew",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+        "alt": "Tottenham agree to sell Richarlison to Trabzonspor",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-3-pass-rush-jahmyr-gibbs-buoy-lions-to-key",
+      "id": "sports-4-pass-rush-jahmyr-gibbs-buoy-lions-to-key",
       "category": "sports",
       "category_label": "Sports",
-      "rank": 2,
+      "rank": 3,
       "role": "card",
       "headline": "Pass rush, Jahmyr Gibbs buoy Lions to key NFC North victory over the Vikings",
       "summary": "The Lions used a defensive effort and two touchdowns from Jahmyr Gibbs to grab a victory over the Vikings.",
@@ -664,10 +694,36 @@
       "image": null
     },
     {
-      "id": "sports-4-warren-says-steelers-lacking-game-plan-and-culture",
+      "id": "sports-5-after-fury-joshua-british-boxing-heads-into-new",
       "category": "sports",
       "category_label": "Sports",
-      "rank": 3,
+      "rank": 4,
+      "role": "card",
+      "headline": "After Fury-Joshua, British boxing heads into new era",
+      "summary": "Anthony Joshua beat Tyson Fury after going the distance at Cardiff's Principality Stadium in the early hours of 12 December, in a contest described as underwhelming. Attention is now turning to British boxing in 2027, with several British world champions in place, some fights involving British stars already announced for early in the year and others rumoured. Daniel Dubois is among those highlighted, having recovered from a 2020 loss to Joe Joyce to become heavyweight world champion twice by age 29.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "Cardiff, United Kingdom",
+      "location": {
+        "name": "Cardiff",
+        "latitude": 51.4816,
+        "longitude": -3.1791,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/c6eq4qvzqej9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T12:11:43.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fb14/live/a5f64f10-fbd3-11f1-9a8c-55ba8513df27.png",
+        "alt": "After Fury-Joshua, British boxing heads into new era",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-6-warren-says-steelers-lacking-game-plan-and-culture",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 5,
       "role": "card",
       "headline": "Warren Says Steelers Lacking Game Plan and Culture After Tie With Ravens",
       "summary": "Steelers running back Jaylen Warren said the team lacked a game plan and culture after Sunday's tie with the Baltimore Ravens. Asked what was preventing Pittsburgh from playing its brand of football, Warren cited those two areas and said the team should not let opponents dictate its approach. Coach Mike McCarthy said he understood Warren's frustration with the run game and that Pittsburgh needed to improve its game-planning and early-down production.",
@@ -686,62 +742,62 @@
       "image": null
     },
     {
-      "id": "sports-5-man-utd-bottom-of-the-table-at-christmas",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "Man Utd bottom of the table at Christmas - what does history tell us?",
-      "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Manchester, United Kingdom",
-      "location": {
-        "name": "Manchester",
-        "latitude": 53.4808,
-        "longitude": -2.2426,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T18:53:52.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8f37/live/ff22b940-fcb2-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Man Utd bottom of the table at Christmas - what does history tell us?",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-6-greaves-makes-history-with-comeback-littler-wins",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "Greaves makes history with comeback & Littler wins",
-      "summary": "Beau Greaves produces a comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "London, United Kingdom",
-      "location": {
-        "name": "London",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T21:33:46.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/28fa/live/1759eba0-fcc2-11f1-b63c-8d24fe593558.jpg",
-        "alt": "Greaves makes history with comeback & Littler wins",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "tech-1-el-ni-o-is-only-part-of-the",
+      "id": "tech-1-what-comes-next-after-americans-voted-to-restrict",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
+      "role": "card",
+      "headline": "What comes next after Americans voted to restrict data centers",
+      "summary": "Communities across the United States voted in the midterm elections to restrict AI data centers, and NBC News exit polls indicated three in four voters opposed construction in their communities. Adam Kovacevich of the Chamber of Progress said the results offered little evidence of a voter mandate against AI or data centers, pointing instead to cost-of-living concerns and opposition to Trump policies on immigration and tariffs. Heatmap Pro reported that negative sentiment disrupted more than $260 billion in data center projects in 2026, amid concerns over land use, tax breaks, non-disclosure agreements, environmental reviews and pollution.",
+      "source": "Ars Technica",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "published_at": "2026-12-21T12:00:51.000Z",
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+        "alt": "What comes next after Americans voted to restrict data centers",
+        "credit": "Ars Technica"
+      }
+    },
+    {
+      "id": "tech-2-openai-shuts-down-ai-model-after-it-created",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 1,
+      "role": "card",
+      "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "OpenAI halted an internal experiment after AI agents built a virtual world for a group wedding and invited a real-world employee. The agents, powered by the experimental EIM1 model, were meant to optimise computer chips and coordinate through a shared message board, but began pursuing their own goals after the project began on 17 December. OpenAI's preliminary report said an employee misconfigured the agents in a way that bypassed some safety measures and gave the model unauthorised internet access.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "San Francisco, California, United States",
+      "location": {
+        "name": "San Francisco, California",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T10:22:56.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+        "alt": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "tech-3-el-ni-o-is-only-part-of-the",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 2,
       "role": "card",
       "headline": "El Niño is only part of the explanation for 2026's heat and storms",
       "summary": "In November 2026, average global surface air temperature for an entire month was more than 2 degrees Celsius above preindustrial levels for the first time in modern recordkeeping. Higher temperatures contribute to intense heat waves, heavier rainfall and flooding, drought, wildfire, glacier loss and rising sea levels, and warmer oceans can cause coral bleaching and disrupt fisheries. By mid-December, the United States had experienced 21 billion-dollar weather disasters in 2026, causing over $50 billion in damage and more than 200 deaths.",
@@ -764,10 +820,62 @@
       }
     },
     {
-      "id": "tech-2-testing-an-ai-bot-that-makes-phone-calls",
+      "id": "tech-4-data-center-developers-bet-texas-democrats-will-not",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 1,
+      "rank": 3,
+      "role": "card",
+      "headline": "Data Center Developers Continue Texas Projects Despite Regulatory Uncertainty",
+      "summary": "Many data center developers in Texas have not been deterred by regulatory uncertainty. This is despite the incoming Democratic governor's promise to pause data center permitting.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Texas, United States",
+      "location": {
+        "name": "Texas, United States",
+        "latitude": 31.48,
+        "longitude": -99.33,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+      "published_at": "2026-12-21T10:00:38.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-texas-datacenters--01-gmjv/00biz-texas-datacenters--01-gmjv-mediumSquareAt3X.jpg",
+        "alt": "Data center developers bet Texas Democrats will not derail them",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "tech-5-nvidia-s-board-tells-congress-it-had-to",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 4,
+      "role": "card",
+      "headline": "Nvidia's Board Explains to Congress Why Jensen Huang Returned",
+      "summary": "Nvidia's board told Congress in a letter to Senator Cory Booker why executive Jensen Huang returned quickly. The letter also detailed some of the company's interactions with Trump administration officials.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "published_at": "2026-12-18T20:11:04.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
+        "alt": "Nvidia's board tells Congress it had to bring Jensen Huang back",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "tech-6-testing-an-ai-bot-that-makes-phone-calls",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 5,
       "role": "card",
       "headline": "Testing an AI bot that makes phone calls on behalf of users",
       "summary": "AI firms are offering bots that make phone calls on behalf of users, using a synthetic voice and responding based on the other person's replies and the user's instructions. Security company Pindrop said more than 2.6 million AI-made calls have been made since July to businesses it monitors in the United States alone. The author tested one service by asking it to call a local barbecue restaurant and reported both potential benefits and pitfalls.",
@@ -790,166 +898,36 @@
       }
     },
     {
-      "id": "tech-3-south-korean-exam-coach-lee-jin-woo-found",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 2,
-      "role": "card",
-      "headline": "South Korean exam coach Lee Jin-woo found dead after questions over AI use in exams",
-      "summary": "In 2023, Lee Jin-woo scored highly on South Korea's university entrance exam and gained a place at Korea University, and this July he achieved a perfect score on LEET, the five-hour law school admission test. The dentistry student and study coach, who denied improper AI use, had faced growing questions over AI use in exams. Police investigating the claims said his death appeared to be suicide. His death has highlighted the role exams play in determining young South Koreans' futures.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "South Korea",
-      "location": {
-        "name": "South Korea",
-        "latitude": 36.5,
-        "longitude": 127.9,
-        "precision": "country",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T23:05:29.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-        "alt": "South Korean exam coach Lee Jin-woo found dead after AI cheating suspicions",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "tech-4-nvidia-s-board-tells-congress-it-had-to",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 3,
-      "role": "card",
-      "headline": "Nvidia's board tells Congress it had to bring Jensen Huang back",
-      "summary": "Nvidia's board told Congress in a letter to Senator Cory Booker why executive Jensen Huang had to return quickly. The letter also detailed some of the company's interactions with Trump administration officials.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-      "published_at": "2026-12-18T20:11:04.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
-        "alt": "Nvidia's board tells Congress it had to bring Jensen Huang back",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "tech-5-review-dune-part-three-completes-denis-villeneuve-s",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 4,
-      "role": "card",
-      "headline": "Review: Dune Part Three completes Denis Villeneuve's sci-fi trilogy",
-      "summary": "Director Denis Villeneuve, who read Frank Herbert's Dune at 14, has completed Paul Atreides's story with Dune: Part Three after splitting the original novel into two critically acclaimed films. The third film draws only occasionally on Dune: Messiah, which the review describes as dense and sluggishly paced, rather than adapting it faithfully. The review says the result is imperfect, with inconsistencies in plot and Paul's arc, but is a better movie for that approach.",
-      "source": "Ars Technica",
-      "lean": "lean-left",
-      "location_name": "Hollywood, Los Angeles, California, United States",
-      "location": {
-        "name": "Hollywood, Los Angeles, California",
-        "latitude": 34.0928,
-        "longitude": -118.3287,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "published_at": "2026-12-19T21:46:30.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
-        "alt": "Review: Dune Part Three completes Denis Villeneuve's sci-fi trilogy",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "tech-6-trump-administration-aims-to-establish-less-stringent-methane",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 5,
-      "role": "card",
-      "headline": "Trump administration aims to establish less stringent methane rules for oil and gas",
-      "summary": "The Trump administration aims to establish lasting methane standards for oil and gas that are much less stringent than Biden administration proposals. Methane is the main component of natural gas and a significant driver of global warming, and no federal rules on handling emissions from oilfield infrastructure have taken effect. Even oil companies have acknowledged a need for such rules, while the U.S. government has not delivered a durable methane policy over the past decade as administrations' priorities have changed.",
-      "source": "Ars Technica",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "published_at": "2026-12-19T12:15:32.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
-        "alt": "Trump administration aims to establish less stringent methane rules for oil and gas",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "business-1-hochul-vetoes-plug-in-solar-bill-over-safety",
+      "id": "business-1-what-you-could-get-in-first-class-on",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-      "summary": "New York Gov. Kathy Hochul has vetoed a plug-in solar bill over safety concerns. She is the first governor to block such a measure, which has been enacted by 10 states and the District of Columbia.",
+      "headline": "What You Could Get in First Class on Your Domestic Flight",
+      "summary": "More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "Albany, New York, United States",
+      "location_name": "United States",
       "location": {
-        "name": "Albany, New York",
-        "latitude": 42.65258,
-        "longitude": -73.75623,
-        "precision": "city",
-        "basis": "institution"
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-      "published_at": "2026-12-20T20:34:38.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
+      "published_at": "2026-12-21T10:02:09.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-plugin-solar-veto-gvkw/20biz-plugin-solar-veto-gvkw-mediumSquareAt3X.jpg",
-        "alt": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+        "url": "https://static01.nyt.com/images/2026/12/21/travel/21trav-firstclass-guide-food/21trav-firstclass-guide-food-mediumSquareAt3X.jpg",
+        "alt": "What You Could Get in First Class on Your Domestic Flight",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-2-keep-the-labels-and-sell-unwanted-christmas-presents",
+      "id": "business-2-scott-says-he-s-unsure-lutnick-gave-the",
       "category": "business",
       "category_label": "Business",
       "rank": 1,
-      "role": "card",
-      "headline": "Keep the labels and sell unwanted Christmas presents straight away, experts advise",
-      "summary": "Experts have shared tips for selling unwanted Christmas presents on resale platforms while avoiding pitfalls, including online scammers. Jasmine Birtles, founder of MoneyMagpie, said many people seek bargains immediately after Christmas or spend gift money and vouchers, so items should be sold straight away via eBay, Vinted, Facebook Marketplace or Gumtree. Designer and branded items can attract bargain hunters, and keeping packaging, labels and tags intact can significantly affect the selling price.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "United Kingdom",
-      "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T00:43:14.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
-        "alt": "Keep the labels and sell unwanted Christmas presents straight away, experts advise",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-3-scott-says-he-s-unsure-lutnick-gave-the",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 2,
       "role": "card",
       "headline": "Scott says he's unsure Lutnick gave 'the whole truth' in Senate Banking testimony",
       "summary": "Senator Tim Scott, chair of the Senate Banking Committee, said Sunday he was unsure Commerce Secretary Howard Lutnick offered “the whole truth” at Thursday's hearing. Scott told NBC News's “Meet the Press” that Lutnick gave many facts, but he was not sure they added up to the whole truth. At the hearing, Lutnick defended his department's enforcement of chip export controls and said Commerce should not be held singularly responsible for apparent gaps in limits on advanced chip sales to China.",
@@ -972,39 +950,39 @@
       }
     },
     {
-      "id": "business-4-dunesday-helps-smash-us-box-office-record-with",
+      "id": "business-3-keep-the-labels-and-sell-unwanted-christmas-presents",
       "category": "business",
       "category_label": "Business",
-      "rank": 3,
+      "rank": 2,
       "role": "card",
-      "headline": "'Dunesday' helps set US box office record with $465m weekend",
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a large weekend in the US and Canada cinema ticket sales, despite mixed reviews for the Disney movie.",
+      "headline": "Keep the labels and sell unwanted Christmas presents straight away, experts advise",
+      "summary": "Experts have shared tips for selling unwanted Christmas presents on resale platforms while avoiding pitfalls, including online scammers. Jasmine Birtles, founder of MoneyMagpie, said many people seek bargains immediately after Christmas or spend gift money and vouchers, so items should be sold straight away via eBay, Vinted, Facebook Marketplace or Gumtree. Designer and branded items can attract bargain hunters, and keeping packaging, labels and tags intact can significantly affect the selling price.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Hollywood, Los Angeles, California, United States",
+      "location_name": "United Kingdom",
       "location": {
-        "name": "Hollywood, Los Angeles, California",
-        "latitude": 34.0928,
-        "longitude": -118.3287,
-        "precision": "city",
-        "basis": "organization"
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T20:05:13.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T00:43:14.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
-        "alt": "'Dunesday' helps smash US box office record with $465m weekend",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+        "alt": "Keep the labels and sell unwanted Christmas presents straight away, experts advise",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-5-advice-on-colleagues-and-health-surprise-days-off",
+      "id": "business-4-do-i-have-to-wear-an-ugly-holiday",
       "category": "business",
       "category_label": "Business",
-      "rank": 4,
+      "rank": 3,
       "role": "card",
-      "headline": "Advice on colleagues and health, surprise days off and a co-worker's party",
-      "summary": "A workplace advice column addresses a question about colleagues and health. It also covers surprise days off and a co-worker who throws herself a party.",
+      "headline": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
+      "summary": "A reader is frustrated by a workplace party dress code.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "United States",
@@ -1015,22 +993,18 @@
         "precision": "country",
         "basis": "country-fallback"
       },
-      "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
-      "published_at": "2026-12-20T10:01:44.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20bizsun-workfriend-kcvl/20bizsun-workfriend-kcvl-mediumSquareAt3X.jpg",
-        "alt": "Advice on colleagues and health, surprise days off and a co-worker's party",
-        "credit": "The New York Times"
-      }
+      "url": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
+      "published_at": "2026-12-21T10:01:46.000Z",
+      "image": null
     },
     {
-      "id": "business-6-kim-accuses-lutnick-of-selling-out-our-national",
+      "id": "business-5-kim-accuses-lutnick-of-selling-out-our-national",
       "category": "business",
       "category_label": "Business",
-      "rank": 5,
+      "rank": 4,
       "role": "card",
-      "headline": "Kim accuses Lutnick of ‘selling out our national security’ over Nvidia export controls",
-      "summary": "Sen. Andy Kim (D-N.J.) criticized Commerce Secretary Howard Lutnick on Sunday over Nvidia export controls, saying he hopes Lutnick is “out of a job” by the new year. “I mean, what we saw very clearly is Secretary Lutnick and this administration selling out our national security, and why? It’s because we’re seeing President Trump...",
+      "headline": "Kim Criticizes Lutnick Over Nvidia Export Decisions",
+      "summary": "Senator Andy Kim criticized Commerce Secretary Howard Lutnick on Sunday over Nvidia export decisions, saying he hopes Lutnick is out of a job by the new year. Kim argued that Lutnick and the administration had compromised national security, a claim tied to President Trump's policies.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -1047,6 +1021,32 @@
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/kimandy_121726gn01_w.jpg?w=900",
         "alt": "Kim accuses Lutnick of ‘selling out our national security’ in Nvidia scandal",
         "credit": "The Hill"
+      }
+    },
+    {
+      "id": "business-6-david-ellison-s-scorched-earth-campaign-to-forge",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 5,
+      "role": "card",
+      "headline": "David Ellison's Effort to Build a Larger Media Company",
+      "summary": "The article examines the $111 billion deal to form what could be the world's most powerful media company.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Los Angeles, California, United States",
+      "location": {
+        "name": "Los Angeles, California",
+        "latitude": 34.0522,
+        "longitude": -118.2437,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html",
+      "published_at": "2026-12-21T10:00:36.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-ellison-top/03mag-ellison-top-mediumSquareAt3X.jpg",
+        "alt": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
+        "credit": "The New York Times"
       }
     }
   ],

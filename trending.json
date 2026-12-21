@@ -1,20 +1,20 @@
 {
   "schema": "trending/v1",
-  "generated_at": "2026-12-21T18:41:41Z",
+  "generated_at": "2026-12-21T21:41:54Z",
   "edition_date": "2026-12-21",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-21T18:41:38.031Z",
+  "edition_as_of": "2026-12-21T21:41:48.596Z",
   "video_count": 48,
   "platform_counts": {
-    "instagram": 7,
-    "tiktok": 41
+    "instagram": 9,
+    "tiktok": 39
   },
   "refresh": {
     "cadence": "every 3 hours",
     "interval_hours": 3,
-    "last_attempted_at": "2026-12-21T18:41:18.409Z",
-    "last_success_at": "2026-12-21T18:41:38.031Z",
-    "next_scheduled_at": "2026-12-21T21:40:55Z",
+    "last_attempted_at": "2026-12-21T21:41:33.109Z",
+    "last_success_at": "2026-12-21T21:41:48.596Z",
+    "next_scheduled_at": "2026-12-22T00:40:55Z",
     "error": null
   },
   "ranking": {
@@ -25,18 +25,14 @@
   "categories": [
     {
       "name": "Trends",
-      "video_count": 12
+      "video_count": 15
     },
     {
       "name": "Comedy",
-      "video_count": 6
-    },
-    {
-      "name": "Music",
       "video_count": 5
     },
     {
-      "name": "Sports",
+      "name": "Music",
       "video_count": 5
     },
     {
@@ -52,11 +48,15 @@
       "video_count": 4
     },
     {
-      "name": "Entertainment",
+      "name": "Education",
       "video_count": 3
     },
     {
-      "name": "Education",
+      "name": "Sports",
+      "video_count": 3
+    },
+    {
+      "name": "Entertainment",
       "video_count": 2
     },
     {
@@ -71,12 +71,12 @@
   "sources": [
     {
       "name": "Virlo",
-      "video_count": 17,
+      "video_count": 22,
       "role": "Public Instagram Reels and TikTok trend tracker"
     },
     {
       "name": "Revid",
-      "video_count": 31,
+      "video_count": 26,
       "role": "Public TikTok trend tracker"
     }
   ],
@@ -108,7 +108,7 @@
         "comments": 812
       },
       "posted_at": "2026-12-09T18:36:28.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
@@ -137,7 +137,7 @@
         "comments": null
       },
       "posted_at": "2026-12-08T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
@@ -166,7 +166,7 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
@@ -195,7 +195,7 @@
         "comments": 361
       },
       "posted_at": "2026-12-13T21:07:41.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
@@ -224,7 +224,7 @@
         "comments": 628
       },
       "posted_at": "2026-12-12T16:22:29.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
@@ -253,7 +253,7 @@
         "comments": 1147
       },
       "posted_at": "2026-12-08T02:41:07.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
@@ -282,7 +282,7 @@
         "comments": 447
       },
       "posted_at": "2026-12-17T23:18:59.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
@@ -311,7 +311,7 @@
         "comments": 245
       },
       "posted_at": "2026-12-12T01:44:12.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
@@ -340,12 +340,41 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "source": "Virlo"
+    },
+    {
+      "id": "tiktok:7721585392977300766",
+      "rank": 10,
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "format": "TikTok",
+      "video_id": "7721585392977300766",
+      "creator": "@eyedr.ang",
+      "creator_handle": "eyedr.ang",
+      "category": "Education",
+      "title": "Business and marketing — trending this week",
+      "description": null,
+      "url": "https://www.tiktok.com/@eyedr.ang/video/7721585392977300766",
+      "embed_url": "https://www.tiktok.com/player/v1/7721585392977300766?autoplay=1&music_info=1&description=1",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40eyedr.ang%2Fvideo%2F7721585392977300766",
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721585392977300766.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjE1ODUzOTI5NzczMDA3NjY",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 535470,
+        "likes": null,
+        "comments": null
+      },
+      "posted_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7719653519262862606",
-      "rank": 10,
+      "rank": 11,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -369,12 +398,12 @@
         "comments": 1022
       },
       "posted_at": "2026-12-15T21:58:31.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7711508281142955295",
-      "rank": 11,
+      "rank": 12,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -398,12 +427,12 @@
         "comments": 6679
       },
       "posted_at": "2026-11-23T23:10:55.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7718210924082924813",
-      "rank": 12,
+      "rank": 13,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -427,12 +456,12 @@
         "comments": 343
       },
       "posted_at": "2026-12-12T00:40:24.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7713486626244037940",
-      "rank": 13,
+      "rank": 14,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -456,12 +485,12 @@
         "comments": null
       },
       "posted_at": "2026-12-02T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7707775763507907854",
-      "rank": 14,
+      "rank": 15,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -485,12 +514,12 @@
         "comments": null
       },
       "posted_at": "2026-12-05T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7713389443331132685",
-      "rank": 15,
+      "rank": 16,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -514,12 +543,12 @@
         "comments": null
       },
       "posted_at": "2026-12-02T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7716267867079068936",
-      "rank": 16,
+      "rank": 17,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -543,12 +572,12 @@
         "comments": 1099
       },
       "posted_at": "2026-12-06T19:00:31.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7715359025654746398",
-      "rank": 17,
+      "rank": 18,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -572,12 +601,12 @@
         "comments": 754
       },
       "posted_at": "2026-12-05T22:25:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7710334198871117064",
-      "rank": 18,
+      "rank": 19,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -601,12 +630,12 @@
         "comments": null
       },
       "posted_at": "2026-12-05T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7717694232026189063",
-      "rank": 19,
+      "rank": 20,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -630,41 +659,41 @@
         "comments": 411
       },
       "posted_at": "2026-12-10T15:15:28.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
-      "id": "tiktok:7720088236680416519",
-      "rank": 20,
+      "id": "tiktok:7720367744050285855",
+      "rank": 21,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
-      "video_id": "7720088236680416519",
-      "creator": "@wlvanille",
-      "creator_handle": "wlvanille",
-      "category": "Lifestyle",
-      "title": "need at | #miumiu #bags #chloepaddington #girlblogger #relatable",
-      "description": "Humorous virtual video focusing on coveted designer bags like Miu Miu and the Chloé Paddington. Presented in an object-focused, tripod style with a relatable comedy tone expressing the strong desire to own these luxury items.",
-      "url": "https://www.tiktok.com/@wlvanille/video/7720088236680416519",
-      "embed_url": "https://www.tiktok.com/player/v1/7720088236680416519?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40wlvanille%2Fvideo%2F7720088236680416519",
+      "video_id": "7720367744050285855",
+      "creator": "@mikemalagies",
+      "creator_handle": "mikemalagies",
+      "category": "Trends",
+      "title": "Faith and spirituality — trending this week",
+      "description": null,
+      "url": "https://www.tiktok.com/@mikemalagies/video/7720367744050285855",
+      "embed_url": "https://www.tiktok.com/player/v1/7720367744050285855?autoplay=1&music_info=1&description=1",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40mikemalagies%2Fvideo%2F7720367744050285855",
       "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7720088236680416519.png",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjAwODgyMzY2ODA0MTY1MTk",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7720367744050285855.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjAzNjc3NDQwNTAyODU4NTU",
         "aspect_ratio": "9:16"
       },
       "metrics": {
-        "views": 487700,
-        "likes": 134700,
-        "comments": 80
+        "views": 282289,
+        "likes": null,
+        "comments": null
       },
-      "posted_at": "2026-12-17T02:05:39.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
-      "source": "Revid"
+      "posted_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "source": "Virlo"
     },
     {
       "id": "instagram:Dgf9UrAo8iD",
-      "rank": 21,
+      "rank": 22,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -688,12 +717,12 @@
         "comments": null
       },
       "posted_at": "2026-12-05T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7720854342194007326",
-      "rank": 22,
+      "rank": 23,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -717,12 +746,12 @@
         "comments": null
       },
       "posted_at": "2026-12-08T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7718569274683493638",
-      "rank": 23,
+      "rank": 24,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -746,12 +775,12 @@
         "comments": 125
       },
       "posted_at": "2026-12-12T23:50:59.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7717944750300564767",
-      "rank": 24,
+      "rank": 25,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -775,12 +804,12 @@
         "comments": 369
       },
       "posted_at": "2026-12-11T07:27:58.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7719188248974691598",
-      "rank": 25,
+      "rank": 26,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -804,12 +833,12 @@
         "comments": 3719
       },
       "posted_at": "2026-12-14T15:53:37.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7715995744305532191",
-      "rank": 26,
+      "rank": 27,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -833,12 +862,12 @@
         "comments": 570
       },
       "posted_at": "2026-12-06T01:24:31.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7717860836173270286",
-      "rank": 27,
+      "rank": 28,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -862,12 +891,12 @@
         "comments": 1260
       },
       "posted_at": "2026-12-11T02:02:01.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7719974711383297311",
-      "rank": 28,
+      "rank": 29,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -891,12 +920,12 @@
         "comments": 17
       },
       "posted_at": "2026-12-16T18:44:51.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7718627773962652941",
-      "rank": 29,
+      "rank": 30,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -920,12 +949,12 @@
         "comments": 211
       },
       "posted_at": "2026-12-13T03:38:19.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7721580106149350669",
-      "rank": 30,
+      "rank": 31,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -949,12 +978,12 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7712481991366642964",
-      "rank": 31,
+      "rank": 32,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -978,12 +1007,12 @@
         "comments": 1547
       },
       "posted_at": "2026-11-26T14:09:12.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7718619261698182414",
-      "rank": 32,
+      "rank": 33,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1007,12 +1036,12 @@
         "comments": 1652
       },
       "posted_at": "2026-12-13T03:05:13.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7717130237296807199",
-      "rank": 33,
+      "rank": 34,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1036,12 +1065,12 @@
         "comments": 219
       },
       "posted_at": "2026-12-09T02:46:48.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7717442881979485454",
-      "rank": 34,
+      "rank": 35,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1065,12 +1094,12 @@
         "comments": 598
       },
       "posted_at": "2026-12-09T23:00:20.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7721077855098080551",
-      "rank": 35,
+      "rank": 36,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1094,12 +1123,12 @@
         "comments": null
       },
       "posted_at": "2026-12-08T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7711373131264445729",
-      "rank": 36,
+      "rank": 37,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1123,12 +1152,12 @@
         "comments": 4443
       },
       "posted_at": "2026-11-23T14:25:56.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7721577569136430350",
-      "rank": 37,
+      "rank": 38,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1152,12 +1181,12 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7719593008529722638",
-      "rank": 38,
+      "rank": 39,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1181,12 +1210,41 @@
         "comments": null
       },
       "posted_at": "2026-11-27T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "source": "Virlo"
+    },
+    {
+      "id": "tiktok:7721540994738539809",
+      "rank": 40,
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "format": "TikTok",
+      "video_id": "7721540994738539809",
+      "creator": "@alphamotivation0",
+      "creator_handle": "alphamotivation0",
+      "category": "Lifestyle",
+      "title": "Fitness — trending this week",
+      "description": null,
+      "url": "https://www.tiktok.com/@alphamotivation0/video/7721540994738539809",
+      "embed_url": "https://www.tiktok.com/player/v1/7721540994738539809?autoplay=1&music_info=1&description=1",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40alphamotivation0%2Fvideo%2F7721540994738539809",
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721540994738539809.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjE1NDA5OTQ3Mzg1Mzk4MDk",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 123895,
+        "likes": null,
+        "comments": null
+      },
+      "posted_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7719899399840615702",
-      "rank": 39,
+      "rank": 41,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1210,41 +1268,12 @@
         "comments": 31
       },
       "posted_at": "2026-12-16T13:52:34.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
-      "source": "Revid"
-    },
-    {
-      "id": "tiktok:7717786815037558037",
-      "rank": 40,
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "format": "TikTok",
-      "video_id": "7717786815037558037",
-      "creator": "@keepyallplug",
-      "creator_handle": "keepyallplug",
-      "category": "Entertainment",
-      "title": "#kaicenat #avengers #marvel #spiderman #fyp",
-      "description": "Streamer reaction video featuring Kai Cenat watching a Marvel movie scene where Tony Stark meets Peter Parker and Aunt May in Captain America: Civil War. The visual style is an indoor tripod-mounted reaction setup with an excited, person-focused mood as the creator responds enthu",
-      "url": "https://www.tiktok.com/@keepyallplug/video/7717786815037558037",
-      "embed_url": "https://www.tiktok.com/player/v1/7717786815037558037?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40keepyallplug%2Fvideo%2F7717786815037558037",
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7717786815037558037.png",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTc3ODY4MTUwMzc1NTgwMzc",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 430400,
-        "likes": 42900,
-        "comments": 221
-      },
-      "posted_at": "2026-12-10T21:14:46.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7713806481761570079",
-      "rank": 41,
+      "rank": 42,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1268,99 +1297,12 @@
         "comments": 726
       },
       "posted_at": "2026-11-30T03:49:03.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
-      "source": "Revid"
-    },
-    {
-      "id": "tiktok:7716941870990937357",
-      "rank": 42,
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "format": "TikTok",
-      "video_id": "7716941870990937357",
-      "creator": "@hunterrootmusic",
-      "creator_handle": "hunterrootmusic",
-      "category": "Sports",
-      "title": "I keep gunning and running just racin' to the grave #country #countrymusic #originalmusic #originalsong #foryoupage",
-      "description": "A person-focused outdoor video shot on a tripod with a sad mood, featuring a lip sync to an original country music song about meeting the devil in the Wichita woods and running toward the grave.",
-      "url": "https://www.tiktok.com/@hunterrootmusic/video/7716941870990937357",
-      "embed_url": "https://www.tiktok.com/player/v1/7716941870990937357?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40hunterrootmusic%2Fvideo%2F7716941870990937357",
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7716941870990937357.png",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTY5NDE4NzA5OTA5MzczNTc",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 540600,
-        "likes": 56300,
-        "comments": 860
-      },
-      "posted_at": "2026-12-08T14:36:23.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
-      "source": "Revid"
-    },
-    {
-      "id": "tiktok:7717405200683732237",
-      "rank": 43,
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "format": "TikTok",
-      "video_id": "7717405200683732237",
-      "creator": "@houseofhighlights",
-      "creator_handle": "houseofhighlights",
-      "category": "Sports",
-      "title": "MBAPPE PASSES MESSI 🏆🌟 Watch live on @Paramount+ #mbappe #realmadrid #championsleague #soccer #futbol",
-      "description": "Kylian Mbappé dazzles on the pitch during a Champions League match, soloing past defenders and scoring against Arsenal while commentators celebrate his brilliance. The outdoor footage uses steady cam tracking to capture his movement with an excited, storytelling mood.",
-      "url": "https://www.tiktok.com/@houseofhighlights/video/7717405200683732237",
-      "embed_url": "https://www.tiktok.com/player/v1/7717405200683732237?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40houseofhighlights%2Fvideo%2F7717405200683732237",
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7717405200683732237.png",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTc0MDUyMDA2ODM3MzIyMzc",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 451800,
-        "likes": 61000,
-        "comments": 547
-      },
-      "posted_at": "2026-12-09T20:33:50.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
-      "source": "Revid"
-    },
-    {
-      "id": "tiktok:7715691869241462023",
-      "rank": 44,
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "format": "TikTok",
-      "video_id": "7715691869241462023",
-      "creator": "@k.t.ayd",
-      "creator_handle": "k.t.ayd",
-      "category": "Comedy",
-      "title": "#Meme #MemeCut #CapCut",
-      "description": "An outdoor comedy meme featuring an animal-focused perspective shot with handheld camera movement, highlighting a humorous animal scenario edited with CapCut effects.",
-      "url": "https://www.tiktok.com/@k.t.ayd/video/7715691869241462023",
-      "embed_url": "https://www.tiktok.com/player/v1/7715691869241462023?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40k.t.ayd%2Fvideo%2F7715691869241462023",
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7715691869241462023.png",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTU2OTE4NjkyNDE0NjIwMjM",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 809500,
-        "likes": 110400,
-        "comments": 1157
-      },
-      "posted_at": "2026-12-05T05:45:20.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Revid"
     },
     {
       "id": "instagram:DhMdp6Bz2OI",
-      "rank": 45,
+      "rank": 43,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -1384,36 +1326,94 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
-      "id": "instagram:DhK4a2Ax7wq",
-      "rank": 46,
+      "id": "instagram:DhNKpOVIxoX",
+      "rank": 44,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
-      "video_id": "DhK4a2Ax7wq",
-      "creator": "@rajeevkugan",
-      "creator_handle": "rajeevkugan",
+      "video_id": "DhNKpOVIxoX",
+      "creator": "@avgraw",
+      "creator_handle": "avgraw",
       "category": "Trends",
-      "title": "In this town everybody goes out partying except me",
-      "description": "Lip-sync to the 'Huss Huss Huss' audio about not going to parties, then perform a specific dance involving pointing at your chest, waving hands by your head, and stepping side-to-side.",
-      "url": "https://www.instagram.com/reel/DhK4a2Ax7wq/",
-      "embed_url": "https://www.instagram.com/reel/DhK4a2Ax7wq/embed/",
+      "title": "Lifestyle — trending this week",
+      "description": null,
+      "url": "https://www.instagram.com/reel/DhNKpOVIxoX/",
+      "embed_url": "https://www.instagram.com/reel/DhNKpOVIxoX/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhK4a2Ax7wq.jpg",
-        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoSzRhMkF4N3dx",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhNKpOVIxoX.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoTktwT1ZJeG9Y",
         "aspect_ratio": "9:16"
       },
       "metrics": {
-        "views": 2830191,
+        "views": 80247,
+        "likes": null,
+        "comments": null
+      },
+      "posted_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "source": "Virlo"
+    },
+    {
+      "id": "instagram:DhNT7rWK6zi",
+      "rank": 45,
+      "platform": "instagram",
+      "platform_label": "Instagram",
+      "format": "Reel",
+      "video_id": "DhNT7rWK6zi",
+      "creator": "@coupleverse25",
+      "creator_handle": "coupleverse25",
+      "category": "Trends",
+      "title": "In this town everybody goes out partying except me",
+      "description": "Lip-sync to the 'Huss Huss Huss' audio about not going to parties, then perform a specific dance involving pointing at your chest, waving hands by your head, and stepping side-to-side.",
+      "url": "https://www.instagram.com/reel/DhNT7rWK6zi/",
+      "embed_url": "https://www.instagram.com/reel/DhNT7rWK6zi/embed/",
+      "oembed_url": null,
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhNT7rWK6zi.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoTlQ3cldLNnpp",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 2439937,
         "likes": null,
         "comments": null
       },
       "posted_at": "2026-11-20T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "source": "Virlo"
+    },
+    {
+      "id": "instagram:DhNir4qBURJ",
+      "rank": 46,
+      "platform": "instagram",
+      "platform_label": "Instagram",
+      "format": "Reel",
+      "video_id": "DhNir4qBURJ",
+      "creator": "@llc_leftlanecommander",
+      "creator_handle": "llc_leftlanecommander",
+      "category": "Trends",
+      "title": "Cars — trending this week",
+      "description": null,
+      "url": "https://www.instagram.com/reel/DhNir4qBURJ/",
+      "embed_url": "https://www.instagram.com/reel/DhNir4qBURJ/embed/",
+      "oembed_url": null,
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhNir4qBURJ.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoTmlyNHFCVVJK",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 20512,
+        "likes": null,
+        "comments": null
+      },
+      "posted_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
@@ -1442,7 +1442,7 @@
         "comments": null
       },
       "posted_at": "2026-11-11T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     },
     {
@@ -1471,7 +1471,7 @@
         "comments": null
       },
       "posted_at": "2026-11-20T00:00:00.000Z",
-      "fetched_at": "2026-12-21T18:41:20.348Z",
+      "fetched_at": "2026-12-21T21:41:34.232Z",
       "source": "Virlo"
     }
   ]

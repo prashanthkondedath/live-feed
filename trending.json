@@ -1,9 +1,9 @@
 {
   "schema": "trending/v1",
-  "generated_at": "2026-12-21T00:41:23Z",
+  "generated_at": "2026-12-21T03:41:34Z",
   "edition_date": "2026-12-20",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-21T00:41:20.978Z",
+  "edition_as_of": "2026-12-21T03:41:30.326Z",
   "video_count": 48,
   "platform_counts": {
     "instagram": 13,
@@ -12,9 +12,9 @@
   "refresh": {
     "cadence": "every 3 hours",
     "interval_hours": 3,
-    "last_attempted_at": "2026-12-21T00:41:08.186Z",
-    "last_success_at": "2026-12-21T00:41:20.978Z",
-    "next_scheduled_at": "2026-12-21T03:40:55Z",
+    "last_attempted_at": "2026-12-21T03:41:14.341Z",
+    "last_success_at": "2026-12-21T03:41:30.326Z",
+    "next_scheduled_at": "2026-12-21T06:40:55Z",
     "error": null
   },
   "ranking": {
@@ -40,11 +40,11 @@
       "video_count": 5
     },
     {
-      "name": "Food",
-      "video_count": 4
+      "name": "Tech",
+      "video_count": 5
     },
     {
-      "name": "Tech",
+      "name": "Food",
       "video_count": 4
     },
     {
@@ -56,11 +56,11 @@
       "video_count": 3
     },
     {
-      "name": "Sports",
-      "video_count": 3
+      "name": "Fashion",
+      "video_count": 2
     },
     {
-      "name": "Fashion",
+      "name": "Sports",
       "video_count": 2
     },
     {
@@ -108,7 +108,7 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -137,7 +137,7 @@
         "comments": null
       },
       "posted_at": "2026-12-15T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -166,7 +166,7 @@
         "comments": null
       },
       "posted_at": "2026-12-18T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -195,7 +195,7 @@
         "comments": null
       },
       "posted_at": "2026-12-15T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -224,7 +224,7 @@
         "comments": null
       },
       "posted_at": "2026-12-15T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -253,7 +253,7 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -282,7 +282,7 @@
         "comments": null
       },
       "posted_at": "2026-12-15T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -301,8 +301,8 @@
       "embed_url": "https://www.instagram.com/reel/DhDuDVAznRT/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": null,
-        "dashboard_path": null,
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhDuDVAznRT.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoRHVEVkF6blJU",
         "aspect_ratio": "9:16"
       },
       "metrics": {
@@ -311,7 +311,7 @@
         "comments": null
       },
       "posted_at": "2026-12-17T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -340,7 +340,7 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -369,7 +369,7 @@
         "comments": null
       },
       "posted_at": "2026-12-16T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -398,7 +398,7 @@
         "comments": null
       },
       "posted_at": "2026-12-16T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -427,7 +427,7 @@
         "comments": 812
       },
       "posted_at": "2026-12-09T18:36:28.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -456,7 +456,7 @@
         "comments": null
       },
       "posted_at": "2026-12-08T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -485,7 +485,7 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -514,7 +514,7 @@
         "comments": null
       },
       "posted_at": "2026-12-15T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -543,7 +543,7 @@
         "comments": null
       },
       "posted_at": "2026-12-18T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -572,7 +572,7 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -601,7 +601,7 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -630,7 +630,7 @@
         "comments": null
       },
       "posted_at": "2026-12-14T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -659,7 +659,7 @@
         "comments": null
       },
       "posted_at": "2026-12-17T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -688,7 +688,7 @@
         "comments": 361
       },
       "posted_at": "2026-12-13T21:07:41.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -717,7 +717,7 @@
         "comments": 628
       },
       "posted_at": "2026-12-12T16:22:29.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -746,36 +746,36 @@
         "comments": 1147
       },
       "posted_at": "2026-12-08T02:41:07.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
-      "id": "tiktok:7719365976080305416",
+      "id": "tiktok:7720416415135632671",
       "rank": 24,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
-      "video_id": "7719365976080305416",
-      "creator": "@youratmint",
-      "creator_handle": "youratmint",
-      "category": "Sports",
-      "title": "Last place to FIRST?! 😱🏃 Tap tap to run faster! Type your Roblox username on my LIVE and race me 🏆 #GranCarrera #roblox #interactivegame #tiktoklive #fyp",
-      "description": "Interactive Roblox racing gameplay recording showing a comeback from ninth to first place by tapping faster. The narrator encourages viewers to tap their screens, comment with their Roblox username, and join their TikTok Live to race against them.",
-      "url": "https://www.tiktok.com/@youratmint/video/7719365976080305416",
-      "embed_url": "https://www.tiktok.com/player/v1/7719365976080305416?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40youratmint%2Fvideo%2F7719365976080305416",
+      "video_id": "7720416415135632671",
+      "creator": "@usavb58",
+      "creator_handle": "usavb58",
+      "category": "Comedy",
+      "title": "#foryoupage #BalliBotMagic #RobotVibes #TechMagic #SmartBot",
+      "description": "A dramatic wildlife story unfolds in the Amazon rainforest as an eagle captures a baby monkey tangled in vines. The mother attempts a solo rescue, crosses a dangerous gorge, and temporarily fails before returning with her troop during a storm. Working together in a collective mob",
+      "url": "https://www.tiktok.com/@usavb58/video/7720416415135632671",
+      "embed_url": "https://www.tiktok.com/player/v1/7720416415135632671?autoplay=1&music_info=1&description=1",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40usavb58%2Fvideo%2F7720416415135632671",
       "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719365976080305416.png",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTkzNjU5NzYwODAzMDU0MTY",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7720416415135632671.png",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjA0MTY0MTUxMzU2MzI2NzE",
         "aspect_ratio": "9:16"
       },
       "metrics": {
-        "views": 1475173,
-        "likes": 66561,
-        "comments": 2054
+        "views": 885000,
+        "likes": 44400,
+        "comments": 447
       },
-      "posted_at": "2026-12-15T03:22:48.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "posted_at": "2026-12-17T23:18:59.000Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -804,7 +804,7 @@
         "comments": 245
       },
       "posted_at": "2026-12-12T01:44:12.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -833,7 +833,7 @@
         "comments": null
       },
       "posted_at": "2026-12-08T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -862,7 +862,7 @@
         "comments": 1022
       },
       "posted_at": "2026-12-15T21:58:31.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -891,7 +891,7 @@
         "comments": 6679
       },
       "posted_at": "2026-11-23T23:10:55.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -920,7 +920,7 @@
         "comments": 343
       },
       "posted_at": "2026-12-12T00:40:24.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -949,7 +949,7 @@
         "comments": null
       },
       "posted_at": "2026-12-02T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -978,7 +978,7 @@
         "comments": null
       },
       "posted_at": "2026-12-02T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -1007,7 +1007,7 @@
         "comments": 1099
       },
       "posted_at": "2026-12-06T19:00:31.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1036,7 +1036,7 @@
         "comments": 754
       },
       "posted_at": "2026-12-05T22:25:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1065,7 +1065,7 @@
         "comments": 411
       },
       "posted_at": "2026-12-10T15:15:28.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1094,7 +1094,7 @@
         "comments": null
       },
       "posted_at": "2026-12-05T00:00:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Virlo"
     },
     {
@@ -1123,7 +1123,7 @@
         "comments": 125
       },
       "posted_at": "2026-12-12T23:50:59.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1152,7 +1152,7 @@
         "comments": 369
       },
       "posted_at": "2026-12-11T07:27:58.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1181,7 +1181,7 @@
         "comments": 3719
       },
       "posted_at": "2026-12-14T15:53:37.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1210,7 +1210,7 @@
         "comments": 570
       },
       "posted_at": "2026-12-06T01:24:31.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1239,7 +1239,7 @@
         "comments": 1260
       },
       "posted_at": "2026-12-11T02:02:01.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1268,7 +1268,7 @@
         "comments": 17
       },
       "posted_at": "2026-12-16T18:44:51.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1297,7 +1297,7 @@
         "comments": 211
       },
       "posted_at": "2026-12-13T03:38:19.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1326,7 +1326,7 @@
         "comments": 1547
       },
       "posted_at": "2026-11-26T14:09:12.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1355,7 +1355,7 @@
         "comments": 1652
       },
       "posted_at": "2026-12-13T03:05:13.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1384,7 +1384,7 @@
         "comments": 219
       },
       "posted_at": "2026-12-09T02:46:48.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
@@ -1413,41 +1413,12 @@
         "comments": 598
       },
       "posted_at": "2026-12-09T23:00:20.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
-      "source": "Revid"
-    },
-    {
-      "id": "tiktok:7717981143458467103",
-      "rank": 47,
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "format": "TikTok",
-      "video_id": "7717981143458467103",
-      "creator": "@reuters",
-      "creator_handle": "reuters",
-      "category": "Comedy",
-      "title": "Punch the baby snow monkey, whose cuddling of a stuffed orangutan captured hearts around the world, has died, a zoo near Tokyo where he lived said. The Japanese macaque had become an international sensation this year, spawning memes and even winning over the White House with his charm and sad backst",
-      "description": "Punch, a beloved baby Japanese macaque famous for cuddling a stuffed orangutan, has passed away at a zoo near Tokyo. The snow monkey became an international sensation with a widespread internet following and viral recognition. The presentation features outdoor animal-focused hand",
-      "url": "https://www.tiktok.com/@reuters/video/7717981143458467103",
-      "embed_url": "https://www.tiktok.com/player/v1/7717981143458467103?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40reuters%2Fvideo%2F7717981143458467103",
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7717981143458467103.png",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTc5ODExNDM0NTg0NjcxMDM",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 453300,
-        "likes": 38400,
-        "comments": 1124
-      },
-      "posted_at": "2026-12-11T09:49:00.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7711373131264445729",
-      "rank": 48,
+      "rank": 47,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1471,7 +1442,36 @@
         "comments": 4443
       },
       "posted_at": "2026-11-23T14:25:56.000Z",
-      "fetched_at": "2026-12-21T00:41:09.479Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
+      "source": "Revid"
+    },
+    {
+      "id": "tiktok:7719899399840615702",
+      "rank": 48,
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "format": "TikTok",
+      "video_id": "7719899399840615702",
+      "creator": "@lumo_wallet",
+      "creator_handle": "lumo_wallet",
+      "category": "Tech",
+      "title": "Take control over your crypto today! One Wallet. Endless Possibilities 💜#creatorsearchinsights #fypシ #lumowallet #Lumo #noncustodial",
+      "description": "Discussion highlighting the importance of using a non-custodial wallet to maintain full control over cryptocurrency assets. The speaker introduces Lumo Wallet, detailing features such as low-fee crypto swaps, staking options, Lumo Markets, and a dedicated debit card for spending.",
+      "url": "https://www.tiktok.com/@lumo_wallet/video/7719899399840615702",
+      "embed_url": "https://www.tiktok.com/player/v1/7719899399840615702?autoplay=1&music_info=1&description=1",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40lumo_wallet%2Fvideo%2F7719899399840615702",
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719899399840615702.png",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTk4OTkzOTk4NDA2MTU3MDI",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 209500,
+        "likes": 14700,
+        "comments": 31
+      },
+      "posted_at": "2026-12-16T13:52:34.000Z",
+      "fetched_at": "2026-12-21T03:41:15.470Z",
       "source": "Revid"
     }
   ]

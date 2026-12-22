@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-22T15:42:40.974Z",
+  "generated_at": "2026-12-22T18:43:39.861Z",
   "edition_date": "2026-12-22",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-22T15:42:37.004Z",
+  "edition_as_of": "2026-12-22T18:43:28.266Z",
   "story_count": 36,
-  "lead_story_id": "top-1-u-s-restrictions-on-a-i-chips-draw",
+  "lead_story_id": "top-1-u-s-ramps-up-planning-for-possible-strikes",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-sixth-man-jailed-for-sexual-abuse-of-joanne",
-        "top-3-former-trump-aide-says-vance-has-no-shot",
-        "top-4-what-s-the-most-unusual-christmas-gift-you",
-        "top-5-as-famine-looms-people-in-south-sudan-are",
-        "top-6-burnham-says-men-and-boys-need-to-call"
+        "top-2-police-seek-seventh-suspect-in-joanne-young-case",
+        "top-3-huang-says-he-s-100-percent-back-as",
+        "top-4-yellowstone-creator-taylor-sheridan-says-hollywood-pushes-an",
+        "top-5-cdc-releases-a-measles-response-plan-but-it",
+        "top-6-hegseth-summoned-to-testify-before-senate-panel-in"
       ]
     },
     {
@@ -68,11 +68,11 @@
       "story_count": 6,
       "story_ids": [
         "us-1-democrats-vow-to-block-reported-sale-of-american",
-        "us-2-in-the-redistricting-fight-republicans-and-democrats-play",
-        "us-3-el-sayed-pitches-trump-branded-medicare-for-all",
-        "us-4-boston-college-suspends-men-s-hockey-team-after",
-        "us-5-top-democrat-says-a-us-invasion-of-cuba",
-        "us-6-power-plant-tied-to-musk-may-violate-air"
+        "us-2-outgoing-sen-joni-ernst-wants-dan-sullivan-to",
+        "us-3-democrats-vow-to-stop-sale-of-red-cross",
+        "us-4-top-democrat-says-a-us-invasion-of-cuba",
+        "us-5-trump-task-force-says-tools-already-in-place",
+        "us-6-newsom-s-opposition-to-death-penalty-and-life"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-serbia-factory-blast-death-toll-rises-to-20",
-        "world-2-pro-israel-leader-says-eisenkot-constrained-on-iran",
-        "world-3-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
-        "world-4-us-congress-passes-ai-chip-export-restrictions-after",
-        "world-5-trump-to-host-israeli-prime-minister-gadi-eisenkot",
-        "world-6-judges-to-deliver-verdict-in-trial-over-maradona"
+        "world-1-russia-and-ukraine-step-up-attacks-on-bridges",
+        "world-2-cannes-mayor-david-lisnard-compared-to-milei-rises",
+        "world-3-judges-to-deliver-verdict-in-trial-over-maradona",
+        "world-4-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
+        "world-5-pro-israel-leader-says-eisenkot-constrained-on-iran",
+        "world-6-serbia-factory-blast-death-toll-rises-to-20"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-man-utd-target-watkins-has-no-interest-in",
-        "sports-2-predicting-when-joe-root-might-break-sachin-tendulkar",
-        "sports-3-seven-things-solak-thinks-purdy-is-the-mvp",
-        "sports-4-newcastle-centre-hutchison-retires-aged-28",
-        "sports-5-ranking-all-32-nfl-teams-and-picking-offseason",
-        "sports-6-manchester-city-appeal-hearing-concludes"
+        "sports-1-four-years-after-winter-world-cup-in-qatar",
+        "sports-2-kerr-to-rejoin-chelsea-just-six-months-after",
+        "sports-3-the-26-best-last-second-college-football-endings",
+        "sports-4-brook-to-come-out-of-retirement-to-face",
+        "sports-5-miami-has-stayed-calm-in-the-clutch-all",
+        "sports-6-kevin-durant-s-attorney-criticizes-nike-decision-to"
       ]
     },
     {
@@ -107,10 +107,10 @@
       "story_count": 6,
       "story_ids": [
         "tech-1-major-xbox-outage-stops-some-gamers-from-logging",
-        "tech-2-congress-no-longer-reaffirming-support-for-nasa-s",
+        "tech-2-congress-passes-export-controls-that-could-affect-trump",
         "tech-3-nvidia-s-political-problems-complicate-a-drive-to",
         "tech-4-ftc-sues-roblox-and-ceo-david-baszucki-over",
-        "tech-5-smart-glasses-are-part-of-wider-debate-over",
+        "tech-5-congress-no-longer-reaffirming-support-for-nasa-s",
         "tech-6-nvidia-s-jensen-huang-tells-employees-i-let"
       ]
     },
@@ -119,24 +119,150 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-americans-spent-more-while-holiday-shopping-despite-economic",
+        "business-1-brian-roberts-is-selling-his-stake-in-owner",
         "business-2-farmers-criticise-supermarkets-festive-1p-vegetable-sales",
         "business-3-xbox-outage-leaves-players-locked-out-of-gta",
-        "business-4-from-falling-wages-to-mega-i-p-o",
-        "business-5-china-eu-push-back-on-new-us-chip",
-        "business-6-uk-government-borrows-less-than-expected-in-november"
+        "business-4-u-s-retail-sales-rose-during-holiday-shopping",
+        "business-5-us-congress-passes-ai-chip-export-restrictions-after",
+        "business-6-early-holiday-sales-up-5-percent-amid-affordability"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-u-s-restrictions-on-a-i-chips-draw",
+      "id": "top-1-u-s-ramps-up-planning-for-possible-strikes",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "U.S. restrictions on A.I. chips draw backlash from China, Europe and Japan",
-      "summary": "U.S. restrictions on A.I. chips have drawn backlash from China, Europe and Japan. The legislation, awaiting President Trump's approval, would make it harder for countries to buy advanced American technology.",
+      "headline": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+      "summary": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and increasing surveillance flights. Officials are weighing possible attacks on targets including Cuba's drone fleet as planning for possible strikes on Cuba increases.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Guantánamo Bay, Cuba",
+      "location": {
+        "name": "Guantánamo Bay, Cuba",
+        "latitude": 19.91579,
+        "longitude": -75.14385,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+      "published_at": "2026-12-22T17:45:24.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X.jpg",
+        "alt": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "top-2-police-seek-seventh-suspect-in-joanne-young-case",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 1,
+      "role": "card",
+      "headline": "Police seek seventh suspect in Joanne Young case",
+      "summary": "Police are still trying to identify a seventh suspect in the abuse of Joanne Young, 49, who was drugged, raped and advertised for sex online by her then husband. Philip Young, 50, invited strangers into their Swindon home to assault her for more than a decade and was jailed for life on Monday, with a minimum term of 25 years. Five other men were also jailed, most recently Mohammed Hassan, 38, of Swindon, for eight years. Mr Justice Saini said police should have improved access to online platforms used in the case.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Swindon, United Kingdom",
+      "location": {
+        "name": "Swindon, England",
+        "latitude": 51.55797,
+        "longitude": -1.78116,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T18:03:44.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/38da/live/d85f3800-fe25-11f1-8a12-ff4890b186c7.jpg",
+        "alt": "Police seek seventh suspect in Joanne Young case",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "top-3-huang-says-he-s-100-percent-back-as",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "Huang says he's '100 percent' back as Nvidia CEO",
+      "summary": "Nvidia CEO Jensen Huang confirmed he was “100 percent” back as head of the company after his temporary resignation in November over his extramarital affair with an accused Chinese intelligence asset and his firm’s alleged involvement in a scheme to divert sensitive AI chips to China.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Santa Clara, California, United States",
+      "location": {
+        "name": "Santa Clara, California",
+        "latitude": 37.35411,
+        "longitude": -121.95524,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://thehill.com/policy/technology/6297669-huang-discusses-ai-chip-scandal/",
+      "published_at": "2026-12-22T18:11:47.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen_120326gn46_w.jpg?w=900",
+        "alt": "Huang says he's '100 percent' back as Nvidia CEO",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-4-yellowstone-creator-taylor-sheridan-says-hollywood-pushes-an",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "‘Yellowstone’ creator Taylor Sheridan criticizes Hollywood's approach to social views",
+      "summary": "“Yellowstone” creator Taylor Sheridan said on Monday's “Shawn Ryan Show” podcast that Hollywood pushes an agenda and believes it is special. He described a collective feeling in Hollywood that social views must be infused into work, said Hollywood feels a need to tell the world what to believe, and criticized the approach as a business model. He said views should be presented without forcing agreement, adding that challenging him is acceptable but telling him how to think is not.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Hollywood, Los Angeles, California, United States",
+      "location": {
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.foxnews.com/media/taylor-sheridan-says-hollywood-pushes-agenda-thinks-theyre-so-special",
+      "published_at": "2026-12-22T18:26:48.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/taylor-sheridan-stagecoach-festival-1.jpg?ve=1&tl=1",
+        "alt": "‘Yellowstone’ Creator Taylor Sheridan Says Hollywood Pushes an Agenda",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "top-5-cdc-releases-a-measles-response-plan-but-it",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "CDC releases a measles-response plan, but it's short on specifics",
+      "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "Atlanta, Georgia, United States",
+      "location": {
+        "name": "Atlanta, Georgia",
+        "latitude": 33.749,
+        "longitude": -84.388,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+      "published_at": "2026-12-22T17:51:18.000Z",
+      "image": null
+    },
+    {
+      "id": "top-6-hegseth-summoned-to-testify-before-senate-panel-in",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "Hegseth Summoned to Testify Before Senate Panel in January",
+      "summary": "Hegseth has been summoned to testify before a Senate panel in January. Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -147,138 +273,12 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-      "published_at": "2026-12-22T11:34:54.000Z",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html",
+      "published_at": "2026-12-22T14:47:00.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
-        "alt": "U.S. restrictions on A.I. chips draw backlash from China, Europe and Japan",
+        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-hegseth-testify-cklw/22dc-hegseth-testify-cklw-mediumSquareAt3X.jpg",
+        "alt": "Hegseth Summoned to Testify Before Senate Panel in January",
         "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-2-sixth-man-jailed-for-sexual-abuse-of-joanne",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 1,
-      "role": "card",
-      "headline": "Sixth man jailed for sexual abuse of Joanne Young",
-      "summary": "Mohammed Hassan, 38, of Swindon, has been jailed for eight years at Winchester Crown Court after previously being found guilty of one count of sexual assault by touching. He was one of the men who attacked Joanne Young after she was drugged, raped and advertised to strangers online by her husband Philip Young. Philip Young was jailed for life with a minimum term of 25 years on Monday. Four other men received prison sentences of between nine and 14 years.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Winchester",
-      "location": {
-        "name": "Winchester",
-        "latitude": 39.18566,
-        "longitude": -78.16333,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T14:15:43.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e045/live/499ea0e0-fdfa-11f1-857b-116d6e26972c.jpg",
-        "alt": "Sixth man jailed for sexual abuse of Joanne Young",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "top-3-former-trump-aide-says-vance-has-no-shot",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "Former Trump aide says Vance has 'no shot at the presidency'",
-      "summary": "Sarah Matthews, a former Trump White House deputy press secretary, predicted Monday that Vice President JD Vance has 'no shot' at winning the White House. Speaking on MS NOW, Matthews said Vance would never become president and could not separate himself from what she described as the administration's failures. She also said 'Groypers' were rejecting him and described him as not a charismatic candidate.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://thehill.com/homenews/campaign/6296925-sarah-matthews-vance-white-house/",
-      "published_at": "2026-12-22T15:20:59.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Sarah-Matthews-JD-Vance-122126.png?w=900",
-        "alt": "Former Trump aide says Vance has 'no shot at the presidency'",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "top-4-what-s-the-most-unusual-christmas-gift-you",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "What's the most unusual Christmas gift you've ever received?",
-      "summary": "Readers are invited this holiday season to share the most unusual or surprising Christmas gift they have ever received. The prompt asks them to join a chat below to describe it.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.foxnews.com/lifestyle/weigh-in-whats-most-unusual-christmas-gift-youve-ever-received",
-      "published_at": "2026-12-22T15:28:47.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/get-what-you-really-wanted-gifts-to-treat-yourself-this-holiday.jpg?ve=1&tl=1",
-        "alt": "What's the most unusual Christmas gift you've ever received?",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-5-as-famine-looms-people-in-south-sudan-are",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "As famine looms, people in South Sudan are losing hope",
-      "summary": "In Kapoeta, South Sudan, a severe hunger crisis is unfolding as the health system nears collapse. Escalating conflict and displacement, deep cuts to humanitarian aid, and an exceptional drought exacerbated by this year's El Niño have made food and healthcare increasingly difficult to obtain. In a hospital, toddler Lotede Lotor lay motionless beside his mother, too weak to raise his head or cry.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Kapoeta, South Sudan",
-      "location": {
-        "name": "Kapoeta, South Sudan",
-        "latitude": 4.77222,
-        "longitude": 33.59139,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-      "published_at": "2026-12-22T14:43:21.000Z",
-      "image": null
-    },
-    {
-      "id": "top-6-burnham-says-men-and-boys-need-to-call",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "Burnham says men and boys need to call out abuse after Joanne Young case",
-      "summary": "Prime Minister Andy Burnham urged men and boys to speak out after Joanne Young was drugged and abused by her husband. Philip Young, who drugged and raped his then-wife and brought strangers home to assault her, was jailed for life, with a minimum term of 25 years, on Monday. Four other men were jailed on Monday, and Mohammed Hassan received eight years at Winchester Crown Court on Tuesday. Rape Crisis warned such cases are significantly more common than previously thought.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Winchester",
-      "location": {
-        "name": "Winchester",
-        "latitude": 39.18566,
-        "longitude": -78.16333,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T15:40:31.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e74d/live/d254d580-fde1-11f1-b2ba-512104b4ad08.png",
-        "alt": "Burnham says men and boys need to call out abuse after Joanne Young case",
-        "credit": "BBC News"
       }
     },
     {
@@ -300,7 +300,7 @@
         "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T12:42:34.000Z",
+      "published_at": "2026-12-22T18:41:08.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
         "alt": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
@@ -308,39 +308,13 @@
       }
     },
     {
-      "id": "us-2-in-the-redistricting-fight-republicans-and-democrats-play",
+      "id": "us-2-outgoing-sen-joni-ernst-wants-dan-sullivan-to",
       "category": "us",
       "category_label": "US",
       "rank": 1,
       "role": "card",
-      "headline": "In the redistricting fight, Republicans and Democrats play a game of chicken",
-      "summary": "Democrats are debating whether to use their new power to try to ban partisan gerrymandering or to press their advantage in redistricting. Republicans and Democrats are each waiting to see who makes the first move.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.nytimes.com/2026/12/22/us/politics/redistricting-democrats-republicans-cold-war.html",
-      "published_at": "2026-12-22T15:09:26.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/00pol-gerrymandering-01-vqwt/00pol-gerrymandering-01-vqwt-mediumSquareAt3X.jpg",
-        "alt": "In the redistricting fight, Republicans and Democrats play a game of chicken",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-el-sayed-pitches-trump-branded-medicare-for-all",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "El-Sayed pitches Trump-branded Medicare for All with gold card bearing president's name",
-      "summary": "Senator-elect Abdul El-Sayed, a Michigan Democrat, is continuing to urge President Donald Trump to support Medicare for All. In a Monday post on X, El-Sayed said Trump could achieve guaranteed health care where earlier presidents had not, and suggested Americans would show a gold card bearing Trump's name at the doctor or dentist. El-Sayed defeated Trump-backed former Representative Mike Rogers last month in Michigan's U.S. Senate race.",
+      "headline": "Outgoing Sen. Joni Ernst wants Dan Sullivan to replace Pete Hegseth as War Secretary",
+      "summary": "Outgoing Sen. Joni Ernst of Iowa said she wants outgoing Sen. Dan Sullivan of Alaska to replace Pete Hegseth as War Secretary. Ernst, who did not seek re-election this year, told Semafor that Hegseth's leadership is a \"poor reflection now on the president\" and that Sullivan has more military experience than Hegseth. Sullivan lost his re-election bid to former Rep. Mary Peltola. Ernst said Sullivan is not campaigning for the post, but that she is doing so on his behalf.",
       "source": "Fox News",
       "lean": "right",
       "location_name": "Washington, D.C., United States",
@@ -351,48 +325,48 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.foxnews.com/politics/el-sayed-keeps-pitching-trump-branded-medicare-all-gold-card-bearing-presidents-name-imagine",
-      "published_at": "2026-12-22T13:02:36.000Z",
+      "url": "https://www.foxnews.com/politics/outgoing-gop-senator-joni-ernst-wants-defeated-republican-colleague-replace-hegseth-war-secretary",
+      "published_at": "2026-12-22T18:25:41.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/abdul-el-sayed-november-11-2026-1.png?ve=1&tl=1",
-        "alt": "El-Sayed pitches Trump-branded Medicare for All with gold card bearing president's name",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/joni-ernst-pete-hegseth-1.png?ve=1&tl=1",
+        "alt": "Outgoing Sen. Joni Ernst wants Dan Sullivan to replace Pete Hegseth as War Secretary",
         "credit": "Fox News"
       }
     },
     {
-      "id": "us-4-boston-college-suspends-men-s-hockey-team-after",
+      "id": "us-3-democrats-vow-to-stop-sale-of-red-cross",
       "category": "us",
       "category_label": "US",
-      "rank": 3,
+      "rank": 2,
       "role": "card",
-      "headline": "Boston College suspends men's hockey team after hazing investigation",
-      "summary": "Boston College announced on Monday that it has suspended its men's hockey team after investigating hazing by members. All team members will be barred from playing for two weeks, from Dec. 26 through Jan. 9, 2027, will miss a home game against Stonehill College, and the team will be on probation for the rest of the year afterward. The college said it is committed to a campus environment free from hazing and will hold students accountable when they fail to meet its standards and expectations.",
+      "headline": "Democrats vow to stop sale of Red Cross headquarters to Trump library foundation",
+      "summary": "Democrats criticized efforts by the Trump administration to sell the Washington-based Red Cross headquarters to President Donald Trump's library foundation for $25 million. They promised to investigate the reported deal when they take control of Congress next month. Democrats accused the administration of \"self-dealing\" and \"theft\" in connection with the proposed sale, which was reported Monday night.",
       "source": "Washington Examiner",
       "lean": "lean-right",
-      "location_name": "Boston, Massachusetts, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Boston, Massachusetts",
-        "latitude": 42.3601,
-        "longitude": -71.0589,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
-        "basis": "organization"
+        "basis": "event"
       },
-      "url": "https://www.washingtonexaminer.com/policy/education/4842417/boston-college-suspends-mens-hockey-program-hazing/",
-      "published_at": "2026-12-22T15:31:59.000Z",
+      "url": "https://www.washingtonexaminer.com/news/house/4842719/democrats-vow-stop-sale-red-cross-headquarters-trump-library-foundation/",
+      "published_at": "2026-12-22T18:38:58.000Z",
       "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/10/students-college-campus.jpg?w=1024",
-        "alt": "Boston College suspends men's hockey team after hazing investigation",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26356573228343.jpg?w=1024",
+        "alt": "Democrats vow to stop sale of Red Cross headquarters to Trump library foundation",
         "credit": "Washington Examiner"
       }
     },
     {
-      "id": "us-5-top-democrat-says-a-us-invasion-of-cuba",
+      "id": "us-4-top-democrat-says-a-us-invasion-of-cuba",
       "category": "us",
       "category_label": "US",
-      "rank": 4,
+      "rank": 3,
       "role": "card",
-      "headline": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-      "summary": "Democrat Jack Reed, incoming chairman of the Senate Armed Services Committee, warned that US military action in Cuba could lead to a prolonged occupation at steep cost to American taxpayers. Reed, who takes over the committee next month, called any operation by President Donald Trump \"an invitation to disaster\". Trump has repeatedly raised the prospect of action on the island, 90 miles (145km) south of Florida. Democrats will control both chambers of Congress on 3 January.",
+      "headline": "Democrat Jack Reed warns against US military action in Cuba",
+      "summary": "Democrat Jack Reed, incoming chairman of the Senate Armed Services Committee, warned that US military action in Cuba could lead to a prolonged occupation at steep cost to American taxpayers. Reed, who takes over the committee next month, said any operation ordered by President Donald Trump could have serious consequences. Trump has repeatedly raised the prospect of action on the island, 90 miles (145km) south of Florida. Democrats will control both chambers of Congress on 3 January.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Cuba",
@@ -412,88 +386,140 @@
       }
     },
     {
-      "id": "us-6-power-plant-tied-to-musk-may-violate-air",
+      "id": "us-5-trump-task-force-says-tools-already-in-place",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Trump task force says tools already in place to protect against AI threats",
+      "summary": "The Trump administration said in a new memo that federal laws already exist to manage the potential risks around artificial intelligence. The 19-page memo, released Tuesday by President Trump's Super Intelligence (SI) Force, said the government should vigorously enforce existing criminal, civil and regulatory rules. It laid out the task force's vision for addressing those risks.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://thehill.com/policy/technology/6297227-trump-si-force-ai-memo/",
+      "published_at": "2026-12-22T18:06:17.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26272737968359-e1791312447616.jpg?w=900",
+        "alt": "Trump task force says tools already in place to protect against AI threats",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "us-6-newsom-s-opposition-to-death-penalty-and-life",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says",
-      "summary": "Greg Casar, a Democratic congressman in Austin, said a power plant tied to Musk may violate air pollution rules. He accused the state agency of pushing ahead with projects that could power data centers.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Austin, Texas, United States",
+      "headline": "Newsom's opposition to death penalty and life without parole questioned",
+      "summary": "California Governor Gavin Newsom opposes the death penalty and said, when announcing he would void it in the state, that the offenders would die in prison. The move would change the sentences of 548 people on California's death row from execution to life imprisonment. The commentary questions that assurance, arguing that Newsom's other commutations show a willingness to allow some people convicted of murder eventually to be released and that he also opposes life without parole.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "California, United States",
       "location": {
-        "name": "Austin, Texas",
-        "latitude": 30.26715,
-        "longitude": -97.74306,
-        "precision": "city",
-        "basis": "institution"
+        "name": "California, United States",
+        "latitude": 37.2,
+        "longitude": -119.61,
+        "precision": "region",
+        "basis": "affected"
       },
-      "url": "https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html",
-      "published_at": "2026-12-22T15:07:29.000Z",
+      "url": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4842674/gavin-newsom-life-without-parole-murderers/",
+      "published_at": "2026-12-22T18:23:54.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22nat-tx-musk-project-whft/22nat-tx-musk-project-whft-mediumSquareAt3X.jpg",
-        "alt": "Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says",
-        "credit": "The New York Times"
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26321644471687.jpg?w=1024",
+        "alt": "Newsom's opposition to death penalty and life without parole questioned",
+        "credit": "Washington Examiner"
       }
     },
     {
-      "id": "world-1-serbia-factory-blast-death-toll-rises-to-20",
+      "id": "world-1-russia-and-ukraine-step-up-attacks-on-bridges",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "Serbia factory blast death toll rises to 20 as Russia denies involvement",
-      "summary": "Twenty people are now known to have died in a blast at the Prva Iskra munitions factory in Barič earlier this month, Serbia's acting interior minister Ivica Dačić said. One more person died in hospital and three others were confirmed as victims, in addition to 16 previously identified, while more than 1,700 people were injured. Serbian authorities have not ruled out sabotage at the site south-west of Belgrade. Russia denied a US report of involvement, with Kremlin spokesperson Dmitry Peskov categorically rejecting the accusations.",
+      "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "summary": "Russia and Ukraine have stepped up bridge attacks ahead of the first of three 48-hour ceasefires starting Wednesday night. Traffic was suspended on a bridge connecting Russian-occupied mainland Ukraine to Crimea after 10 drones struck it, said Vladimir Saldo, the local Moscow-installed governor. Repeated missile strikes on the Kerch bridge have already partly cut links to Crimea, and Zaporizhzhia authorities warned travel on that city's bridges could become impossible. Ukraine also said it successfully launched a new domestically produced ballistic missile.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Barič, Serbia",
+      "location_name": "Crimea",
       "location": {
-        "name": "Barič, Serbia",
-        "latitude": 44.6507,
-        "longitude": 20.25941,
-        "precision": "city",
+        "name": "Crimea",
+        "latitude": 45.3,
+        "longitude": 34.4,
+        "precision": "region",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T12:57:35.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T15:18:27.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
-        "alt": "Serbia factory blast death toll rises to 20 as Russia denies involvement",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+        "alt": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-2-pro-israel-leader-says-eisenkot-constrained-on-iran",
+      "id": "world-2-cannes-mayor-david-lisnard-compared-to-milei-rises",
       "category": "world",
       "category_label": "International",
       "rank": 1,
       "role": "card",
-      "headline": "Pro-Israel leader says Eisenkot constrained on Iran by reliance on Arab parties",
-      "summary": "Morton Klein, national president of the Zionist Organization of America, said Israeli Prime Minister Gadi Eisenkot's reliance on Arab parties limits his ability to act on Iran. Klein spoke ahead of Eisenkot's meeting Tuesday with President Donald Trump at Mar-a-Lago, and said Eisenkot and Defense Minister Avigdor Lieberman face constraints. He said Arab parties have veto power over Eisenkot, Lieberman and Lapid, making it difficult to maneuver.",
+      "headline": "Cannes mayor David Lisnard, compared to Milei, rises in race to succeed Macron",
+      "summary": "Cannes Mayor David Lisnard, leader of Nouvelle Énergie, is seeking to succeed term-limited French President Emmanuel Macron in next year's presidential election. Compared by some to Argentina's President Javier Milei, Lisnard has pledged to cut spending by about $86 billion and reduce public-sector jobs by 450,000. He drew thousands of supporters to his first major campaign rally outside Lyon on December 13. Polls have placed him as high as second in some scenarios, challenging Marine Le Pen and Jean-Luc Mélenchon.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Palm Beach, Florida, United States",
+      "location_name": "Lyon, France",
       "location": {
-        "name": "Palm Beach, Florida",
-        "latitude": 26.82339,
-        "longitude": -80.13865,
+        "name": "Lyon, France",
+        "latitude": 45.74906,
+        "longitude": 4.84789,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says",
-      "published_at": "2026-12-22T13:43:13.000Z",
+      "url": "https://www.foxnews.com/world/conservative-french-mayor-likened-milei-shakes-up-race-succeed-macron",
+      "published_at": "2026-12-22T16:19:35.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/gadi-eisenkot-knesset-jerusalem-1.jpg?ve=1&tl=1",
-        "alt": "Pro-Israel leader says Eisenkot constrained on Iran by reliance on Arab parties",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/lisnard-milei-split-2.jpg?ve=1&tl=1",
+        "alt": "Cannes mayor David Lisnard, compared to Milei, rises in race to succeed Macron",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-3-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
+      "id": "world-3-judges-to-deliver-verdict-in-trial-over-maradona",
       "category": "world",
       "category_label": "International",
       "rank": 2,
+      "role": "card",
+      "headline": "Judges to deliver verdict in trial over Maradona's death",
+      "summary": "A court in Argentina is due to deliver its verdict on Tuesday in the retrial over Diego Maradona's death in 2020. Six members of his medical team are accused of failing to provide proper care while he recovered at home from minor brain surgery, which they deny. If found guilty, they could face prison sentences of between four and 12 years. The first trial collapsed in 2025 after one of three judges breached judicial rules by allowing filming in court for a documentary.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Argentina",
+      "location": {
+        "name": "Argentina",
+        "latitude": -38.4161,
+        "longitude": -63.6167,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T17:58:06.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+        "alt": "Judges to deliver verdict in trial over Maradona's death",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-4-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
+      "category": "world",
+      "category_label": "International",
+      "rank": 3,
       "role": "card",
       "headline": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
       "summary": "Thousands of Ethiopian refugees who fled fighting have been told to leave schools where they are sheltering in northern Kenya. They have been told to return home or move to other camps, while many fear a resurgence of violence. The Kenyan government intends to prepare the school facilities for classes resuming in January. Stanley Kamande, county commissioner for Marsabit, said at a briefing in Moyale last week that refugees had been given 10 days to return home to allow renovations.",
@@ -516,39 +542,13 @@
       }
     },
     {
-      "id": "world-4-us-congress-passes-ai-chip-export-restrictions-after",
-      "category": "world",
-      "category_label": "International",
-      "rank": 3,
-      "role": "card",
-      "headline": "US Congress passes AI chip export restrictions after concerns over diversion to China",
-      "summary": "The U.S. Congress has passed legislation imposing controls on countries building equipment with American-made AI chips and requiring firms to track semiconductors to prevent smuggling to restricted nations. The House passed it on Monday in a 331-0 vote. Lawmakers have been concerned about maintaining the U.S. edge over China in chip technology and whether advanced chips were illegally diverted there. It followed Nvidia CEO Jensen Huang's revelation of an affair with a businesswoman suspected of being a Chinese spy.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T14:38:28.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-        "alt": "US Congress passes AI chip export restrictions after concerns over diversion to China",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-5-trump-to-host-israeli-prime-minister-gadi-eisenkot",
+      "id": "world-5-pro-israel-leader-says-eisenkot-constrained-on-iran",
       "category": "world",
       "category_label": "International",
       "rank": 4,
       "role": "card",
-      "headline": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, with Iran strategy on agenda",
-      "summary": "President Donald Trump is hosting new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday for their first face-to-face meeting. Talks are expected to focus on the future of the campaign against Iran, regional peace agreements and the U.S.-Israel strategic partnership, with Eisenkot seeking clarity on Iran strategy, the U.S. blockade and joint military action. Eisenkot replaced Benjamin Netanyahu less than two weeks ago. According to a regional source familiar with preparations, his immediate priority is establishing personal trust with Trump.",
+      "headline": "Pro-Israel leader says Eisenkot constrained on Iran by reliance on Arab parties",
+      "summary": "Morton Klein, national president of the Zionist Organization of America, said Israeli Prime Minister Gadi Eisenkot's reliance on Arab parties limits his ability to act on Iran. Klein spoke ahead of Eisenkot's meeting Tuesday with President Donald Trump at Mar-a-Lago, and said Eisenkot and Defense Minister Avigdor Lieberman face constraints. He said Arab parties have veto power over Eisenkot, Lieberman and Lapid, making it difficult to maneuver.",
       "source": "Fox News",
       "lean": "right",
       "location_name": "Palm Beach, Florida, United States",
@@ -559,187 +559,183 @@
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
-      "published_at": "2026-12-22T11:00:22.000Z",
+      "url": "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says",
+      "published_at": "2026-12-22T13:43:13.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/eisenkot-trump-talks-split.jpg?ve=1&tl=1",
-        "alt": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, with Iran strategy on agenda",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/gadi-eisenkot-knesset-jerusalem-1.jpg?ve=1&tl=1",
+        "alt": "Pro-Israel leader says Eisenkot constrained on Iran by reliance on Arab parties",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-6-judges-to-deliver-verdict-in-trial-over-maradona",
+      "id": "world-6-serbia-factory-blast-death-toll-rises-to-20",
       "category": "world",
       "category_label": "International",
       "rank": 5,
       "role": "card",
-      "headline": "Judges to deliver verdict in trial over Maradona's death",
-      "summary": "A court in Argentina is due to deliver its verdict on Tuesday in the retrial over Diego Maradona's death in 2020. Six members of his medical team are accused of failing to provide proper care while he recovered at home from minor brain surgery, which they deny. If found guilty, they could face prison sentences of between four and 12 years. The first trial collapsed in 2025 after one of three judges breached judicial rules by allowing filming in court for a documentary.",
+      "headline": "Serbia factory blast death toll rises to 20 as Russia denies involvement",
+      "summary": "Twenty people are now known to have died in a blast at the Prva Iskra munitions factory in Barič earlier this month, Serbia's acting interior minister Ivica Dačić said. One more person died in hospital and three others were confirmed as victims, in addition to 16 previously identified, while more than 1,700 people were injured. Serbian authorities have not ruled out sabotage at the site south-west of Belgrade. Russia denied a US report of involvement, with Kremlin spokesperson Dmitry Peskov categorically rejecting the accusations.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Argentina",
+      "location_name": "Barič, Serbia",
       "location": {
-        "name": "Argentina",
-        "latitude": -38.4161,
-        "longitude": -63.6167,
-        "precision": "country",
+        "name": "Barič, Serbia",
+        "latitude": 44.6507,
+        "longitude": 20.25941,
+        "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T15:23:32.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T12:57:35.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-        "alt": "Judges to deliver verdict in trial over Maradona's death",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+        "alt": "Serbia factory blast death toll rises to 20 as Russia denies involvement",
         "credit": "BBC News"
       }
     },
     {
-      "id": "sports-1-man-utd-target-watkins-has-no-interest-in",
+      "id": "sports-1-four-years-after-winter-world-cup-in-qatar",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Man Utd target Watkins has 'no interest' in Premier League return",
-      "summary": "Former Aston Villa striker Ollie Watkins says he has no interest in returning to the Premier League, despite links with Manchester United and Tottenham in January. The 30-year-old England forward joined Saudi Arabian club Al-Hilal in the summer, said he is happy there, and has scored 11 league goals this season for the top-of-the-table side. United are bottom of the Premier League, while Tottenham have scored 17 goals, the joint third-worst tally in the top flight.",
+      "headline": "Four years after winter World Cup in Qatar, questions over Saudi Arabia in 2034",
+      "summary": "Four years after Qatar hosted the 2022 World Cup in November and December, attention is turning to what a tournament in Saudi Arabia in 2034 could be like. Qatar had won hosting rights in 2010 with no mention of moving from summer, but oppressive heat led to the switch. Fans in the UK watched in pubs or at home, European football reshaped its calendar, and concerns were raised about player welfare. A winter tournament is again a possibility.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Riyadh, Saudi Arabia",
+      "location_name": "Saudi Arabia",
       "location": {
-        "name": "Riyadh, Saudi Arabia",
-        "latitude": 24.68773,
-        "longitude": 46.72185,
-        "precision": "city",
-        "basis": "organization"
+        "name": "Saudi Arabia",
+        "latitude": 23.8859,
+        "longitude": 45.0792,
+        "precision": "country",
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T10:12:36.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T15:33:06.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
-        "alt": "Man Utd target Watkins has 'no interest' in Premier League return",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg",
+        "alt": "Four years after winter World Cup in Qatar, questions over Saudi Arabia in 2034",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-predicting-when-joe-root-might-break-sachin-tendulkar",
+      "id": "sports-2-kerr-to-rejoin-chelsea-just-six-months-after",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Predicting when Joe Root might break Sachin Tendulkar's Test run-scoring record",
-      "summary": "Joe Root's 148 not out in Johannesburg brought the England captain closer to Sachin Tendulkar's Test run-scoring record. Root, who turns 36 next week, needs another 1,477 runs to pass the India player's total of 15,921. With two more Tests against South Africa, the Ashes and a trip to India ahead, continuing at his career rate would see him pass the record in 18 Tests.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Johannesburg, South Africa",
-      "location": {
-        "name": "Johannesburg, South Africa",
-        "latitude": -26.2041,
-        "longitude": 28.0473,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T07:53:04.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b152/live/bbb81120-fd41-11f1-857b-116d6e26972c.png",
-        "alt": "Predicting when Joe Root might break Sachin Tendulkar's Test run-scoring record",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-3-seven-things-solak-thinks-purdy-is-the-mvp",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "Seven things Solak thinks: Purdy is the MVP and the Broncos are (kind of) magic",
-      "summary": "Solak previews NFL Week 16 with seven thoughts, including Brock Purdy's MVP case, the Broncos' late-game success, Mike McCarthy's latest mistake and the race for the No. 1 pick. He highlights the Friday Christmas Day games: Packers at Bears, Bills at Broncos and Rams at Seahawks. Those matchups affect the NFC North and playoff standings, the AFC's top seed and NFC wild-card positioning, respectively.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.espn.com/nfl/story/_/id/50849837/week-16-seven-things-solak-thinks-mvp-purdy-broncos-steelers",
-      "published_at": "2026-12-22T15:20:01.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-4-newcastle-centre-hutchison-retires-aged-28",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 3,
-      "role": "card",
-      "headline": "Newcastle centre Hutchison retires aged 28",
-      "summary": "Newcastle Red Bulls centre Cameron Hutchison has retired from rugby union with immediate effect at age 28 because of a serious shoulder injury. He joined Newcastle from Edinburgh in 2023, initially left in summer 2025, and signed a new one-year deal in April for the 2026-27 season. Hutchison made one appearance this season, in October's 47-14 European Challenge Cup defeat by Scarlets, after struggling with injuries at Kingston Park.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Newcastle upon Tyne, England, United Kingdom",
-      "location": {
-        "name": "Newcastle upon Tyne, England",
-        "latitude": 54.97328,
-        "longitude": -1.61396,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T12:38:44.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0865/live/b1595be0-fdfe-11f1-b16b-6d56b4275ee4.jpg",
-        "alt": "Newcastle centre Hutchison retires aged 28",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-5-ranking-all-32-nfl-teams-and-picking-offseason",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "Ranking all 32 NFL teams and picking offseason wish lists",
-      "summary": "A 1-32 ranking of NFL teams heading into Week 16 identifies each team's offseason priority. Reporters chose each No. 1 wish-list item, including extensions before the 2027 season, positions to strengthen through free agency or trades, and teams seeking a top-five pick in April's draft. The Vikings fell two spots after their three-game streak ended Sunday night against the Lions. Detroit had seven defenders record at least a half-sack, tying its most in a game since 1982, according to ESPN Research.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.espn.com/nfl/story/_/id/50850166/nfl-power-rankings-week-16-offseason-signings-trades-draft",
-      "published_at": "2026-12-22T15:20:00.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-6-manchester-city-appeal-hearing-concludes",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "Manchester City appeal hearing concludes",
-      "summary": "Manchester City's appeal concluded on Monday after six days of legal proceedings at the International Dispute Resolution Centre in London. Led by Lord Pannick KC, the club argued that an independent panel made mistakes in finding it guilty of 114 of 115 charges related to breaches of Premier League financial rules and non-compliance. The club has continually said the judgement contained material errors of law, principle and fact and is unsafe.",
+      "headline": "Kerr to rejoin Chelsea just six months after leaving",
+      "summary": "Chelsea have re-signed Australia striker Sam Kerr from Gotham FC on a three-and-a-half-year deal for an undisclosed fee, six months after she left the club. The 33-year-old is Chelsea's joint-record scorer with 116 goals, alongside Fran Kirby, and will rejoin when the transfer window opens in January. She left at the end of last season after six and a half years. Sonia Bompastor's side are four points clear in the Women's Super League and into the Women's Champions League quarter-finals.",
       "source": "BBC Sport",
       "lean": "center",
       "location_name": "London, United Kingdom",
       "location": {
-        "name": "London",
+        "name": "London, United Kingdom",
         "latitude": 51.5074,
         "longitude": -0.1278,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T10:39:11.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T16:30:02.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
-        "alt": "Manchester City appeal hearing concludes",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
+        "alt": "Kerr to rejoin Chelsea just six months after leaving",
         "credit": "BBC Sport"
       }
+    },
+    {
+      "id": "sports-3-the-26-best-last-second-college-football-endings",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
+      "headline": "The 26 best last-second college football endings since 2000",
+      "summary": "The article selects the 26 best last-second college football endings since 2000, presented as a review of close finishes in 2026. Its introduction reflects on clocks, calendars and the understanding of time, citing Albert Einstein's description of the difference between past, present and future as a 'persistent illusion.'",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.espn.com/college-football/story/_/id/50809694/top-last-second-dramatic-endings",
+      "published_at": "2026-12-22T17:24:43.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-4-brook-to-come-out-of-retirement-to-face",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
+      "role": "card",
+      "headline": "Brook to come out of retirement to face Eubank in Manchester",
+      "summary": "Former world champion Kell Brook will come out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March. Broadcaster DAZN confirmed the fight in a post on X on Tuesday. Brook, 40, retired in May 2022, three months after a sixth-round victory over Amir Khan. Eubank, 37, last fought in November 2025, when he lost a rematch with Conor Benn by unanimous decision.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "Manchester, United Kingdom",
+      "location": {
+        "name": "Manchester",
+        "latitude": 53.4808,
+        "longitude": -2.2426,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T16:37:29.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/efb0/live/dd9bcfd0-fb1f-11f1-bded-df1e127ae3b6.png",
+        "alt": "Brook to come out of retirement to face Eubank in Manchester",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-5-miami-has-stayed-calm-in-the-clutch-all",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 4,
+      "role": "card",
+      "headline": "Miami has stayed calm in the clutch all season",
+      "summary": "Miami beat Texas Tech in a first-round College Football Playoff game on Saturday night in Miami Gardens, in what was described as the latest of its close victories this season. Miami alternated between periods of limited yardage and effective drives, and between stopping Texas Tech's offense and allowing it to advance. Miami also appeared to return a fumble for a score after Marquise Lightfoot sacked Thomas Castellanos and forced the ball out, before it was determined Miami did not have possession.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Miami Gardens, Florida, United States",
+      "location": {
+        "name": "Miami Gardens, Florida",
+        "latitude": 25.94204,
+        "longitude": -80.2456,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.espn.com/college-football/story/_/id/50849319/miami-hurricanes-first-round-clutch-cfp",
+      "published_at": "2026-12-22T17:24:43.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-6-kevin-durant-s-attorney-criticizes-nike-decision-to",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 5,
+      "role": "card",
+      "headline": "Kevin Durant's attorney criticizes Nike decision to end lifetime deal",
+      "summary": "An attorney for Houston Rockets star Kevin Durant criticized Nike on Tuesday, one day after the company ended its lifetime deal with him. Nike announced Monday that it was ending its 20-year partnership with Durant, who confirmed the decision was over his investment in Futures League, a new circuit competing directly with Nike's youth basketball programs. Attorney Alex Spiro described the move as \"improperly terminating a legend\" and noted Nike's falling stock price, which he said was down 80 percent.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Houston, Texas, United States",
+      "location": {
+        "name": "Houston, Texas",
+        "latitude": 29.7604,
+        "longitude": -95.3698,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.espn.com/nba/story/_/id/50859478/kevin-durant-attorney-rips-nike-improper-termination",
+      "published_at": "2026-12-22T17:56:58.000Z",
+      "image": null
     },
     {
       "id": "tech-1-major-xbox-outage-stops-some-gamers-from-logging",
@@ -760,7 +756,7 @@
         "basis": "organization"
       },
       "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T15:01:38.000Z",
+      "published_at": "2026-12-22T17:21:29.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
         "alt": "Major Xbox outage stops some gamers from logging in and playing games",
@@ -768,13 +764,13 @@
       }
     },
     {
-      "id": "tech-2-congress-no-longer-reaffirming-support-for-nasa-s",
+      "id": "tech-2-congress-passes-export-controls-that-could-affect-trump",
       "category": "tech",
       "category_label": "Tech",
       "rank": 1,
       "role": "card",
-      "headline": "Congress no longer reaffirming support for NASA's Space Launch System rocket",
-      "summary": "Congress is no longer reaffirming its support for NASA's Space Launch System rocket, after more than a decade of consistent backing for the program. Support for the rocket was reinforced by lobbying from Boeing and Northrop Grumman and by claims that it created good-paying jobs in every state. Congress periodically passes NASA reauthorization legislation setting priorities for the agency, often with support from members of both political parties.",
+      "headline": "Congress passes export controls that could affect Trump's trade truce with China",
+      "summary": "Congress this week unanimously passed a package of AI chip export controls, with the House voting 331 to 0 on Monday to pass three laws combined into one bill. Senate sponsor Jim Banks described it as the strongest package of export controls of all time, while China called it coercion. The measures could affect a trade truce under which Washington would refrain from new technology restrictions in exchange for Beijing keeping critical minerals flowing to the United States.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -785,11 +781,11 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "published_at": "2026-12-22T15:22:25.000Z",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "published_at": "2026-12-22T17:20:26.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
-        "alt": "Congress no longer reaffirming support for NASA's Space Launch System rocket",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
+        "alt": "Congress passes export controls that could affect Trump's trade truce with China",
         "credit": "Ars Technica"
       }
     },
@@ -799,8 +795,8 @@
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-      "summary": "Nvidia’s political problems are complicating a drive to make A.I. a commodity. The company’s clout in Silicon Valley and Washington had supported the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "headline": "Nvidia faces political scrutiny as it promotes wider AI use",
+      "summary": "Nvidia is facing political scrutiny as it promotes making AI technology more widely available as a commodity. The company has influence in Silicon Valley and Washington, where debate continues over alternatives to technology developed by OpenAI and Anthropic.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Santa Clara, California, United States",
@@ -826,7 +822,7 @@
       "rank": 3,
       "role": "card",
       "headline": "FTC sues Roblox and CEO David Baszucki over child safety claims",
-      "summary": "The U.S. Federal Trade Commission is suing Roblox and chief executive David Baszucki, alleging deliberate design choices prioritized revenue and user interaction over child safety. The partially redacted complaint, filed in a Utah federal court, says Roblox made empty promises about child protection, amid claims children were exposed to explicit or harmful content. Roblox said it disagrees with what it called flawed claims, citing certification under an FTC-approved children's privacy programme and early adoption of real age checks.",
+      "summary": "The U.S. Federal Trade Commission is suing Roblox and chief executive David Baszucki, alleging deliberate design choices prioritized revenue and user interaction over child safety. The partially redacted complaint, filed in a Utah federal court, alleges Roblox did not meet its stated child-protection commitments, amid claims children were exposed to explicit or harmful content. Roblox said it disagrees with the allegations, citing certification under an FTC-approved children's privacy programme and early adoption of real age checks.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Utah, United States",
@@ -846,28 +842,28 @@
       }
     },
     {
-      "id": "tech-5-smart-glasses-are-part-of-wider-debate-over",
+      "id": "tech-5-congress-no-longer-reaffirming-support-for-nasa-s",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
       "role": "card",
-      "headline": "Smart glasses are part of wider debate over wearable recording devices",
-      "summary": "Smart glasses became a major focus of debate in 2026 as the industry grew and eye-level cameras made instant recording more widely available. The expansion has been largely led by Meta, which faced pushback over code that, if activated, would have allowed facial recognition on its Ray-Bans and over misuse of the devices by some users. Companies are now trying to make smart glasses less intrusive, but other wearable devices can also record people around them.",
+      "headline": "Congress no longer reaffirming support for NASA's Space Launch System rocket",
+      "summary": "Congress is no longer reaffirming its support for NASA's Space Launch System rocket, after more than a decade of consistent backing for the program. Support for the rocket was reinforced by lobbying from Boeing and Northrop Grumman and by claims that it created good-paying jobs in every state. Congress periodically passes NASA reauthorization legislation setting priorities for the agency, often with support from members of both political parties.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "location_name": "Menlo Park, California, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Menlo Park, California",
-        "latitude": 37.45383,
-        "longitude": -122.18219,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
-        "basis": "organization"
+        "basis": "institution"
       },
-      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "published_at": "2026-12-22T14:12:21.000Z",
+      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+      "published_at": "2026-12-22T15:22:25.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
-        "alt": "Smart glasses are part of wider debate over wearable recording devices",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
+        "alt": "Congress no longer reaffirming support for NASA's Space Launch System rocket",
         "credit": "Ars Technica"
       }
     },
@@ -878,7 +874,7 @@
       "rank": 5,
       "role": "card",
       "headline": "Nvidia's Jensen Huang Tells Employees 'I Let You Down'",
-      "summary": "Nvidia's Jensen Huang told employees \"I let you down\" in an end-of-year note. He promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+      "summary": "Nvidia CEO Jensen Huang told employees \"I let you down\" in an end-of-year note. He promised stricter oversight after disclosures involving a person suspected of links to Chinese intelligence and urged employees to maintain a lead in AI.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Santa Clara, California, United States",
@@ -898,28 +894,28 @@
       }
     },
     {
-      "id": "business-1-americans-spent-more-while-holiday-shopping-despite-economic",
+      "id": "business-1-brian-roberts-is-selling-his-stake-in-owner",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Americans Spent More While Holiday Shopping, Despite Economic Pressures",
-      "summary": "Mastercard said U.S. retail sales grew more than it expected during the holiday shopping season. Sales were up 5.7 percent from last year, despite economic pressures.",
+      "headline": "Brian Roberts is Selling His Stake in Owner of CNBC and MS NOW",
+      "summary": "The Comcast chairman is selling his shares in the cable-TV company Versant to a company controlled by Len Blavatnik, a billionaire investor who is a rising force in sports media.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "United States",
+      "location_name": "New York City, New York, United States",
       "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "affected"
+        "name": "New York City",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city",
+        "basis": "market"
       },
-      "url": "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html",
-      "published_at": "2026-12-22T13:00:05.000Z",
+      "url": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
+      "published_at": "2026-12-22T15:42:26.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-holiday-mastercard-zbwc/00biz-holiday-mastercard-zbwc-mediumSquareAt3X.jpg",
-        "alt": "Americans Spent More While Holiday Shopping, Despite Economic Pressures",
+        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-roberts-versant-bpqj/22biz-roberts-versant-bpqj-mediumSquareAt3X.jpg",
+        "alt": "Brian Roberts is Selling His Stake in Owner of CNBC and MS NOW",
         "credit": "The New York Times"
       }
     },
@@ -968,7 +964,7 @@
         "basis": "organization"
       },
       "url": "https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/",
-      "published_at": "2026-12-22T15:14:18.000Z",
+      "published_at": "2026-12-22T18:35:24.000Z",
       "image": {
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a4be50af23585.60514608-e1797951474492.jpeg?w=900",
         "alt": "Xbox outage leaves players locked out of GTA 6, other games",
@@ -976,13 +972,13 @@
       }
     },
     {
-      "id": "business-4-from-falling-wages-to-mega-i-p-o",
+      "id": "business-4-u-s-retail-sales-rose-during-holiday-shopping",
       "category": "business",
       "category_label": "Business",
       "rank": 3,
       "role": "card",
-      "headline": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
-      "summary": "Nine charts examine business and the economy in 2026, ranging from falling wages to mega-I.P.O.s. Inflation, anxiety about A.I. and record corporate profits were among the biggest forces that shaped business and the economy this year.",
+      "headline": "U.S. Retail Sales Rose During Holiday Shopping Despite Economic Pressures",
+      "summary": "Mastercard said U.S. retail sales grew more than it expected during the holiday shopping season. Sales were up 5.7 percent from last year, despite economic pressures.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "United States",
@@ -993,23 +989,23 @@
         "precision": "country",
         "basis": "country-fallback"
       },
-      "url": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html",
-      "published_at": "2026-12-22T12:36:42.000Z",
+      "url": "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html",
+      "published_at": "2026-12-22T13:00:05.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/22/business/22db-dealbook-charts-2026/22db-dealbook-charts-2026-mediumSquareAt3X.jpg",
-        "alt": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-holiday-mastercard-zbwc/00biz-holiday-mastercard-zbwc-mediumSquareAt3X.jpg",
+        "alt": "U.S. Retail Sales Rose During Holiday Shopping Despite Economic Pressures",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-5-china-eu-push-back-on-new-us-chip",
+      "id": "business-5-us-congress-passes-ai-chip-export-restrictions-after",
       "category": "business",
       "category_label": "Business",
       "rank": 4,
       "role": "card",
-      "headline": "China, EU push back on new US chip export legislation",
-      "summary": "Leaders from China and the European Union have pushed back against a package of bills passed by the U.S. House on Monday to restrict advanced chip sales to U.S. adversaries. The response marks a rare alignment following weeks of controversy over Nvidia exports, with European Council President António Costa taking issue with the Multilateral Alignment of Technology Controls on Hardware (MATCH).",
-      "source": "The Hill",
+      "headline": "US Congress passes AI chip export restrictions after concerns over diversion to China",
+      "summary": "The U.S. Congress has passed legislation imposing controls on countries building equipment with American-made AI chips and requiring firms to track semiconductors to prevent diversion to restricted nations. The House passed it on Monday in a 331-0 vote. Lawmakers have been concerned about maintaining the U.S. edge over China in chip technology and whether advanced chips were illegally diverted there. It followed Nvidia CEO Jensen Huang's revelation of an affair with a businesswoman suspected of links to Chinese intelligence.",
+      "source": "BBC News",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
       "location": {
@@ -1019,38 +1015,38 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/",
-      "published_at": "2026-12-22T14:23:53.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T14:38:28.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP22091126158255-e1797949067421.jpg?w=900",
-        "alt": "China, EU push back on new US chip export legislation",
-        "credit": "The Hill"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+        "alt": "US Congress passes AI chip export restrictions after concerns over diversion to China",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "business-6-uk-government-borrows-less-than-expected-in-november",
+      "id": "business-6-early-holiday-sales-up-5-percent-amid-affordability",
       "category": "business",
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "UK government borrows less than expected in November",
-      "summary": "Official data show the UK government borrowed £8.7 billion in November, less than in the same month last year and below forecasts by economists and the Office for Budget Responsibility. The lower figure was mainly attributed to a change in how the government accounts for student loans, while debt interest payments reached a November record of £8.1 billion. Economic growth from July to September was revised down from 0.7% to 0.6%, mainly due to declining construction activity.",
-      "source": "BBC News",
+      "headline": "Early holiday sales up 5 percent amid affordability concerns",
+      "summary": "U.S. holiday spending increased 5 percent from 2025, according to new Visa data released Tuesday. Visa Consulting and Analytics reported that U.S. retail spending from Nov. 1 through Sunday grew at double the 2.5 percent rate recorded last year. The figures came amid affordability concerns and difficult economic conditions, and Visa also reported holiday spending data for Canada, the United Kingdom, Brazil, South Africa and Chile.",
+      "source": "The Hill",
       "lean": "center",
-      "location_name": "United Kingdom",
+      "location_name": "United States",
       "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
         "precision": "country",
         "basis": "affected"
       },
-      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T10:32:49.000Z",
+      "url": "https://thehill.com/business/6297573-visa-holiday-spending-growth/",
+      "published_at": "2026-12-22T17:41:30.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
-        "alt": "UK government borrows less than expected in November",
-        "credit": "BBC News"
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP23306562644811-e1761738794408.jpg?w=900",
+        "alt": "Early holiday sales up 5 percent amid affordability concerns",
+        "credit": "The Hill"
       }
     }
   ],

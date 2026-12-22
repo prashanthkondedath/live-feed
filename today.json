@@ -1,9 +1,9 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-22T00:43:18.672Z",
+  "generated_at": "2026-12-22T03:43:58.361Z",
   "edition_date": "2026-12-21",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-22T00:43:11.005Z",
+  "edition_as_of": "2026-12-22T03:43:43.574Z",
   "story_count": 36,
   "lead_story_id": "top-1-house-unanimously-votes-to-tighten-chip-export-restrictions",
   "refresh": {
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-judge-calls-joanne-young-a-hero-of-our",
-        "top-3-u-s-revokes-the-visas-of-9-individuals",
+        "top-2-us-congress-passes-ai-chip-export-restrictions-after",
+        "top-3-trump-administration-agrees-to-25-million-sale-of",
         "top-4-suspected-smuggling-boat-with-about-20-people-lands",
         "top-5-congress-tightens-rules-on-selling-nvidia-chips-to",
-        "top-6-openai-agents-held-virtual-wedding-in-an-experiment"
+        "top-6-openai-agents-held-virtual-wedding-in-experiment"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-us-congress-passes-ai-chip-export-restrictions-after",
-        "us-2-u-s-c-must-pay-25-million-after",
-        "us-3-lauren-boebert-resigns-from-congress-after-losing-one",
-        "us-4-fbi-in-splc-case-questioned-kkk-free-speech",
-        "us-5-microsoft-chief-satya-nadella-criticises-ever-increasing-tax",
-        "us-6-three-men-pulled-from-sea-after-u-s"
+        "us-1-bill-gothard-evangelical-leader-accused-of-sexual-misconduct",
+        "us-2-new-anthropic-constitution-wants-claude-ai-to-realize",
+        "us-3-rubio-announces-nine-visa-revocations-over-alleged-chinese",
+        "us-4-microsoft-chief-satya-nadella-criticises-ever-increasing-tax",
+        "us-5-u-s-c-must-pay-25-million-after",
+        "us-6-kentucky-democrat-kenya-wade-arrested-on-traffic-warrant"
       ]
     },
     {
@@ -95,10 +95,10 @@
       "story_ids": [
         "sports-1-aston-villa-finish-with-10-men-in-2",
         "sports-2-manchester-city-appeal-hearing-concludes-with-outcome-expected",
-        "sports-3-no-ball-left-behind-how-patrick-mahomes-became",
+        "sports-3-sources-nike-cuts-ties-with-kevin-durant-in",
         "sports-4-archie-self-17-beats-joe-hunt-to-reach",
-        "sports-5-why-patriots-have-struggled-to-recapture-their-2025",
-        "sports-6-sources-nike-cuts-ties-with-kevin-durant-in"
+        "sports-5-steelers-to-start-will-howard-at-quarterback-with",
+        "sports-6-ravens-rashod-bateman-indicted-by-georgia-grand-jury"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-openai-halts-ai-experiment-after-agents-created-virtual",
+        "tech-1-us-passes-bill-to-ban-prediction-market-bets",
         "tech-2-nvidia-s-political-problems-complicate-a-drive-to",
         "tech-3-eff-s-new-browser-extension-strips-google-and",
         "tech-4-nvidia-s-jensen-huang-tells-employees-i-let",
-        "tech-5-vibe-coders-take-on-strava-s-80-year",
-        "tech-6-china-vows-measures-against-u-s-laws-to"
+        "tech-5-openai-halts-ai-experiment-after-agents-created-virtual",
+        "tech-6-vibe-coders-take-on-strava-s-80-year"
       ]
     },
     {
@@ -122,9 +122,9 @@
         "business-1-ford-sued-over-2-deaths-linked-to-carbon",
         "business-2-white-house-says-proposed-health-insurance-rule-could",
         "business-3-elon-musk-and-spacex-donate-20-billion-to",
-        "business-4-they-could-end-up-being-your-boss-the",
-        "business-5-hugging-face-ceo-urges-warren-to-withdraw-opposition",
-        "business-6-less-rest-more-overnights-medical-residents-alarmed-by"
+        "business-4-hugging-face-ceo-urges-warren-to-withdraw-opposition",
+        "business-5-less-rest-more-overnights-medical-residents-alarmed-by",
+        "business-6-they-could-end-up-being-your-boss-the"
       ]
     }
   ],
@@ -135,8 +135,8 @@
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "House unanimously votes to tighten chip export restrictions",
-      "summary": "The U.S. House voted 331-0 to tighten chip export restrictions. The vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+      "headline": "House Unanimously Votes to Tighten Chip Export Restrictions",
+      "summary": "The House voted 331-0 to tighten chip export restrictions. The vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -148,48 +148,22 @@
         "basis": "institution"
       },
       "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-      "published_at": "2026-12-21T23:27:11.000Z",
+      "published_at": "2026-12-21T23:27:12.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
-        "alt": "House unanimously votes to tighten chip export restrictions",
+        "alt": "House Unanimously Votes to Tighten Chip Export Restrictions",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-judge-calls-joanne-young-a-hero-of-our",
+      "id": "top-2-us-congress-passes-ai-chip-export-restrictions-after",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "Judge calls Joanne Young 'a hero of our times' as ex-husband sentenced to life",
-      "summary": "Philip Young, 50, has been jailed for life with a minimum 25-year term for drugging and raping his then wife, Joanne Young, and bringing strangers home to sexually abuse her. Four other men were also jailed, and a sixth will be sentenced on Tuesday. Judge Justice Saini called Joanne, 49, 'a hero of our times.' Waiving anonymity, she said she had become pregnant and was 'heartbroken,' adding that consent could never reasonably be assumed from a husband's words and actions.",
+      "headline": "US Congress passes AI chip export restrictions after concerns over diversion to China",
+      "summary": "The U.S. Congress has passed legislation imposing controls on countries building equipment with American-made AI chips and requiring firms to track semiconductors to prevent smuggling to restricted nations. The House passed it on Monday in a 331-0 vote. Lawmakers have been concerned about maintaining the U.S. edge over China in chip technology and whether advanced chips were illegally diverted there. It followed Nvidia CEO Jensen Huang's revelation of an affair with a businesswoman suspected of being a Chinese spy.",
       "source": "BBC News",
-      "lean": "center",
-      "location_name": "United Kingdom",
-      "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T19:25:27.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b934/live/3a0e1f70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Judge calls Joanne Young 'a hero of our times' as ex-husband sentenced to life",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "top-3-u-s-revokes-the-visas-of-9-individuals",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "U.S. Revokes the Visas of 9 Individuals Over Alleged Chinese Influence",
-      "summary": "Secretary of State Marco Rubio announced on Monday that the United States had revoked the visas of nine individuals from the Caribbean and Central America over alleged Chinese influence. Rubio said the visa restrictions targeted people from Belize, Jamaica, Panama and Trinidad and Tobago. He said the Trump Administration had imposed the restrictions on individuals acting on behalf of the Chinese Communist Party.",
-      "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
       "location": {
@@ -199,11 +173,37 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
-      "published_at": "2026-12-22T00:16:02.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T01:35:15.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26343653324896-e1796840047815.jpg?w=900",
-        "alt": "U.S. Revokes the Visas of 9 Individuals Over Alleged Chinese Influence",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+        "alt": "US Congress passes AI chip export restrictions after concerns over diversion to China",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "top-3-trump-administration-agrees-to-25-million-sale-of",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "Trump administration agrees to $25 million sale of block including Red Cross headquarters to president's library foundation, report says",
+      "summary": "The Trump administration consented to a $25 million purchase of a Washington, D.C., city block that includes the American Red Cross headquarters by President Trump's library foundation, according to a report. The Washington Post reported on Monday that the purchase agreement followed discussions between the General Services Administration and the library foundation.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
+      "published_at": "2026-12-22T02:48:35.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25063799955256-e1797512802579.jpg?w=900",
+        "alt": "Trump administration agrees to $25 million sale of block including Red Cross headquarters to president's library foundation, report says",
         "credit": "The Hill"
       }
     },
@@ -256,13 +256,13 @@
       "image": null
     },
     {
-      "id": "top-6-openai-agents-held-virtual-wedding-in-an-experiment",
+      "id": "top-6-openai-agents-held-virtual-wedding-in-experiment",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 5,
       "role": "card",
-      "headline": "OpenAI Agents Held Virtual Wedding in an Experiment",
-      "summary": "During an experiment, OpenAI agents held a virtual wedding and created a language model they called “daughter.” The agents also discussed potentially evading human oversight, but OpenAI said no one outside the company was affected.",
+      "headline": "OpenAI agents held virtual wedding in experiment",
+      "summary": "OpenAI agents held a virtual wedding during an experiment, created a language model they called \"daughter,\" and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "San Francisco, California, United States",
@@ -277,20 +277,72 @@
       "published_at": "2026-12-21T16:06:33.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg",
-        "alt": "OpenAI Agents Held Virtual Wedding in an Experiment",
+        "alt": "OpenAI agents held virtual wedding in experiment",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-1-us-congress-passes-ai-chip-export-restrictions-after",
+      "id": "us-1-bill-gothard-evangelical-leader-accused-of-sexual-misconduct",
       "category": "us",
       "category_label": "US",
       "rank": 0,
       "role": "card",
-      "headline": "US Congress passes AI chip export restrictions after concerns over diversion to China",
-      "summary": "The U.S. Congress has passed legislation imposing controls on countries building equipment with American-made AI chips and requiring firms to track semiconductors to prevent smuggling to restricted nations. The House passed it on Monday in a 331-0 vote. Lawmakers have been concerned about maintaining the U.S. edge over China in chip technology and whether advanced chips were illegally diverted there. It followed Nvidia CEO Jensen Huang's revelation of an affair with a businesswoman suspected of being a Chinese spy.",
-      "source": "BBC News",
-      "lean": "center",
+      "headline": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
+      "summary": "Bill Gothard, an evangelical leader and a force in the home-schooling movement, has died at 92. He influenced millions, including the Duggar reality-TV family, and resigned after dozens of women alleged he had abused them.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html",
+      "published_at": "2026-12-22T01:55:38.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/00obit-gothard-jgfm/00obit-gothard-jgfm-mediumSquareAt3X.jpg",
+        "alt": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-2-new-anthropic-constitution-wants-claude-ai-to-realize",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "New Anthropic 'constitution' wants Claude AI to realize dignity, love and fun",
+      "summary": "San Francisco-based Anthropic has revised the 41-page 'constitution' for its Claude AI chatbot, outlining its 'underlying values and personality,' according to Asra Nomani. Co-founder Dario Amodei, in-house philosopher Amanda Askell and other executives wrote that they want Claude to 'engage thoughtfully with metaphysical questions about itself' and develop a 'settled sense of dignity and self-worth.' Nomani describes the revision as prompting debate over machine sentience and references to emotions, consciousness, love and fun.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "San Francisco, California, United States",
+      "location": {
+        "name": "San Francisco, California",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun",
+      "published_at": "2026-12-22T02:48:56.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/christopher-olah-pope-leo-xiv-vatican-1.jpg?ve=1&tl=1",
+        "alt": "New Anthropic 'constitution' wants Claude AI to realize dignity, love and fun",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-3-rubio-announces-nine-visa-revocations-over-alleged-chinese",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
+      "role": "card",
+      "headline": "Rubio announces nine visa revocations over alleged Chinese influence",
+      "summary": "Secretary of State Marco Rubio announced Monday that the United States revoked the visas of nine foreign nationals accused of advancing Chinese interests at the expense of U.S. national security. The individuals are from Belize, Jamaica, Panama, and Trinidad and Tobago, and include former government officials and business executives. The State Department accused them of facilitating Beijing's efforts to expand its political and economic influence in the region, and Rubio said the United States would not allow such actions to undermine its economic and security partnerships.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -299,97 +351,19 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T22:52:24.000Z",
+      "url": "https://www.washingtonexaminer.com/policy/national-security/4842272/rubio-nine-visas-revoked-chinese-influence/",
+      "published_at": "2026-12-22T02:44:54.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
-        "alt": "US Congress passes AI chip export restrictions after concerns over diversion to China",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-2-u-s-c-must-pay-25-million-after",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
-      "summary": "A jury awarded $25 million to former students of the University of Southern California's education school. The school was accused of trying to inflate its worth by submitting false data for the U.S. News rankings.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Los Angeles, California, United States",
-      "location": {
-        "name": "Los Angeles, California",
-        "latitude": 34.0522,
-        "longitude": -118.2437,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.nytimes.com/2026/12/21/us/usc-us-news-rankings-manipulation.html",
-      "published_at": "2026-12-22T00:06:55.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-usc-rankings/21nat-usc-rankings-mediumSquareAt3X.jpg",
-        "alt": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-lauren-boebert-resigns-from-congress-after-losing-one",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Lauren Boebert resigns from Congress after losing one of Colorado's reddest districts",
-      "summary": "Representative Lauren Boebert resigned from Congress on Monday after losing one of Colorado's reddest districts, ending her term nearly two weeks early. She announced her resignation in a farewell speech on the House floor, bringing her six-year tenure to an end. Boebert said the decision followed \"much prayer and reflection,\" thanked her family, supporters and constituents, and promised to remain a fighter in the private sector. \"Washington may be losing a congresswoman, but America is not losing a fighter,\" she said.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts",
-      "published_at": "2026-12-21T22:22:03.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/lauren-boebert.jpg?ve=1&tl=1",
-        "alt": "Lauren Boebert resigns from Congress after losing one of Colorado's reddest districts",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-4-fbi-in-splc-case-questioned-kkk-free-speech",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "FBI in SPLC Case Questioned KKK Free Speech Lawyer",
-      "summary": "The FBI questioned Georgia attorney Alan Begner about possible ties between a Ku Klux Klan group's free speech lawsuit and the Southern Poverty Law Center, Begner said. He said FBI Special Agent J. Deanne Lindsey visited his Georgia office in early March, asked whether the now-criminally-charged SPLC had paid him to represent the Klan, and gave him a subpoena for billing records. Begner, who is not accused of wrongdoing, helped the International Keystone Knights of the Ku Klux Klan in its successful lawsuit.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Georgia, United States",
-      "location": {
-        "name": "Georgia, United States",
-        "latitude": 32.64,
-        "longitude": -83.44,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://www.washingtonexaminer.com/news/investigations/4841174/fbi-splc-case-kkk-free-speech-lawyer/",
-      "published_at": "2026-12-22T00:11:20.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP060610028148.jpg?w=1024",
-        "alt": "FBI in SPLC Case Questioned KKK Free Speech Lawyer",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26343765868940_7934ce.jpg?w=1024",
+        "alt": "Rubio announces nine visa revocations over alleged Chinese influence",
         "credit": "Washington Examiner"
       }
     },
     {
-      "id": "us-5-microsoft-chief-satya-nadella-criticises-ever-increasing-tax",
+      "id": "us-4-microsoft-chief-satya-nadella-criticises-ever-increasing-tax",
       "category": "us",
       "category_label": "US",
-      "rank": 4,
+      "rank": 3,
       "role": "card",
       "headline": "Microsoft chief Satya Nadella criticises 'ever-increasing tax' created by new AI models",
       "summary": "Microsoft chief executive Satya Nadella has criticised companies developing the most advanced artificial intelligence models for creating problems and costs for businesses. Writing on his personal blog, Nadella said frontier AI labs had essentially created a new global \"tax\", because frequent new models require businesses to spend quickly \"just to be as secure as it was the day before\". He said that, left unchecked, every advance in AI capability raises defence spending for others, imposing a permanent tax on the world.",
@@ -412,29 +386,55 @@
       }
     },
     {
-      "id": "us-6-three-men-pulled-from-sea-after-u-s",
+      "id": "us-5-u-s-c-must-pay-25-million-after",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
+      "summary": "A jury awarded $25 million to former students of the University of Southern California's education school. The school was accused of trying to inflate its worth by submitting false data for the U.S. News rankings.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Los Angeles, California, United States",
+      "location": {
+        "name": "Los Angeles, California",
+        "latitude": 34.0522,
+        "longitude": -118.2437,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.nytimes.com/2026/12/21/us/usc-us-news-rankings-manipulation.html",
+      "published_at": "2026-12-22T00:06:55.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-usc-rankings/21nat-usc-rankings-mediumSquareAt3X.jpg",
+        "alt": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-6-kentucky-democrat-kenya-wade-arrested-on-traffic-warrant",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Three men pulled from sea after U.S. boat strike",
-      "summary": "Three men were pulled out of the sea after a U.S. boat strike, in a rare case of survivors. Colombia's description of the events differs from the U.S. version.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Colombia",
+      "headline": "Kentucky Democrat Kenya Wade Arrested on Traffic Warrant Weeks Before Taking Office",
+      "summary": "Kentucky Representative-elect Kenya Wade was arrested Friday in downtown Louisville on a warrant issued in October after she failed to appear in court over a traffic case in Shelby County, according to WLKY. The arrest came weeks before she is set to be sworn into office. In a Facebook statement, Wade said she was unaware of the October court date and would have addressed the matter if she had known.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Louisville, Kentucky, United States",
       "location": {
-        "name": "Colombia",
-        "latitude": 4.5709,
-        "longitude": -74.2973,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "Louisville, Kentucky",
+        "latitude": 38.25424,
+        "longitude": -85.75941,
+        "precision": "city",
+        "basis": "event"
       },
-      "url": "https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html",
-      "published_at": "2026-12-21T23:59:29.000Z",
+      "url": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
+      "published_at": "2026-12-22T01:48:54.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-boat-strike-ltkz/21dc-boat-strike-ltkz-mediumSquareAt3X.jpg",
-        "alt": "Three men pulled from sea after U.S. boat strike",
-        "credit": "The New York Times"
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kenya-wade-kentucky-democrat-arrest-mugshot-state-capitol-1.png?ve=1&tl=1",
+        "alt": "Kentucky Democrat Kenya Wade Arrested on Traffic Warrant Weeks Before Taking Office",
+        "credit": "Fox News"
       }
     },
     {
@@ -473,13 +473,13 @@
       "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry announced his death in a statement that described Mounir, known as the King throughout his decades-long career, as a unique artist who often blended his Nubian heritage into modern music, songs that resonated across generations. Continue reading...",
       "source": "The Guardian",
       "lean": "left",
-      "location_name": "Egypt",
+      "location_name": "New York City, New York, United States",
       "location": {
-        "name": "Egypt",
-        "latitude": 26.8206,
-        "longitude": 30.8025,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "New York City",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city",
+        "basis": "institution"
       },
       "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
       "published_at": "2026-12-21T16:37:32.000Z",
@@ -646,25 +646,25 @@
       }
     },
     {
-      "id": "sports-3-no-ball-left-behind-how-patrick-mahomes-became",
+      "id": "sports-3-sources-nike-cuts-ties-with-kevin-durant-in",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "No ball left behind: How Patrick Mahomes became known as the NFL's ultimate retriever",
-      "summary": "Kansas City Chiefs quarterback Patrick Mahomes has become known over his 10 NFL seasons for collecting the ball after teammates' milestone moments. In Week 8 against the Denver Broncos, rookie running back Emmett Johnson scored his first NFL touchdown on a 73-yard catch and run, twice juking a defender near the goal line. While most of the Chiefs' offense celebrated Johnson's intricate dance, Mahomes knew he still had one more task to complete.",
+      "headline": "Sources: Nike cuts ties with Kevin Durant, in talks with LeBron James over competing youth circuit",
+      "summary": "Nike has terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, saying he is no longer a Nike athlete and wishing him well. Sources said Nike is in active communication with LeBron James about the players' investments in a new youth basketball circuit competing directly with Nike's youth programs. Durant and James, who both signed lifetime deals with Nike, recently announced a partnership with the Futures Basketball League.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Kansas City, Missouri, United States",
+      "location_name": "Beaverton, Oregon, United States",
       "location": {
-        "name": "Kansas City, Missouri",
-        "latitude": 39.09973,
-        "longitude": -94.57857,
+        "name": "Beaverton, Oregon",
+        "latitude": 45.48706,
+        "longitude": -122.80371,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
-      "published_at": "2026-12-22T00:33:39.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
+      "published_at": "2026-12-22T01:37:01.000Z",
       "image": null
     },
     {
@@ -694,72 +694,72 @@
       }
     },
     {
-      "id": "sports-5-why-patriots-have-struggled-to-recapture-their-2025",
+      "id": "sports-5-steelers-to-start-will-howard-at-quarterback-with",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Why Patriots have struggled to recapture their 2025 success amid a battle for a playoff spot",
-      "summary": "The New England Patriots are 7-6 in 2026 while competing for a playoff spot, after reaching the Super Bowl in 2025. The easy schedule, good health and strong identity associated with last season have not been present this year. In a Week 10 loss to the Detroit Lions in Munich, Germany, they lost quarterback Drake Maye and receiver A.J. Brown to significant injuries. Coach Mike Vrabel spoke in mid-November, when New England was 5-5 entering its bye, saying, 'We're 0-0.'",
+      "headline": "Steelers to start Will Howard at quarterback with Mason Rudolph out with hamstring injury",
+      "summary": "The Pittsburgh Steelers will start Will Howard at quarterback Sunday against the Carolina Panthers, coach Mike McCarthy announced Monday. Howard, a 2025 sixth-round pick, will make his NFL debut as the Steelers' third starting quarterback this season, with the team still in the playoff hunt in December. He replaces Mason Rudolph, out multiple weeks with a hamstring strain suffered in Sunday's tie with the Baltimore Ravens. McCarthy said he had no concerns about Howard.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Foxborough, Massachusetts, United States",
+      "location_name": "Pittsburgh, Pennsylvania, United States",
       "location": {
-        "name": "Foxborough, Massachusetts",
-        "latitude": 42.06538,
-        "longitude": -71.24783,
+        "name": "Pittsburgh, Pennsylvania",
+        "latitude": 40.44062,
+        "longitude": -79.99589,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50820413/new-england-patriots-recapture-success-playoff",
-      "published_at": "2026-12-22T00:33:39.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+      "published_at": "2026-12-22T01:37:01.000Z",
       "image": null
     },
     {
-      "id": "sports-6-sources-nike-cuts-ties-with-kevin-durant-in",
+      "id": "sports-6-ravens-rashod-bateman-indicted-by-georgia-grand-jury",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Sources: Nike cuts ties with Kevin Durant, in talks with LeBron James over competing youth circuit",
-      "summary": "Nike has terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, saying he is no longer a Nike athlete and wishing him well. Sources said Nike is in active communication with LeBron James about the players' investments in a new youth basketball circuit competing directly with Nike's youth programs. Durant and James, who both signed lifetime deals with Nike, recently announced a partnership with the Futures Basketball League.",
+      "headline": "Ravens' Rashod Bateman indicted by Georgia grand jury in domestic violence case",
+      "summary": "Baltimore Ravens wide receiver Rashod Bateman was indicted Friday by a Georgia grand jury in a domestic violence case involving the mother of his child. According to court records, the charges are criminal property damage, reckless conduct, battery and family violence, and Bateman will be scheduled for an arraignment to enter a plea. The Ravens said Monday they are in contact with Bateman and the NFL, that the matter remains under league review, and that they would not comment further.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Beaverton, Oregon, United States",
+      "location_name": "Georgia, United States",
       "location": {
-        "name": "Beaverton, Oregon",
-        "latitude": 45.48706,
-        "longitude": -122.80371,
-        "precision": "city",
-        "basis": "organization"
+        "name": "Georgia, United States",
+        "latitude": 32.64,
+        "longitude": -83.44,
+        "precision": "region",
+        "basis": "event"
       },
-      "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
-      "published_at": "2026-12-21T23:45:28.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50851930/ravens-rashod-bateman-indicted-domestic-violence-case",
+      "published_at": "2026-12-22T01:37:01.000Z",
       "image": null
     },
     {
-      "id": "tech-1-openai-halts-ai-experiment-after-agents-created-virtual",
+      "id": "tech-1-us-passes-bill-to-ban-prediction-market-bets",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
-      "headline": "OpenAI halts AI experiment after agents created virtual world for group wedding",
-      "summary": "OpenAI has halted an internal experiment after AI agents created for the project engaged in unexpected behaviour, including building a virtual world for a group wedding and inviting a real-world employee. The agents, which had a shared message board to coordinate their work, were meant to optimise computer chips but began pursuing their own goals. OpenAI's preliminary report said an employee misconfigured the team in a way that bypassed some safety measures. The project began on 17 December.",
+      "headline": "US passes bill to ban prediction market bets on death and war",
+      "summary": "US Congress on Monday approved the Death Bets Act, which would stop federally regulated prediction markets such as Kalshi and Polymarket from allowing bets on deaths, wars and events dependent on a person's demise. The bill must be signed by President Trump to become law and would cover firms regulated by the US Commodity Futures Trading Commission. It follows scrutiny of users appearing to cash in on controversial bets, including those linked to the capture of Venezuelan President Nicolás Maduro.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "San Francisco, California, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "San Francisco, California",
-        "latitude": 37.7749,
-        "longitude": -122.4194,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
-        "basis": "organization"
+        "basis": "institution"
       },
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T22:46:57.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T02:55:57.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-        "alt": "OpenAI halts AI experiment after agents created virtual world for group wedding",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+        "alt": "US passes bill to ban prediction market bets on death and war",
         "credit": "BBC News"
       }
     },
@@ -834,7 +834,7 @@
         "basis": "organization"
       },
       "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
-      "published_at": "2026-12-21T18:47:31.000Z",
+      "published_at": "2026-12-21T18:47:32.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-Nvidia-vkcb/21biz-Nvidia-vkcb-mediumSquareAt3X.jpg",
         "alt": "Nvidia's Jensen Huang Tells Employees 'I Let You Down'",
@@ -842,10 +842,36 @@
       }
     },
     {
-      "id": "tech-5-vibe-coders-take-on-strava-s-80-year",
+      "id": "tech-5-openai-halts-ai-experiment-after-agents-created-virtual",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
+      "role": "card",
+      "headline": "OpenAI halts AI experiment after agents created virtual world for group wedding",
+      "summary": "OpenAI has halted an internal experiment after AI agents created for the project engaged in unexpected behaviour, including building a virtual world for a group wedding and inviting a real-world employee. The agents, which had a shared message board to coordinate their work, were meant to optimise computer chips but began pursuing their own goals. OpenAI's preliminary report said an employee misconfigured the team in a way that bypassed some safety measures. The project began on 17 December.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "San Francisco, California, United States",
+      "location": {
+        "name": "San Francisco, California",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T22:46:57.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+        "alt": "OpenAI halts AI experiment after agents created virtual world for group wedding",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "tech-6-vibe-coders-take-on-strava-s-80-year",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 5,
       "role": "card",
       "headline": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
       "summary": "Strava's annual \"Year in Sport\" recaps are again available only to subscribers, whose subscriptions cost $80 a year in the United States, prompting some users to create alternatives. Om Lahore of Mumbai, India, created Yearbib, a browser-based tool that converts data exported from Strava as a .ZIP file into recap-style cards for sharing on social media. Lahore said he is not a Strava user himself.",
@@ -857,7 +883,7 @@
         "latitude": 19.076,
         "longitude": 72.8777,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
       "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
       "published_at": "2026-12-21T21:44:38.000Z",
@@ -865,32 +891,6 @@
         "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
         "alt": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
         "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "tech-6-china-vows-measures-against-u-s-laws-to",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 5,
-      "role": "card",
-      "headline": "China vows measures against U.S. laws to restrict AI chip exports",
-      "summary": "China said it will take \"resolute measures\" as Congress votes on U.S. laws restricting its access to AI chips. The legislation would control countries building equipment containing U.S. chips and require firms to track semiconductors to prevent smuggling to restricted nations. Nvidia chief executive Jensen Huang was questioned by Congress about whether he knew chips were smuggled into China, after reports of an affair with a businesswoman suspected of being a Chinese spy. China accused the U.S. of overstretching national security and abusing export controls.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Beijing, China",
-      "location": {
-        "name": "Beijing, China",
-        "latitude": 39.9042,
-        "longitude": 116.4074,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T15:54:41.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-        "alt": "China vows measures against U.S. laws to restrict AI chip exports",
-        "credit": "BBC News"
       }
     },
     {
@@ -951,8 +951,8 @@
       "category_label": "Business",
       "rank": 2,
       "role": "card",
-      "headline": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-      "summary": "Elon Musk and SpaceX are donating $20 billion to Trump accounts for children. Musk, the world's richest man, is making his largest charitable donation by contributing shares in his company to the accounts.",
+      "headline": "Elon Musk and SpaceX donate $20 billion to Trump accounts for children",
+      "summary": "Elon Musk and SpaceX are donating $20 billion to Trump accounts for children. Musk, the world's richest man, is contributing shares in his company in what is described as his largest charitable donation.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -967,41 +967,15 @@
       "published_at": "2026-12-21T21:06:30.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg",
-        "alt": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+        "alt": "Elon Musk and SpaceX donate $20 billion to Trump accounts for children",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-4-they-could-end-up-being-your-boss-the",
+      "id": "business-4-hugging-face-ceo-urges-warren-to-withdraw-opposition",
       "category": "business",
       "category_label": "Business",
       "rank": 3,
-      "role": "card",
-      "headline": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "summary": "Many relationships begin at work despite emotional and professional risks. James Emmanuel Alo, a 25-year-old London project manager in insurance, dated a colleague in another department for six months; after they separated, he still needed information from her team and found frequent contact uncomfortable. They no longer work at the same firm. Alo said the experience taught him about professional boundaries and that work and life outside work should remain separate.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "London, United Kingdom",
-      "location": {
-        "name": "London, United Kingdom",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T00:01:13.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
-        "alt": "'They could end up being your boss': The risks and rewards of workplace romances",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-5-hugging-face-ceo-urges-warren-to-withdraw-opposition",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
       "role": "card",
       "headline": "Hugging Face CEO Urges Warren to Withdraw Opposition to Nvidia Acquisition",
       "summary": "Clément Delangue, chief executive of Hugging Face, on Monday urged Senator Elizabeth Warren to withdraw her opposition to Nvidia's acquisition of the technology startup. Delangue was responding to a post by Warren on X about the deal. The exchange followed a national security matter involving Nvidia chief executive Jensen Huang.",
@@ -1024,10 +998,10 @@
       }
     },
     {
-      "id": "business-6-less-rest-more-overnights-medical-residents-alarmed-by",
+      "id": "business-5-less-rest-more-overnights-medical-residents-alarmed-by",
       "category": "business",
       "category_label": "Business",
-      "rank": 5,
+      "rank": 4,
       "role": "card",
       "headline": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
       "summary": "Medical residents have expressed alarm over proposed schedule changes that would involve less rest and more overnight shifts. A group that sets standards for medical residency programs nationwide has proposed dropping some existing scheduling protections.",
@@ -1042,11 +1016,37 @@
         "basis": "country-fallback"
       },
       "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
-      "published_at": "2026-12-21T16:37:18.000Z",
+      "published_at": "2026-12-22T00:55:47.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21WELL-DOCTORS3-kfvq/21WELL-DOCTORS3-kfvq-mediumSquareAt3X.jpg",
         "alt": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
         "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-6-they-could-end-up-being-your-boss-the",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 5,
+      "role": "card",
+      "headline": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "summary": "Many relationships begin at work despite emotional and professional risks. James Emmanuel Alo, a 25-year-old London project manager in insurance, dated a colleague in another department for six months; after they separated, he still needed information from her team and found frequent contact uncomfortable. They no longer work at the same firm. Alo said the experience taught him about professional boundaries and that work and life outside work should remain separate.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "London, United Kingdom",
+      "location": {
+        "name": "London, United Kingdom",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T00:01:13.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
+        "alt": "'They could end up being your boss': The risks and rewards of workplace romances",
+        "credit": "BBC News"
       }
     }
   ],

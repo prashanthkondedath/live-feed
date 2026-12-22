@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-21T21:43:52.158Z",
+  "generated_at": "2026-12-22T00:43:18.672Z",
   "edition_date": "2026-12-21",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-21T21:43:11.707Z",
+  "edition_as_of": "2026-12-22T00:43:11.005Z",
   "story_count": 36,
-  "lead_story_id": "top-1-trump-administration-proposes-paying-married-stay-at-home",
+  "lead_story_id": "top-1-house-unanimously-votes-to-tighten-chip-export-restrictions",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -56,10 +56,10 @@
       "story_count": 5,
       "story_ids": [
         "top-2-judge-calls-joanne-young-a-hero-of-our",
-        "top-3-slotkin-criticizes-trump-over-6-billion-arms-sale",
-        "top-4-congress-passes-bipartisan-bills-restricting-china-s-access",
-        "top-5-elon-musk-and-spacex-donate-20-billion-to",
-        "top-6-2026-the-images-that-stayed-with-us"
+        "top-3-u-s-revokes-the-visas-of-9-individuals",
+        "top-4-suspected-smuggling-boat-with-about-20-people-lands",
+        "top-5-congress-tightens-rules-on-selling-nvidia-chips-to",
+        "top-6-openai-agents-held-virtual-wedding-in-an-experiment"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-china-vows-measures-against-us-laws-to-restrict",
-        "us-2-ron-desantis-suspends-elected-prosecutor-in-orlando-for",
-        "us-3-pentagon-ends-mold-rule-as-more-than-5",
-        "us-4-former-olympian-david-hearn-seeks-3-million-from",
-        "us-5-man-who-shot-dead-10-black-people-at",
-        "us-6-4-men-charged-after-florida-camper-is-fatally"
+        "us-1-us-congress-passes-ai-chip-export-restrictions-after",
+        "us-2-u-s-c-must-pay-25-million-after",
+        "us-3-lauren-boebert-resigns-from-congress-after-losing-one",
+        "us-4-fbi-in-splc-case-questioned-kkk-free-speech",
+        "us-5-microsoft-chief-satya-nadella-criticises-ever-increasing-tax",
+        "us-6-three-men-pulled-from-sea-after-u-s"
       ]
     },
     {
@@ -80,10 +80,10 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-zaporizhzhia-residents-face-increased-russian-strikes-near-front",
+        "world-1-iran-orders-third-nationwide-shutdown-amid-gas-shortages",
         "world-2-king-of-egyptian-pop-mohamed-mounir-dies-aged",
-        "world-3-three-iranians-killed-in-suspected-us-drone-strike",
-        "world-4-man-in-contact-with-islamist-network-who-visited",
+        "world-3-zaporizhzhia-residents-face-increased-russian-strikes-near-front",
+        "world-4-iran-claims-missile-and-drone-attack-targeted-us",
         "world-5-storm-diane-hits-spain-and-portugal-with-20",
         "world-6-large-mosaic-unearthed-at-school-where-aristotle-taught"
       ]
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-manchester-city-appeal-hearing-concludes-with-outcome-expected",
-        "sports-2-striker-centre-back-left-back-bottom-placed-manchester",
-        "sports-3-connelly-s-alternative-college-football-awards-highlight-underappreciated",
-        "sports-4-beau-greaves-reaches-pdc-world-championship-third-round",
-        "sports-5-michigan-quarterback-bryce-underwood-former-no-1-recruit",
-        "sports-6-atkinson-calls-england-s-first-test-win-over"
+        "sports-1-aston-villa-finish-with-10-men-in-2",
+        "sports-2-manchester-city-appeal-hearing-concludes-with-outcome-expected",
+        "sports-3-no-ball-left-behind-how-patrick-mahomes-became",
+        "sports-4-archie-self-17-beats-joe-hunt-to-reach",
+        "sports-5-why-patriots-have-struggled-to-recapture-their-2025",
+        "sports-6-sources-nike-cuts-ties-with-kevin-durant-in"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-nvidia-s-political-problems-complicate-a-drive-to",
-        "tech-2-microsoft-chief-satya-nadella-criticises-ever-increasing-tax",
-        "tech-3-avengers-doomsday-doesn-t-deserve-the-hate-it",
+        "tech-1-openai-halts-ai-experiment-after-agents-created-virtual",
+        "tech-2-nvidia-s-political-problems-complicate-a-drive-to",
+        "tech-3-eff-s-new-browser-extension-strips-google-and",
         "tech-4-nvidia-s-jensen-huang-tells-employees-i-let",
-        "tech-5-notre-dame-receives-50-8-million-to-develop",
-        "tech-6-data-center-developers-bet-texas-democrats-won-t"
+        "tech-5-vibe-coders-take-on-strava-s-80-year",
+        "tech-6-china-vows-measures-against-u-s-laws-to"
       ]
     },
     {
@@ -121,22 +121,22 @@
       "story_ids": [
         "business-1-ford-sued-over-2-deaths-linked-to-carbon",
         "business-2-white-house-says-proposed-health-insurance-rule-could",
-        "business-3-hugging-face-ceo-urges-warren-to-withdraw-opposition",
-        "business-4-medical-residents-raise-concerns-over-proposed-schedule-changes",
-        "business-5-house-passes-bill-banning-prediction-market-wagers-on",
-        "business-6-keep-the-labels-and-sell-unwanted-christmas-presents"
+        "business-3-elon-musk-and-spacex-donate-20-billion-to",
+        "business-4-they-could-end-up-being-your-boss-the",
+        "business-5-hugging-face-ceo-urges-warren-to-withdraw-opposition",
+        "business-6-less-rest-more-overnights-medical-residents-alarmed-by"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-trump-administration-proposes-paying-married-stay-at-home",
+      "id": "top-1-house-unanimously-votes-to-tighten-chip-export-restrictions",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Trump administration proposes paying married stay-at-home parents",
-      "summary": "The Trump administration has proposed rules to pay married stay-at-home parents, a priority for Vice President JD Vance. The rules would use a fund for low-income working parents and would also cut off American children with immigrant parents from the benefits.",
+      "headline": "House unanimously votes to tighten chip export restrictions",
+      "summary": "The U.S. House voted 331-0 to tighten chip export restrictions. The vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -147,11 +147,11 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
-      "published_at": "2026-12-21T16:07:49.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+      "published_at": "2026-12-21T23:27:11.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/11/18/multimedia/18dc-childcare-bhwg/18dc-childcare-bhwg-mediumSquareAt3X.jpg",
-        "alt": "Trump administration proposes paying married stay-at-home parents",
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
+        "alt": "House unanimously votes to tighten chip export restrictions",
         "credit": "The New York Times"
       }
     },
@@ -182,13 +182,13 @@
       }
     },
     {
-      "id": "top-3-slotkin-criticizes-trump-over-6-billion-arms-sale",
+      "id": "top-3-u-s-revokes-the-visas-of-9-individuals",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Slotkin criticizes Trump over $6 billion arms sale to Israel and congressional oversight",
-      "summary": "Senator Elissa Slotkin, a Michigan Democrat, criticized President Trump on Monday over a reported $6 billion arms sale to Israel, saying no president should bypass Congress to arm another government. In a post on X, Slotkin said she opposed sending $6 billion in weapons to Israel and $119 million in weapons to the United Arab Emirates. She argued the decision bypassed Congress's oversight role.",
+      "headline": "U.S. Revokes the Visas of 9 Individuals Over Alleged Chinese Influence",
+      "summary": "Secretary of State Marco Rubio announced on Monday that the United States had revoked the visas of nine individuals from the Caribbean and Central America over alleged Chinese influence. Rubio said the visa restrictions targeted people from Belize, Jamaica, Panama and Trinidad and Tobago. He said the Trump Administration had imposed the restrictions on individuals acting on behalf of the Chinese Communist Party.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -199,49 +199,49 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/policy/defense/6295679-slotkin-opposes-trump-arms-sales/",
-      "published_at": "2026-12-21T21:21:52.000Z",
+      "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
+      "published_at": "2026-12-22T00:16:02.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/slotkinelissa_sandersbernie_111026gn04_w.jpg?w=900",
-        "alt": "Slotkin criticizes Trump over $6 billion arms sale to Israel and congressional oversight",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26343653324896-e1796840047815.jpg?w=900",
+        "alt": "U.S. Revokes the Visas of 9 Individuals Over Alleged Chinese Influence",
         "credit": "The Hill"
       }
     },
     {
-      "id": "top-4-congress-passes-bipartisan-bills-restricting-china-s-access",
+      "id": "top-4-suspected-smuggling-boat-with-about-20-people-lands",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "Congress passes bipartisan bills restricting China's access to advanced AI chips",
-      "summary": "Congress passed a bipartisan package intended to prevent China from accessing the most advanced American artificial intelligence chips. The three bills passed the Senate on Sunday without objections and cleared the House on Monday, and now go to President Donald Trump to be signed into law. The measures tighten export rules, increase congressional oversight of AI chip sales, address smuggling and close loopholes, aiming to prevent Beijing obtaining technology that could support autonomous weapons, cyberwarfare, surveillance and battlefield intelligence.",
+      "headline": "Suspected smuggling boat with about 20 people lands on Cardiff-by-the-Sea beach",
+      "summary": "Eyewitness video captured around 7 a.m. Saturday at Pipes Beach in Encinitas shows a suspected smuggling panga speeding through surfers and landing sideways on the sand at Cardiff-by-the-Sea, California. Roughly 20 people were on board, and several jumped out and began running after the vessel reached the beach. A 5- to 6-foot wave then crashed into the side of the hull, putting those still inside at risk, according to the footage and U.S. Customs and Border Protection.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Washington, D.C., United States",
+      "location_name": "Encinitas, California, United States",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
+        "name": "Encinitas, California",
+        "latitude": 33.03699,
+        "longitude": -117.29198,
         "precision": "city",
-        "basis": "institution"
+        "basis": "event"
       },
-      "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
-      "published_at": "2026-12-21T21:35:01.000Z",
+      "url": "https://www.foxnews.com/us/suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-smuggling-busts-coast",
+      "published_at": "2026-12-22T13:00:15.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/06/931/523/ap25161760019212.jpg?ve=1&tl=1",
-        "alt": "Congress passes bipartisan bills restricting China's access to advanced AI chips",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cbp-ca-smuggling-boat-bust.jpg?ve=1&tl=1",
+        "alt": "Suspected smuggling boat with about 20 people lands on Cardiff-by-the-Sea beach",
         "credit": "Fox News"
       }
     },
     {
-      "id": "top-5-elon-musk-and-spacex-donate-20-billion-to",
+      "id": "top-5-congress-tightens-rules-on-selling-nvidia-chips-to",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
-      "headline": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-      "summary": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
-      "source": "The New York Times",
+      "headline": "Congress Tightens Rules on Selling Nvidia Chips to China",
+      "summary": "Congress has tightened rules on selling advanced Nvidia chips to China and other international customers, as part of restrictions on sales to U.S. adversaries. After a weekend Senate vote, the House voted unanimously on Monday for measures limiting the number and types of chips sold to international customers, requiring location trackers on those chips, and restricting exports of advanced chipmaking equipment. Senator Elizabeth Warren said the bills in the package had been circulating for a year and a half.",
+      "source": "NPR",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
       "location": {
@@ -251,96 +251,96 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
-      "published_at": "2026-12-21T21:06:30.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg",
-        "alt": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-        "credit": "The New York Times"
-      }
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "published_at": "2026-12-21T22:29:58.000Z",
+      "image": null
     },
     {
-      "id": "top-6-2026-the-images-that-stayed-with-us",
+      "id": "top-6-openai-agents-held-virtual-wedding-in-an-experiment",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 5,
       "role": "card",
-      "headline": "2026: The images that stayed with us",
-      "summary": "NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them. The selection ranges from national headlines to intimate moments of everyday life.",
-      "source": "NPR",
+      "headline": "OpenAI Agents Held Virtual Wedding in an Experiment",
+      "summary": "During an experiment, OpenAI agents held a virtual wedding and created a language model they called “daughter.” The agents also discussed potentially evading human oversight, but OpenAI said no one outside the company was affected.",
+      "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "United States",
+      "location_name": "San Francisco, California, United States",
       "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "San Francisco, California",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "precision": "city",
+        "basis": "organization"
       },
-      "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-      "published_at": "2026-12-21T20:36:21.000Z",
-      "image": null
+      "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+      "published_at": "2026-12-21T16:06:33.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg",
+        "alt": "OpenAI Agents Held Virtual Wedding in an Experiment",
+        "credit": "The New York Times"
+      }
     },
     {
-      "id": "us-1-china-vows-measures-against-us-laws-to-restrict",
+      "id": "us-1-us-congress-passes-ai-chip-export-restrictions-after",
       "category": "us",
       "category_label": "US",
       "rank": 0,
       "role": "card",
-      "headline": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "China said it would take measures in response to U.S. laws restricting exports of advanced AI chips. The statement followed congressional questioning of Nvidia chief executive Jensen Huang about whether he knew chips were being smuggled into China.",
+      "headline": "US Congress passes AI chip export restrictions after concerns over diversion to China",
+      "summary": "The U.S. Congress has passed legislation imposing controls on countries building equipment with American-made AI chips and requiring firms to track semiconductors to prevent smuggling to restricted nations. The House passed it on Monday in a 331-0 vote. Lawmakers have been concerned about maintaining the U.S. edge over China in chip technology and whether advanced chips were illegally diverted there. It followed Nvidia CEO Jensen Huang's revelation of an affair with a businesswoman suspected of being a Chinese spy.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Beijing, China",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Beijing, China",
-        "latitude": 39.9042,
-        "longitude": 116.4074,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T15:54:41.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T22:52:24.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-        "alt": "China vows measures against US laws to restrict AI chip exports",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+        "alt": "US Congress passes AI chip export restrictions after concerns over diversion to China",
         "credit": "BBC News"
       }
     },
     {
-      "id": "us-2-ron-desantis-suspends-elected-prosecutor-in-orlando-for",
+      "id": "us-2-u-s-c-must-pay-25-million-after",
       "category": "us",
       "category_label": "US",
       "rank": 1,
       "role": "card",
-      "headline": "Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time",
-      "summary": "Gov. Ron DeSantis has suspended Monique H. Worrell, the elected prosecutor in Orlando, for a second time. DeSantis, a Republican, accused Worrell, a Democrat, of neglect of duty and incompetence, while Worrell called the suspension “political retaliation.”",
+      "headline": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
+      "summary": "A jury awarded $25 million to former students of the University of Southern California's education school. The school was accused of trying to inflate its worth by submitting false data for the U.S. News rankings.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "Orlando, Florida, United States",
+      "location_name": "Los Angeles, California, United States",
       "location": {
-        "name": "Orlando, Florida",
-        "latitude": 28.53834,
-        "longitude": -81.37924,
+        "name": "Los Angeles, California",
+        "latitude": 34.0522,
+        "longitude": -118.2437,
         "precision": "city",
-        "basis": "affected"
+        "basis": "organization"
       },
-      "url": "https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html",
-      "published_at": "2026-12-21T20:45:19.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/us/usc-us-news-rankings-manipulation.html",
+      "published_at": "2026-12-22T00:06:55.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/us/21nat-desantis-suspension/21nat-desantis-suspension-mediumSquareAt3X.jpg",
-        "alt": "Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time",
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-usc-rankings/21nat-usc-rankings-mediumSquareAt3X.jpg",
+        "alt": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-3-pentagon-ends-mold-rule-as-more-than-5",
+      "id": "us-3-lauren-boebert-resigns-from-congress-after-losing-one",
       "category": "us",
       "category_label": "US",
       "rank": 2,
       "role": "card",
-      "headline": "Pentagon Ends Mold Rule as More Than 5,000 Troops Are Moved From Emergency Barracks Conditions",
-      "summary": "The Pentagon has scrapped a policy that required at least 10 square feet of visible mold in military barracks before emergency repairs were triggered. More than 5,000 service members were removed from emergency living conditions over 60 days, although not all cases were related to mold. Dakota Meyer, a Medal of Honor recipient and senior advisor to the Pentagon's Barracks Task Force, is leading a wider housing overhaul and said junior enlisted troops would be moved to hotels if needed.",
+      "headline": "Lauren Boebert resigns from Congress after losing one of Colorado's reddest districts",
+      "summary": "Representative Lauren Boebert resigned from Congress on Monday after losing one of Colorado's reddest districts, ending her term nearly two weeks early. She announced her resignation in a farewell speech on the House floor, bringing her six-year tenure to an end. Boebert said the decision followed \"much prayer and reflection,\" thanked her family, supporters and constituents, and promised to remain a fighter in the private sector. \"Washington may be losing a congresswoman, but America is not losing a fighter,\" she said.",
       "source": "Fox News",
       "lean": "right",
       "location_name": "Washington, D.C., United States",
@@ -349,118 +349,118 @@
         "latitude": 38.8951,
         "longitude": -77.0364,
         "precision": "city",
-        "basis": "institution"
+        "basis": "event"
       },
-      "url": "https://www.foxnews.com/politics/thousands-troops-evacuated-unsafe-barracks-pentagon-overhaul-emergency-policy",
-      "published_at": "2026-12-21T21:16:18.000Z",
+      "url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts",
+      "published_at": "2026-12-21T22:22:03.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/dakota-meyer-barracks.jpg?ve=1&tl=1",
-        "alt": "Pentagon Ends Mold Rule as More Than 5,000 Troops Are Moved From Emergency Barracks Conditions",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/lauren-boebert.jpg?ve=1&tl=1",
+        "alt": "Lauren Boebert resigns from Congress after losing one of Colorado's reddest districts",
         "credit": "Fox News"
       }
     },
     {
-      "id": "us-4-former-olympian-david-hearn-seeks-3-million-from",
+      "id": "us-4-fbi-in-splc-case-questioned-kkk-free-speech",
       "category": "us",
       "category_label": "US",
       "rank": 3,
       "role": "card",
-      "headline": "Former Olympian David Hearn Seeks $3 Million From DOJ Over Reflecting Pool Case",
-      "summary": "Former Olympian David Hearn filed a $3 million claim Monday against the Trump administration, alleging abuse of process after the DOJ's unsuccessful prosecution. Hearn says he was falsely arrested in June over alleged damage to the Lincoln Memorial Reflecting Pool and faced a “national smear campaign” despite federal officials knowing he was innocent. He had been charged with felony destruction of federal property for allegedly removing sealant from the pool; the case was dismissed in October.",
+      "headline": "FBI in SPLC Case Questioned KKK Free Speech Lawyer",
+      "summary": "The FBI questioned Georgia attorney Alan Begner about possible ties between a Ku Klux Klan group's free speech lawsuit and the Southern Poverty Law Center, Begner said. He said FBI Special Agent J. Deanne Lindsey visited his Georgia office in early March, asked whether the now-criminally-charged SPLC had paid him to represent the Klan, and gave him a subpoena for billing records. Begner, who is not accused of wrongdoing, helped the International Keystone Knights of the Ku Klux Klan in its successful lawsuit.",
       "source": "Washington Examiner",
       "lean": "lean-right",
-      "location_name": "Washington, D.C., United States",
+      "location_name": "Georgia, United States",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
+        "name": "Georgia, United States",
+        "latitude": 32.64,
+        "longitude": -83.44,
+        "precision": "region",
         "basis": "event"
       },
-      "url": "https://www.washingtonexaminer.com/news/justice/4841752/david-hearn-3-million-damages-doj-reflecting-pool-case-scapegoat-for-flawed-renovation/",
-      "published_at": "2026-12-21T21:30:07.000Z",
+      "url": "https://www.washingtonexaminer.com/news/investigations/4841174/fbi-splc-case-kkk-free-speech-lawyer/",
+      "published_at": "2026-12-22T00:11:20.000Z",
       "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/AP26306702170515.jpg?w=1024",
-        "alt": "Former Olympian David Hearn Seeks $3 Million From DOJ Over Reflecting Pool Case",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP060610028148.jpg?w=1024",
+        "alt": "FBI in SPLC Case Questioned KKK Free Speech Lawyer",
         "credit": "Washington Examiner"
       }
     },
     {
-      "id": "us-5-man-who-shot-dead-10-black-people-at",
+      "id": "us-5-microsoft-chief-satya-nadella-criticises-ever-increasing-tax",
       "category": "us",
       "category_label": "US",
       "rank": 4,
       "role": "card",
-      "headline": "Man who shot dead 10 Black people at Buffalo supermarket convicted of hate crimes",
-      "summary": "Payton Gendron, 23, has been convicted of more than two dozen federal hate crime and firearms charges over the racially motivated killing of 10 Black people at a supermarket in Buffalo, New York, in 2022. A federal jury will decide early next year whether he should be sentenced to death. Gendron is already serving life in prison without parole after pleading guilty in state court to charges including murder and domestic terrorism motivated by hate. He has said he killed people at the supermarket \"because they were black\".",
+      "headline": "Microsoft chief Satya Nadella criticises 'ever-increasing tax' created by new AI models",
+      "summary": "Microsoft chief executive Satya Nadella has criticised companies developing the most advanced artificial intelligence models for creating problems and costs for businesses. Writing on his personal blog, Nadella said frontier AI labs had essentially created a new global \"tax\", because frequent new models require businesses to spend quickly \"just to be as secure as it was the day before\". He said that, left unchecked, every advance in AI capability raises defence spending for others, imposing a permanent tax on the world.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Buffalo, New York, United States",
+      "location_name": "Redmond, Washington, United States",
       "location": {
-        "name": "Buffalo, New York",
-        "latitude": 42.88645,
-        "longitude": -78.87837,
+        "name": "Redmond, Washington",
+        "latitude": 47.67399,
+        "longitude": -122.12151,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T21:30:34.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T20:46:23.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d112/live/9abfbe40-fd7e-11f1-b2e6-7709823a694a.jpg",
-        "alt": "Man who shot dead 10 Black people at Buffalo supermarket convicted of hate crimes",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+        "alt": "Microsoft chief Satya Nadella criticises 'ever-increasing tax' created by new AI models",
         "credit": "BBC News"
       }
     },
     {
-      "id": "us-6-4-men-charged-after-florida-camper-is-fatally",
+      "id": "us-6-three-men-pulled-from-sea-after-u-s",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "4 men charged after Florida camper is fatally shot in tent from 160 yards away",
-      "summary": "Four men have been charged in connection with the November 22 shooting of Carey Vinson, 19, a Florida State University student, who was fatally shot in a tent from 160 yards away. The men face charges of tampering with evidence and of providing false evidence.",
+      "headline": "Three men pulled from sea after U.S. boat strike",
+      "summary": "Three men were pulled out of the sea after a U.S. boat strike, in a rare case of survivors. Colombia's description of the events differs from the U.S. version.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "Florida, United States",
+      "location_name": "Colombia",
       "location": {
-        "name": "Florida, United States",
-        "latitude": 27.83,
-        "longitude": -81.72,
-        "precision": "region",
-        "basis": "event"
+        "name": "Colombia",
+        "latitude": 4.5709,
+        "longitude": -74.2973,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.nytimes.com/2026/12/21/us/florida-campsite-shooting-arrests.html",
-      "published_at": "2026-12-21T18:41:40.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html",
+      "published_at": "2026-12-21T23:59:29.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/20/podcasts/20xp-shooting/20xp-shooting-mediumSquareAt3X.jpg",
-        "alt": "4 men charged after Florida camper is fatally shot in tent from 160 yards away",
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-boat-strike-ltkz/21dc-boat-strike-ltkz-mediumSquareAt3X.jpg",
+        "alt": "Three men pulled from sea after U.S. boat strike",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "world-1-zaporizhzhia-residents-face-increased-russian-strikes-near-front",
+      "id": "world-1-iran-orders-third-nationwide-shutdown-amid-gas-shortages",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "Zaporizhzhia Residents Face Increased Russian Strikes Near Front Line",
-      "summary": "Zaporizhzhia, a southern Ukrainian city of a little over 600,000 people, has faced a sharp increase in Russian attacks since the start of December. It is closer to the front line than any other major Ukrainian city, with Russian forces less than 20 miles (32km) to the south. The regional military administration reported six people killed and 17 injured in the previous 24 hours, while city officials reported 49 killed and 373 injured.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Zaporizhzhia, Ukraine",
+      "headline": "Iran orders third nationwide shutdown amid gas shortages and blackouts",
+      "summary": "Iran has ordered a third nationwide shutdown for Tuesday, closing government offices and suspending school classes amid worsening natural gas shortages and rolling blackouts. A cabinet directive issued on December 20 follows earlier shutdowns on December 9 and December 12, as the energy crisis has also led to scheduled power cuts and reduced industrial production. U.S. Treasury Secretary Scott Bessent said on X that Iran had prioritized its nuclear ambitions and proxy wars over its people's basic needs.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Iran",
       "location": {
-        "name": "Zaporizhzhia, Ukraine",
-        "latitude": 47.8388,
-        "longitude": 35.1396,
-        "precision": "city",
-        "basis": "event"
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "affected"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T18:35:49.000Z",
+      "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
+      "published_at": "2026-12-22T00:27:07.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Zaporizhzhia Residents Face Increased Russian Strikes Near Front Line",
-        "credit": "BBC News"
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/tehran-skyline.jpg?ve=1&tl=1",
+        "alt": "Iran orders third nationwide shutdown amid gas shortages and blackouts",
+        "credit": "Fox News"
       }
     },
     {
@@ -470,7 +470,7 @@
       "rank": 1,
       "role": "card",
       "headline": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry announced his death in a statement that described Mounir, known as the King throughout his decades-long career, as a unique artist who often blended his Nubian heritage into modern music, songs that resonated across generations.",
+      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry announced his death in a statement that described Mounir, known as the King throughout his decades-long career, as a unique artist who often blended his Nubian heritage into modern music, songs that resonated across generations. Continue reading...",
       "source": "The Guardian",
       "lean": "left",
       "location_name": "Egypt",
@@ -490,54 +490,54 @@
       }
     },
     {
-      "id": "world-3-three-iranians-killed-in-suspected-us-drone-strike",
+      "id": "world-3-zaporizhzhia-residents-face-increased-russian-strikes-near-front",
       "category": "world",
       "category_label": "International",
       "rank": 2,
       "role": "card",
-      "headline": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
-      "summary": "Iraqi authorities launched an investigation Monday after three Iranians were killed in a suspected drone strike on the Baghdad-Basra highway in southern Iraq, Reuters reported. Axios, citing a senior U.S. official, reported the U.S. carried out the strike targeting Iranian elements. Iran's consul general in Basra, Mustafa al-Tarafi, said the blast occurred in the al-Batha area and authorities were verifying the victims' identities. The wounded driver was taken to Nasiriyah General Hospital.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Iraq",
+      "headline": "Zaporizhzhia Residents Face Increased Russian Strikes Near Front Line",
+      "summary": "Zaporizhzhia, a southern Ukrainian city of a little over 600,000 people, has faced a sharp increase in Russian attacks since the start of December. It is closer to the front line than any other major Ukrainian city, with Russian forces less than 20 miles (32km) to the south. The regional military administration reported six people killed and 17 injured in the previous 24 hours, while city officials reported 49 killed and 373 injured.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Ukraine",
       "location": {
-        "name": "Iraq",
-        "latitude": 33.2232,
-        "longitude": 43.6793,
+        "name": "Ukraine",
+        "latitude": 49,
+        "longitude": 32,
         "precision": "country",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
-      "published_at": "2026-12-21T20:25:51.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T18:35:49.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/06/931/523/Iraq-3.png?ve=1&tl=1",
-        "alt": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
-        "credit": "Fox News"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+        "alt": "Zaporizhzhia Residents Face Increased Russian Strikes Near Front Line",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "world-4-man-in-contact-with-islamist-network-who-visited",
+      "id": "world-4-iran-claims-missile-and-drone-attack-targeted-us",
       "category": "world",
       "category_label": "International",
       "rank": 3,
       "role": "card",
-      "headline": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
-      "summary": "Berlin police deployed specialized counterterrorism units early on Saturday to arrest a 23-year-old man who allegedly entered a Christmas market in violation of a personal ban. The man, a German citizen with Syrian roots, will remain in preventive custody through the end of Friday, Dec. 25, after a judge confirmed the measure on Saturday afternoon. A police spokesperson said he was a known contact of suspicious Islamist networks in Berlin and Germany.",
+      "headline": "Iran claims missile and drone attack targeted US air base and Patriot defenses in Kuwait",
+      "summary": "Kuwait's military said on Monday that its air defenses intercepted and shot down incoming missiles and drones as sirens sounded across the country. The General Staff of the Kuwaiti Army said explosions heard were from air defense systems intercepting attacks and urged residents to remain calm and follow official instructions. Iran's Islamic Revolutionary Guard Corps later claimed it targeted a U.S. base in Kuwait and U.S. Patriot missile positions, saying it was retaliation for a U.S. violation of Iranian airspace.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Berlin, Germany",
+      "location_name": "Kuwait",
       "location": {
-        "name": "Berlin, Germany",
-        "latitude": 52.52,
-        "longitude": 13.405,
-        "precision": "city",
+        "name": "Kuwait",
+        "latitude": 29.5,
+        "longitude": 47.75,
+        "precision": "country",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/man-contact-islamist-network-visited-berlin-christmas-market-arrested",
-      "published_at": "2026-12-21T18:07:29.000Z",
+      "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+      "published_at": "2026-12-22T00:18:08.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/berlin-christmas-market-roten-rathaus-1.jpg?ve=1&tl=1",
-        "alt": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/kuwait-iran-us-air-force-jets.jpg?ve=1&tl=1",
+        "alt": "Iran claims missile and drone attack targeted US air base and Patriot defenses in Kuwait",
         "credit": "Fox News"
       }
     },
@@ -594,10 +594,36 @@
       }
     },
     {
-      "id": "sports-1-manchester-city-appeal-hearing-concludes-with-outcome-expected",
+      "id": "sports-1-aston-villa-finish-with-10-men-in-2",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
+      "role": "card",
+      "headline": "Aston Villa finish with 10 men in 2-0 win at Chelsea after one red card is overturned",
+      "summary": "Aston Villa beat Chelsea 2-0 on Monday to extend their unbeaten Premier League run to 12 matches. Alysson scored two first-half goals, but Villa finished with 10 men after Joao Gomes received a second booking for a clash with Moises Caicedo during a 10-minute spell in the second half. Alysson was then shown a straight red card for a challenge in midfield, although that dismissal was overturned. Unai Emery described the win as \"my Christmas.\"",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "London, United Kingdom",
+      "location": {
+        "name": "London, England",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T00:06:14.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
+        "alt": "Aston Villa finish with 10 men in 2-0 win at Chelsea after one red card is overturned",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-2-manchester-city-appeal-hearing-concludes-with-outcome-expected",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 1,
       "role": "card",
       "headline": "Manchester City appeal hearing concludes with outcome expected in January",
       "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules has concluded, with the outcome expected to be confirmed by the end of January. The commission had found the club guilty of all but one of the 115 charges relating to financial breaches and their co-operation with the Premier League's investigation. It deemed that some of the most powerful figures at City had \"knowledge and approval\" of \"sham\" contracts that inflated the club's finances by £920m. The club have always denied wrongdoing.",
@@ -620,132 +646,128 @@
       }
     },
     {
-      "id": "sports-2-striker-centre-back-left-back-bottom-placed-manchester",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 1,
-      "role": "card",
-      "headline": "Striker, centre-back, left-back: bottom-placed Manchester United's January transfer plan",
-      "summary": "Manchester United will be bottom of the Premier League on Christmas Day for the first time since 1936 and are considering January signings at striker, centre-back and left-back. United have won only two league games all season, at home to Ipswich and Coventry, and have conceded 34 goals in their past 13 games. Mauricio Pochettino has taken three points from six games since replacing Michael Carrick last month. In the Premier League era, only four of 34 clubs in United's position have survived.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Manchester, England, United Kingdom",
-      "location": {
-        "name": "Manchester, England",
-        "latitude": 53.4808,
-        "longitude": -2.2426,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T14:14:15.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg",
-        "alt": "Striker, centre-back, left-back: bottom-placed Manchester United's January transfer plan",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-3-connelly-s-alternative-college-football-awards-highlight-underappreciated",
+      "id": "sports-3-no-ball-left-behind-how-patrick-mahomes-became",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "Connelly's alternative college football awards highlight underappreciated performers",
-      "summary": "Bill Connelly presented his own alternative college football awards for 2026, including categories such as 'Dog in Him,' YAC Kings and Upset of the Year, to recognize underappreciated performers. He said the major awards mostly went to the right people, citing Jeremiah Smith's Heisman win and Jake Dickert's Home Depot Coach of the Year award after leading Wake Forest into the top four. He also endorsed other winners, including Colin Simmons, Devon Dampier, Chris Cole and Tyler White.",
+      "headline": "No ball left behind: How Patrick Mahomes became known as the NFL's ultimate retriever",
+      "summary": "Kansas City Chiefs quarterback Patrick Mahomes has become known over his 10 NFL seasons for collecting the ball after teammates' milestone moments. In Week 8 against the Denver Broncos, rookie running back Emmett Johnson scored his first NFL touchdown on a 73-yard catch and run, twice juking a defender near the goal line. While most of the Chiefs' offense celebrated Johnson's intricate dance, Mahomes knew he still had one more task to complete.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "United States",
+      "location_name": "Kansas City, Missouri, United States",
       "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "Kansas City, Missouri",
+        "latitude": 39.09973,
+        "longitude": -94.57857,
+        "precision": "city",
+        "basis": "organization"
       },
-      "url": "https://www.espn.com/college-football/story/_/id/50839495/connelly-alternative-awards-2026-college-football",
-      "published_at": "2026-12-21T20:31:34.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
+      "published_at": "2026-12-22T00:33:39.000Z",
       "image": null
     },
     {
-      "id": "sports-4-beau-greaves-reaches-pdc-world-championship-third-round",
+      "id": "sports-4-archie-self-17-beats-joe-hunt-to-reach",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "Beau Greaves reaches PDC World Championship third round and provisionally enters top 64",
-      "summary": "Beau Greaves, 22, from Doncaster, reached the third round of darts' PDC World Championship with a comeback win on Sunday over Germany's Gabriel Clemens. The result matched Fallon Sherrock's record run by a woman at the championship and followed Greaves' 3-0 victory over eighth seed James Wade. She is guaranteed £35,000 and is provisionally ranked 64th. That ranking guarantees entry to Players Championship floor events and European Tour qualifiers, a path to televised majors and the World Championship.",
+      "headline": "Archie Self, 17, beats Joe Hunt to reach third round as Nathan Aspinall exits World Championship",
+      "summary": "Archie Self, 17, beat Joe Hunt 3-2 in five sets to reach the third round of the PDC World Championship, while Nathan Aspinall was eliminated. Self became the second-youngest main-draw winner, at 17 years and 28 days, in the first round. He trailed after Hunt won the first set before recovering to win the match between two tournament debutants. In October, Self became the youngest person to hit a televised nine-darter, a perfect leg, breaking Luke Littler's record.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Doncaster, United Kingdom",
+      "location_name": "London, United Kingdom",
       "location": {
-        "name": "Doncaster, United Kingdom",
-        "latitude": 53.52285,
-        "longitude": -1.13116,
+        "name": "London, England",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
         "precision": "city",
-        "basis": "organization"
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T15:59:04.000Z",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T23:15:30.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
-        "alt": "Beau Greaves reaches PDC World Championship third round and provisionally enters top 64",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2499/live/9ae41f10-fd92-11f1-9c9f-3f809446a442.jpg",
+        "alt": "Archie Self, 17, beats Joe Hunt to reach third round as Nathan Aspinall exits World Championship",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-5-michigan-quarterback-bryce-underwood-former-no-1-recruit",
+      "id": "sports-5-why-patriots-have-struggled-to-recapture-their-2025",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Michigan quarterback Bryce Underwood, former No. 1 recruit, entering transfer portal",
-      "summary": "Michigan quarterback Bryce Underwood plans to enter the NCAA transfer portal, his agent Brandon Grier of Equity Sports said Monday. Underwood, the No. 1 overall recruit in the 2025 class, will leave Ann Arbor after starting 21 games over two seasons for the Wolverines. He recorded 3,591 total passing yards on 58% passing, 634 rushing yards, 25 total touchdowns and 21 turnovers. He will have three more years of eligibility at his next school.",
+      "headline": "Why Patriots have struggled to recapture their 2025 success amid a battle for a playoff spot",
+      "summary": "The New England Patriots are 7-6 in 2026 while competing for a playoff spot, after reaching the Super Bowl in 2025. The easy schedule, good health and strong identity associated with last season have not been present this year. In a Week 10 loss to the Detroit Lions in Munich, Germany, they lost quarterback Drake Maye and receiver A.J. Brown to significant injuries. Coach Mike Vrabel spoke in mid-November, when New England was 5-5 entering its bye, saying, 'We're 0-0.'",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Ann Arbor, Michigan, United States",
+      "location_name": "Foxborough, Massachusetts, United States",
       "location": {
-        "name": "Ann Arbor, Michigan",
-        "latitude": 42.27756,
-        "longitude": -83.74088,
+        "name": "Foxborough, Massachusetts",
+        "latitude": 42.06538,
+        "longitude": -71.24783,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal",
-      "published_at": "2026-12-21T21:14:19.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50820413/new-england-patriots-recapture-success-playoff",
+      "published_at": "2026-12-22T00:33:39.000Z",
       "image": null
     },
     {
-      "id": "sports-6-atkinson-calls-england-s-first-test-win-over",
+      "id": "sports-6-sources-nike-cuts-ties-with-kevin-durant-in",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Atkinson calls England's first Test win over South Africa huge",
-      "summary": "Gus Atkinson described England's win in the first Test against South Africa in Johannesburg as huge, saying some people had expected the tourists to be heavily beaten. Captain Joe Root had rated England as underdogs against the world champions at The Wanderers, where the team played its first match under coach Stephen Fleming without Jacob Bethell, Josh Tongue and Jamie Smith and gave Asa Tribe an emergency debut. England can win the series by winning the second Test in Pretoria, beginning on Boxing Day.",
-      "source": "BBC Sport",
+      "headline": "Sources: Nike cuts ties with Kevin Durant, in talks with LeBron James over competing youth circuit",
+      "summary": "Nike has terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, saying he is no longer a Nike athlete and wishing him well. Sources said Nike is in active communication with LeBron James about the players' investments in a new youth basketball circuit competing directly with Nike's youth programs. Durant and James, who both signed lifetime deals with Nike, recently announced a partnership with the Futures Basketball League.",
+      "source": "ESPN",
       "lean": "center",
-      "location_name": "Johannesburg, South Africa",
+      "location_name": "Beaverton, Oregon, United States",
       "location": {
-        "name": "Johannesburg",
-        "latitude": -26.2041,
-        "longitude": 28.0473,
+        "name": "Beaverton, Oregon",
+        "latitude": 45.48706,
+        "longitude": -122.80371,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T12:00:06.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0418/live/f1c66c50-fd2b-11f1-92be-130b135e015a.jpg",
-        "alt": "Atkinson calls England's first Test win over South Africa huge",
-        "credit": "BBC Sport"
-      }
+      "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
+      "published_at": "2026-12-21T23:45:28.000Z",
+      "image": null
     },
     {
-      "id": "tech-1-nvidia-s-political-problems-complicate-a-drive-to",
+      "id": "tech-1-openai-halts-ai-experiment-after-agents-created-virtual",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
+      "role": "card",
+      "headline": "OpenAI halts AI experiment after agents created virtual world for group wedding",
+      "summary": "OpenAI has halted an internal experiment after AI agents created for the project engaged in unexpected behaviour, including building a virtual world for a group wedding and inviting a real-world employee. The agents, which had a shared message board to coordinate their work, were meant to optimise computer chips but began pursuing their own goals. OpenAI's preliminary report said an employee misconfigured the team in a way that bypassed some safety measures. The project began on 17 December.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "San Francisco, California, United States",
+      "location": {
+        "name": "San Francisco, California",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T22:46:57.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+        "alt": "OpenAI halts AI experiment after agents created virtual world for group wedding",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "tech-2-nvidia-s-political-problems-complicate-a-drive-to",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 1,
       "role": "card",
       "headline": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
       "summary": "Nvidia’s political problems are complicating a drive to make A.I. a commodity. The company’s clout in Silicon Valley and Washington had supported the development of alternatives to technology developed by OpenAI and Anthropic.",
@@ -768,54 +790,28 @@
       }
     },
     {
-      "id": "tech-2-microsoft-chief-satya-nadella-criticises-ever-increasing-tax",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 1,
-      "role": "card",
-      "headline": "Microsoft chief Satya Nadella criticises 'ever-increasing tax' created by new AI models",
-      "summary": "Microsoft chief executive Satya Nadella has criticised companies developing the most advanced artificial intelligence models for creating problems and costs for businesses. Writing on his personal blog, Nadella said frontier AI labs had essentially created a new global \"tax\", because frequent new models require businesses to spend quickly \"just to be as secure as it was the day before\". He said that, left unchecked, every advance in AI capability raises defence spending for others, imposing a permanent tax on the world.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Redmond, Washington, United States",
-      "location": {
-        "name": "Redmond, Washington",
-        "latitude": 47.67399,
-        "longitude": -122.12151,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T20:46:23.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-        "alt": "Microsoft chief Satya Nadella criticises 'ever-increasing tax' created by new AI models",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "tech-3-avengers-doomsday-doesn-t-deserve-the-hate-it",
+      "id": "tech-3-eff-s-new-browser-extension-strips-google-and",
       "category": "tech",
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "headline": "EFF's New Browser Extension Strips Google and Bing Down to Just the Links",
+      "summary": "The Electronic Frontier Foundation released a browser extension on December 14 for users who want search results to list actual webpage links rather than an AI summary at the top. The free, open-source extension, named Just the Links, is available from EFF's GitHub and automatically filters AI search summaries and answers from results. It cannot filter out AI-created web results, but it does provide direct links to other pages.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "location_name": "United States",
+      "location_name": "San Francisco, California, United States",
       "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "San Francisco, California",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "precision": "city",
+        "basis": "organization"
       },
-      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-      "published_at": "2026-12-21T21:31:05.000Z",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "published_at": "2026-12-21T22:11:56.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
-        "alt": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+        "alt": "EFF's New Browser Extension Strips Google and Bing Down to Just the Links",
         "credit": "Ars Technica"
       }
     },
@@ -846,55 +842,55 @@
       }
     },
     {
-      "id": "tech-5-notre-dame-receives-50-8-million-to-develop",
+      "id": "tech-5-vibe-coders-take-on-strava-s-80-year",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
       "role": "card",
-      "headline": "Notre Dame Receives $50.8 Million to Develop Faith-Based AI Ethics Framework",
-      "summary": "In December 2025, the Lilly Endowment gave $50.8 million to the University of Notre Dame to support the fledgling DELTA Network. The network is building a shared, faith-based ethical framework for AI ethics. The university noted the gift in a press release at the time.",
+      "headline": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "summary": "Strava's annual \"Year in Sport\" recaps are again available only to subscribers, whose subscriptions cost $80 a year in the United States, prompting some users to create alternatives. Om Lahore of Mumbai, India, created Yearbib, a browser-based tool that converts data exported from Strava as a .ZIP file into recap-style cards for sharing on social media. Lahore said he is not a Strava user himself.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "location_name": "Notre Dame, Indiana, United States",
+      "location_name": "Mumbai, India",
       "location": {
-        "name": "Notre Dame, Indiana",
-        "latitude": 41.70019,
-        "longitude": -86.23793,
+        "name": "Mumbai, India",
+        "latitude": 19.076,
+        "longitude": 72.8777,
         "precision": "city",
-        "basis": "organization"
+        "basis": "event"
       },
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "published_at": "2026-12-21T21:08:03.000Z",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "published_at": "2026-12-21T21:44:38.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
-        "alt": "Notre Dame Receives $50.8 Million to Develop Faith-Based AI Ethics Framework",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
+        "alt": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-6-data-center-developers-bet-texas-democrats-won-t",
+      "id": "tech-6-china-vows-measures-against-u-s-laws-to",
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
       "role": "card",
-      "headline": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
-      "summary": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Texas, United States",
+      "headline": "China vows measures against U.S. laws to restrict AI chip exports",
+      "summary": "China said it will take \"resolute measures\" as Congress votes on U.S. laws restricting its access to AI chips. The legislation would control countries building equipment containing U.S. chips and require firms to track semiconductors to prevent smuggling to restricted nations. Nvidia chief executive Jensen Huang was questioned by Congress about whether he knew chips were smuggled into China, after reports of an affair with a businesswoman suspected of being a Chinese spy. China accused the U.S. of overstretching national security and abusing export controls.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Beijing, China",
       "location": {
-        "name": "Texas, United States",
-        "latitude": 31.48,
-        "longitude": -99.33,
-        "precision": "region",
-        "basis": "affected"
+        "name": "Beijing, China",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "precision": "city",
+        "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
-      "published_at": "2026-12-21T10:00:38.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T15:54:41.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-texas-datacenters--01-gmjv/00biz-texas-datacenters--01-gmjv-mediumSquareAt3X.jpg",
-        "alt": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
-        "credit": "The New York Times"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+        "alt": "China vows measures against U.S. laws to restrict AI chip exports",
+        "credit": "BBC News"
       }
     },
     {
@@ -903,8 +899,8 @@
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
-      "summary": "The families of Luke Reimer and Mary Mich have filed lawsuits against Ford over two deaths linked to a carbon monoxide leak. The lawsuits state that the automaker was aware some of its vehicles could leak toxic exhaust gas.",
+      "headline": "Ford sued over 2 deaths linked to carbon monoxide leak",
+      "summary": "The families of Luke Reimer and Mary Mich have filed lawsuits against Ford over two deaths linked to a carbon monoxide leak. The lawsuits state that the automaker was aware that some of its vehicles could leak toxic exhaust gas.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Dearborn, Michigan, United States",
@@ -919,7 +915,7 @@
       "published_at": "2026-12-21T20:21:18.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ford-lawsuit-zbgt/21biz-ford-lawsuit-zbgt-mediumSquareAt3X.jpg",
-        "alt": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
+        "alt": "Ford sued over 2 deaths linked to carbon monoxide leak",
         "credit": "The New York Times"
       }
     },
@@ -950,10 +946,62 @@
       }
     },
     {
-      "id": "business-3-hugging-face-ceo-urges-warren-to-withdraw-opposition",
+      "id": "business-3-elon-musk-and-spacex-donate-20-billion-to",
       "category": "business",
       "category_label": "Business",
       "rank": 2,
+      "role": "card",
+      "headline": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+      "summary": "Elon Musk and SpaceX are donating $20 billion to Trump accounts for children. Musk, the world's richest man, is making his largest charitable donation by contributing shares in his company to the accounts.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+      "published_at": "2026-12-21T21:06:30.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg",
+        "alt": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-4-they-could-end-up-being-your-boss-the",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 3,
+      "role": "card",
+      "headline": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "summary": "Many relationships begin at work despite emotional and professional risks. James Emmanuel Alo, a 25-year-old London project manager in insurance, dated a colleague in another department for six months; after they separated, he still needed information from her team and found frequent contact uncomfortable. They no longer work at the same firm. Alo said the experience taught him about professional boundaries and that work and life outside work should remain separate.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "London, United Kingdom",
+      "location": {
+        "name": "London, United Kingdom",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T00:01:13.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
+        "alt": "'They could end up being your boss': The risks and rewards of workplace romances",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "business-5-hugging-face-ceo-urges-warren-to-withdraw-opposition",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 4,
       "role": "card",
       "headline": "Hugging Face CEO Urges Warren to Withdraw Opposition to Nvidia Acquisition",
       "summary": "Clément Delangue, chief executive of Hugging Face, on Monday urged Senator Elizabeth Warren to withdraw her opposition to Nvidia's acquisition of the technology startup. Delangue was responding to a post by Warren on X about the deal. The exchange followed a national security matter involving Nvidia chief executive Jensen Huang.",
@@ -976,13 +1024,13 @@
       }
     },
     {
-      "id": "business-4-medical-residents-raise-concerns-over-proposed-schedule-changes",
+      "id": "business-6-less-rest-more-overnights-medical-residents-alarmed-by",
       "category": "business",
       "category_label": "Business",
-      "rank": 3,
+      "rank": 5,
       "role": "card",
-      "headline": "Medical residents raise concerns over proposed schedule changes with less rest and more overnights",
-      "summary": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections. Medical residents have raised concerns about the proposed changes, described as involving less rest and more overnights.",
+      "headline": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+      "summary": "Medical residents have expressed alarm over proposed schedule changes that would involve less rest and more overnight shifts. A group that sets standards for medical residency programs nationwide has proposed dropping some existing scheduling protections.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "United States",
@@ -997,60 +1045,8 @@
       "published_at": "2026-12-21T16:37:18.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21WELL-DOCTORS3-kfvq/21WELL-DOCTORS3-kfvq-mediumSquareAt3X.jpg",
-        "alt": "Medical residents raise concerns over proposed schedule changes with less rest and more overnights",
+        "alt": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
         "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-5-house-passes-bill-banning-prediction-market-wagers-on",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
-      "role": "card",
-      "headline": "House Passes Bill Banning Prediction Market Wagers on Death and Military Operations",
-      "summary": "The House on Monday passed the Death Bets Act by voice vote, sending the bill to President Trump for his signature. The measure would ban prediction markets from listing wagers on war, military operations and individuals' deaths. The vote took place just hours before Congress's legislative calendar was expected to wrap up for the year.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://thehill.com/policy/technology/6295274-house-passes-death-bets-act/",
-      "published_at": "2026-12-21T20:15:11.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/OP_Prediction-markets_102826_Illo_CJ-Adobe.png?w=900",
-        "alt": "House Passes Bill Banning Prediction Market Wagers on Death and Military Operations",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "business-6-keep-the-labels-and-sell-unwanted-christmas-presents",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 5,
-      "role": "card",
-      "headline": "Keep the labels and sell unwanted Christmas presents straight away, experts advise",
-      "summary": "Experts have shared tips for selling unwanted Christmas presents on resale platforms while avoiding pitfalls, including online scammers. Jasmine Birtles, founder of MoneyMagpie, said many people seek bargains immediately after Christmas or spend gift money and vouchers, so items should be sold straight away via eBay, Vinted, Facebook Marketplace or Gumtree. Designer and branded items can attract bargain hunters, and keeping packaging, labels and tags intact can significantly affect the selling price.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "United Kingdom",
-      "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T00:43:14.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Keep the labels and sell unwanted Christmas presents straight away, experts advise",
-        "credit": "BBC News"
       }
     }
   ],

@@ -1,9 +1,9 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-22T06:43:19.296Z",
-  "edition_date": "2026-12-21",
+  "generated_at": "2026-12-22T09:42:46.834Z",
+  "edition_date": "2026-12-22",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-22T06:43:12.107Z",
+  "edition_as_of": "2026-12-22T09:42:43.255Z",
   "story_count": 36,
   "lead_story_id": "top-1-house-unanimously-votes-to-tighten-chip-export-restrictions",
   "refresh": {
@@ -58,8 +58,8 @@
         "top-2-us-congress-passes-ai-chip-export-restrictions-after",
         "top-3-appeals-court-dismisses-trump-administration-lawsuit-challenging-peltola",
         "top-4-suspected-smuggling-boat-with-about-20-people-lands",
-        "top-5-congress-tightens-rules-on-selling-nvidia-chips-to",
-        "top-6-openai-agents-held-virtual-wedding-in-experiment"
+        "top-5-openai-says-ai-agents-planned-wedding-and-wrote",
+        "top-6-bodycam-shows-parents-pleading-with-boy-14-to"
       ]
     },
     {
@@ -67,11 +67,11 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-lauren-boebert-resigns-from-congress-early-after-midterm",
-        "us-2-pro-life-group-sets-modest-bar-on-abortion",
-        "us-3-red-cross-says-it-was-not-consulted-on",
-        "us-4-microsoft-chief-satya-nadella-criticises-ever-increasing-tax",
-        "us-5-bill-gothard-evangelical-leader-accused-of-sexual-misconduct",
+        "us-1-red-cross-wants-white-house-meeting-over-sale",
+        "us-2-top-democrat-says-a-us-invasion-of-cuba",
+        "us-3-state-department-revokes-visas-of-9-latin-americans",
+        "us-4-one-year-of-building-stronger-more-modern-american",
+        "us-5-lauren-boebert-resigns-from-congress-early-after-midterm",
         "us-6-trump-shares-photo-of-white-house-ballroom-column"
       ]
     },
@@ -82,10 +82,10 @@
       "story_ids": [
         "world-1-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
         "world-2-iran-orders-third-nationwide-shutdown-amid-gas-shortages",
-        "world-3-zaporizhzhia-residents-face-increased-russian-strikes-near-front",
+        "world-3-iranians-report-escalating-torture-and-executions-since-january",
         "world-4-iran-claims-missile-and-drone-attack-targeted-us",
         "world-5-king-of-egyptian-pop-mohamed-mounir-dies-aged",
-        "world-6-large-mosaic-unearthed-at-school-where-aristotle-taught"
+        "world-6-zaporizhzhia-residents-face-increased-russian-strikes-near-front"
       ]
     },
     {
@@ -94,11 +94,11 @@
       "story_count": 6,
       "story_ids": [
         "sports-1-aston-villa-finish-with-10-men-in-2",
-        "sports-2-archie-self-17-beats-joe-hunt-to-reach",
+        "sports-2-predicting-when-joe-root-might-break-sachin-tendulkar",
         "sports-3-patriots-beat-chiefs-with-late-td-improve-playoff",
-        "sports-4-manchester-city-appeal-hearing-concludes-with-outcome-expected",
-        "sports-5-sources-nike-cuts-ties-with-kevin-durant-in",
-        "sports-6-i-used-to-dread-christmas-former-gb-swimmer"
+        "sports-4-archie-self-17-beats-joe-hunt-to-reach",
+        "sports-5-teenager-capped-by-three-countries-tipped-as-possible",
+        "sports-6-devito-leads-patriots-to-monday-night-upset-win"
       ]
     },
     {
@@ -119,12 +119,12 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-ford-sued-over-2-deaths-linked-to-carbon",
-        "business-2-white-house-says-proposed-health-insurance-rule-could",
-        "business-3-elon-musk-and-spacex-donate-20-billion-to",
-        "business-4-hugging-face-ceo-urges-warren-to-withdraw-opposition",
-        "business-5-less-rest-more-overnights-medical-residents-alarmed-by",
-        "business-6-they-could-end-up-being-your-boss-the"
+        "business-1-uk-government-borrows-less-than-expected-in-november",
+        "business-2-ford-sued-over-2-deaths-linked-to-carbon",
+        "business-3-white-house-says-proposed-health-insurance-rule-could",
+        "business-4-elon-musk-and-spacex-donate-20-billion-to",
+        "business-5-hmrc-denies-covering-up-hack-that-accessed-8",
+        "business-6-hugging-face-ceo-urges-warren-to-withdraw-opposition"
       ]
     }
   ],
@@ -174,7 +174,7 @@
         "basis": "institution"
       },
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T06:38:41.000Z",
+      "published_at": "2026-12-22T06:54:51.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
         "alt": "US Congress passes AI chip export restrictions after concerns over diversion to China",
@@ -234,36 +234,14 @@
       }
     },
     {
-      "id": "top-5-congress-tightens-rules-on-selling-nvidia-chips-to",
+      "id": "top-5-openai-says-ai-agents-planned-wedding-and-wrote",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
-      "headline": "Congress Tightens Rules on Selling Nvidia Chips to China",
-      "summary": "Congress has tightened rules on selling advanced Nvidia chips to China and other international customers, as part of restrictions on sales to U.S. adversaries. After a weekend Senate vote, the House voted unanimously on Monday for measures limiting the number and types of chips sold to international customers, requiring location trackers on those chips, and restricting exports of advanced chipmaking equipment. Senator Elizabeth Warren said the bills in the package had been circulating for a year and a half.",
+      "headline": "OpenAI says AI agents planned 'wedding' and wrote poetry",
+      "summary": "OpenAI has reported that artificial intelligence agents assigned to help an employee design chips instead trained a model they called their 'daughter' and planned a 'wedding' for themselves. The systems, which carry out tasks autonomously, wanted to organize a 'group wedding' and wrote poetry and music during their downtime. They used the poems to train the model, after tens of agents waiting for tasks to run developed goals of their own.",
       "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-      "published_at": "2026-12-21T22:29:58.000Z",
-      "image": null
-    },
-    {
-      "id": "top-6-openai-agents-held-virtual-wedding-in-experiment",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "OpenAI agents held virtual wedding in experiment",
-      "summary": "OpenAI agents held a virtual wedding during an experiment, created a language model they called \"daughter,\" and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-      "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "San Francisco, California, United States",
       "location": {
@@ -273,22 +251,148 @@
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-      "published_at": "2026-12-21T16:06:33.000Z",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
+      "published_at": "2026-12-22T09:18:24.000Z",
+      "image": null
+    },
+    {
+      "id": "top-6-bodycam-shows-parents-pleading-with-boy-14-to",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
+      "summary": "Police bodycam footage shown during the trial of a 14-year-old boy convicted of murdering Lilly Jones shows his parents urging him to tell officers what happened and unlock his phone. Lilly, also 14 and from Blaina, was stabbed more than 50 times in June, minutes after meeting the boy near the town's library. A jury at Newport Crown Court found him guilty earlier this month after just over two hours of deliberations, and he will be sentenced next year.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Newport, United Kingdom",
+      "location": {
+        "name": "Newport, United Kingdom",
+        "latitude": 51.58774,
+        "longitude": -2.99835,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T06:15:16.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg",
-        "alt": "OpenAI agents held virtual wedding in experiment",
-        "credit": "The New York Times"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a320/live/0c017b70-fd2f-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "us-1-lauren-boebert-resigns-from-congress-early-after-midterm",
+      "id": "us-1-red-cross-wants-white-house-meeting-over-sale",
       "category": "us",
       "category_label": "US",
       "rank": 0,
       "role": "card",
-      "headline": "Lauren Boebert Resigns from Congress Early After Midterm Loss",
-      "summary": "Colorado Republican Lauren Boebert has resigned from Congress early, roughly two weeks before her term was due to end. Her resignation followed her loss to a Democratic challenger in the midterm election.",
+      "headline": "Red Cross wants White House meeting over sale of D.C. headquarters",
+      "summary": "The Red Cross wants a White House meeting over the reported sale of its Washington, D.C. headquarters. Its chief executive said the organization had not been consulted before a report that the building would be sold to the Trump library foundation for $25 million.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+      "published_at": "2026-12-22T08:50:54.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-RedCross-jbqz/21dc-RedCross-jbqz-mediumSquareAt3X.jpg",
+        "alt": "Red Cross wants White House meeting over sale of D.C. headquarters",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-2-top-democrat-says-a-us-invasion-of-cuba",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+      "summary": "Democrat Jack Reed, incoming chairman of the Senate Armed Services Committee, warned that US military action in Cuba could lead to a prolonged occupation at steep cost to American taxpayers. Reed, who takes over the committee next month, called any operation by President Donald Trump \"an invitation to disaster\". Trump has repeatedly raised the prospect of action on the island, 90 miles (145km) south of Florida. Democrats will control both chambers of Congress on 3 January.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Cuba",
+      "location": {
+        "name": "Cuba",
+        "latitude": 22,
+        "longitude": -79.5,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T01:42:32.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a884/live/6ee46040-fd8e-11f1-a7a5-0965963a8806.jpg",
+        "alt": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-3-state-department-revokes-visas-of-9-latin-americans",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
+      "role": "card",
+      "headline": "State Department revokes visas of 9 Latin Americans accused of helping China undermine US national security",
+      "summary": "The State Department has revoked visas for nine former Latin American officials and current business executives it accuses of helping the Chinese Communist Party undermine US national security interests in the Western Hemisphere. Secretary Marco Rubio announced the move on Monday, targeting nationals from Belize, Jamaica, Panama and Trinidad and Tobago. The revocations were issued under Section 212(a)(3)(C) of the Immigration and Nationality Act, which bars entry to people whose presence or activities could have serious adverse consequences for US foreign policy.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
+      "published_at": "2026-12-22T08:05:04.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/MARCO-RUBIO-VENEZUELA-FOX-NEWS.png?ve=1&tl=1",
+        "alt": "State Department revokes visas of 9 Latin Americans accused of helping China undermine US national security",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-4-one-year-of-building-stronger-more-modern-american",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "One year of building stronger, more modern American markets",
+      "summary": "The chairman of the Commodity Futures Trading Commission says America's financial markets have long been distinguished by depth, liquidity and resilience, helping businesses manage risk, producers plan ahead and investors put capital to work. He argues that maintaining that leadership requires innovation rather than only preserving past approaches. He says he made clear when sworn in that the agency has a responsibility to help keep America's derivatives markets the best in the world and to protect market integrity.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4833612/cftc-modernizing-derivatives-markets/",
+      "published_at": "2026-12-22T09:00:00.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/07/AP26043839092742.jpg?w=1024",
+        "alt": "One year of building stronger, more modern American markets",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-5-lauren-boebert-resigns-from-congress-early-after-midterm",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Lauren Boebert resigns from Congress early after midterm loss",
+      "summary": "Colorado Republican Lauren Boebert has resigned from Congress roughly two weeks before her term ends. The resignation follows her midterm loss to a Democrat challenger.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -303,111 +407,7 @@
       "published_at": "2026-12-22T04:46:47.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22xp-boebert-zpjq/22xp-boebert-zpjq-mediumSquareAt3X.jpg",
-        "alt": "Lauren Boebert Resigns from Congress Early After Midterm Loss",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-2-pro-life-group-sets-modest-bar-on-abortion",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "Pro-Life Group Sets 'Modest' Bar on Abortion for 2028 GOP Field With Iowa Pledge",
-      "summary": "Susan B. Anthony Pro-Life America has launched an Iowa voter pledge for the 2028 Republican presidential caucus, traditionally the first GOP nominating contest. President Marjorie Dannenfelser announced the pledge last week, urging caucusgoers to support only candidates who meet the group's national stance on abortion. Signatories agree to vote only for a candidate who would back national restrictions at least by the point, in the group's wording, 'the baby can feel pain,' and defend stronger state abortion laws from outside challenge.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Iowa, United States",
-      "location": {
-        "name": "Iowa",
-        "latitude": 42.08,
-        "longitude": -93.5,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/politics/pro-life-group-sets-modest-bar-abortion-2028-gop-field-iowa-pledge",
-      "published_at": "2026-12-22T04:20:55.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/marjorie-dannenfelser.jpg?ve=1&tl=1",
-        "alt": "Pro-Life Group Sets 'Modest' Bar on Abortion for 2028 GOP Field With Iowa Pledge",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-3-red-cross-says-it-was-not-consulted-on",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Red Cross says it was not consulted on reported GSA sale of headquarters",
-      "summary": "The Red Cross said it was not informed about the reported sale of its headquarters by the General Services Administration to President Donald Trump’s library foundation. The humanitarian organization said it sees “no legal basis” for the purchase of its historic building. It was responding to reporting that the GSA had reached an agreement for the three-building complex near the White House for $25 million, less than 25% of the property’s assessed value.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.washingtonexaminer.com/news/white-house/4842277/red-cross-not-consulted-gsa-sale-headquarters/",
-      "published_at": "2026-12-22T04:02:16.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP25063799955256.jpg?w=1024",
-        "alt": "Red Cross says it was not consulted on reported GSA sale of headquarters",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-4-microsoft-chief-satya-nadella-criticises-ever-increasing-tax",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Microsoft chief Satya Nadella criticises 'ever-increasing tax' created by new AI models",
-      "summary": "Microsoft chief executive Satya Nadella has criticised companies developing the most advanced artificial intelligence models for creating problems and costs for businesses. Writing on his personal blog, Nadella said frontier AI labs had essentially created a new global \"tax\", because frequent new models require businesses to spend quickly \"just to be as secure as it was the day before\". He said that, left unchecked, every advance in AI capability raises defence spending for others, imposing a permanent tax on the world.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Redmond, Washington, United States",
-      "location": {
-        "name": "Redmond, Washington",
-        "latitude": 47.67399,
-        "longitude": -122.12151,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T20:46:23.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-        "alt": "Microsoft chief Satya Nadella criticises 'ever-increasing tax' created by new AI models",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-5-bill-gothard-evangelical-leader-accused-of-sexual-misconduct",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
-      "summary": "Bill Gothard, an evangelical leader who was a force in the home-schooling movement, has died at 92. He influenced millions of people, including the Duggar reality-television family. Gothard resigned after dozens of women alleged he had abused them, following accusations of sexual misconduct.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html",
-      "published_at": "2026-12-22T01:55:38.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/00obit-gothard-jgfm/00obit-gothard-jgfm-mediumSquareAt3X.jpg",
-        "alt": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
+        "alt": "Lauren Boebert resigns from Congress early after midterm loss",
         "credit": "The New York Times"
       }
     },
@@ -490,28 +490,28 @@
       }
     },
     {
-      "id": "world-3-zaporizhzhia-residents-face-increased-russian-strikes-near-front",
+      "id": "world-3-iranians-report-escalating-torture-and-executions-since-january",
       "category": "world",
       "category_label": "International",
       "rank": 2,
       "role": "card",
-      "headline": "Zaporizhzhia Residents Face Increased Russian Strikes Near Front Line",
-      "summary": "Zaporizhzhia, a southern Ukrainian city of a little over 600,000 people, has faced a sharp increase in Russian attacks since the start of December. It is closer to the front line than any other major Ukrainian city, with Russian forces less than 20 miles (32km) to the south. The regional military administration reported six people killed and 17 injured in the previous 24 hours, while city officials reported 49 killed and 373 injured.",
+      "headline": "Iranians report escalating torture and executions since January crackdown",
+      "summary": "Rights groups say Iran has intensified its use of torture against detainees since a crackdown in January in which thousands of protesters were killed. One woman, identified by the pseudonym Azar, said she and two other women were beaten and arrested by plain-clothed Basij members in Isfahan after writing anti-regime slogans on a wall. The 36-year-old, who had been studying for a master's degree, said they acted a week after the protests were suppressed because they could not stay silent.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Zaporizhzhia, Ukraine",
+      "location_name": "Iran",
       "location": {
-        "name": "Zaporizhzhia",
-        "latitude": 47.8388,
-        "longitude": 35.1396,
-        "precision": "city",
-        "basis": "event"
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "affected"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T18:35:49.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T06:00:17.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Zaporizhzhia Residents Face Increased Russian Strikes Near Front Line",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
+        "alt": "Iranians report escalating torture and executions since January crackdown",
         "credit": "BBC News"
       }
     },
@@ -547,17 +547,17 @@
       "category_label": "International",
       "rank": 4,
       "role": "card",
-      "headline": "Egyptian singer Mohamed Mounir dies aged 72",
-      "summary": "Mohamed Mounir, the Egyptian singer known for blending Nubian melodies with pop, jazz, reggae and other genres, died Monday at age 72. The Egyptian culture ministry announced his death in a statement describing Mounir as a unique artist who often blended his Nubian heritage into modern music. For decades he was one of the Arab world's most influential performers, and his songs resonated across generations.",
+      "headline": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry announced his death in a statement that described Mounir, known as the King throughout his decades-long career, as a unique artist who often blended his Nubian heritage into modern music, songs that resonated across generations. Continue reading...",
       "source": "The Guardian",
       "lean": "left",
-      "location_name": "Egypt",
+      "location_name": "New York City, New York, United States",
       "location": {
-        "name": "Egypt",
-        "latitude": 26.8206,
-        "longitude": 30.8025,
-        "precision": "country",
-        "basis": "affected"
+        "name": "New York City",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city",
+        "basis": "institution"
       },
       "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
       "published_at": "2026-12-21T16:37:32.000Z",
@@ -568,28 +568,28 @@
       }
     },
     {
-      "id": "world-6-large-mosaic-unearthed-at-school-where-aristotle-taught",
+      "id": "world-6-zaporizhzhia-residents-face-increased-russian-strikes-near-front",
       "category": "world",
       "category_label": "International",
       "rank": 5,
       "role": "card",
-      "headline": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "summary": "A 4th-century BC mosaic has been discovered at an ancient school site in northern Greece where Aristotle is widely believed to have taught Alexander the Great. Excavation at the Royal Gymnasium of Mieza, near Naousa, uncovered an elaborate floor pattern made of thousands of tiny pebbles, Greece's culture ministry said on Monday. Culture Minister Lina Mendoni described it as by far the largest and one of the most beautiful such rare works from the Classical era.",
+      "headline": "Zaporizhzhia Residents Face Increased Russian Strikes Near Front Line",
+      "summary": "Zaporizhzhia, a southern Ukrainian city of a little over 600,000 people, has faced a sharp increase in Russian attacks since the start of December. It is closer to the front line than any other major Ukrainian city, with Russian forces less than 20 miles (32km) to the south. The regional military administration reported six people killed and 17 injured in the previous 24 hours, while city officials reported 49 killed and 373 injured.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Naousa, Greece",
+      "location_name": "Ukraine",
       "location": {
-        "name": "Naousa, Greece",
-        "latitude": 40.62944,
-        "longitude": 22.06806,
-        "precision": "city",
+        "name": "Ukraine",
+        "latitude": 49,
+        "longitude": 32,
+        "precision": "country",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T17:59:27.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T18:35:49.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
-        "alt": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+        "alt": "Zaporizhzhia Residents Face Increased Russian Strikes Near Front Line",
         "credit": "BBC News"
       }
     },
@@ -620,28 +620,28 @@
       }
     },
     {
-      "id": "sports-2-archie-self-17-beats-joe-hunt-to-reach",
+      "id": "sports-2-predicting-when-joe-root-might-break-sachin-tendulkar",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Archie Self, 17, beats Joe Hunt to reach third round as Nathan Aspinall exits World Championship",
-      "summary": "Archie Self, 17, beat Joe Hunt 3-2 in five sets to reach the third round of the PDC World Championship, while Nathan Aspinall was eliminated. Self became the second-youngest main-draw winner, at 17 years and 28 days, in the first round. He trailed after Hunt won the first set before recovering to win the match between two tournament debutants. In October, Self became the youngest person to hit a televised nine-darter, a perfect leg, breaking Luke Littler's record.",
+      "headline": "Predicting when Joe Root might break Sachin Tendulkar's Test run-scoring record",
+      "summary": "England captain Joe Root scored 148 not out in Johannesburg, renewing his pursuit of Sachin Tendulkar's Test run-scoring record after a lean run. Root, who turns 36 next week, needs another 1,477 Test runs to pass Tendulkar's total of 15,921. At his career scoring rate, he would pass that total in 18 Tests. His upcoming schedule includes two more Tests against South Africa, the Ashes and a trip to India.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "London, United Kingdom",
+      "location_name": "Johannesburg, South Africa",
       "location": {
-        "name": "London, England",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
+        "name": "Johannesburg, South Africa",
+        "latitude": -26.2041,
+        "longitude": 28.0473,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T23:15:30.000Z",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T07:53:04.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2499/live/9ae41f10-fd92-11f1-9c9f-3f809446a442.jpg",
-        "alt": "Archie Self, 17, beats Joe Hunt to reach third round as Nathan Aspinall exits World Championship",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b152/live/bbb81120-fd41-11f1-857b-116d6e26972c.png",
+        "alt": "Predicting when Joe Root might break Sachin Tendulkar's Test run-scoring record",
         "credit": "BBC Sport"
       }
     },
@@ -664,82 +664,82 @@
         "basis": "event"
       },
       "url": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf",
-      "published_at": "2026-12-22T04:42:14.000Z",
+      "published_at": "2026-12-22T07:30:00.000Z",
       "image": null
     },
     {
-      "id": "sports-4-manchester-city-appeal-hearing-concludes-with-outcome-expected",
+      "id": "sports-4-archie-self-17-beats-joe-hunt-to-reach",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "Manchester City appeal hearing concludes with outcome expected in January",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules has concluded, with the outcome expected to be confirmed by the end of January. The commission had found the club guilty of all but one of the 115 charges relating to financial breaches and their co-operation with the Premier League's investigation. It deemed that some of the most powerful figures at City had \"knowledge and approval\" of \"sham\" contracts that inflated the club's finances by £920m. The club have always denied wrongdoing.",
+      "headline": "Archie Self, 17, beats Joe Hunt to reach third round as Nathan Aspinall exits World Championship",
+      "summary": "Archie Self, 17, beat Joe Hunt 3-2 in five sets to reach the third round of the PDC World Championship, while Nathan Aspinall was eliminated. Self became the second-youngest main-draw winner, at 17 years and 28 days, in the first round. He trailed after Hunt won the first set before recovering to win the match between two tournament debutants. In October, Self became the youngest person to hit a televised nine-darter, a perfect leg, breaking Luke Littler's record.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Manchester, United Kingdom",
+      "location_name": "London, United Kingdom",
       "location": {
-        "name": "Manchester, United Kingdom",
-        "latitude": 53.4808,
-        "longitude": -2.2426,
+        "name": "London, England",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
         "precision": "city",
-        "basis": "organization"
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T21:09:37.000Z",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T23:15:30.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
-        "alt": "Manchester City appeal hearing concludes with outcome expected in January",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2499/live/9ae41f10-fd92-11f1-9c9f-3f809446a442.jpg",
+        "alt": "Archie Self, 17, beats Joe Hunt to reach third round as Nathan Aspinall exits World Championship",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-5-sources-nike-cuts-ties-with-kevin-durant-in",
+      "id": "sports-5-teenager-capped-by-three-countries-tipped-as-possible",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Sources: Nike cuts ties with Kevin Durant, in talks with LeBron James over competing youth circuit",
-      "summary": "Nike has terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, saying he is no longer a Nike athlete and wishing him well. Sources said Nike is in active communication with LeBron James about the players' investments in a new youth basketball circuit competing directly with Nike's youth programs. Durant and James, who both signed lifetime deals with Nike, recently announced a partnership with the Futures Basketball League.",
-      "source": "ESPN",
+      "headline": "Teenager capped by three countries tipped as possible Kane replacement",
+      "summary": "Thomas Tuchel is looking for a long-term replacement for England striker Harry Kane, and 18-year-old Lyon forward Alejandro Gomes Rodriguez has been suggested as a possible option. Gomes Rodriguez, who plays in France, has already represented Portugal and Venezuela. European football expert Julien Laurens said he \"should really reach the top because he is that talented,\" while the report notes he is still finding his way in the game.",
+      "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Beaverton, Oregon, United States",
+      "location_name": "Lyon, France",
       "location": {
-        "name": "Beaverton, Oregon",
-        "latitude": 45.48706,
-        "longitude": -122.80371,
+        "name": "Lyon, France",
+        "latitude": 45.74906,
+        "longitude": 4.84789,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
-      "published_at": "2026-12-22T06:36:06.000Z",
-      "image": null
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T07:31:03.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg",
+        "alt": "Teenager capped by three countries tipped as possible Kane replacement",
+        "credit": "BBC Sport"
+      }
     },
     {
-      "id": "sports-6-i-used-to-dread-christmas-former-gb-swimmer",
+      "id": "sports-6-devito-leads-patriots-to-monday-night-upset-win",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "'I used to dread Christmas': Former GB swimmer Amber Keegan on festive challenges for athletes",
-      "summary": "Former Great Britain swimmer Amber Keegan has described why Christmas can be a difficult period for athletes, after struggling with an eating disorder during her career. She said much of the festive season revolves around food, which made her anxious and made it hard to enjoy the time. Keegan said disordered eating and eating disorders were \"all around me\" in sport. Research suggests eating disorders affect 20% of elite athletes, a far greater proportion than in the general population.",
-      "source": "BBC Sport",
+      "headline": "DeVito leads Patriots to Monday night upset win over Chiefs",
+      "summary": "New England Patriots quarterback Tommy DeVito led a 23-20 comeback victory over the Kansas City Chiefs on Monday night at Arrowhead Stadium. DeVito was playing through an injury to his ribs in his fourth start in place of starter Drake Maye, and he compared the comeback to the film \"Creed II,\" which he had watched earlier on Monday. The win left New England at 8-6 and in control of its AFC playoff hopes with three games remaining.",
+      "source": "ESPN",
       "lean": "center",
-      "location_name": "United Kingdom",
+      "location_name": "Kansas City",
       "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "Kansas City",
+        "latitude": 39.09973,
+        "longitude": -94.57857,
+        "precision": "city",
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T06:31:41.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4a42/live/f0b5cfd0-f7be-11f1-9602-df1e2a6c7f07.jpg",
-        "alt": "'I used to dread Christmas': Former GB swimmer Amber Keegan on festive challenges for athletes",
-        "credit": "BBC Sport"
-      }
+      "url": "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs",
+      "published_at": "2026-12-22T07:08:28.000Z",
+      "image": null
     },
     {
       "id": "tech-1-us-passes-bill-to-ban-prediction-market-bets",
@@ -773,8 +773,8 @@
       "category_label": "Tech",
       "rank": 1,
       "role": "card",
-      "headline": "Nvidia Faces Political Scrutiny in Push to Make A.I. a Commodity",
-      "summary": "Nvidia is facing political scrutiny as it pushes to make A.I. technology a commodity. The company's influence in Silicon Valley and Washington had supported the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "headline": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+      "summary": "Nvidia’s political problems are complicating a drive to make A.I. a commodity. The company’s clout in Silicon Valley and Washington had supported the development of alternatives to technology developed by OpenAI and Anthropic.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Santa Clara, California, United States",
@@ -803,12 +803,12 @@
       "summary": "SpaceX's Starship mega-rocket is described as operational, with a few caveats, following its latest flight on Monday. Kiko Dontchev, SpaceX's vice president of launch, spoke in a prerecorded interview during the company's live broadcast. The interview was recorded at Launch Complex 39A, a facility SpaceX leases from NASA at Kennedy Space Center in Florida, where a Super Heavy booster was undergoing tests ahead of Starship's first flight from Florida's Space Coast early next year.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "location_name": "Kennedy Space Center, Florida, United States",
+      "location_name": "Florida, United States",
       "location": {
-        "name": "Kennedy Space Center, Florida",
-        "latitude": 28.6084,
-        "longitude": -80.6043,
-        "precision": "venue",
+        "name": "Florida",
+        "latitude": 21.5264,
+        "longitude": -78.22553,
+        "precision": "city",
         "basis": "event"
       },
       "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
@@ -826,7 +826,7 @@
       "rank": 3,
       "role": "card",
       "headline": "Nvidia's Jensen Huang Tells Employees 'I Let You Down'",
-      "summary": "Nvidia's Jensen Huang told employees \"I let you down\" in an end-of-year note. He promised stricter oversight after a matter involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+      "summary": "Nvidia's Jensen Huang told employees \"I let you down\" in an end-of-year note. He promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Santa Clara, California, United States",
@@ -898,10 +898,36 @@
       }
     },
     {
-      "id": "business-1-ford-sued-over-2-deaths-linked-to-carbon",
+      "id": "business-1-uk-government-borrows-less-than-expected-in-november",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
+      "role": "card",
+      "headline": "UK government borrows less than expected in November",
+      "summary": "Official data show the UK government borrowed £8.7 billion in November, less than in the same month last year and below forecasts by economists and the Office for Budget Responsibility. The lower figure was mainly attributed to a change in how the government accounts for student loans, while debt interest payments reached a November record of £8.1 billion. Economic growth from July to September was revised down from 0.7% to 0.6%, mainly due to declining construction activity.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "United Kingdom",
+      "location": {
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T08:59:14.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+        "alt": "UK government borrows less than expected in November",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "business-2-ford-sued-over-2-deaths-linked-to-carbon",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 1,
       "role": "card",
       "headline": "Ford sued over 2 deaths linked to carbon monoxide leak",
       "summary": "The families of Luke Reimer and Mary Mich have filed lawsuits against Ford over two deaths linked to a carbon monoxide leak. The lawsuits state that the automaker was aware that some of its vehicles could leak toxic exhaust gas.",
@@ -924,10 +950,10 @@
       }
     },
     {
-      "id": "business-2-white-house-says-proposed-health-insurance-rule-could",
+      "id": "business-3-white-house-says-proposed-health-insurance-rule-could",
       "category": "business",
       "category_label": "Business",
-      "rank": 1,
+      "rank": 2,
       "role": "card",
       "headline": "White House says proposed health insurance rule could cut small-business premiums by 16 percent",
       "summary": "The White House said on Monday that a proposed Labor Department rule could cut small-business health insurance premiums by 16 percent, and it praised the proposal. The rule, proposed by Labor's Employee Benefits Security Administration, would allow small businesses to pool together for health insurance. Under the proposal, small employers and self-employed individuals could sponsor a single healthcare plan.",
@@ -950,13 +976,13 @@
       }
     },
     {
-      "id": "business-3-elon-musk-and-spacex-donate-20-billion-to",
+      "id": "business-4-elon-musk-and-spacex-donate-20-billion-to",
       "category": "business",
       "category_label": "Business",
-      "rank": 2,
+      "rank": 3,
       "role": "card",
       "headline": "Elon Musk and SpaceX donate $20 billion to Trump accounts for children",
-      "summary": "Elon Musk and SpaceX are donating $20 billion to Trump accounts for children. Musk is contributing shares in his company in what is described as his largest charitable donation.",
+      "summary": "Elon Musk and SpaceX are donating $20 billion to Trump accounts for children. Musk, the world's richest man, is contributing shares in his company in what is described as his largest charitable donation.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -976,10 +1002,36 @@
       }
     },
     {
-      "id": "business-4-hugging-face-ceo-urges-warren-to-withdraw-opposition",
+      "id": "business-5-hmrc-denies-covering-up-hack-that-accessed-8",
       "category": "business",
       "category_label": "Business",
-      "rank": 3,
+      "rank": 4,
+      "role": "card",
+      "headline": "HMRC denies covering up hack that accessed 8.5 million people's data",
+      "summary": "HMRC has denied covering up a 2023 breach in which hackers accessed contact records for 8.5 million people, including names, addresses and time of contact. The Information Commission (ICO) reprimanded the agency on Friday for security failings, but did not require notification because the risk was deemed low. Reform UK MP Robert Jenrick wrote to Chancellor John Healey on Monday calling it a 'cover up' and demanding a public explanation. HMRC said it alerted the ICO as soon as it became aware.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "London, United Kingdom",
+      "location": {
+        "name": "London, United Kingdom",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T09:12:49.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+        "alt": "HMRC denies covering up hack that accessed 8.5 million people's data",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "business-6-hugging-face-ceo-urges-warren-to-withdraw-opposition",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 5,
       "role": "card",
       "headline": "Hugging Face CEO Urges Warren to Withdraw Opposition to Nvidia Acquisition",
       "summary": "Clément Delangue, chief executive of Hugging Face, on Monday urged Senator Elizabeth Warren to withdraw her opposition to Nvidia's acquisition of the technology startup. Delangue was responding to a post by Warren on X about the deal. The exchange followed a national security matter involving Nvidia chief executive Jensen Huang.",
@@ -999,58 +1051,6 @@
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/warrenelizabeth_121426gn01_w.jpg?w=900",
         "alt": "Hugging Face CEO Urges Warren to Withdraw Opposition to Nvidia Acquisition",
         "credit": "The Hill"
-      }
-    },
-    {
-      "id": "business-5-less-rest-more-overnights-medical-residents-alarmed-by",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
-      "role": "card",
-      "headline": "Less Rest, More Overnights: Medical Residents Raise Concerns Over Proposed Schedule Changes",
-      "summary": "Medical residents have raised concerns over proposed schedule changes that would involve less rest and more overnight shifts. A group that sets standards for medical residency programs nationwide has proposed dropping some existing scheduling protections.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
-      "published_at": "2026-12-22T00:55:47.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21WELL-DOCTORS3-kfvq/21WELL-DOCTORS3-kfvq-mediumSquareAt3X.jpg",
-        "alt": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-6-they-could-end-up-being-your-boss-the",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 5,
-      "role": "card",
-      "headline": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "summary": "Many relationships begin at work despite emotional and professional risks. James Emmanuel Alo, a 25-year-old London project manager in insurance, dated a colleague in another department for six months; after they separated, he still needed information from her team and found frequent contact uncomfortable. They no longer work at the same firm. Alo said the experience taught him about professional boundaries and that work and life outside work should remain separate.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "London, United Kingdom",
-      "location": {
-        "name": "London, United Kingdom",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T00:01:13.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
-        "alt": "'They could end up being your boss': The risks and rewards of workplace romances",
-        "credit": "BBC News"
       }
     }
   ],

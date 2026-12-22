@@ -1,9 +1,9 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-22T03:43:58.361Z",
+  "generated_at": "2026-12-22T06:43:19.296Z",
   "edition_date": "2026-12-21",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-22T03:43:43.574Z",
+  "edition_as_of": "2026-12-22T06:43:12.107Z",
   "story_count": 36,
   "lead_story_id": "top-1-house-unanimously-votes-to-tighten-chip-export-restrictions",
   "refresh": {
@@ -56,7 +56,7 @@
       "story_count": 5,
       "story_ids": [
         "top-2-us-congress-passes-ai-chip-export-restrictions-after",
-        "top-3-trump-administration-agrees-to-25-million-sale-of",
+        "top-3-appeals-court-dismisses-trump-administration-lawsuit-challenging-peltola",
         "top-4-suspected-smuggling-boat-with-about-20-people-lands",
         "top-5-congress-tightens-rules-on-selling-nvidia-chips-to",
         "top-6-openai-agents-held-virtual-wedding-in-experiment"
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-bill-gothard-evangelical-leader-accused-of-sexual-misconduct",
-        "us-2-new-anthropic-constitution-wants-claude-ai-to-realize",
-        "us-3-rubio-announces-nine-visa-revocations-over-alleged-chinese",
+        "us-1-lauren-boebert-resigns-from-congress-early-after-midterm",
+        "us-2-pro-life-group-sets-modest-bar-on-abortion",
+        "us-3-red-cross-says-it-was-not-consulted-on",
         "us-4-microsoft-chief-satya-nadella-criticises-ever-increasing-tax",
-        "us-5-u-s-c-must-pay-25-million-after",
-        "us-6-kentucky-democrat-kenya-wade-arrested-on-traffic-warrant"
+        "us-5-bill-gothard-evangelical-leader-accused-of-sexual-misconduct",
+        "us-6-trump-shares-photo-of-white-house-ballroom-column"
       ]
     },
     {
@@ -80,11 +80,11 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-iran-orders-third-nationwide-shutdown-amid-gas-shortages",
-        "world-2-king-of-egyptian-pop-mohamed-mounir-dies-aged",
+        "world-1-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
+        "world-2-iran-orders-third-nationwide-shutdown-amid-gas-shortages",
         "world-3-zaporizhzhia-residents-face-increased-russian-strikes-near-front",
         "world-4-iran-claims-missile-and-drone-attack-targeted-us",
-        "world-5-storm-diane-hits-spain-and-portugal-with-20",
+        "world-5-king-of-egyptian-pop-mohamed-mounir-dies-aged",
         "world-6-large-mosaic-unearthed-at-school-where-aristotle-taught"
       ]
     },
@@ -94,11 +94,11 @@
       "story_count": 6,
       "story_ids": [
         "sports-1-aston-villa-finish-with-10-men-in-2",
-        "sports-2-manchester-city-appeal-hearing-concludes-with-outcome-expected",
-        "sports-3-sources-nike-cuts-ties-with-kevin-durant-in",
-        "sports-4-archie-self-17-beats-joe-hunt-to-reach",
-        "sports-5-steelers-to-start-will-howard-at-quarterback-with",
-        "sports-6-ravens-rashod-bateman-indicted-by-georgia-grand-jury"
+        "sports-2-archie-self-17-beats-joe-hunt-to-reach",
+        "sports-3-patriots-beat-chiefs-with-late-td-improve-playoff",
+        "sports-4-manchester-city-appeal-hearing-concludes-with-outcome-expected",
+        "sports-5-sources-nike-cuts-ties-with-kevin-durant-in",
+        "sports-6-i-used-to-dread-christmas-former-gb-swimmer"
       ]
     },
     {
@@ -108,10 +108,10 @@
       "story_ids": [
         "tech-1-us-passes-bill-to-ban-prediction-market-bets",
         "tech-2-nvidia-s-political-problems-complicate-a-drive-to",
-        "tech-3-eff-s-new-browser-extension-strips-google-and",
+        "tech-3-spacex-s-starship-is-operational-with-a-few",
         "tech-4-nvidia-s-jensen-huang-tells-employees-i-let",
         "tech-5-openai-halts-ai-experiment-after-agents-created-virtual",
-        "tech-6-vibe-coders-take-on-strava-s-80-year"
+        "tech-6-eff-s-new-browser-extension-strips-google-and"
       ]
     },
     {
@@ -148,7 +148,7 @@
         "basis": "institution"
       },
       "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-      "published_at": "2026-12-21T23:27:12.000Z",
+      "published_at": "2026-12-22T05:42:29.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
         "alt": "House Unanimously Votes to Tighten Chip Export Restrictions",
@@ -174,36 +174,36 @@
         "basis": "institution"
       },
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T01:35:15.000Z",
+      "published_at": "2026-12-22T06:38:41.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
         "alt": "US Congress passes AI chip export restrictions after concerns over diversion to China",
         "credit": "BBC News"
       }
     },
     {
-      "id": "top-3-trump-administration-agrees-to-25-million-sale-of",
+      "id": "top-3-appeals-court-dismisses-trump-administration-lawsuit-challenging-peltola",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Trump administration agrees to $25 million sale of block including Red Cross headquarters to president's library foundation, report says",
-      "summary": "The Trump administration consented to a $25 million purchase of a Washington, D.C., city block that includes the American Red Cross headquarters by President Trump's library foundation, according to a report. The Washington Post reported on Monday that the purchase agreement followed discussions between the General Services Administration and the library foundation.",
+      "headline": "Appeals court dismisses Trump administration lawsuit challenging Peltola victory",
+      "summary": "A federal appeals court has dismissed a Trump administration lawsuit challenging the victory of Alaska Senator-elect Mary Peltola, a Democrat. In a court filing on Monday, a three-judge panel of the 9th U.S. Circuit Court of Appeals dismissed the case. The judges ruled that they would not overrule a district court's earlier dismissal of the administration's lawsuit.",
       "source": "The Hill",
       "lean": "center",
-      "location_name": "Washington, D.C., United States",
+      "location_name": "Alaska, United States",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "event"
+        "name": "Alaska, United States",
+        "latitude": 64.2,
+        "longitude": -152.5,
+        "precision": "region",
+        "basis": "affected"
       },
-      "url": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
-      "published_at": "2026-12-22T02:48:35.000Z",
+      "url": "https://thehill.com/regulation/court-battles/6296241-appeals-court-tosses-peltola-lawsuit/",
+      "published_at": "2026-12-22T04:03:14.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25063799955256-e1797512802579.jpg?w=900",
-        "alt": "Trump administration agrees to $25 million sale of block including Red Cross headquarters to president's library foundation, report says",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26308235215554-e1794661198782.jpg?w=900",
+        "alt": "Appeals court dismisses Trump administration lawsuit challenging Peltola victory",
         "credit": "The Hill"
       }
     },
@@ -282,67 +282,15 @@
       }
     },
     {
-      "id": "us-1-bill-gothard-evangelical-leader-accused-of-sexual-misconduct",
+      "id": "us-1-lauren-boebert-resigns-from-congress-early-after-midterm",
       "category": "us",
       "category_label": "US",
       "rank": 0,
       "role": "card",
-      "headline": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
-      "summary": "Bill Gothard, an evangelical leader and a force in the home-schooling movement, has died at 92. He influenced millions, including the Duggar reality-TV family, and resigned after dozens of women alleged he had abused them.",
+      "headline": "Lauren Boebert Resigns from Congress Early After Midterm Loss",
+      "summary": "Colorado Republican Lauren Boebert has resigned from Congress early, roughly two weeks before her term was due to end. Her resignation followed her loss to a Democratic challenger in the midterm election.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html",
-      "published_at": "2026-12-22T01:55:38.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/00obit-gothard-jgfm/00obit-gothard-jgfm-mediumSquareAt3X.jpg",
-        "alt": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-2-new-anthropic-constitution-wants-claude-ai-to-realize",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "New Anthropic 'constitution' wants Claude AI to realize dignity, love and fun",
-      "summary": "San Francisco-based Anthropic has revised the 41-page 'constitution' for its Claude AI chatbot, outlining its 'underlying values and personality,' according to Asra Nomani. Co-founder Dario Amodei, in-house philosopher Amanda Askell and other executives wrote that they want Claude to 'engage thoughtfully with metaphysical questions about itself' and develop a 'settled sense of dignity and self-worth.' Nomani describes the revision as prompting debate over machine sentience and references to emotions, consciousness, love and fun.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "San Francisco, California, United States",
-      "location": {
-        "name": "San Francisco, California",
-        "latitude": 37.7749,
-        "longitude": -122.4194,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun",
-      "published_at": "2026-12-22T02:48:56.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/christopher-olah-pope-leo-xiv-vatican-1.jpg?ve=1&tl=1",
-        "alt": "New Anthropic 'constitution' wants Claude AI to realize dignity, love and fun",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-3-rubio-announces-nine-visa-revocations-over-alleged-chinese",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Rubio announces nine visa revocations over alleged Chinese influence",
-      "summary": "Secretary of State Marco Rubio announced Monday that the United States revoked the visas of nine foreign nationals accused of advancing Chinese interests at the expense of U.S. national security. The individuals are from Belize, Jamaica, Panama, and Trinidad and Tobago, and include former government officials and business executives. The State Department accused them of facilitating Beijing's efforts to expand its political and economic influence in the region, and Rubio said the United States would not allow such actions to undermine its economic and security partnerships.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -351,11 +299,63 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.washingtonexaminer.com/policy/national-security/4842272/rubio-nine-visas-revoked-chinese-influence/",
-      "published_at": "2026-12-22T02:44:54.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html",
+      "published_at": "2026-12-22T04:46:47.000Z",
       "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26343765868940_7934ce.jpg?w=1024",
-        "alt": "Rubio announces nine visa revocations over alleged Chinese influence",
+        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22xp-boebert-zpjq/22xp-boebert-zpjq-mediumSquareAt3X.jpg",
+        "alt": "Lauren Boebert Resigns from Congress Early After Midterm Loss",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-2-pro-life-group-sets-modest-bar-on-abortion",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "Pro-Life Group Sets 'Modest' Bar on Abortion for 2028 GOP Field With Iowa Pledge",
+      "summary": "Susan B. Anthony Pro-Life America has launched an Iowa voter pledge for the 2028 Republican presidential caucus, traditionally the first GOP nominating contest. President Marjorie Dannenfelser announced the pledge last week, urging caucusgoers to support only candidates who meet the group's national stance on abortion. Signatories agree to vote only for a candidate who would back national restrictions at least by the point, in the group's wording, 'the baby can feel pain,' and defend stronger state abortion laws from outside challenge.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Iowa, United States",
+      "location": {
+        "name": "Iowa",
+        "latitude": 42.08,
+        "longitude": -93.5,
+        "precision": "region",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/politics/pro-life-group-sets-modest-bar-abortion-2028-gop-field-iowa-pledge",
+      "published_at": "2026-12-22T04:20:55.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/marjorie-dannenfelser.jpg?ve=1&tl=1",
+        "alt": "Pro-Life Group Sets 'Modest' Bar on Abortion for 2028 GOP Field With Iowa Pledge",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-3-red-cross-says-it-was-not-consulted-on",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
+      "role": "card",
+      "headline": "Red Cross says it was not consulted on reported GSA sale of headquarters",
+      "summary": "The Red Cross said it was not informed about the reported sale of its headquarters by the General Services Administration to President Donald Trump’s library foundation. The humanitarian organization said it sees “no legal basis” for the purchase of its historic building. It was responding to reporting that the GSA had reached an agreement for the three-building complex near the White House for $25 million, less than 25% of the property’s assessed value.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.washingtonexaminer.com/news/white-house/4842277/red-cross-not-consulted-gsa-sale-headquarters/",
+      "published_at": "2026-12-22T04:02:16.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP25063799955256.jpg?w=1024",
+        "alt": "Red Cross says it was not consulted on reported GSA sale of headquarters",
         "credit": "Washington Examiner"
       }
     },
@@ -386,62 +386,88 @@
       }
     },
     {
-      "id": "us-5-u-s-c-must-pay-25-million-after",
+      "id": "us-5-bill-gothard-evangelical-leader-accused-of-sexual-misconduct",
       "category": "us",
       "category_label": "US",
       "rank": 4,
       "role": "card",
-      "headline": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
-      "summary": "A jury awarded $25 million to former students of the University of Southern California's education school. The school was accused of trying to inflate its worth by submitting false data for the U.S. News rankings.",
+      "headline": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
+      "summary": "Bill Gothard, an evangelical leader who was a force in the home-schooling movement, has died at 92. He influenced millions of people, including the Duggar reality-television family. Gothard resigned after dozens of women alleged he had abused them, following accusations of sexual misconduct.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "Los Angeles, California, United States",
+      "location_name": "United States",
       "location": {
-        "name": "Los Angeles, California",
-        "latitude": 34.0522,
-        "longitude": -118.2437,
-        "precision": "city",
-        "basis": "organization"
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.nytimes.com/2026/12/21/us/usc-us-news-rankings-manipulation.html",
-      "published_at": "2026-12-22T00:06:55.000Z",
+      "url": "https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html",
+      "published_at": "2026-12-22T01:55:38.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-usc-rankings/21nat-usc-rankings-mediumSquareAt3X.jpg",
-        "alt": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
+        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/00obit-gothard-jgfm/00obit-gothard-jgfm-mediumSquareAt3X.jpg",
+        "alt": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-6-kentucky-democrat-kenya-wade-arrested-on-traffic-warrant",
+      "id": "us-6-trump-shares-photo-of-white-house-ballroom-column",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Kentucky Democrat Kenya Wade Arrested on Traffic Warrant Weeks Before Taking Office",
-      "summary": "Kentucky Representative-elect Kenya Wade was arrested Friday in downtown Louisville on a warrant issued in October after she failed to appear in court over a traffic case in Shelby County, according to WLKY. The arrest came weeks before she is set to be sworn into office. In a Facebook statement, Wade said she was unaware of the October court date and would have addressed the matter if she had known.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Louisville, Kentucky, United States",
+      "headline": "Trump shares photo of White House ballroom column construction",
+      "summary": "President Trump on Monday posted a photo showing column construction for the new White House ballroom. The image, shared on his Truth Social platform, showed a crane lifting the top of a column, with the Washington Monument visible in the distance. In his Monday evening post, Trump said the Corinthian column top was being hoisted into position and described the work as \"very exciting.\"",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Louisville, Kentucky",
-        "latitude": 38.25424,
-        "longitude": -85.75941,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
-      "published_at": "2026-12-22T01:48:54.000Z",
+      "url": "https://thehill.com/homenews/administration/6296218-trump-white-house-ballroom-construction/",
+      "published_at": "2026-12-22T03:33:36.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kenya-wade-kentucky-democrat-arrest-mugshot-state-capitol-1.png?ve=1&tl=1",
-        "alt": "Kentucky Democrat Kenya Wade Arrested on Traffic Warrant Weeks Before Taking Office",
-        "credit": "Fox News"
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26325786818276-e1795382582882.jpg?w=900",
+        "alt": "Trump shares photo of White House ballroom column construction",
+        "credit": "The Hill"
       }
     },
     {
-      "id": "world-1-iran-orders-third-nationwide-shutdown-amid-gas-shortages",
+      "id": "world-1-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
       "category": "world",
       "category_label": "International",
       "rank": 0,
+      "role": "card",
+      "headline": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+      "summary": "Thousands of Ethiopian refugees who fled fighting have been told to leave schools where they are sheltering in northern Kenya. They have been told to return home or move to other camps, while many fear a resurgence of violence. The Kenyan government intends to prepare the school facilities for classes resuming in January. Stanley Kamande, county commissioner for Marsabit, said at a briefing in Moyale last week that refugees had been given 10 days to return home to allow renovations.",
+      "source": "The Guardian",
+      "lean": "left",
+      "location_name": "Moyale, Kenya",
+      "location": {
+        "name": "Moyale, Kenya",
+        "latitude": 3.52661,
+        "longitude": 39.0561,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "published_at": "2026-12-22T05:00:56.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/369_0_3500_2800/master/3500.jpg?width=700&quality=85&auto=format&fit=max&s=768e27de8335faef053d64a36544ddd6",
+        "alt": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+        "credit": "The Guardian"
+      }
+    },
+    {
+      "id": "world-2-iran-orders-third-nationwide-shutdown-amid-gas-shortages",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
       "role": "card",
       "headline": "Iran orders third nationwide shutdown amid gas shortages and blackouts",
       "summary": "Iran has ordered a third nationwide shutdown for Tuesday, closing government offices and suspending school classes amid worsening natural gas shortages and rolling blackouts. A cabinet directive issued on December 20 follows earlier shutdowns on December 9 and December 12, as the energy crisis has also led to scheduled power cuts and reduced industrial production. U.S. Treasury Secretary Scott Bessent said on X that Iran had prioritized its nuclear ambitions and proxy wars over its people's basic needs.",
@@ -464,32 +490,6 @@
       }
     },
     {
-      "id": "world-2-king-of-egyptian-pop-mohamed-mounir-dies-aged",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
-      "role": "card",
-      "headline": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry announced his death in a statement that described Mounir, known as the King throughout his decades-long career, as a unique artist who often blended his Nubian heritage into modern music, songs that resonated across generations. Continue reading...",
-      "source": "The Guardian",
-      "lean": "left",
-      "location_name": "New York City, New York, United States",
-      "location": {
-        "name": "New York City",
-        "latitude": 40.7128,
-        "longitude": -74.006,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "published_at": "2026-12-21T16:37:32.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=700&quality=85&auto=format&fit=max&s=818c58fdd3d5ec171bea753c6e8af9dd",
-        "alt": "King of Egyptian pop Mohamed Mounir dies aged 72",
-        "credit": "The Guardian"
-      }
-    },
-    {
       "id": "world-3-zaporizhzhia-residents-face-increased-russian-strikes-near-front",
       "category": "world",
       "category_label": "International",
@@ -499,12 +499,12 @@
       "summary": "Zaporizhzhia, a southern Ukrainian city of a little over 600,000 people, has faced a sharp increase in Russian attacks since the start of December. It is closer to the front line than any other major Ukrainian city, with Russian forces less than 20 miles (32km) to the south. The regional military administration reported six people killed and 17 injured in the previous 24 hours, while city officials reported 49 killed and 373 injured.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Ukraine",
+      "location_name": "Zaporizhzhia, Ukraine",
       "location": {
-        "name": "Ukraine",
-        "latitude": 49,
-        "longitude": 32,
-        "precision": "country",
+        "name": "Zaporizhzhia",
+        "latitude": 47.8388,
+        "longitude": 35.1396,
+        "precision": "city",
         "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
@@ -542,28 +542,28 @@
       }
     },
     {
-      "id": "world-5-storm-diane-hits-spain-and-portugal-with-20",
+      "id": "world-5-king-of-egyptian-pop-mohamed-mounir-dies-aged",
       "category": "world",
       "category_label": "International",
       "rank": 4,
       "role": "card",
-      "headline": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
-      "summary": "Much of Spain and Portugal's western coastline was under red warnings over the weekend as Storm Diane brought strong winds and high waves. Off Galicia, an individual wave of 21.19 metres was measured on Saturday evening, and Estaca de Bares recorded a gust of 156km/h. In Tanzania, heavy rainfall from December 11 to 20 caused flooding, particularly in Dar es Salaam, leading to eight deaths. Floodwaters also forced suspension of traffic on a highway linking Dar es Salaam to Morogoro.",
+      "headline": "Egyptian singer Mohamed Mounir dies aged 72",
+      "summary": "Mohamed Mounir, the Egyptian singer known for blending Nubian melodies with pop, jazz, reggae and other genres, died Monday at age 72. The Egyptian culture ministry announced his death in a statement describing Mounir as a unique artist who often blended his Nubian heritage into modern music. For decades he was one of the Arab world's most influential performers, and his songs resonated across generations.",
       "source": "The Guardian",
       "lean": "left",
-      "location_name": "Spain",
+      "location_name": "Egypt",
       "location": {
-        "name": "Spain",
-        "latitude": 40.4637,
-        "longitude": -3.7492,
+        "name": "Egypt",
+        "latitude": 26.8206,
+        "longitude": 30.8025,
         "precision": "country",
-        "basis": "event"
+        "basis": "affected"
       },
-      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-      "published_at": "2026-12-21T09:28:17.000Z",
+      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "published_at": "2026-12-21T16:37:32.000Z",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/7d2d5795eeab76e1e69e4aeb3a686599001d9685/195_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=92bc7e32e9c8067ef9f39903a4d28800",
-        "alt": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
+        "url": "https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=700&quality=85&auto=format&fit=max&s=818c58fdd3d5ec171bea753c6e8af9dd",
+        "alt": "King of Egyptian pop Mohamed Mounir dies aged 72",
         "credit": "The Guardian"
       }
     },
@@ -620,58 +620,10 @@
       }
     },
     {
-      "id": "sports-2-manchester-city-appeal-hearing-concludes-with-outcome-expected",
+      "id": "sports-2-archie-self-17-beats-joe-hunt-to-reach",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
-      "role": "card",
-      "headline": "Manchester City appeal hearing concludes with outcome expected in January",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules has concluded, with the outcome expected to be confirmed by the end of January. The commission had found the club guilty of all but one of the 115 charges relating to financial breaches and their co-operation with the Premier League's investigation. It deemed that some of the most powerful figures at City had \"knowledge and approval\" of \"sham\" contracts that inflated the club's finances by £920m. The club have always denied wrongdoing.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Manchester, United Kingdom",
-      "location": {
-        "name": "Manchester, United Kingdom",
-        "latitude": 53.4808,
-        "longitude": -2.2426,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-21T21:09:37.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
-        "alt": "Manchester City appeal hearing concludes with outcome expected in January",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-3-sources-nike-cuts-ties-with-kevin-durant-in",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "Sources: Nike cuts ties with Kevin Durant, in talks with LeBron James over competing youth circuit",
-      "summary": "Nike has terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, saying he is no longer a Nike athlete and wishing him well. Sources said Nike is in active communication with LeBron James about the players' investments in a new youth basketball circuit competing directly with Nike's youth programs. Durant and James, who both signed lifetime deals with Nike, recently announced a partnership with the Futures Basketball League.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Beaverton, Oregon, United States",
-      "location": {
-        "name": "Beaverton, Oregon",
-        "latitude": 45.48706,
-        "longitude": -122.80371,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
-      "published_at": "2026-12-22T01:37:01.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-4-archie-self-17-beats-joe-hunt-to-reach",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 3,
       "role": "card",
       "headline": "Archie Self, 17, beats Joe Hunt to reach third round as Nathan Aspinall exits World Championship",
       "summary": "Archie Self, 17, beat Joe Hunt 3-2 in five sets to reach the third round of the PDC World Championship, while Nathan Aspinall was eliminated. Self became the second-youngest main-draw winner, at 17 years and 28 days, in the first round. He trailed after Hunt won the first set before recovering to win the match between two tournament debutants. In October, Self became the youngest person to hit a televised nine-darter, a perfect leg, breaking Luke Littler's record.",
@@ -694,48 +646,100 @@
       }
     },
     {
-      "id": "sports-5-steelers-to-start-will-howard-at-quarterback-with",
+      "id": "sports-3-patriots-beat-chiefs-with-late-td-improve-playoff",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
+      "headline": "Patriots beat Chiefs with late TD, improve playoff chances",
+      "summary": "The New England Patriots beat the Kansas City Chiefs 23-20 on Monday night at Arrowhead Stadium, improving to 8-6 and strengthening their position for a playoff berth. Tommy DeVito rallied New England on a final drive, while Kansas City lost for the third time in four games. The Patriots currently hold the tiebreaker over the Cleveland Browns, also 8-6, for the seventh and final spot. They next play at the New York Jets before home games against Denver and Miami.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Kansas City, Missouri, United States",
+      "location": {
+        "name": "Kansas City, Missouri",
+        "latitude": 39.09973,
+        "longitude": -94.57857,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf",
+      "published_at": "2026-12-22T04:42:14.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-4-manchester-city-appeal-hearing-concludes-with-outcome-expected",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
+      "role": "card",
+      "headline": "Manchester City appeal hearing concludes with outcome expected in January",
+      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules has concluded, with the outcome expected to be confirmed by the end of January. The commission had found the club guilty of all but one of the 115 charges relating to financial breaches and their co-operation with the Premier League's investigation. It deemed that some of the most powerful figures at City had \"knowledge and approval\" of \"sham\" contracts that inflated the club's finances by £920m. The club have always denied wrongdoing.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "Manchester, United Kingdom",
+      "location": {
+        "name": "Manchester, United Kingdom",
+        "latitude": 53.4808,
+        "longitude": -2.2426,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T21:09:37.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
+        "alt": "Manchester City appeal hearing concludes with outcome expected in January",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-5-sources-nike-cuts-ties-with-kevin-durant-in",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Steelers to start Will Howard at quarterback with Mason Rudolph out with hamstring injury",
-      "summary": "The Pittsburgh Steelers will start Will Howard at quarterback Sunday against the Carolina Panthers, coach Mike McCarthy announced Monday. Howard, a 2025 sixth-round pick, will make his NFL debut as the Steelers' third starting quarterback this season, with the team still in the playoff hunt in December. He replaces Mason Rudolph, out multiple weeks with a hamstring strain suffered in Sunday's tie with the Baltimore Ravens. McCarthy said he had no concerns about Howard.",
+      "headline": "Sources: Nike cuts ties with Kevin Durant, in talks with LeBron James over competing youth circuit",
+      "summary": "Nike has terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, saying he is no longer a Nike athlete and wishing him well. Sources said Nike is in active communication with LeBron James about the players' investments in a new youth basketball circuit competing directly with Nike's youth programs. Durant and James, who both signed lifetime deals with Nike, recently announced a partnership with the Futures Basketball League.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Pittsburgh, Pennsylvania, United States",
+      "location_name": "Beaverton, Oregon, United States",
       "location": {
-        "name": "Pittsburgh, Pennsylvania",
-        "latitude": 40.44062,
-        "longitude": -79.99589,
+        "name": "Beaverton, Oregon",
+        "latitude": 45.48706,
+        "longitude": -122.80371,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-      "published_at": "2026-12-22T01:37:01.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
+      "published_at": "2026-12-22T06:36:06.000Z",
       "image": null
     },
     {
-      "id": "sports-6-ravens-rashod-bateman-indicted-by-georgia-grand-jury",
+      "id": "sports-6-i-used-to-dread-christmas-former-gb-swimmer",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Ravens' Rashod Bateman indicted by Georgia grand jury in domestic violence case",
-      "summary": "Baltimore Ravens wide receiver Rashod Bateman was indicted Friday by a Georgia grand jury in a domestic violence case involving the mother of his child. According to court records, the charges are criminal property damage, reckless conduct, battery and family violence, and Bateman will be scheduled for an arraignment to enter a plea. The Ravens said Monday they are in contact with Bateman and the NFL, that the matter remains under league review, and that they would not comment further.",
-      "source": "ESPN",
+      "headline": "'I used to dread Christmas': Former GB swimmer Amber Keegan on festive challenges for athletes",
+      "summary": "Former Great Britain swimmer Amber Keegan has described why Christmas can be a difficult period for athletes, after struggling with an eating disorder during her career. She said much of the festive season revolves around food, which made her anxious and made it hard to enjoy the time. Keegan said disordered eating and eating disorders were \"all around me\" in sport. Research suggests eating disorders affect 20% of elite athletes, a far greater proportion than in the general population.",
+      "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Georgia, United States",
+      "location_name": "United Kingdom",
       "location": {
-        "name": "Georgia, United States",
-        "latitude": 32.64,
-        "longitude": -83.44,
-        "precision": "region",
-        "basis": "event"
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50851930/ravens-rashod-bateman-indicted-domestic-violence-case",
-      "published_at": "2026-12-22T01:37:01.000Z",
-      "image": null
+      "url": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T06:31:41.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4a42/live/f0b5cfd0-f7be-11f1-9602-df1e2a6c7f07.jpg",
+        "alt": "'I used to dread Christmas': Former GB swimmer Amber Keegan on festive challenges for athletes",
+        "credit": "BBC Sport"
+      }
     },
     {
       "id": "tech-1-us-passes-bill-to-ban-prediction-market-bets",
@@ -769,8 +773,8 @@
       "category_label": "Tech",
       "rank": 1,
       "role": "card",
-      "headline": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-      "summary": "Nvidia’s political problems are complicating a drive to make A.I. a commodity. The company’s clout in Silicon Valley and Washington had supported the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "headline": "Nvidia Faces Political Scrutiny in Push to Make A.I. a Commodity",
+      "summary": "Nvidia is facing political scrutiny as it pushes to make A.I. technology a commodity. The company's influence in Silicon Valley and Washington had supported the development of alternatives to technology developed by OpenAI and Anthropic.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Santa Clara, California, United States",
@@ -790,28 +794,28 @@
       }
     },
     {
-      "id": "tech-3-eff-s-new-browser-extension-strips-google-and",
+      "id": "tech-3-spacex-s-starship-is-operational-with-a-few",
       "category": "tech",
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "EFF's New Browser Extension Strips Google and Bing Down to Just the Links",
-      "summary": "The Electronic Frontier Foundation released a browser extension on December 14 for users who want search results to list actual webpage links rather than an AI summary at the top. The free, open-source extension, named Just the Links, is available from EFF's GitHub and automatically filters AI search summaries and answers from results. It cannot filter out AI-created web results, but it does provide direct links to other pages.",
+      "headline": "SpaceX's Starship is operational, with a few caveats",
+      "summary": "SpaceX's Starship mega-rocket is described as operational, with a few caveats, following its latest flight on Monday. Kiko Dontchev, SpaceX's vice president of launch, spoke in a prerecorded interview during the company's live broadcast. The interview was recorded at Launch Complex 39A, a facility SpaceX leases from NASA at Kennedy Space Center in Florida, where a Super Heavy booster was undergoing tests ahead of Starship's first flight from Florida's Space Coast early next year.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "location_name": "San Francisco, California, United States",
+      "location_name": "Kennedy Space Center, Florida, United States",
       "location": {
-        "name": "San Francisco, California",
-        "latitude": 37.7749,
-        "longitude": -122.4194,
-        "precision": "city",
-        "basis": "organization"
+        "name": "Kennedy Space Center, Florida",
+        "latitude": 28.6084,
+        "longitude": -80.6043,
+        "precision": "venue",
+        "basis": "event"
       },
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "published_at": "2026-12-21T22:11:56.000Z",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "published_at": "2026-12-22T03:49:39.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
-        "alt": "EFF's New Browser Extension Strips Google and Bing Down to Just the Links",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
+        "alt": "SpaceX's Starship is operational, with a few caveats",
         "credit": "Ars Technica"
       }
     },
@@ -822,7 +826,7 @@
       "rank": 3,
       "role": "card",
       "headline": "Nvidia's Jensen Huang Tells Employees 'I Let You Down'",
-      "summary": "Nvidia's Jensen Huang told employees \"I let you down\" in an end-of-year note. He promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+      "summary": "Nvidia's Jensen Huang told employees \"I let you down\" in an end-of-year note. He promised stricter oversight after a matter involving Chinese intelligence and urged employees to maintain a lead in A.I.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Santa Clara, California, United States",
@@ -868,28 +872,28 @@
       }
     },
     {
-      "id": "tech-6-vibe-coders-take-on-strava-s-80-year",
+      "id": "tech-6-eff-s-new-browser-extension-strips-google-and",
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
       "role": "card",
-      "headline": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "summary": "Strava's annual \"Year in Sport\" recaps are again available only to subscribers, whose subscriptions cost $80 a year in the United States, prompting some users to create alternatives. Om Lahore of Mumbai, India, created Yearbib, a browser-based tool that converts data exported from Strava as a .ZIP file into recap-style cards for sharing on social media. Lahore said he is not a Strava user himself.",
+      "headline": "EFF's New Browser Extension Strips Google and Bing Down to Just the Links",
+      "summary": "The Electronic Frontier Foundation released a browser extension on December 14 for users who want search results to list actual webpage links rather than an AI summary at the top. The free, open-source extension, named Just the Links, is available from EFF's GitHub and automatically filters AI search summaries and answers from results. It cannot filter out AI-created web results, but it does provide direct links to other pages.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "location_name": "Mumbai, India",
+      "location_name": "San Francisco, California, United States",
       "location": {
-        "name": "Mumbai, India",
-        "latitude": 19.076,
-        "longitude": 72.8777,
+        "name": "San Francisco, California",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "published_at": "2026-12-21T21:44:38.000Z",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "published_at": "2026-12-21T22:11:56.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
-        "alt": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+        "alt": "EFF's New Browser Extension Strips Google and Bing Down to Just the Links",
         "credit": "Ars Technica"
       }
     },
@@ -952,7 +956,7 @@
       "rank": 2,
       "role": "card",
       "headline": "Elon Musk and SpaceX donate $20 billion to Trump accounts for children",
-      "summary": "Elon Musk and SpaceX are donating $20 billion to Trump accounts for children. Musk, the world's richest man, is contributing shares in his company in what is described as his largest charitable donation.",
+      "summary": "Elon Musk and SpaceX are donating $20 billion to Trump accounts for children. Musk is contributing shares in his company in what is described as his largest charitable donation.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -1003,8 +1007,8 @@
       "category_label": "Business",
       "rank": 4,
       "role": "card",
-      "headline": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
-      "summary": "Medical residents have expressed alarm over proposed schedule changes that would involve less rest and more overnight shifts. A group that sets standards for medical residency programs nationwide has proposed dropping some existing scheduling protections.",
+      "headline": "Less Rest, More Overnights: Medical Residents Raise Concerns Over Proposed Schedule Changes",
+      "summary": "Medical residents have raised concerns over proposed schedule changes that would involve less rest and more overnight shifts. A group that sets standards for medical residency programs nationwide has proposed dropping some existing scheduling protections.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "United States",

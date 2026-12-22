@@ -1,9 +1,9 @@
 {
   "schema": "trending/v1",
-  "generated_at": "2026-12-21T21:41:54Z",
+  "generated_at": "2026-12-22T00:42:18Z",
   "edition_date": "2026-12-21",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-21T21:41:48.596Z",
+  "edition_as_of": "2026-12-22T00:42:09.908Z",
   "video_count": 48,
   "platform_counts": {
     "instagram": 9,
@@ -12,9 +12,9 @@
   "refresh": {
     "cadence": "every 3 hours",
     "interval_hours": 3,
-    "last_attempted_at": "2026-12-21T21:41:33.109Z",
-    "last_success_at": "2026-12-21T21:41:48.596Z",
-    "next_scheduled_at": "2026-12-22T00:40:55Z",
+    "last_attempted_at": "2026-12-22T00:41:54.057Z",
+    "last_success_at": "2026-12-22T00:42:09.908Z",
+    "next_scheduled_at": "2026-12-22T03:40:55Z",
     "error": null
   },
   "ranking": {
@@ -32,6 +32,10 @@
       "video_count": 5
     },
     {
+      "name": "Education",
+      "video_count": 5
+    },
+    {
       "name": "Music",
       "video_count": 5
     },
@@ -40,27 +44,23 @@
       "video_count": 4
     },
     {
+      "name": "Entertainment",
+      "video_count": 3
+    },
+    {
       "name": "Lifestyle",
-      "video_count": 4
+      "video_count": 3
     },
     {
       "name": "Tech",
-      "video_count": 4
-    },
-    {
-      "name": "Education",
       "video_count": 3
-    },
-    {
-      "name": "Sports",
-      "video_count": 3
-    },
-    {
-      "name": "Entertainment",
-      "video_count": 2
     },
     {
       "name": "Fashion",
+      "video_count": 2
+    },
+    {
+      "name": "Sports",
       "video_count": 2
     },
     {
@@ -71,12 +71,12 @@
   "sources": [
     {
       "name": "Virlo",
-      "video_count": 22,
+      "video_count": 23,
       "role": "Public Instagram Reels and TikTok trend tracker"
     },
     {
       "name": "Revid",
-      "video_count": 26,
+      "video_count": 25,
       "role": "Public TikTok trend tracker"
     }
   ],
@@ -108,7 +108,7 @@
         "comments": 812
       },
       "posted_at": "2026-12-09T18:36:28.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
@@ -137,7 +137,7 @@
         "comments": null
       },
       "posted_at": "2026-12-08T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
@@ -166,7 +166,7 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
@@ -195,7 +195,7 @@
         "comments": 361
       },
       "posted_at": "2026-12-13T21:07:41.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
@@ -224,7 +224,7 @@
         "comments": 628
       },
       "posted_at": "2026-12-12T16:22:29.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
@@ -253,12 +253,41 @@
         "comments": 1147
       },
       "posted_at": "2026-12-08T02:41:07.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
-      "id": "tiktok:7720416415135632671",
+      "id": "tiktok:7721755533648071975",
       "rank": 7,
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "format": "TikTok",
+      "video_id": "7721755533648071975",
+      "creator": "@irelandamvmtv",
+      "creator_handle": "irelandamvmtv",
+      "category": "Education",
+      "title": "Money and finance — trending this week",
+      "description": null,
+      "url": "https://www.tiktok.com/@irelandamvmtv/video/7721755533648071975",
+      "embed_url": "https://www.tiktok.com/player/v1/7721755533648071975?autoplay=1&music_info=1&description=1",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40irelandamvmtv%2Fvideo%2F7721755533648071975",
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721755533648071975.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjE3NTU1MzM2NDgwNzE5NzU",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 623856,
+        "likes": null,
+        "comments": null
+      },
+      "posted_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
+      "source": "Virlo"
+    },
+    {
+      "id": "tiktok:7720416415135632671",
+      "rank": 8,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -282,12 +311,12 @@
         "comments": 447
       },
       "posted_at": "2026-12-17T23:18:59.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7718227353310219541",
-      "rank": 8,
+      "rank": 9,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -311,12 +340,12 @@
         "comments": 245
       },
       "posted_at": "2026-12-12T01:44:12.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7721579566044695838",
-      "rank": 9,
+      "rank": 10,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -340,12 +369,12 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7721585392977300766",
-      "rank": 10,
+      "rank": 11,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -369,12 +398,12 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7719653519262862606",
-      "rank": 11,
+      "rank": 12,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -398,12 +427,12 @@
         "comments": 1022
       },
       "posted_at": "2026-12-15T21:58:31.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7711508281142955295",
-      "rank": 12,
+      "rank": 13,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -427,12 +456,12 @@
         "comments": 6679
       },
       "posted_at": "2026-11-23T23:10:55.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7718210924082924813",
-      "rank": 13,
+      "rank": 14,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -456,12 +485,41 @@
         "comments": 343
       },
       "posted_at": "2026-12-12T00:40:24.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
+      "id": "tiktok:7707775763507907854",
+      "rank": 15,
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "format": "TikTok",
+      "video_id": "7707775763507907854",
+      "creator": "@faith.francka",
+      "creator_handle": "faith.francka",
+      "category": "Trends",
+      "title": "Avril Lavigne I'm With You slow motion chaos",
+      "description": "Sit or stand still with a sad or serious expression while chaos unfolds around you in slow motion to the song 'I'm With You' by Avril Lavigne.",
+      "url": "https://www.tiktok.com/@faith.francka/video/7707775763507907854",
+      "embed_url": "https://www.tiktok.com/player/v1/7707775763507907854?autoplay=1&music_info=1&description=1",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40faith.francka%2Fvideo%2F7707775763507907854",
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7707775763507907854.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MDc3NzU3NjM1MDc5MDc4NTQ",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 3230956,
+        "likes": null,
+        "comments": null
+      },
+      "posted_at": "2026-12-05T00:00:00.000Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
+      "source": "Virlo"
+    },
+    {
       "id": "tiktok:7713486626244037940",
-      "rank": 14,
+      "rank": 16,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -485,41 +543,12 @@
         "comments": null
       },
       "posted_at": "2026-12-02T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
-      "source": "Virlo"
-    },
-    {
-      "id": "tiktok:7707775763507907854",
-      "rank": 15,
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "format": "TikTok",
-      "video_id": "7707775763507907854",
-      "creator": "@faith.francka",
-      "creator_handle": "faith.francka",
-      "category": "Trends",
-      "title": "Avril Lavigne I'm With You slow motion chaos",
-      "description": "Sit or stand still with a sad or serious expression while chaos unfolds around you in slow motion to the song 'I'm With You' by Avril Lavigne.",
-      "url": "https://www.tiktok.com/@faith.francka/video/7707775763507907854",
-      "embed_url": "https://www.tiktok.com/player/v1/7707775763507907854?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40faith.francka%2Fvideo%2F7707775763507907854",
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7707775763507907854.jpg",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MDc3NzU3NjM1MDc5MDc4NTQ",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 3166914,
-        "likes": null,
-        "comments": null
-      },
-      "posted_at": "2026-12-05T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7713389443331132685",
-      "rank": 16,
+      "rank": 17,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -543,12 +572,12 @@
         "comments": null
       },
       "posted_at": "2026-12-02T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7716267867079068936",
-      "rank": 17,
+      "rank": 18,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -572,12 +601,12 @@
         "comments": 1099
       },
       "posted_at": "2026-12-06T19:00:31.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7715359025654746398",
-      "rank": 18,
+      "rank": 19,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -601,12 +630,12 @@
         "comments": 754
       },
       "posted_at": "2026-12-05T22:25:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7710334198871117064",
-      "rank": 19,
+      "rank": 20,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -630,12 +659,12 @@
         "comments": null
       },
       "posted_at": "2026-12-05T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7717694232026189063",
-      "rank": 20,
+      "rank": 21,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -659,12 +688,12 @@
         "comments": 411
       },
       "posted_at": "2026-12-10T15:15:28.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7720367744050285855",
-      "rank": 21,
+      "rank": 22,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -688,12 +717,12 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
       "id": "instagram:Dgf9UrAo8iD",
-      "rank": 22,
+      "rank": 23,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
@@ -717,12 +746,12 @@
         "comments": null
       },
       "posted_at": "2026-12-05T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7720854342194007326",
-      "rank": 23,
+      "rank": 24,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -746,12 +775,12 @@
         "comments": null
       },
       "posted_at": "2026-12-08T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7718569274683493638",
-      "rank": 24,
+      "rank": 25,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -775,12 +804,41 @@
         "comments": 125
       },
       "posted_at": "2026-12-12T23:50:59.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
+      "source": "Revid"
+    },
+    {
+      "id": "tiktok:7720234487459630388",
+      "rank": 26,
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "format": "TikTok",
+      "video_id": "7720234487459630388",
+      "creator": "@booa.lab",
+      "creator_handle": "booa.lab",
+      "category": "Education",
+      "title": "How I make my squishies! Dioda tutorial ⚡ Materials 🧽 Memory foam pillow 🥢 Wooden chopstick 🧴 Fabric glue (Mod Podge Fabric) 🫧 Shaving foam 💧 Water 🎨 Acrylic paint 1. Draw on the memory foam and cut it out 2. Stick in a wooden chopstick 3. Base coat: fabric glue + shaving foam + a little water",
+      "description": "A step-by-step DIY tutorial demonstrates how to create a custom Dioda squishy toy from Dandy's World. The process involves cutting memory foam, attaching a wooden chopstick handle, applying a base mixture of fabric glue and shaving foam, and finishing with painted details sealed ",
+      "url": "https://www.tiktok.com/@booa.lab/video/7720234487459630388",
+      "embed_url": "https://www.tiktok.com/player/v1/7720234487459630388?autoplay=1&music_info=1&description=1",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40booa.lab%2Fvideo%2F7720234487459630388",
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7720234487459630388.png",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjAyMzQ0ODc0NTk2MzAzODg",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 342700,
+        "likes": 39100,
+        "comments": 1447
+      },
+      "posted_at": "2026-12-17T11:32:54.000Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7717944750300564767",
-      "rank": 25,
+      "rank": 27,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -804,12 +862,41 @@
         "comments": 369
       },
       "posted_at": "2026-12-11T07:27:58.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
+      "id": "tiktok:7717164590710279438",
+      "rank": 28,
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "format": "TikTok",
+      "video_id": "7717164590710279438",
+      "creator": "@anisialagness",
+      "creator_handle": "anisialagness",
+      "category": "Trends",
+      "title": "Losing our baby faces together",
+      "description": "Show a montage of photos or clips of yourself and a partner or child from years ago compared to now to show how you have grown up, using the 'losing our baby faces together' text overlay.",
+      "url": "https://www.tiktok.com/@anisialagness/video/7717164590710279438",
+      "embed_url": "https://www.tiktok.com/player/v1/7717164590710279438?autoplay=1&music_info=1&description=1",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40anisialagness%2Fvideo%2F7717164590710279438",
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7717164590710279438.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTcxNjQ1OTA3MTAyNzk0Mzg",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 1023711,
+        "likes": null,
+        "comments": null
+      },
+      "posted_at": "2026-12-08T00:00:00.000Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
+      "source": "Virlo"
+    },
+    {
       "id": "tiktok:7719188248974691598",
-      "rank": 26,
+      "rank": 29,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -833,12 +920,12 @@
         "comments": 3719
       },
       "posted_at": "2026-12-14T15:53:37.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7715995744305532191",
-      "rank": 27,
+      "rank": 30,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -862,12 +949,12 @@
         "comments": 570
       },
       "posted_at": "2026-12-06T01:24:31.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7717860836173270286",
-      "rank": 28,
+      "rank": 31,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -891,12 +978,41 @@
         "comments": 1260
       },
       "posted_at": "2026-12-11T02:02:01.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
+      "id": "instagram:DhNC2BsmTm1",
+      "rank": 32,
+      "platform": "instagram",
+      "platform_label": "Instagram",
+      "format": "Reel",
+      "video_id": "DhNC2BsmTm1",
+      "creator": "@shortdramafan",
+      "creator_handle": "shortdramafan",
+      "category": "Entertainment",
+      "title": "Comedy and entertainment — trending this week",
+      "description": null,
+      "url": "https://www.instagram.com/reel/DhNC2BsmTm1/",
+      "embed_url": "https://www.instagram.com/reel/DhNC2BsmTm1/embed/",
+      "oembed_url": null,
+      "thumbnail": {
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhNC2BsmTm1.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoTkMyQnNtVG0x",
+        "aspect_ratio": "9:16"
+      },
+      "metrics": {
+        "views": 187918,
+        "likes": null,
+        "comments": null
+      },
+      "posted_at": "2026-12-21T00:00:00.000Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
+      "source": "Virlo"
+    },
+    {
       "id": "tiktok:7719974711383297311",
-      "rank": 29,
+      "rank": 33,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -920,12 +1036,12 @@
         "comments": 17
       },
       "posted_at": "2026-12-16T18:44:51.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7718627773962652941",
-      "rank": 30,
+      "rank": 34,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -949,12 +1065,12 @@
         "comments": 211
       },
       "posted_at": "2026-12-13T03:38:19.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7721580106149350669",
-      "rank": 31,
+      "rank": 35,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -978,12 +1094,12 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7712481991366642964",
-      "rank": 32,
+      "rank": 36,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1007,12 +1123,12 @@
         "comments": 1547
       },
       "posted_at": "2026-11-26T14:09:12.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7718619261698182414",
-      "rank": 33,
+      "rank": 37,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1036,12 +1152,12 @@
         "comments": 1652
       },
       "posted_at": "2026-12-13T03:05:13.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7717130237296807199",
-      "rank": 34,
+      "rank": 38,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1065,12 +1181,12 @@
         "comments": 219
       },
       "posted_at": "2026-12-09T02:46:48.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7717442881979485454",
-      "rank": 35,
+      "rank": 39,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1094,41 +1210,12 @@
         "comments": 598
       },
       "posted_at": "2026-12-09T23:00:20.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
-      "id": "tiktok:7721077855098080551",
-      "rank": 36,
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "format": "TikTok",
-      "video_id": "7721077855098080551",
-      "creator": "@tjmastiff1",
-      "creator_handle": "tjmastiff1",
-      "category": "Trends",
-      "title": "Losing our baby faces together",
-      "description": "Show a montage of photos or clips of yourself and a partner or child from years ago compared to now to show how you have grown up, using the 'losing our baby faces together' text overlay.",
-      "url": "https://www.tiktok.com/@tjmastiff1/video/7721077855098080551",
-      "embed_url": "https://www.tiktok.com/player/v1/7721077855098080551?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40tjmastiff1%2Fvideo%2F7721077855098080551",
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721077855098080551.jpg",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjEwNzc4NTUwOTgwODA1NTE",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 682140,
-        "likes": null,
-        "comments": null
-      },
-      "posted_at": "2026-12-08T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
-      "source": "Virlo"
-    },
-    {
       "id": "tiktok:7711373131264445729",
-      "rank": 37,
+      "rank": 40,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1152,12 +1239,12 @@
         "comments": 4443
       },
       "posted_at": "2026-11-23T14:25:56.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Revid"
     },
     {
       "id": "tiktok:7721577569136430350",
-      "rank": 38,
+      "rank": 41,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1181,12 +1268,12 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
       "id": "tiktok:7719593008529722638",
-      "rank": 39,
+      "rank": 42,
       "platform": "tiktok",
       "platform_label": "TikTok",
       "format": "TikTok",
@@ -1210,123 +1297,36 @@
         "comments": null
       },
       "posted_at": "2026-11-27T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
-      "id": "tiktok:7721540994738539809",
-      "rank": 40,
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "format": "TikTok",
-      "video_id": "7721540994738539809",
-      "creator": "@alphamotivation0",
-      "creator_handle": "alphamotivation0",
-      "category": "Lifestyle",
-      "title": "Fitness — trending this week",
-      "description": null,
-      "url": "https://www.tiktok.com/@alphamotivation0/video/7721540994738539809",
-      "embed_url": "https://www.tiktok.com/player/v1/7721540994738539809?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40alphamotivation0%2Fvideo%2F7721540994738539809",
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721540994738539809.jpg",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjE1NDA5OTQ3Mzg1Mzk4MDk",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 123895,
-        "likes": null,
-        "comments": null
-      },
-      "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
-      "source": "Virlo"
-    },
-    {
-      "id": "tiktok:7719899399840615702",
-      "rank": 41,
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "format": "TikTok",
-      "video_id": "7719899399840615702",
-      "creator": "@lumo_wallet",
-      "creator_handle": "lumo_wallet",
-      "category": "Tech",
-      "title": "Take control over your crypto today! One Wallet. Endless Possibilities 💜#creatorsearchinsights #fypシ #lumowallet #Lumo #noncustodial",
-      "description": "Discussion highlighting the importance of using a non-custodial wallet to maintain full control over cryptocurrency assets. The speaker introduces Lumo Wallet, detailing features such as low-fee crypto swaps, staking options, Lumo Markets, and a dedicated debit card for spending.",
-      "url": "https://www.tiktok.com/@lumo_wallet/video/7719899399840615702",
-      "embed_url": "https://www.tiktok.com/player/v1/7719899399840615702?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40lumo_wallet%2Fvideo%2F7719899399840615702",
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719899399840615702.png",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTk4OTkzOTk4NDA2MTU3MDI",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 209500,
-        "likes": 14700,
-        "comments": 31
-      },
-      "posted_at": "2026-12-16T13:52:34.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
-      "source": "Revid"
-    },
-    {
-      "id": "tiktok:7713806481761570079",
-      "rank": 42,
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "format": "TikTok",
-      "video_id": "7713806481761570079",
-      "creator": "@espn",
-      "creator_handle": "espn",
-      "category": "Sports",
-      "title": "#yaxel #nba #basketball #espnsocial",
-      "description": "Basketball footage captured indoors at Chase Center showing on-court gameplay where Liang passes to Yaxel, who drives to the basket for a layup. The commentary highlights the exciting moment and questions whether the basket counts, presented from a group-focused tripod perspectiv",
-      "url": "https://www.tiktok.com/@espn/video/7713806481761570079",
-      "embed_url": "https://www.tiktok.com/player/v1/7713806481761570079?autoplay=1&music_info=1&description=1",
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40espn%2Fvideo%2F7713806481761570079",
-      "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7713806481761570079.png",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTM4MDY0ODE3NjE1NzAwNzk",
-        "aspect_ratio": "9:16"
-      },
-      "metrics": {
-        "views": 1600000,
-        "likes": 222600,
-        "comments": 726
-      },
-      "posted_at": "2026-11-30T03:49:03.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
-      "source": "Revid"
-    },
-    {
-      "id": "instagram:DhMdp6Bz2OI",
+      "id": "tiktok:7721790426792987935",
       "rank": 43,
-      "platform": "instagram",
-      "platform_label": "Instagram",
-      "format": "Reel",
-      "video_id": "DhMdp6Bz2OI",
-      "creator": "@ssfcrabbitohs",
-      "creator_handle": "ssfcrabbitohs",
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "format": "TikTok",
+      "video_id": "7721790426792987935",
+      "creator": "@hennen_workouts",
+      "creator_handle": "hennen_workouts",
       "category": "Sports",
       "title": "Sports — trending this week",
       "description": null,
-      "url": "https://www.instagram.com/reel/DhMdp6Bz2OI/",
-      "embed_url": "https://www.instagram.com/reel/DhMdp6Bz2OI/embed/",
-      "oembed_url": null,
+      "url": "https://www.tiktok.com/@hennen_workouts/video/7721790426792987935",
+      "embed_url": "https://www.tiktok.com/player/v1/7721790426792987935?autoplay=1&music_info=1&description=1",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40hennen_workouts%2Fvideo%2F7721790426792987935",
       "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhMdp6Bz2OI.jpg",
-        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoTWRwNkJ6Mk9J",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721790426792987935.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjE3OTA0MjY3OTI5ODc5MzU",
         "aspect_ratio": "9:16"
       },
       "metrics": {
-        "views": 81604,
+        "views": 116722,
         "likes": null,
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
@@ -1355,36 +1355,36 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
-      "id": "instagram:DhNT7rWK6zi",
+      "id": "instagram:DhI7Chshqfz",
       "rank": 45,
       "platform": "instagram",
       "platform_label": "Instagram",
       "format": "Reel",
-      "video_id": "DhNT7rWK6zi",
-      "creator": "@coupleverse25",
-      "creator_handle": "coupleverse25",
+      "video_id": "DhI7Chshqfz",
+      "creator": "@thatbraziliancouple",
+      "creator_handle": "thatbraziliancouple",
       "category": "Trends",
       "title": "In this town everybody goes out partying except me",
       "description": "Lip-sync to the 'Huss Huss Huss' audio about not going to parties, then perform a specific dance involving pointing at your chest, waving hands by your head, and stepping side-to-side.",
-      "url": "https://www.instagram.com/reel/DhNT7rWK6zi/",
-      "embed_url": "https://www.instagram.com/reel/DhNT7rWK6zi/embed/",
+      "url": "https://www.instagram.com/reel/DhI7Chshqfz/",
+      "embed_url": "https://www.instagram.com/reel/DhI7Chshqfz/embed/",
       "oembed_url": null,
       "thumbnail": {
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhNT7rWK6zi.jpg",
-        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoTlQ3cldLNnpp",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhI7Chshqfz.jpg",
+        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoSTdDaHNocWZ6",
         "aspect_ratio": "9:16"
       },
       "metrics": {
-        "views": 2439937,
+        "views": 2825564,
         "likes": null,
         "comments": null
       },
       "posted_at": "2026-11-20T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
@@ -1413,7 +1413,7 @@
         "comments": null
       },
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
@@ -1442,7 +1442,7 @@
         "comments": null
       },
       "posted_at": "2026-11-11T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     },
     {
@@ -1471,7 +1471,7 @@
         "comments": null
       },
       "posted_at": "2026-11-20T00:00:00.000Z",
-      "fetched_at": "2026-12-21T21:41:34.232Z",
+      "fetched_at": "2026-12-22T00:41:54.926Z",
       "source": "Virlo"
     }
   ]

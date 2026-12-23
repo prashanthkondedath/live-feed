@@ -1,0 +1,2814 @@
+{
+ "schema": "kernelscope/v1",
+ "generated_at": "2026-12-23T19:18:59Z",
+ "edition_date": "2026-12-23",
+ "timezone": "America/Los_Angeles",
+ "as_of": "2026-12-23T19:05:24Z",
+ "meta": {
+  "name": "Kernelscope",
+  "description": "All the data needed to populate the Kernelscope Linux kernel dashboard: live releases, contribution heatmap, companies and contributors, fundamental shifts, component explorer, how-it-works and get-started roadmap. Data only; rendering instructions live in CODEX-KERNELSCOPE.md.",
+  "refresh": {
+   "cadence": "daily",
+   "schedule_local": "daily about 08:45 America/Los_Angeles (live fields only); editorial sections update per mainline release (about every 9-10 weeks)",
+   "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope.json",
+   "github_url": "https://github.com/prashanthkondedath/live-feed/blob/main/kernelscope.json",
+   "codex_brief_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/CODEX-KERNELSCOPE.md",
+   "daily_fields": [
+    "generated_at",
+    "as_of",
+    "hero.live_pill",
+    "live.releases",
+    "live.recent_merges",
+    "live.commit_activity_52w"
+   ],
+   "per_release_fields": [
+    "hero.stat_tiles",
+    "whats_new",
+    "heatmap",
+    "who_builds",
+    "fundamental_shifts",
+    "next_release_watchlist"
+   ]
+  },
+  "sources": [
+   {
+    "name": "kernel.org",
+    "url": "https://www.kernel.org/",
+    "role": "Authoritative release list: mainline, stable, longterm, EOL, linux-next."
+   },
+   {
+    "name": "kernel.org releases.json",
+    "url": "https://www.kernel.org/releases.json",
+    "role": "Machine-readable releases used by the daily updater."
+   },
+   {
+    "name": "torvalds/linux GitHub mirror",
+    "url": "https://github.com/torvalds/linux",
+    "role": "Recent mainline merges and 52-week commit activity."
+   },
+   {
+    "name": "LWN.net development statistics",
+    "url": "https://lwn.net/Articles/1100241/",
+    "role": "7.3 employer/contributor breakdown (latest published); 7.4 totals from LWN release coverage. 7.4 employer table is subscriber-only."
+   },
+   {
+    "name": "KernelNewbies Linux 7.4",
+    "url": "https://kernelnewbies.org/Linux_7.4",
+    "role": "7.4 feature summaries."
+   },
+   {
+    "name": "linux-next status (Mark Brown)",
+    "url": "https://lore.kernel.org/linux-next/ad35bf0e-4a8a-4ba5-bde8-a79c7235b12c@sirena.org.uk/",
+    "role": "Top trees adding commits to linux-next at v7.4-rc5, 2026-11-30."
+   },
+   {
+    "name": "Greg Kroah-Hartman 2026 figures (via Phoronix)",
+    "url": "https://www.phoronix.com/news/Linux-500p-Security-Fixes",
+    "role": "2026 accepted changes +40%, bug fixes +200%, security fixes +500% year-on-year, as reported by the stable maintainer."
+   }
+  ],
+  "data_quality": {
+   "measured": [
+    "live.releases (kernel.org)",
+    "live.recent_merges (torvalds/linux)",
+    "live.commit_activity_52w (GitHub commit activity)",
+    "who_builds companies/contributors/trend (LWN)",
+    "heatmap.linux_next_top_trees (linux-next status email)"
+   ],
+   "approximate": [
+    "heatmap.release_split_7_4 shares are reported approximations",
+    "who_builds trend developer count for 7.4 is nearly 3,500",
+    "next_release_watchlist timing is an estimate from normal cadence"
+   ],
+   "editorial": [
+    "heatmap.subsystems cell intensity_0_5_editorial is an editorial rating anchored to measured datasets, not a measured count",
+    "fundamental_shifts verdicts/implications are interpretation, separated from evidence",
+    "company focus_typical_areas describes typical areas of work"
+   ],
+   "notes": [
+    "7.4 totals: 23,816 non-merge changesets (LWN) vs 25,616 commits including merges between v7.3 and v7.4 tags. Do not mix the two.",
+    "Companies/contributors are Linux 7.3 (Oct 2026), the latest full published breakdown; the 7.4 employer table is LWN subscriber-only.",
+    "7.3 is shown as stable only, exactly as kernel.org lists it on 2026-12-23, despite reporting that it is the planned 2026 longterm kernel.",
+    "Lines changed is not importance: AMD's 22.3% of 7.3 lines is largely generated GPU register headers.",
+    "Patch/changeset count is not influence, especially with LLM-assisted fix volume in 2026."
+   ]
+  }
+ },
+ "hero": {
+  "title": "Kernelscope",
+  "tagline": "The Linux kernel, made visible.",
+  "subtitle": "What the kernel is, what is changing right now, who is changing it, and how to get started.",
+  "live_pill": {
+   "label": "Mainline 7.4",
+   "detail": "Released Dec 20, 2026",
+   "moniker": "mainline",
+   "version": "7.4",
+   "released_date": "2026-12-20"
+  },
+  "stat_tiles": [
+   {
+    "id": "changesets-7-4",
+    "value": "23,816",
+    "label": "non-merge changesets in 7.4",
+    "note": "Busiest cycle in kernel history (LWN). 25,616 commits including merges."
+   },
+   {
+    "id": "developers-7-4",
+    "value": "~3,500",
+    "label": "developers in 7.4",
+    "note": "Over 1,000 first-time contributors."
+   },
+   {
+    "id": "files-7-4",
+    "value": "22,364",
+    "label": "files touched in 7.4",
+    "note": "Net +755,000 lines over a 63-day cycle, about 16 patches/hour."
+   },
+   {
+    "id": "security-2026",
+    "value": "+500%",
+    "label": "security fixes in 2026",
+    "note": "Accepted changes +40%, bug fixes +200% (Kroah-Hartman, reported)."
+   }
+  ]
+ },
+ "live": {
+  "fetched_at": "2026-12-23T19:05:24Z",
+  "releases": [
+   {
+    "moniker": "mainline",
+    "version": "7.4",
+    "released_date": "2026-12-20",
+    "is_eol": false,
+    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.xz",
+    "changelog_url": null,
+    "gitweb_url": "https://git.kernel.org/torvalds/h/v7.4",
+    "plain_english": "Newest kernel, where all new features land first. Run it to test new hardware/features; expect a new mainline every 9-10 weeks."
+   },
+   {
+    "moniker": "stable",
+    "version": "7.3.11",
+    "released_date": "2026-12-23",
+    "is_eol": false,
+    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
+    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.11",
+    "gitweb_url": "https://git.kernel.org/stable/h/v7.3.11",
+    "plain_english": "Bug and security fixes on the previous release. The safe default if your distro ships it; take every point release."
+   },
+   {
+    "moniker": "longterm",
+    "version": "6.18.71",
+    "released_date": "2026-12-23",
+    "is_eol": false,
+    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
+    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.71",
+    "gitweb_url": "https://git.kernel.org/stable/h/v6.18.71",
+    "plain_english": "Maintained for years for devices, appliances and servers that cannot jump versions. Newest longterm branch."
+   },
+   {
+    "moniker": "longterm",
+    "version": "6.12.123",
+    "released_date": "2026-12-19",
+    "is_eol": false,
+    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
+    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.123",
+    "gitweb_url": "https://git.kernel.org/stable/h/v6.12.123",
+    "plain_english": "Long-lived branch, also a CIP Super-LTS. Stay and take point releases if your product is on 6.12."
+   },
+   {
+    "moniker": "longterm",
+    "version": "6.6.166",
+    "released_date": "2026-12-19",
+    "is_eol": false,
+    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
+    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.166",
+    "gitweb_url": "https://git.kernel.org/stable/h/v6.6.166",
+    "plain_english": "Older longterm branch, still patched. Plan an eventual move to a newer longterm."
+   },
+   {
+    "moniker": "longterm",
+    "version": "6.1.196",
+    "released_date": "2026-12-19",
+    "is_eol": false,
+    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
+    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.1.196",
+    "gitweb_url": "https://git.kernel.org/stable/h/v6.1.196",
+    "plain_english": "Oldest actively maintained longterm branch. Still patched, but plan migration."
+   },
+   {
+    "moniker": "longterm",
+    "version": "5.15.227",
+    "released_date": "2026-12-01",
+    "is_eol": true,
+    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
+    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.15.227",
+    "gitweb_url": "https://git.kernel.org/stable/h/v5.15.227",
+    "plain_english": "END OF LIFE Dec 1, 2026: no further fixes. Move off this branch now."
+   },
+   {
+    "moniker": "longterm",
+    "version": "5.10.276",
+    "released_date": "2026-12-01",
+    "is_eol": true,
+    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.10.276.tar.xz",
+    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.10.276",
+    "gitweb_url": "https://git.kernel.org/stable/h/v5.10.276",
+    "plain_english": "END OF LIFE Dec 1, 2026: no further fixes. Move off this branch now."
+   },
+   {
+    "moniker": "linux-next",
+    "version": "next-20261221",
+    "released_date": "2026-12-21",
+    "is_eol": false,
+    "source_url": null,
+    "changelog_url": null,
+    "gitweb_url": "https://git.kernel.org/next/linux-next/h/next-20261221",
+    "plain_english": "Integration tree where subsystem branches are combined and tested before the next merge window. For developers, not daily use."
+   }
+  ],
+  "release_cycle": [
+   {
+    "phase": "Merge window",
+    "duration": "about 2 weeks",
+    "detail": "Subsystem maintainers send pull requests; Linus Torvalds merges new features into mainline. The 7.5 window opened Dec 21, 2026."
+   },
+   {
+    "phase": "Release candidates (-rc)",
+    "duration": "about 7 weeks",
+    "detail": "Weekly -rc releases; only fixes, no new features. Stabilisation until Linus is satisfied."
+   },
+   {
+    "phase": "Mainline release",
+    "duration": "every 9-10 weeks",
+    "detail": "A new kernel (e.g. 7.4 on Dec 20, 2026). The next merge window opens immediately."
+   },
+   {
+    "phase": "Stable fixes",
+    "duration": "until next mainline + a few weeks",
+    "detail": "Greg Kroah-Hartman and Sasha Levin backport bug/security fixes as point releases (7.3.11)."
+   },
+   {
+    "phase": "Longterm (LTS)",
+    "duration": "years",
+    "detail": "Selected branches maintained for years for devices and servers (6.18, 6.12, 6.6, 6.1). 5.15 and 5.10 reached end of life Dec 1, 2026."
+   }
+  ],
+  "recent_merges": [
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-23T18:01:36Z",
+    "sha_short": "c4a6ad67fc",
+    "subject": "Merge tag 'perf-tools-for-v7.5-2026-12-21' of git://git.kernel.org/pub/scm/linux/kernel/git/perf/perf-tools",
+    "url": "https://github.com/torvalds/linux/commit/c4a6ad67fcaf6744b69c18b4019d6e1a7a385308"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-23T17:57:49Z",
+    "sha_short": "ad1042f8fe",
+    "subject": "Merge tag 'linux_kselftest-next-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/shuah/linux-kselftest",
+    "url": "https://github.com/torvalds/linux/commit/ad1042f8fe42c16cc3370c9de3b45537abc243d3"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-23T17:57:47Z",
+    "sha_short": "10f06f64f1",
+    "subject": "Merge tag 'linux_kselftest-kunit-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/shuah/linux-kselftest",
+    "url": "https://github.com/torvalds/linux/commit/10f06f64f14b5dd0e1df9b01104b24c7406f004e"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-23T17:37:58Z",
+    "sha_short": "bc3dcf3703",
+    "subject": "Merge tag 'docs-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/docs/linux",
+    "url": "https://github.com/torvalds/linux/commit/bc3dcf3703a9317588fe68af371657375a4943ca"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-23T17:37:02Z",
+    "sha_short": "98c5c82303",
+    "subject": "Merge tag 'nolibc-20261215-for-7.5-1' of git://git.kernel.org/pub/scm/linux/kernel/git/nolibc/linux-nolibc",
+    "url": "https://github.com/torvalds/linux/commit/98c5c82303300ecc01432db975de01bd5fd923be"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T20:43:44Z",
+    "sha_short": "204d9a6203",
+    "subject": "Merge tag 'liveupdate-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux",
+    "url": "https://github.com/torvalds/linux/commit/204d9a62039b78714199e4e77b03d07618af1f3e"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T20:30:58Z",
+    "sha_short": "6bec19c7f0",
+    "subject": "Merge tag 'kexec-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/liveupdate/linux",
+    "url": "https://github.com/torvalds/linux/commit/6bec19c7f0da5a9f432e8730ce9f41c64e9b4feb"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T20:29:30Z",
+    "sha_short": "453cf5ed14",
+    "subject": "Merge tag 'mm-nonmm-stable-2026-12-20-23-57' of git://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm",
+    "url": "https://github.com/torvalds/linux/commit/453cf5ed1430f5943f319719d9e0136dddd0f75a"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T20:15:20Z",
+    "sha_short": "d544377548",
+    "subject": "Merge tag 'mm-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/mm/linux",
+    "url": "https://github.com/torvalds/linux/commit/d544377548e72e2c9e3e1f30121799f77030d16b"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T19:37:34Z",
+    "sha_short": "36a892d0dc",
+    "subject": "Merge tag 'media/v7.5-1' of git://git.kernel.org/pub/scm/linux/kernel/git/mchehab/linux-media",
+    "url": "https://github.com/torvalds/linux/commit/36a892d0dc65d9e8720dba821643dd267079a54e"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T19:35:45Z",
+    "sha_short": "2c0b51faf1",
+    "subject": "Merge tag 'sound-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound",
+    "url": "https://github.com/torvalds/linux/commit/2c0b51faf1e2cdf6e01bed5dbb854edd020e55de"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T19:33:29Z",
+    "sha_short": "361e242db2",
+    "subject": "Merge tag 'drm-next-2026-12-21' of https://gitlab.freedesktop.org/drm/kernel",
+    "url": "https://github.com/torvalds/linux/commit/361e242db296dd387eda145115d146b65919e665"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T19:27:02Z",
+    "sha_short": "f2ff61f518",
+    "subject": "Merge tag 'driver-core-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/driver-core/driver-core",
+    "url": "https://github.com/torvalds/linux/commit/f2ff61f518c31c511059a2891418024190ad34ae"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T19:11:30Z",
+    "sha_short": "3850b2126a",
+    "subject": "Merge tag 'devicetree-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/robh/linux",
+    "url": "https://github.com/torvalds/linux/commit/3850b2126add4333cb73b1db02984c549b1b850c"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T19:10:24Z",
+    "sha_short": "68498c5337",
+    "subject": "Merge tag 'rust-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/ojeda/linux",
+    "url": "https://github.com/torvalds/linux/commit/68498c53377c7d6a5f78783eb2fd00f0456700f0"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:53:54Z",
+    "sha_short": "10810086dc",
+    "subject": "Merge tag 'i2c-7.5-part1' of git://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux",
+    "url": "https://github.com/torvalds/linux/commit/10810086dca85c9193a4dd5465615f7c30eff784"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:52:52Z",
+    "sha_short": "fe170b1a7d",
+    "subject": "Merge tag 'libnvdimm-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/nvdimm/nvdimm",
+    "url": "https://github.com/torvalds/linux/commit/fe170b1a7daad1432c56b296415ea9ddbea44ce7"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:51:59Z",
+    "sha_short": "c742a59363",
+    "subject": "Merge tag 'cxl-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/cxl/cxl",
+    "url": "https://github.com/torvalds/linux/commit/c742a59363fba2ef3928a97666b22cc0edc132c6"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:50:56Z",
+    "sha_short": "f513a7313c",
+    "subject": "Merge tag 'mtd/for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/mtd/linux",
+    "url": "https://github.com/torvalds/linux/commit/f513a7313c11351a0115f7e618c75c819ae576b1"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:49:45Z",
+    "sha_short": "3c7868085e",
+    "subject": "Merge tag 'for-7.5/block-20261221' of git://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux",
+    "url": "https://github.com/torvalds/linux/commit/3c7868085e20455dcca86628f074cae4af8d0a0a"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:34:47Z",
+    "sha_short": "e51ed5144b",
+    "subject": "Merge tag 'soc-defconfig-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/soc/soc",
+    "url": "https://github.com/torvalds/linux/commit/e51ed5144bffe60cda785c4f4cf1538450211eda"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:34:37Z",
+    "sha_short": "935eb70bd3",
+    "subject": "Merge tag 'soc-arm-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/soc/soc",
+    "url": "https://github.com/torvalds/linux/commit/935eb70bd3bdb1008233e89847115b6ac085d10a"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:33:35Z",
+    "sha_short": "b4c988386b",
+    "subject": "Merge tag 'soc-drivers-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/soc/soc",
+    "url": "https://github.com/torvalds/linux/commit/b4c988386be9c4d19ff2c806f54e3835215c65b3"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:32:22Z",
+    "sha_short": "7bf35edf70",
+    "subject": "Merge tag 'soc-newsoc-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/soc/soc",
+    "url": "https://github.com/torvalds/linux/commit/7bf35edf70439bd05f138ef43c09b33deb25ffce"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:31:18Z",
+    "sha_short": "2521c69a34",
+    "subject": "Merge tag 'soc-dt-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/soc/soc",
+    "url": "https://github.com/torvalds/linux/commit/2521c69a344d86524b8640edf315dd3788d88e6a"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:29:52Z",
+    "sha_short": "ee89c1c96a",
+    "subject": "Merge tag 'riscv-for-linus-7.5-mw1' of git://git.kernel.org/pub/scm/linux/kernel/git/riscv/linux",
+    "url": "https://github.com/torvalds/linux/commit/ee89c1c96ab9e4ade25f92f28ea4ae87c3730d38"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:29:20Z",
+    "sha_short": "099d83e03f",
+    "subject": "Merge tag 'x86_tdx_for_7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+    "url": "https://github.com/torvalds/linux/commit/099d83e03f4ae9c821649800aeb5114272313c74"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:28:07Z",
+    "sha_short": "0f95ecafdc",
+    "subject": "Merge tag 'x86_mm_for_7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+    "url": "https://github.com/torvalds/linux/commit/0f95ecafdcc6d55a6f22484a92be5c4ae30c6f03"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:13:47Z",
+    "sha_short": "f2fa17b80b",
+    "subject": "Merge tag 'x86_entry_for_7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+    "url": "https://github.com/torvalds/linux/commit/f2fa17b80b4b1034cc040504a6779e1fe420819f"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-22T18:11:44Z",
+    "sha_short": "a2be6ea985",
+    "subject": "Merge tag 'x86_cpu_for_7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+    "url": "https://github.com/torvalds/linux/commit/a2be6ea985a23e6a7424403a3d75ba93339dcdff"
+   }
+  ],
+  "commit_activity_52w": [
+   {
+    "week_epoch": 1766880000,
+    "total": 536,
+    "days": [
+     39,
+     118,
+     116,
+     96,
+     29,
+     100,
+     38
+    ]
+   },
+   {
+    "week_epoch": 1767484800,
+    "total": 1472,
+    "days": [
+     73,
+     254,
+     246,
+     222,
+     303,
+     291,
+     83
+    ]
+   },
+   {
+    "week_epoch": 1768089600,
+    "total": 1510,
+    "days": [
+     129,
+     246,
+     321,
+     253,
+     225,
+     267,
+     69
+    ]
+   },
+   {
+    "week_epoch": 1768694400,
+    "total": 1531,
+    "days": [
+     95,
+     198,
+     312,
+     269,
+     307,
+     266,
+     84
+    ]
+   },
+   {
+    "week_epoch": 1769299200,
+    "total": 1273,
+    "days": [
+     113,
+     162,
+     254,
+     221,
+     200,
+     228,
+     95
+    ]
+   },
+   {
+    "week_epoch": 1769904000,
+    "total": 1206,
+    "days": [
+     56,
+     227,
+     219,
+     170,
+     237,
+     234,
+     63
+    ]
+   },
+   {
+    "week_epoch": 1770508800,
+    "total": 929,
+    "days": [
+     46,
+     180,
+     221,
+     143,
+     143,
+     137,
+     59
+    ]
+   },
+   {
+    "week_epoch": 1771113600,
+    "total": 957,
+    "days": [
+     46,
+     187,
+     198,
+     189,
+     124,
+     147,
+     66
+    ]
+   },
+   {
+    "week_epoch": 1771718400,
+    "total": 1643,
+    "days": [
+     58,
+     364,
+     237,
+     273,
+     301,
+     285,
+     125
+    ]
+   },
+   {
+    "week_epoch": 1772323200,
+    "total": 1945,
+    "days": [
+     84,
+     288,
+     342,
+     311,
+     394,
+     385,
+     141
+    ]
+   },
+   {
+    "week_epoch": 1772928000,
+    "total": 1520,
+    "days": [
+     52,
+     337,
+     276,
+     226,
+     272,
+     251,
+     106
+    ]
+   },
+   {
+    "week_epoch": 1773532800,
+    "total": 1556,
+    "days": [
+     83,
+     288,
+     254,
+     247,
+     281,
+     312,
+     91
+    ]
+   },
+   {
+    "week_epoch": 1774137600,
+    "total": 1682,
+    "days": [
+     50,
+     259,
+     339,
+     330,
+     343,
+     306,
+     55
+    ]
+   },
+   {
+    "week_epoch": 1774742400,
+    "total": 1581,
+    "days": [
+     93,
+     298,
+     248,
+     301,
+     311,
+     249,
+     81
+    ]
+   },
+   {
+    "week_epoch": 1775347200,
+    "total": 1542,
+    "days": [
+     84,
+     180,
+     342,
+     288,
+     262,
+     281,
+     105
+    ]
+   },
+   {
+    "week_epoch": 1775952000,
+    "total": 1169,
+    "days": [
+     103,
+     233,
+     203,
+     193,
+     184,
+     183,
+     70
+    ]
+   },
+   {
+    "week_epoch": 1776556800,
+    "total": 1090,
+    "days": [
+     73,
+     213,
+     155,
+     155,
+     214,
+     200,
+     80
+    ]
+   },
+   {
+    "week_epoch": 1777161600,
+    "total": 1635,
+    "days": [
+     68,
+     398,
+     330,
+     277,
+     293,
+     156,
+     113
+    ]
+   },
+   {
+    "week_epoch": 1777766400,
+    "total": 1633,
+    "days": [
+     82,
+     259,
+     364,
+     257,
+     264,
+     294,
+     113
+    ]
+   },
+   {
+    "week_epoch": 1778371200,
+    "total": 1887,
+    "days": [
+     155,
+     408,
+     406,
+     335,
+     232,
+     284,
+     67
+    ]
+   },
+   {
+    "week_epoch": 1778976000,
+    "total": 1903,
+    "days": [
+     164,
+     310,
+     266,
+     365,
+     345,
+     341,
+     112
+    ]
+   },
+   {
+    "week_epoch": 1779580800,
+    "total": 1585,
+    "days": [
+     90,
+     167,
+     371,
+     332,
+     234,
+     277,
+     114
+    ]
+   },
+   {
+    "week_epoch": 1780185600,
+    "total": 1775,
+    "days": [
+     108,
+     285,
+     329,
+     334,
+     335,
+     234,
+     150
+    ]
+   },
+   {
+    "week_epoch": 1780790400,
+    "total": 1855,
+    "days": [
+     110,
+     285,
+     360,
+     321,
+     286,
+     375,
+     118
+    ]
+   },
+   {
+    "week_epoch": 1781395200,
+    "total": 1462,
+    "days": [
+     84,
+     414,
+     313,
+     175,
+     210,
+     208,
+     58
+    ]
+   },
+   {
+    "week_epoch": 1782000000,
+    "total": 1305,
+    "days": [
+     84,
+     192,
+     254,
+     225,
+     294,
+     196,
+     60
+    ]
+   },
+   {
+    "week_epoch": 1782604800,
+    "total": 1703,
+    "days": [
+     91,
+     305,
+     306,
+     296,
+     309,
+     273,
+     123
+    ]
+   },
+   {
+    "week_epoch": 1783209600,
+    "total": 1829,
+    "days": [
+     111,
+     358,
+     275,
+     316,
+     346,
+     297,
+     126
+    ]
+   },
+   {
+    "week_epoch": 1783814400,
+    "total": 1804,
+    "days": [
+     140,
+     378,
+     328,
+     287,
+     222,
+     349,
+     100
+    ]
+   },
+   {
+    "week_epoch": 1784419200,
+    "total": 1826,
+    "days": [
+     98,
+     270,
+     335,
+     307,
+     383,
+     362,
+     71
+    ]
+   },
+   {
+    "week_epoch": 1785024000,
+    "total": 1974,
+    "days": [
+     142,
+     328,
+     294,
+     347,
+     354,
+     329,
+     180
+    ]
+   },
+   {
+    "week_epoch": 1785628800,
+    "total": 1912,
+    "days": [
+     115,
+     426,
+     232,
+     290,
+     348,
+     360,
+     141
+    ]
+   },
+   {
+    "week_epoch": 1786233600,
+    "total": 1438,
+    "days": [
+     66,
+     249,
+     284,
+     216,
+     253,
+     275,
+     95
+    ]
+   },
+   {
+    "week_epoch": 1786838400,
+    "total": 1416,
+    "days": [
+     82,
+     211,
+     230,
+     194,
+     218,
+     395,
+     86
+    ]
+   },
+   {
+    "week_epoch": 1787443200,
+    "total": 1122,
+    "days": [
+     82,
+     178,
+     172,
+     198,
+     208,
+     196,
+     88
+    ]
+   },
+   {
+    "week_epoch": 1788048000,
+    "total": 2453,
+    "days": [
+     145,
+     385,
+     452,
+     365,
+     406,
+     549,
+     151
+    ]
+   },
+   {
+    "week_epoch": 1788652800,
+    "total": 1981,
+    "days": [
+     106,
+     292,
+     411,
+     330,
+     387,
+     290,
+     165
+    ]
+   },
+   {
+    "week_epoch": 1789257600,
+    "total": 2305,
+    "days": [
+     113,
+     293,
+     486,
+     572,
+     374,
+     378,
+     89
+    ]
+   },
+   {
+    "week_epoch": 1789862400,
+    "total": 2218,
+    "days": [
+     165,
+     508,
+     314,
+     342,
+     340,
+     392,
+     157
+    ]
+   },
+   {
+    "week_epoch": 1790467200,
+    "total": 1961,
+    "days": [
+     135,
+     370,
+     261,
+     406,
+     341,
+     326,
+     122
+    ]
+   },
+   {
+    "week_epoch": 1791072000,
+    "total": 1659,
+    "days": [
+     94,
+     259,
+     251,
+     328,
+     267,
+     337,
+     123
+    ]
+   },
+   {
+    "week_epoch": 1791676800,
+    "total": 1751,
+    "days": [
+     187,
+     214,
+     426,
+     269,
+     288,
+     259,
+     108
+    ]
+   },
+   {
+    "week_epoch": 1792281600,
+    "total": 1291,
+    "days": [
+     102,
+     260,
+     231,
+     225,
+     180,
+     164,
+     129
+    ]
+   },
+   {
+    "week_epoch": 1792886400,
+    "total": 1614,
+    "days": [
+     108,
+     236,
+     278,
+     219,
+     231,
+     293,
+     249
+    ]
+   },
+   {
+    "week_epoch": 1793491200,
+    "total": 1131,
+    "days": [
+     90,
+     193,
+     180,
+     204,
+     228,
+     155,
+     81
+    ]
+   },
+   {
+    "week_epoch": 1794096000,
+    "total": 1115,
+    "days": [
+     53,
+     226,
+     179,
+     205,
+     161,
+     200,
+     91
+    ]
+   },
+   {
+    "week_epoch": 1794700800,
+    "total": 1375,
+    "days": [
+     92,
+     244,
+     184,
+     226,
+     254,
+     290,
+     85
+    ]
+   },
+   {
+    "week_epoch": 1795305600,
+    "total": 1297,
+    "days": [
+     97,
+     248,
+     258,
+     189,
+     207,
+     215,
+     83
+    ]
+   },
+   {
+    "week_epoch": 1795910400,
+    "total": 1489,
+    "days": [
+     144,
+     257,
+     217,
+     273,
+     194,
+     267,
+     137
+    ]
+   },
+   {
+    "week_epoch": 1796515200,
+    "total": 1616,
+    "days": [
+     128,
+     319,
+     245,
+     294,
+     285,
+     225,
+     120
+    ]
+   },
+   {
+    "week_epoch": 1797120000,
+    "total": 1022,
+    "days": [
+     103,
+     247,
+     202,
+     214,
+     113,
+     104,
+     39
+    ]
+   },
+   {
+    "week_epoch": 1797724800,
+    "total": 163,
+    "days": [
+     44,
+     55,
+     59,
+     5,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "commit_activity_note": "Weekly mainline commit counts from the torvalds/linux GitHub mirror; days are Sunday-Saturday. The final week is partial."
+ },
+ "whats_new": {
+  "release": "7.4",
+  "released_date": "2026-12-20",
+  "summary": "Linux 7.4 (Dec 20, 2026): HDMI 2.1 by default on AMD, GPU-to-NVMe zero-copy via io_uring, TCP ROCCET for cellular, steal_governor for VMs, eBPF/sched_ext gains, and the C Binder driver removed in favour of Rust.",
+  "features": [
+   {
+    "id": "hdmi21-amd",
+    "icon": "display",
+    "title": "HDMI 2.1 on by default (AMD)",
+    "summary": "AMDGPU enables HDMI 2.1 Fixed Rate Link by default on supported GPUs, unlocking 4K/120Hz and 8K/60Hz with VRR/ALLM.",
+    "why_it_matters": "Years of licensing friction end; high-refresh TVs and monitors just work on AMD hardware.",
+    "subsystem": "drivers/gpu/drm/amd"
+   },
+   {
+    "id": "io-uring-dmabuf",
+    "icon": "bolt",
+    "title": "GPU to NVMe, no RAM copy",
+    "summary": "io_uring can read/write DMA-BUF buffers directly to/from block devices (NVMe first), moving data GPU-memory to storage without copying through system RAM.",
+    "why_it_matters": "A zero-copy data plane for AI and video pipelines; the CPU stops being the courier.",
+    "subsystem": "io_uring / block"
+   },
+   {
+    "id": "tcp-roccet",
+    "icon": "signal",
+    "title": "TCP ROCCET for cellular",
+    "summary": "New CUBIC-based congestion control that watches RTT and ACK rate to cut bufferbloat on 4G/5G links while keeping throughput.",
+    "why_it_matters": "Lower latency on mobile networks without giving up bandwidth.",
+    "subsystem": "net/ipv4"
+   },
+   {
+    "id": "steal-governor",
+    "icon": "gauge",
+    "title": "steal_governor for VMs",
+    "summary": "New driver helps over-committed virtual machines dynamically adjust vCPU usage to reduce host contention.",
+    "why_it_matters": "Cloud hosts can pack VMs denser with fewer latency surprises.",
+    "subsystem": "virt / cpufreq"
+   },
+   {
+    "id": "rust-binder",
+    "icon": "shield",
+    "title": "Binder is Rust-only",
+    "summary": "The C implementation of Android's Binder IPC driver is removed; the Rust implementation is now the only one in mainline.",
+    "why_it_matters": "A core, historically vulnerability-dense Android path is memory-safe-language-only upstream.",
+    "subsystem": "drivers/android, rust"
+   },
+   {
+    "id": "ebpf-sched-ext",
+    "icon": "cpu",
+    "title": "Programmable scheduling + eBPF",
+    "summary": "sched_ext gains proxy execution and lazy preemption; BPF loop verification improves.",
+    "why_it_matters": "Scheduling policy moves into loadable BPF programs instead of fixed heuristics.",
+    "subsystem": "kernel/sched, kernel/bpf"
+   },
+   {
+    "id": "close-range",
+    "icon": "layers",
+    "title": "Faster file-descriptor closing",
+    "summary": "New close_range() flags (CLOSE_RANGE_EXCEPT, CLOSE_RANGE_CLOEXEC_ONLY) close descriptors faster and more flexibly.",
+    "why_it_matters": "Process startup/teardown in containers and sandboxes gets cheaper.",
+    "subsystem": "fs / core"
+   },
+   {
+    "id": "ext4-iomap-hardware",
+    "icon": "drive",
+    "title": "ext4 + new silicon wave",
+    "summary": "ext4 buffered_iomap for faster large writes; early Apple M4/A18 Pro, Google Tensor G5, Snapdragon X2, AMD Zen 6 and Intel Nova Lake groundwork.",
+    "why_it_matters": "Storage performance plus the usual proof that new hardware lands in mainline first.",
+    "subsystem": "fs/ext4, arch, drivers"
+   }
+  ]
+ },
+ "heatmap": {
+  "title": "Where the changes are coming from",
+  "intensity_scale": {
+   "min": 0,
+   "max": 5,
+   "meaning": "Editorial intensity rating per cell (0 none, 5 hottest), anchored to the measured datasets below. Not a measured count."
+  },
+  "lenses": [
+   {
+    "id": "share_7_4",
+    "label": "7.4 share",
+    "description": "How large a share of the 7.4 release this area represented (editorial intensity, anchored to the reported ~50% drivers / 11% networking / 10% arch / 5% filesystems / 2% core split)."
+   },
+   {
+    "id": "linux_next",
+    "label": "linux-next pipeline",
+    "description": "Activity queued in linux-next toward the next release (editorial intensity, anchored to the 2026-11-30 linux-next top-trees counts)."
+   },
+   {
+    "id": "lines_changed",
+    "label": "Lines changed",
+    "description": "Volume of code churn, including generated register headers (editorial intensity; lines are not importance)."
+   },
+   {
+    "id": "fix_security_pressure",
+    "label": "Fix / security pressure",
+    "description": "Bug-fix and security-fix load in 2026's AI-assisted flood (editorial intensity)."
+   },
+   {
+    "id": "new_hardware",
+    "label": "New-hardware enablement",
+    "description": "How much of the activity is bringing up new silicon, boards and devices (editorial intensity)."
+   }
+  ],
+  "subsystems": [
+   {
+    "id": "drivers-gpu-drm",
+    "name": "GPU / DRM drivers",
+    "path": "drivers/gpu/drm",
+    "why_it_moves": "AMD, Intel and Arm GPU enablement dominates driver churn; drm was the top linux-next tree (1,352 commits).",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 5,
+      "note": "7.4 share: hottest. AMD, Intel and Arm GPU enablement dominates driver churn; drm was the top linux-next tree (1,352 commits)."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 5,
+      "note": "linux-next pipeline: hottest. AMD, Intel and Arm GPU enablement dominates driver churn; drm was the top linux-next tree (1,352 commits)."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 5,
+      "note": "Lines changed: hottest. AMD, Intel and Arm GPU enablement dominates driver churn; drm was the top linux-next tree (1,352 commits)."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 4,
+      "note": "Fix / security pressure: very high. AMD, Intel and Arm GPU enablement dominates driver churn; drm was the top linux-next tree (1,352 commits)."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 5,
+      "note": "New-hardware enablement: hottest. AMD, Intel and Arm GPU enablement dominates driver churn; drm was the top linux-next tree (1,352 commits)."
+     }
+    }
+   },
+   {
+    "id": "drivers-net",
+    "name": "Network drivers",
+    "path": "drivers/net",
+    "why_it_moves": "Ethernet/Wi-Fi NIC drivers from every vendor; constant new silicon and fix volume.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 5,
+      "note": "7.4 share: hottest. Ethernet/Wi-Fi NIC drivers from every vendor; constant new silicon and fix volume."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 4,
+      "note": "linux-next pipeline: very high. Ethernet/Wi-Fi NIC drivers from every vendor; constant new silicon and fix volume."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 4,
+      "note": "Lines changed: very high. Ethernet/Wi-Fi NIC drivers from every vendor; constant new silicon and fix volume."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 5,
+      "note": "Fix / security pressure: hottest. Ethernet/Wi-Fi NIC drivers from every vendor; constant new silicon and fix volume."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 4,
+      "note": "New-hardware enablement: very high. Ethernet/Wi-Fi NIC drivers from every vendor; constant new silicon and fix volume."
+     }
+    }
+   },
+   {
+    "id": "drivers-soc-devicetree",
+    "name": "SoC + DeviceTree",
+    "path": "drivers/soc, arch/*/boot/dts",
+    "why_it_moves": "Every new phone, laptop and board lands as SoC drivers plus devicetree descriptions.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 5,
+      "note": "7.4 share: hottest. Every new phone, laptop and board lands as SoC drivers plus devicetree descriptions."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 4,
+      "note": "linux-next pipeline: very high. Every new phone, laptop and board lands as SoC drivers plus devicetree descriptions."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 4,
+      "note": "Lines changed: very high. Every new phone, laptop and board lands as SoC drivers plus devicetree descriptions."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 3,
+      "note": "Fix / security pressure: high. Every new phone, laptop and board lands as SoC drivers plus devicetree descriptions."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 5,
+      "note": "New-hardware enablement: hottest. Every new phone, laptop and board lands as SoC drivers plus devicetree descriptions."
+     }
+    }
+   },
+   {
+    "id": "drivers-sound",
+    "name": "Sound / ASoC",
+    "path": "sound/",
+    "why_it_moves": "Audio codecs and machine drivers; sound-asoc queued 459 linux-next commits.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 4,
+      "note": "7.4 share: very high. Audio codecs and machine drivers; sound-asoc queued 459 linux-next commits."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 4,
+      "note": "linux-next pipeline: very high. Audio codecs and machine drivers; sound-asoc queued 459 linux-next commits."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 3,
+      "note": "Lines changed: high. Audio codecs and machine drivers; sound-asoc queued 459 linux-next commits."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 4,
+      "note": "Fix / security pressure: very high. Audio codecs and machine drivers; sound-asoc queued 459 linux-next commits."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 4,
+      "note": "New-hardware enablement: very high. Audio codecs and machine drivers; sound-asoc queued 459 linux-next commits."
+     }
+    }
+   },
+   {
+    "id": "drivers-media",
+    "name": "Media / V4L2",
+    "path": "drivers/media",
+    "why_it_moves": "Camera and video pipelines; v4l-dvb queued 300 linux-next commits.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. Camera and video pipelines; v4l-dvb queued 300 linux-next commits."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 3,
+      "note": "linux-next pipeline: high. Camera and video pipelines; v4l-dvb queued 300 linux-next commits."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 3,
+      "note": "Lines changed: high. Camera and video pipelines; v4l-dvb queued 300 linux-next commits."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 4,
+      "note": "Fix / security pressure: very high. Camera and video pipelines; v4l-dvb queued 300 linux-next commits."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 3,
+      "note": "New-hardware enablement: high. Camera and video pipelines; v4l-dvb queued 300 linux-next commits."
+     }
+    }
+   },
+   {
+    "id": "drivers-input",
+    "name": "Input / HID",
+    "path": "drivers/input, drivers/hid",
+    "why_it_moves": "Keyboards, touchpads, game controllers, sensors on new devices.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. Keyboards, touchpads, game controllers, sensors on new devices."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 2,
+      "note": "linux-next pipeline: moderate. Keyboards, touchpads, game controllers, sensors on new devices."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. Keyboards, touchpads, game controllers, sensors on new devices."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 3,
+      "note": "Fix / security pressure: high. Keyboards, touchpads, game controllers, sensors on new devices."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 3,
+      "note": "New-hardware enablement: high. Keyboards, touchpads, game controllers, sensors on new devices."
+     }
+    }
+   },
+   {
+    "id": "drivers-usb",
+    "name": "USB / Type-C",
+    "path": "drivers/usb",
+    "why_it_moves": "USB controllers, Type-C and gadget support across SoCs.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. USB controllers, Type-C and gadget support across SoCs."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 2,
+      "note": "linux-next pipeline: moderate. USB controllers, Type-C and gadget support across SoCs."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. USB controllers, Type-C and gadget support across SoCs."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 4,
+      "note": "Fix / security pressure: very high. USB controllers, Type-C and gadget support across SoCs."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 3,
+      "note": "New-hardware enablement: high. USB controllers, Type-C and gadget support across SoCs."
+     }
+    }
+   },
+   {
+    "id": "drivers-pci",
+    "name": "PCI / interconnect",
+    "path": "drivers/pci, drivers/interconnect",
+    "why_it_moves": "PCIe controllers and SoC interconnect bandwidth scaling.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. PCIe controllers and SoC interconnect bandwidth scaling."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 2,
+      "note": "linux-next pipeline: moderate. PCIe controllers and SoC interconnect bandwidth scaling."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. PCIe controllers and SoC interconnect bandwidth scaling."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 3,
+      "note": "Fix / security pressure: high. PCIe controllers and SoC interconnect bandwidth scaling."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 4,
+      "note": "New-hardware enablement: very high. PCIe controllers and SoC interconnect bandwidth scaling."
+     }
+    }
+   },
+   {
+    "id": "arch-arm64",
+    "name": "Architecture: arm64",
+    "path": "arch/arm64",
+    "why_it_moves": "Apple M4/A18, Tensor G5, Snapdragon X2 and server Arm bring-up.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 4,
+      "note": "7.4 share: very high. Apple M4/A18, Tensor G5, Snapdragon X2 and server Arm bring-up."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 3,
+      "note": "linux-next pipeline: high. Apple M4/A18, Tensor G5, Snapdragon X2 and server Arm bring-up."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 3,
+      "note": "Lines changed: high. Apple M4/A18, Tensor G5, Snapdragon X2 and server Arm bring-up."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 3,
+      "note": "Fix / security pressure: high. Apple M4/A18, Tensor G5, Snapdragon X2 and server Arm bring-up."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 5,
+      "note": "New-hardware enablement: hottest. Apple M4/A18, Tensor G5, Snapdragon X2 and server Arm bring-up."
+     }
+    }
+   },
+   {
+    "id": "arch-x86",
+    "name": "Architecture: x86",
+    "path": "arch/x86",
+    "why_it_moves": "AMD Zen 6 and Intel Nova Lake groundwork, mitigations, virtualization hooks.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 4,
+      "note": "7.4 share: very high. AMD Zen 6 and Intel Nova Lake groundwork, mitigations, virtualization hooks."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 3,
+      "note": "linux-next pipeline: high. AMD Zen 6 and Intel Nova Lake groundwork, mitigations, virtualization hooks."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 3,
+      "note": "Lines changed: high. AMD Zen 6 and Intel Nova Lake groundwork, mitigations, virtualization hooks."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 4,
+      "note": "Fix / security pressure: very high. AMD Zen 6 and Intel Nova Lake groundwork, mitigations, virtualization hooks."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 4,
+      "note": "New-hardware enablement: very high. AMD Zen 6 and Intel Nova Lake groundwork, mitigations, virtualization hooks."
+     }
+    }
+   },
+   {
+    "id": "arch-riscv",
+    "name": "Architecture: RISC-V",
+    "path": "arch/riscv",
+    "why_it_moves": "Growing board/SoC support and core feature parity work.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. Growing board/SoC support and core feature parity work."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 3,
+      "note": "linux-next pipeline: high. Growing board/SoC support and core feature parity work."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. Growing board/SoC support and core feature parity work."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 2,
+      "note": "Fix / security pressure: moderate. Growing board/SoC support and core feature parity work."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 4,
+      "note": "New-hardware enablement: very high. Growing board/SoC support and core feature parity work."
+     }
+    }
+   },
+   {
+    "id": "net-core",
+    "name": "Networking core",
+    "path": "net/core",
+    "why_it_moves": "Core stack, netdev infrastructure and offload plumbing.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 4,
+      "note": "7.4 share: very high. Core stack, netdev infrastructure and offload plumbing."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 5,
+      "note": "linux-next pipeline: hottest. Core stack, netdev infrastructure and offload plumbing."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 3,
+      "note": "Lines changed: high. Core stack, netdev infrastructure and offload plumbing."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 5,
+      "note": "Fix / security pressure: hottest. Core stack, netdev infrastructure and offload plumbing."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 2,
+      "note": "New-hardware enablement: moderate. Core stack, netdev infrastructure and offload plumbing."
+     }
+    }
+   },
+   {
+    "id": "net-tcp",
+    "name": "TCP / transport",
+    "path": "net/ipv4, net/ipv6",
+    "why_it_moves": "TCP ROCCET for cellular in 7.4; in-kernel QUIC queued for 7.5.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. TCP ROCCET for cellular in 7.4; in-kernel QUIC queued for 7.5."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 4,
+      "note": "linux-next pipeline: very high. TCP ROCCET for cellular in 7.4; in-kernel QUIC queued for 7.5."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. TCP ROCCET for cellular in 7.4; in-kernel QUIC queued for 7.5."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 4,
+      "note": "Fix / security pressure: very high. TCP ROCCET for cellular in 7.4; in-kernel QUIC queued for 7.5."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 1,
+      "note": "New-hardware enablement: low. TCP ROCCET for cellular in 7.4; in-kernel QUIC queued for 7.5."
+     }
+    }
+   },
+   {
+    "id": "net-wireless",
+    "name": "Wireless stack",
+    "path": "net/wireless, net/mac80211",
+    "why_it_moves": "cfg80211/mac80211 core for Wi-Fi; vendor drivers sit in drivers/net/wireless.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. cfg80211/mac80211 core for Wi-Fi; vendor drivers sit in drivers/net/wireless."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 3,
+      "note": "linux-next pipeline: high. cfg80211/mac80211 core for Wi-Fi; vendor drivers sit in drivers/net/wireless."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. cfg80211/mac80211 core for Wi-Fi; vendor drivers sit in drivers/net/wireless."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 4,
+      "note": "Fix / security pressure: very high. cfg80211/mac80211 core for Wi-Fi; vendor drivers sit in drivers/net/wireless."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 3,
+      "note": "New-hardware enablement: high. cfg80211/mac80211 core for Wi-Fi; vendor drivers sit in drivers/net/wireless."
+     }
+    }
+   },
+   {
+    "id": "mm",
+    "name": "Memory management",
+    "path": "mm/",
+    "why_it_moves": "Page allocation, reclaim, THP, NUMA; mm queued 584 linux-next commits.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. Page allocation, reclaim, THP, NUMA; mm queued 584 linux-next commits."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 4,
+      "note": "linux-next pipeline: very high. Page allocation, reclaim, THP, NUMA; mm queued 584 linux-next commits."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 3,
+      "note": "Lines changed: high. Page allocation, reclaim, THP, NUMA; mm queued 584 linux-next commits."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 4,
+      "note": "Fix / security pressure: very high. Page allocation, reclaim, THP, NUMA; mm queued 584 linux-next commits."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 1,
+      "note": "New-hardware enablement: low. Page allocation, reclaim, THP, NUMA; mm queued 584 linux-next commits."
+     }
+    }
+   },
+   {
+    "id": "fs-ext4",
+    "name": "ext4",
+    "path": "fs/ext4",
+    "why_it_moves": "buffered_iomap in 7.4 plus heavy KUnit test additions.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. buffered_iomap in 7.4 plus heavy KUnit test additions."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 2,
+      "note": "linux-next pipeline: moderate. buffered_iomap in 7.4 plus heavy KUnit test additions."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 4,
+      "note": "Lines changed: very high. buffered_iomap in 7.4 plus heavy KUnit test additions."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 3,
+      "note": "Fix / security pressure: high. buffered_iomap in 7.4 plus heavy KUnit test additions."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 0,
+      "note": "New-hardware enablement: none. buffered_iomap in 7.4 plus heavy KUnit test additions."
+     }
+    }
+   },
+   {
+    "id": "fs-btrfs",
+    "name": "Btrfs",
+    "path": "fs/btrfs",
+    "why_it_moves": "Backup-root selection, reflink and compression performance.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 2,
+      "note": "7.4 share: moderate. Backup-root selection, reflink and compression performance."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 2,
+      "note": "linux-next pipeline: moderate. Backup-root selection, reflink and compression performance."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. Backup-root selection, reflink and compression performance."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 3,
+      "note": "Fix / security pressure: high. Backup-root selection, reflink and compression performance."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 0,
+      "note": "New-hardware enablement: none. Backup-root selection, reflink and compression performance."
+     }
+    }
+   },
+   {
+    "id": "fs-vfs",
+    "name": "VFS layer",
+    "path": "fs/ (vfs core)",
+    "why_it_moves": "The filesystem abstraction layer; vfs tree queued 447 linux-next commits.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. The filesystem abstraction layer; vfs tree queued 447 linux-next commits."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 4,
+      "note": "linux-next pipeline: very high. The filesystem abstraction layer; vfs tree queued 447 linux-next commits."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 3,
+      "note": "Lines changed: high. The filesystem abstraction layer; vfs tree queued 447 linux-next commits."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 4,
+      "note": "Fix / security pressure: very high. The filesystem abstraction layer; vfs tree queued 447 linux-next commits."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 0,
+      "note": "New-hardware enablement: none. The filesystem abstraction layer; vfs tree queued 447 linux-next commits."
+     }
+    }
+   },
+   {
+    "id": "kernel-sched",
+    "name": "Scheduler",
+    "path": "kernel/sched",
+    "why_it_moves": "sched_ext proxy execution and lazy preemption in 7.4.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 2,
+      "note": "7.4 share: moderate. sched_ext proxy execution and lazy preemption in 7.4."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 2,
+      "note": "linux-next pipeline: moderate. sched_ext proxy execution and lazy preemption in 7.4."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. sched_ext proxy execution and lazy preemption in 7.4."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 3,
+      "note": "Fix / security pressure: high. sched_ext proxy execution and lazy preemption in 7.4."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 1,
+      "note": "New-hardware enablement: low. sched_ext proxy execution and lazy preemption in 7.4."
+     }
+    }
+   },
+   {
+    "id": "kernel-bpf",
+    "name": "eBPF",
+    "path": "kernel/bpf",
+    "why_it_moves": "Verifier improvements, sched_ext, observability and networking programs.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. Verifier improvements, sched_ext, observability and networking programs."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 4,
+      "note": "linux-next pipeline: very high. Verifier improvements, sched_ext, observability and networking programs."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 3,
+      "note": "Lines changed: high. Verifier improvements, sched_ext, observability and networking programs."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 4,
+      "note": "Fix / security pressure: very high. Verifier improvements, sched_ext, observability and networking programs."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 1,
+      "note": "New-hardware enablement: low. Verifier improvements, sched_ext, observability and networking programs."
+     }
+    }
+   },
+   {
+    "id": "io-uring-block",
+    "name": "io_uring + block",
+    "path": "io_uring/, block/",
+    "why_it_moves": "DMA-BUF to NVMe zero-copy transfers in 7.4; storage data plane.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. DMA-BUF to NVMe zero-copy transfers in 7.4; storage data plane."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 3,
+      "note": "linux-next pipeline: high. DMA-BUF to NVMe zero-copy transfers in 7.4; storage data plane."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. DMA-BUF to NVMe zero-copy transfers in 7.4; storage data plane."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 3,
+      "note": "Fix / security pressure: high. DMA-BUF to NVMe zero-copy transfers in 7.4; storage data plane."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 2,
+      "note": "New-hardware enablement: moderate. DMA-BUF to NVMe zero-copy transfers in 7.4; storage data plane."
+     }
+    }
+   },
+   {
+    "id": "security",
+    "name": "Security / LSM",
+    "path": "security/",
+    "why_it_moves": "Landlock, LSM hooks and the 2026 security-fix flood.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 2,
+      "note": "7.4 share: moderate. Landlock, LSM hooks and the 2026 security-fix flood."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 2,
+      "note": "linux-next pipeline: moderate. Landlock, LSM hooks and the 2026 security-fix flood."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 1,
+      "note": "Lines changed: low. Landlock, LSM hooks and the 2026 security-fix flood."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 5,
+      "note": "Fix / security pressure: hottest. Landlock, LSM hooks and the 2026 security-fix flood."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 0,
+      "note": "New-hardware enablement: none. Landlock, LSM hooks and the 2026 security-fix flood."
+     }
+    }
+   },
+   {
+    "id": "virt-kvm",
+    "name": "Virtualization / KVM",
+    "path": "virt/kvm, arch/*/kvm",
+    "why_it_moves": "steal_governor, Arm-on-s390 KVM, confidential-computing support.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. steal_governor, Arm-on-s390 KVM, confidential-computing support."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 2,
+      "note": "linux-next pipeline: moderate. steal_governor, Arm-on-s390 KVM, confidential-computing support."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. steal_governor, Arm-on-s390 KVM, confidential-computing support."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 3,
+      "note": "Fix / security pressure: high. steal_governor, Arm-on-s390 KVM, confidential-computing support."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 2,
+      "note": "New-hardware enablement: moderate. steal_governor, Arm-on-s390 KVM, confidential-computing support."
+     }
+    }
+   },
+   {
+    "id": "rust",
+    "name": "Rust in the kernel",
+    "path": "rust/, drivers/* (Rust)",
+    "why_it_moves": "C Binder deleted in 7.4; Rust Binder, Nova GPU driver, abstractions.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 3,
+      "note": "7.4 share: high. C Binder deleted in 7.4; Rust Binder, Nova GPU driver, abstractions."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 3,
+      "note": "linux-next pipeline: high. C Binder deleted in 7.4; Rust Binder, Nova GPU driver, abstractions."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 3,
+      "note": "Lines changed: high. C Binder deleted in 7.4; Rust Binder, Nova GPU driver, abstractions."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 2,
+      "note": "Fix / security pressure: moderate. C Binder deleted in 7.4; Rust Binder, Nova GPU driver, abstractions."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 2,
+      "note": "New-hardware enablement: moderate. C Binder deleted in 7.4; Rust Binder, Nova GPU driver, abstractions."
+     }
+    }
+   },
+   {
+    "id": "tools",
+    "name": "Tools / selftests",
+    "path": "tools/",
+    "why_it_moves": "perf, kselftest, KUnit: the testing machinery around the kernel.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 2,
+      "note": "7.4 share: moderate. perf, kselftest, KUnit: the testing machinery around the kernel."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 2,
+      "note": "linux-next pipeline: moderate. perf, kselftest, KUnit: the testing machinery around the kernel."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. perf, kselftest, KUnit: the testing machinery around the kernel."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 2,
+      "note": "Fix / security pressure: moderate. perf, kselftest, KUnit: the testing machinery around the kernel."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 0,
+      "note": "New-hardware enablement: none. perf, kselftest, KUnit: the testing machinery around the kernel."
+     }
+    }
+   },
+   {
+    "id": "docs",
+    "name": "Documentation",
+    "path": "Documentation/",
+    "why_it_moves": "Process, subsystem and API documentation; docs tree merges every cycle.",
+    "cells": {
+     "share_7_4": {
+      "intensity_0_5_editorial": 2,
+      "note": "7.4 share: moderate. Process, subsystem and API documentation; docs tree merges every cycle."
+     },
+     "linux_next": {
+      "intensity_0_5_editorial": 2,
+      "note": "linux-next pipeline: moderate. Process, subsystem and API documentation; docs tree merges every cycle."
+     },
+     "lines_changed": {
+      "intensity_0_5_editorial": 2,
+      "note": "Lines changed: moderate. Process, subsystem and API documentation; docs tree merges every cycle."
+     },
+     "fix_security_pressure": {
+      "intensity_0_5_editorial": 1,
+      "note": "Fix / security pressure: low. Process, subsystem and API documentation; docs tree merges every cycle."
+     },
+     "new_hardware": {
+      "intensity_0_5_editorial": 0,
+      "note": "New-hardware enablement: none. Process, subsystem and API documentation; docs tree merges every cycle."
+     }
+    }
+   }
+  ],
+  "release_split_7_4": [
+   {
+    "area": "Device drivers",
+    "share_pct_approx": 50,
+    "note": "Half of all change: every new GPU, SoC, phone and board lands here."
+   },
+   {
+    "area": "Networking stack",
+    "share_pct_approx": 11,
+    "note": "Core stack plus network drivers and wireless."
+   },
+   {
+    "area": "Architecture code",
+    "share_pct_approx": 10,
+    "note": "arm64, x86, RISC-V and other CPU platforms."
+   },
+   {
+    "area": "Filesystems",
+    "share_pct_approx": 5,
+    "note": "ext4, Btrfs, VFS and friends."
+   },
+   {
+    "area": "Core kernel subsystems",
+    "share_pct_approx": 2,
+    "note": "Scheduler, mm core, locking: small share, outsized importance."
+   },
+   {
+    "area": "Everything else (tools, docs, other)",
+    "share_pct_approx": 22,
+    "note": "Remainder of the reported split; shares are approximate and rounded."
+   }
+  ],
+  "linux_next_top_trees": {
+   "as_of": "2026-11-30",
+   "context": "linux-next status at v7.4-rc5: 11,681 non-merge commits vs Linus' tree, 11,890 files changed, +705,011/-283,197 lines.",
+   "source": "Mark Brown, linux-next status email, 2026-11-30",
+   "trees": [
+    {
+     "tree": "drm",
+     "commits": 1352
+    },
+    {
+     "tree": "net-next",
+     "commits": 791
+    },
+    {
+     "tree": "mm",
+     "commits": 584
+    },
+    {
+     "tree": "sound-asoc",
+     "commits": 459
+    },
+    {
+     "tree": "bpf-next",
+     "commits": 448
+    },
+    {
+     "tree": "vfs",
+     "commits": 447
+    },
+    {
+     "tree": "qcom",
+     "commits": 349
+    },
+    {
+     "tree": "iio",
+     "commits": 309
+    },
+    {
+     "tree": "v4l-dvb",
+     "commits": 300
+    },
+    {
+     "tree": "amdgpu",
+     "commits": 243
+    }
+   ]
+  },
+  "hottest_callouts": [
+   {
+    "title": "Drivers are half the kernel's motion",
+    "detail": "About 50% of 7.4 change was device drivers. New silicon is the kernel's biggest workload."
+   },
+   {
+    "title": "Graphics runs hottest",
+    "detail": "drm was the top linux-next tree with 1,352 commits, ahead of net-next (791) and mm (584)."
+   },
+   {
+    "title": "Fix pressure is the new heat",
+    "detail": "Security fixes up 500% in 2026: review capacity, not code volume, is now the constraint."
+   }
+  ]
+ },
+ "who_builds": {
+  "title": "Who builds Linux?",
+  "basis": "LWN development statistics for Linux 7.3 (Oct 2026), the latest full published employer/contributor breakdown. The 7.4 employer table is LWN subscriber-only; 7.4 totals are in hero/trend.",
+  "totals": {
+   "release": "7.3",
+   "non_merge_changesets": 18765,
+   "developers": 3021,
+   "first_time_contributors": 807,
+   "identified_employers": 232
+  },
+  "insight": "No single company controls Linux: the top named employers (AMD, Intel) are about 6.3% each, unknown/independent contributors are the largest group at 20.5%, and 232 employers contributed to 7.3 alone.",
+  "companies": [
+   {
+    "rank": 1,
+    "name": "Unknown affiliation",
+    "changesets": 3851,
+    "share_pct": 20.5,
+    "focus_typical_areas": "Contributors LWN could not match to an employer",
+    "notable": "Largest single group; includes many LLM-assisted fix contributors in 2026."
+   },
+   {
+    "rank": 2,
+    "name": "AMD",
+    "changesets": 1186,
+    "share_pct": 6.3,
+    "focus_typical_areas": "GPU/APU drivers (AMDGPU), Zen CPU enablement",
+    "notable": "Tied top named employer; led lines-changed at 22.3%, largely generated GPU register headers."
+   },
+   {
+    "rank": 3,
+    "name": "Intel",
+    "changesets": 1179,
+    "share_pct": 6.3,
+    "focus_typical_areas": "x86 platform, Xe GPU, networking, power management",
+    "notable": "Tied top named employer; top named employer in every earlier 2026 release."
+   },
+   {
+    "rank": 4,
+    "name": "Google",
+    "changesets": 1138,
+    "share_pct": 6.1,
+    "focus_typical_areas": "Android/Binder/Rust, filesystems, KVM, Tensor",
+    "notable": "Drove Rust Binder; Carlos Llamas deleted the C Binder in 7.4."
+   },
+   {
+    "rank": 5,
+    "name": "Qualcomm",
+    "changesets": 1115,
+    "share_pct": 5.9,
+    "focus_typical_areas": "Snapdragon SoC, Adreno GPU, devicetree, connectivity",
+    "notable": "Huge board/SoC enablement volume across phones and laptops."
+   },
+   {
+    "rank": 6,
+    "name": "Red Hat",
+    "changesets": 837,
+    "share_pct": 4.5,
+    "focus_typical_areas": "Core kernel, VFS, networking, KVM",
+    "notable": "Enterprise distribution engineering across core subsystems."
+   },
+   {
+    "rank": 7,
+    "name": "None (independent)",
+    "changesets": 679,
+    "share_pct": 3.6,
+    "focus_typical_areas": "Unaffiliated individual contributors",
+    "notable": "Hobbyists and independent maintainers."
+   },
+   {
+    "rank": 8,
+    "name": "Kylinsoft",
+    "changesets": 624,
+    "share_pct": 3.3,
+    "focus_typical_areas": "Broad fix volume (Kylin OS, China)",
+    "notable": "92 developers, most submitting a handful of fixes each."
+   },
+   {
+    "rank": 9,
+    "name": "Meta",
+    "changesets": 524,
+    "share_pct": 2.8,
+    "focus_typical_areas": "BPF, sched_ext, memory management, networking",
+    "notable": "Hyperscale-driven core work: schedulers, BPF, mm."
+   },
+   {
+    "rank": 10,
+    "name": "IBM",
+    "changesets": 472,
+    "share_pct": 2.5,
+    "focus_typical_areas": "s390, Power, enterprise virtualization/filesystems",
+    "notable": "Mainframe and enterprise platform support."
+   },
+   {
+    "rank": 11,
+    "name": "NVIDIA",
+    "changesets": 400,
+    "share_pct": 2.1,
+    "focus_typical_areas": "GPU (Nova/Rust), networking/DPU",
+    "notable": "Open GPU driver transition via the Rust Nova driver."
+   },
+   {
+    "rank": 12,
+    "name": "SUSE",
+    "changesets": 363,
+    "share_pct": 1.9,
+    "focus_typical_areas": "Enterprise kernel, filesystems, live patching",
+    "notable": "Distribution kernel engineering."
+   },
+   {
+    "rank": 13,
+    "name": "Oracle",
+    "changesets": 271,
+    "share_pct": 1.4,
+    "focus_typical_areas": "Filesystems, networking, database-adjacent core work",
+    "notable": "Enterprise and cloud kernel work."
+   },
+   {
+    "rank": 14,
+    "name": "Renesas Electronics",
+    "changesets": 240,
+    "share_pct": 1.3,
+    "focus_typical_areas": "Arm SoCs (R-Car, RZ), automotive/industrial",
+    "notable": "Embedded SoC enablement."
+   },
+   {
+    "rank": 15,
+    "name": "NXP Semiconductors",
+    "changesets": 237,
+    "share_pct": 1.3,
+    "focus_typical_areas": "i.MX/Layerscape SoCs, networking",
+    "notable": "Embedded and edge SoC support."
+   },
+   {
+    "rank": 16,
+    "name": "Arm",
+    "changesets": 234,
+    "share_pct": 1.2,
+    "focus_typical_areas": "arm64 architecture, CPU errata, firmware interfaces",
+    "notable": "Architecture stewardship for the Arm ecosystem."
+   },
+   {
+    "rank": 17,
+    "name": "Huawei Technologies",
+    "changesets": 174,
+    "share_pct": 0.9,
+    "focus_typical_areas": "Filesystems, networking, Arm servers",
+    "notable": "Broad subsystem contributions."
+   }
+  ],
+  "contributors": [
+   {
+    "rank": 1,
+    "name": "Christian Brauner",
+    "changesets": 216,
+    "area": "VFS, binfmt_misc"
+   },
+   {
+    "rank": 2,
+    "name": "Bui Duc Phuc",
+    "changesets": 206,
+    "area": "Sound driver fixes"
+   },
+   {
+    "rank": 3,
+    "name": "Pengpeng Hou",
+    "changesets": 165,
+    "area": "Driver fixes across subsystems"
+   },
+   {
+    "rank": 4,
+    "name": "Sean Christopherson",
+    "changesets": 161,
+    "area": "KVM"
+   },
+   {
+    "rank": 5,
+    "name": "Pan Chuang",
+    "changesets": 150,
+    "area": "Driver cleanups"
+   },
+   {
+    "rank": 6,
+    "name": "Tejun Heo",
+    "changesets": 142,
+    "area": "cgroup, workqueue, core"
+   },
+   {
+    "rank": 7,
+    "name": "Maxime Ripard",
+    "changesets": 134,
+    "area": "DRM, Allwinner/SoC"
+   },
+   {
+    "rank": 8,
+    "name": "Krzysztof Kozlowski",
+    "changesets": 131,
+    "area": "Devicetree, Samsung SoC"
+   },
+   {
+    "rank": 9,
+    "name": "Alex Deucher",
+    "changesets": 111,
+    "area": "AMD GPU (AMDGPU)"
+   },
+   {
+    "rank": 10,
+    "name": "Takashi Iwai",
+    "changesets": 104,
+    "area": "Sound (ALSA)"
+   }
+  ],
+  "contributors_note": "By changeset count in 7.3. Count is not influence: much top volume is fixes/cleanups, increasingly LLM-assisted in 2026.",
+  "roles": [
+   {
+    "name": "Linus Torvalds",
+    "role": "Mainline maintainer",
+    "detail": "Merges subsystem pull requests during merge windows; final arbiter of what enters mainline."
+   },
+   {
+    "name": "Greg Kroah-Hartman + Sasha Levin",
+    "role": "Stable / longterm maintainers",
+    "detail": "Backport fixes into stable and longterm branches; Kroah-Hartman reported the 2026 +40%/+200%/+500% figures."
+   },
+   {
+    "name": "Subsystem maintainers",
+    "role": "Gatekeepers",
+    "detail": "Review patches on mailing lists, maintain subsystem trees (net-next, drm, mm...), send pull requests to Linus. Review capacity is the bottleneck."
+   },
+   {
+    "name": "Jonathan Corbet / LWN",
+    "role": "Development statistics",
+    "detail": "Publishes per-release contributor/employer statistics used in this section."
+   }
+  ],
+  "trend": [
+   {
+    "release": "6.19",
+    "non_merge_changesets": 14344,
+    "developers": 2141,
+    "first_time_contributors": 333
+   },
+   {
+    "release": "7.0",
+    "non_merge_changesets": 14251,
+    "developers": 2362,
+    "first_time_contributors": 489
+   },
+   {
+    "release": "7.1",
+    "non_merge_changesets": 15849,
+    "developers": 2479,
+    "first_time_contributors": null
+   },
+   {
+    "release": "7.2",
+    "non_merge_changesets": 16418,
+    "developers": 2652,
+    "first_time_contributors": null
+   },
+   {
+    "release": "7.3",
+    "non_merge_changesets": 18765,
+    "developers": 3021,
+    "first_time_contributors": 807
+   },
+   {
+    "release": "7.4",
+    "non_merge_changesets": 23816,
+    "developers": 3500,
+    "developers_approx": true,
+    "first_time_contributors": 1000,
+    "first_time_note": "over 1,000"
+   }
+  ]
+ },
+ "fundamental_shifts": [
+  {
+   "id": "rust-binder",
+   "icon": "shield",
+   "title": "Rust stops being experimental",
+   "verdict": "A core Android IPC path is now Rust-only in mainline.",
+   "evidence": "7.4 deleted the C Binder driver (Carlos Llamas, Google); the Rust Binder (largely Alice Ryhl) remains. Binder was deemed Android's most vulnerability-dense component.",
+   "implication": "Past 7.4, Binder requires a Rust toolchain; stable trees keep C Binder fixes separately. Memory-safe languages are now load-bearing, not optional."
+  },
+  {
+   "id": "ai-process",
+   "icon": "spark",
+   "title": "AI changed the development process itself",
+   "verdict": "The bottleneck moved from writing patches to reviewing them.",
+   "evidence": "7.4: 23,816 non-merge changesets, nearly 3,500 contributors, over 1,000 first-timers, busiest cycle ever. Kroah-Hartman reports 2026 accepted changes +40%, bug fixes +200%, security fixes +500%.",
+   "implication": "Maintainer review capacity and false-positive filtering are the constraint. Expect tooling, tests (ext4 KUnit) and process rules for AI-generated patches to keep tightening."
+  },
+  {
+   "id": "zero-copy",
+   "icon": "bolt",
+   "title": "Data paths bypass the CPU and RAM",
+   "verdict": "The kernel is becoming a zero-copy data plane between accelerators and storage.",
+   "evidence": "io_uring DMA-BUF to NVMe transfers in 7.4 move data GPU-memory to storage without copying through system RAM.",
+   "implication": "AI/video pipelines stop paying copy tax; kernel value shifts to orchestrating DMA between devices."
+  },
+  {
+   "id": "programmable-scheduling",
+   "icon": "cpu",
+   "title": "Scheduling becomes programmable",
+   "verdict": "Policy moves out of fixed heuristics into loadable BPF programs.",
+   "evidence": "sched_ext proxy execution and lazy preemption, steal_governor for over-committed VMs, BPF loop-verification improvements in 7.4.",
+   "implication": "Hyperscalers and distros can ship workload-specific schedulers without forking the kernel."
+  },
+  {
+   "id": "cellular-hardware",
+   "icon": "signal",
+   "title": "Networking adapts to cellular; hardware wave continues",
+   "verdict": "TCP learns mobile-network reality while new silicon lands first in mainline.",
+   "evidence": "TCP ROCCET (CUBIC-based anti-bufferbloat for 4G/5G); AMD HDMI 2.1 by default; early Apple M4/A18 Pro, Tensor G5, Snapdragon X2, Zen 6 and Nova Lake groundwork.",
+   "implication": "Latency on real-world links improves, and mainline remains where new hardware support appears first."
+  }
+ ],
+ "next_release_watchlist": {
+  "version": "7.5",
+  "merge_window_opened": "2026-12-21",
+  "status_note": "Items below are queued in subsystem trees or expected for the 7.5 merge window. Queued is not guaranteed: Linus can reject or request changes.",
+  "timing_estimate": "If normal cadence holds: 7.5-rc1 early Jan 2027, final release late Feb 2027. Estimate only.",
+  "items": [
+   {
+    "title": "AMD RDNA5 / GFX13 initial enablement",
+    "status": "queued",
+    "detail": "First AMDGPU/AMDKFD support for next-gen RDNA5 graphics; more expected in later cycles."
+   },
+   {
+    "title": "Intel GPU D Series on by default",
+    "status": "queued",
+    "detail": "Crescent Island Xe3P AI inference accelerator no longer needs force_probe."
+   },
+   {
+    "title": "In-kernel QUIC",
+    "status": "queued",
+    "detail": "QUIC transport (HTTP/3) implementation inside the kernel networking stack."
+   },
+   {
+    "title": "AI agent skills for kernel development",
+    "status": "queued",
+    "detail": "In-tree guidance files to steer AI agents/LLMs doing kernel work."
+   },
+   {
+    "title": "Apple M4 Pro/Max + M5 initial support",
+    "status": "queued",
+    "detail": "Early device support; not yet end-user usable on mainline."
+   },
+   {
+    "title": "Faster readdir, FAT32 and RAID5/6",
+    "status": "expected",
+    "detail": "Everyday performance: directory listing, removable-media writes, software RAID."
+   },
+   {
+    "title": "KCSAN for Rust + attestation subsystem",
+    "status": "expected",
+    "detail": "Data-race detection across C/Rust boundary; shared home for TPM2/TDX/SEV-SNP/CCA attestation drivers."
+   }
+  ]
+ },
+ "components": [
+  {
+   "id": "scheduler",
+   "icon": "cpu",
+   "name": "Scheduler",
+   "tagline": "Decides which task runs, where, and for how long.",
+   "path": "kernel/sched",
+   "analogy": "An air-traffic controller for CPU time.",
+   "key_concepts": [
+    "EEVDF fair scheduling",
+    "sched_ext BPF schedulers",
+    "cgroups / CPU bandwidth",
+    "load balancing, NUMA"
+   ],
+   "start_here": "kernel/sched/fair.c and Documentation/scheduler/"
+  },
+  {
+   "id": "memory",
+   "icon": "layers",
+   "name": "Memory Management",
+   "tagline": "Virtual memory, page allocation, reclaim and protection.",
+   "path": "mm/",
+   "analogy": "A librarian who maps every process's private view onto shared shelves.",
+   "key_concepts": [
+    "page tables, TLB",
+    "buddy allocator, slab",
+    "reclaim, swap, OOM killer",
+    "THP, NUMA, KSM"
+   ],
+   "start_here": "mm/page_alloc.c and Documentation/mm/"
+  },
+  {
+   "id": "vfs-filesystems",
+   "icon": "folder",
+   "name": "VFS & Filesystems",
+   "tagline": "One file API over ext4, Btrfs, XFS, FUSE and more.",
+   "path": "fs/",
+   "analogy": "A universal adapter: every storage format speaks the same plug.",
+   "key_concepts": [
+    "inode/dentry/page cache",
+    "ext4, Btrfs, XFS, F2FS",
+    "iomap, direct I/O",
+    "FUSE"
+   ],
+   "start_here": "fs/namei.c, fs/ext4/ and Documentation/filesystems/"
+  },
+  {
+   "id": "networking",
+   "icon": "globe",
+   "name": "Networking",
+   "tagline": "TCP/IP, Wi-Fi, routing, offloads and packet filtering.",
+   "path": "net/",
+   "analogy": "A postal system with sorting offices (queues) and express lanes (offloads).",
+   "key_concepts": [
+    "sk_buff, netdev, NAPI",
+    "TCP congestion control (CUBIC, BBR, ROCCET)",
+    "cfg80211/mac80211 Wi-Fi",
+    "XDP, nftables"
+   ],
+   "start_here": "net/core/dev.c, net/mac80211/ and Documentation/networking/"
+  },
+  {
+   "id": "drivers",
+   "icon": "plug",
+   "name": "Device Drivers",
+   "tagline": "Talks to GPUs, NICs, storage, sensors: half of all kernel change.",
+   "path": "drivers/",
+   "analogy": "Translators between generic kernel requests and specific silicon.",
+   "key_concepts": [
+    "bus models: PCI, USB, platform",
+    "devicetree / ACPI",
+    "DMA, interrupts, runtime PM",
+    "DRM/KMS graphics"
+   ],
+   "start_here": "drivers/base/ and Documentation/driver-api/"
+  },
+  {
+   "id": "arch-boot",
+   "icon": "compass",
+   "name": "Architecture & Boot",
+   "tagline": "CPU-specific code, early boot, traps and context switching.",
+   "path": "arch/",
+   "analogy": "The foundation and wiring that differ per building (arm64, x86, RISC-V).",
+   "key_concepts": [
+    "boot protocol, head code",
+    "exceptions, syscalls entry",
+    "context switch, atomics",
+    "KASLR, mitigations"
+   ],
+   "start_here": "arch/arm64/kernel/head.S and Documentation/arch/"
+  },
+  {
+   "id": "security",
+   "icon": "shield",
+   "name": "Security",
+   "tagline": "LSMs, Landlock, keys and hardening that contain damage.",
+   "path": "security/",
+   "analogy": "Locks inside the building, not just on the front door.",
+   "key_concepts": [
+    "SELinux, AppArmor, Landlock",
+    "capabilities, seccomp",
+    "lockdown, IMA",
+    "hardening, KASAN/KCSAN"
+   ],
+   "start_here": "security/landlock/ and Documentation/security/"
+  },
+  {
+   "id": "ebpf",
+   "icon": "spark",
+   "name": "eBPF",
+   "tagline": "Safe, verified programs that extend the kernel at runtime.",
+   "path": "kernel/bpf",
+   "analogy": "Apps for the kernel: sandboxed, verified, hot-loadable.",
+   "key_concepts": [
+    "verifier, JIT",
+    "kprobes/tracepoints/XDP hooks",
+    "maps, ring buffers",
+    "sched_ext"
+   ],
+   "start_here": "kernel/bpf/verifier.c and Documentation/bpf/"
+  },
+  {
+   "id": "io-uring-block",
+   "icon": "bolt",
+   "name": "io_uring & Block I/O",
+   "tagline": "Async I/O rings and the storage stack beneath filesystems.",
+   "path": "io_uring/, block/",
+   "analogy": "A conveyor belt: submit work in batches, collect completions later.",
+   "key_concepts": [
+    "submission/completion rings",
+    "blk-mq multiqueue",
+    "NVMe, DMA-BUF zero-copy",
+    "I/O schedulers"
+   ],
+   "start_here": "io_uring/io_uring.c and Documentation/block/"
+  },
+  {
+   "id": "power-thermal",
+   "icon": "battery",
+   "name": "Power & Thermal",
+   "tagline": "Frequency scaling, idle states, suspend and heat limits.",
+   "path": "drivers/cpufreq, drivers/thermal",
+   "analogy": "A thermostat and gearbox for silicon.",
+   "key_concepts": [
+    "cpufreq governors, EAS",
+    "cpuidle, suspend/resume",
+    "thermal zones, cooling",
+    "runtime PM"
+   ],
+   "start_here": "drivers/cpufreq/ and Documentation/power/"
+  },
+  {
+   "id": "kvm",
+   "icon": "window",
+   "name": "Virtualization / KVM",
+   "tagline": "Runs virtual machines with hardware acceleration.",
+   "path": "virt/kvm",
+   "analogy": "A building inside the building, sharing the same foundation.",
+   "key_concepts": [
+    "VMX/SVM, stage-2 page tables",
+    "vCPU scheduling, steal time",
+    "VFIO device passthrough",
+    "confidential computing (TDX, SEV-SNP, CCA)"
+   ],
+   "start_here": "virt/kvm/kvm_main.c and Documentation/virt/kvm/"
+  },
+  {
+   "id": "rust",
+   "icon": "gem",
+   "name": "Rust in the Kernel",
+   "tagline": "Memory-safe drivers and abstractions beside C.",
+   "path": "rust/",
+   "analogy": "A second building material: same structure, fewer cracks.",
+   "key_concepts": [
+    "Rust abstractions over C APIs",
+    "Binder (Rust-only since 7.4)",
+    "Nova NVIDIA GPU driver",
+    "pin-init, error handling"
+   ],
+   "start_here": "rust/kernel/ and Documentation/rust/"
+  },
+  {
+   "id": "interrupts-time",
+   "icon": "clock",
+   "name": "Interrupts & Time",
+   "tagline": "Hardware signals, timers and clockkeeping.",
+   "path": "kernel/irq, kernel/time",
+   "analogy": "A doorbell system plus the building's master clock.",
+   "key_concepts": [
+    "IRQ domains, threaded IRQs",
+    "hrtimers, tickless idle",
+    "clocksource/clockevent",
+    "softirqs, workqueues"
+   ],
+   "start_here": "kernel/irq/ and Documentation/core-api/"
+  },
+  {
+   "id": "tracing",
+   "icon": "activity",
+   "name": "Tracing & Observability",
+   "tagline": "perf, ftrace and tracepoints: seeing inside a running kernel.",
+   "path": "kernel/trace, tools/perf",
+   "analogy": "Flight recorders and X-ray glasses for production systems.",
+   "key_concepts": [
+    "perf events, PMU",
+    "ftrace, function graph",
+    "tracepoints, kprobes",
+    "BPF observability"
+   ],
+   "start_here": "kernel/trace/ and tools/perf/"
+  }
+ ],
+ "how_it_works": {
+  "title": "How the kernel works",
+  "layers": [
+   {
+    "name": "Apps",
+    "detail": "Browsers, shells, databases, Android apps. They cannot touch hardware directly."
+   },
+   {
+    "name": "System calls",
+    "detail": "The controlled doorway: open, read, write, socket, mmap. Every app request crosses here."
+   },
+   {
+    "name": "Kernel subsystems",
+    "detail": "Scheduler, memory, VFS, networking, security: policy and shared state."
+   },
+   {
+    "name": "Device drivers",
+    "detail": "Translate generic requests into register writes for specific silicon."
+   },
+   {
+    "name": "Hardware",
+    "detail": "CPU, GPU, NIC/Wi-Fi radio, NVMe, sensors, power controllers."
+   }
+  ],
+  "worked_example": {
+   "title": "A Wi-Fi packet's journey",
+   "steps": [
+    "An app calls send() on a socket: a system call crosses into the kernel.",
+    "Networking core (net/core) queues the packet; TCP decides pacing and congestion control (CUBIC, BBR, or ROCCET on cellular).",
+    "mac80211/cfg80211 (net/wireless) handles Wi-Fi framing, rate control and encryption state.",
+    "The vendor Wi-Fi driver (drivers/net/wireless) programs DMA rings and doorbells the radio firmware.",
+    "Hardware transmits; the completion interrupt wakes the kernel, which wakes the app. The scheduler and memory manager were involved at every step."
+   ]
+  }
+ },
+ "get_started": {
+  "title": "Get started with the Linux kernel",
+  "steps": [
+   {
+    "title": "Clone the source",
+    "detail": "Start with Linus' mainline tree. It is large; a shallow clone is fine for reading, full history helps blame/log work.",
+    "commands": [
+     "git clone https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git",
+     "cd linux"
+    ],
+    "links": [
+     {
+      "label": "kernel.org",
+      "url": "https://www.kernel.org/"
+     }
+    ]
+   },
+   {
+    "title": "Build it",
+    "detail": "Use your distro config or defconfig. First build takes a while; ccache helps.",
+    "commands": [
+     "make defconfig",
+     "make -j$(nproc)"
+    ],
+    "links": [
+     {
+      "label": "Kernel build docs",
+      "url": "https://docs.kernel.org/admin-guide/quickly-build-trimmed-linux.html"
+     }
+    ]
+   },
+   {
+    "title": "Boot it safely in QEMU",
+    "detail": "Never test a first kernel on your only machine. QEMU gives you a disposable boot with a serial console.",
+    "commands": [
+     "qemu-system-x86_64 -kernel arch/x86/boot/bzImage -nographic -append \"console=ttyS0\""
+    ],
+    "links": [
+     {
+      "label": "KernelNewbies",
+      "url": "https://kernelnewbies.org/"
+     }
+    ]
+   },
+   {
+    "title": "Read the process",
+    "detail": "Kernel development happens on mailing lists with patches by email, not GitHub pull requests. MAINTAINERS maps every file to its maintainer and list.",
+    "commands": [
+     "less Documentation/process/submitting-patches.rst",
+     "less MAINTAINERS"
+    ],
+    "links": [
+     {
+      "label": "Submitting patches",
+      "url": "https://docs.kernel.org/process/submitting-patches.html"
+     },
+     {
+      "label": "Development process",
+      "url": "https://docs.kernel.org/process/index.html"
+     }
+    ]
+   },
+   {
+    "title": "Send a first patch",
+    "detail": "Pick a small fix, run checkpatch, find maintainers, sign off (Developer Certificate of Origin), and send by email. Address review; send v2 with a changelog.",
+    "commands": [
+     "./scripts/checkpatch.pl --strict your.patch",
+     "./scripts/get_maintainer.pl your.patch",
+     "git send-email --to=<maintainer> --cc=<list> your.patch"
+    ],
+    "links": [
+     {
+      "label": "Patch submission checklist",
+      "url": "https://docs.kernel.org/process/submit-checklist.rst"
+     }
+    ]
+   }
+  ]
+ },
+ "glossary": [
+  {
+   "term": "mainline",
+   "definition": "Linus Torvalds' tree; where new features merge first, released every 9-10 weeks."
+  },
+  {
+   "term": "merge window",
+   "definition": "The ~2 weeks after a release when new features are merged for the next kernel."
+  },
+  {
+   "term": "-rc",
+   "definition": "Release candidate: weekly stabilisation builds after the merge window; fixes only."
+  },
+  {
+   "term": "stable",
+   "definition": "Point releases (e.g. 7.3.11) carrying backported bug/security fixes."
+  },
+  {
+   "term": "longterm (LTS)",
+   "definition": "A branch maintained for years for devices/servers that cannot upgrade often."
+  },
+  {
+   "term": "linux-next",
+   "definition": "Integration tree combining subsystem branches to catch conflicts before the merge window."
+  },
+  {
+   "term": "changeset",
+   "definition": "One non-merge commit; LWN's unit for development statistics."
+  },
+  {
+   "term": "Signed-off-by",
+   "definition": "Developer's Certificate of Origin declaration required on every patch."
+  },
+  {
+   "term": "devicetree",
+   "definition": "Data structure describing non-discoverable hardware, mainly on Arm/embedded boards."
+  },
+  {
+   "term": "DMA-BUF",
+   "definition": "Buffer sharing between devices (GPU, camera, NVMe) without copies."
+  },
+  {
+   "term": "sched_ext",
+   "definition": "Framework for implementing CPU schedulers as BPF programs."
+  },
+  {
+   "term": "Binder",
+   "definition": "Android's IPC mechanism; Rust-only in mainline since 7.4."
+  }
+ ],
+ "attribution": "Kernelscope data feed. Kernel release data from kernel.org; development statistics from LWN.net; feature summaries from KernelNewbies. Linux is a trademark of Linus Torvalds. This feed is an independent summary, not affiliated with kernel.org or the Linux Foundation."
+}

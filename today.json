@@ -1,9 +1,9 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-23T03:42:28.544Z",
+  "generated_at": "2026-12-23T06:42:37.193Z",
   "edition_date": "2026-12-22",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-23T03:42:24.348Z",
+  "edition_as_of": "2026-12-23T06:42:26.491Z",
   "story_count": 36,
   "lead_story_id": "top-1-trump-warns-iran-to-behave-after-meeting-with",
   "refresh": {
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-clint-eastwood-american-cinema-figure-for-seven-decades",
-        "top-3-trump-warns-chip-export-bill-could-drive-stocks",
-        "top-4-author-argues-sec-s-preferential-treatment-should-end",
+        "top-2-mullin-sets-mid-february-2027-self-deportation-deadline",
+        "top-3-hollywood-pays-tribute-to-clint-eastwood-after-death",
+        "top-4-trump-says-he-and-israel-s-eisenkot-have",
         "top-5-on-israeli-streets-and-u-s-media-netanyahu",
-        "top-6-democrats-vow-to-block-reported-sale-of-american"
+        "top-6-russian-air-strikes-kill-at-least-seven-in"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-former-oakland-mayor-sheng-thao-found-guilty-of",
-        "us-2-georgia-judge-disqualifies-democrat-who-voted-in-nevada",
-        "us-3-trump-taps-jarrod-agen-as-next-white-house",
-        "us-4-clint-eastwood-ran-for-mayor-of-carmel-to",
-        "us-5-cdc-releases-measles-response-plan-with-few-specifics",
-        "us-6-alongside-israel-s-eisenkot-trump-says-no-immediate"
+        "us-1-clint-eastwood-american-cinema-figure-for-seven-decades",
+        "us-2-former-oakland-mayor-sheng-thao-found-guilty-of",
+        "us-3-georgia-judge-disqualifies-democrat-who-voted-in-nevada",
+        "us-4-trump-taps-jarrod-agen-as-next-white-house",
+        "us-5-clint-eastwood-ran-for-mayor-of-carmel-california",
+        "us-6-trump-warns-chip-export-bill-could-drive-stocks"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-us-homeland-security-orders-somali-refugees-to-leave",
-        "world-2-white-house-confirms-businessman-served-as-unofficial-channel",
-        "world-3-us-marines-begin-joint-training-at-guantanamo-bay",
-        "world-4-report-nvidia-chips-found-in-iranian-drones-used",
-        "world-5-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
-        "world-6-russia-and-ukraine-step-up-attacks-on-bridges"
+        "world-1-democrats-vow-to-block-reported-sale-of-american",
+        "world-2-3-7-billion-year-old-continental-core-in",
+        "world-3-white-house-confirms-businessman-served-as-unofficial-channel",
+        "world-4-us-homeland-security-orders-somali-refugees-to-leave",
+        "world-5-us-marines-begin-joint-training-at-guantanamo-bay",
+        "world-6-report-nvidia-chips-found-in-iranian-drones-used"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-four-years-after-winter-world-cup-in-qatar",
-        "sports-2-anderson-celebrates-56th-birthday-with-win-over-smith",
+        "sports-1-anderson-celebrates-56th-birthday-with-win-over-smith",
+        "sports-2-manchester-united-consider-move-for-england-striker-ivan",
         "sports-3-nba-owners-unanimously-approve-las-vegas-expansion-team",
-        "sports-4-japan-2035-rugby-world-cup-would-boost-top",
-        "sports-5-protect-college-sports-act-clears-way-for-22",
-        "sports-6-brook-to-come-out-of-retirement-to-face"
+        "sports-4-protect-college-sports-act-clears-way-for-22",
+        "sports-5-four-years-after-winter-world-cup-in-qatar",
+        "sports-6-japan-2035-rugby-world-cup-would-boost-top"
       ]
     },
     {
@@ -136,9 +136,35 @@
       "rank": 0,
       "role": "lead",
       "headline": "Trump Warns Iran to 'Behave' After Meeting With Israel's Eisenkot",
-      "summary": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting. Trump warned that Tehran would face consequences if it did not \"behave.\"",
+      "summary": "President Trump and Israeli Prime Minister Gadi Eisenkot presented a shared position after their first meeting. Trump warned that Tehran would face consequences if it did not \"behave.\"",
       "source": "The New York Times",
       "lean": "lean-left",
+      "location_name": "Tehran, Iran",
+      "location": {
+        "name": "Tehran, Iran",
+        "latitude": 35.6892,
+        "longitude": 51.389,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+      "published_at": "2026-12-23T06:16:44.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-zcvw/22dc-prexy-zcvw-mediumSquareAt3X.jpg",
+        "alt": "Trump Warns Iran to 'Behave' After Meeting With Israel's Eisenkot",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "top-2-mullin-sets-mid-february-2027-self-deportation-deadline",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 1,
+      "role": "card",
+      "headline": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+      "summary": "Homeland Security Secretary Markwayne Mullin on Tuesday set a mid-February 2027 deadline for Somali refugees to self-deport from the United States. In a post on X, Mullin said the Department of Homeland Security would begin removal operations for all Somali nationals with refugee status. He urged refugees to use the CBP Home app, which allows users to access services provided by Customs and Border Protection.",
+      "source": "The Hill",
+      "lean": "center",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -147,19 +173,119 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-      "published_at": "2026-12-23T02:18:56.000Z",
+      "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+      "published_at": "2026-12-23T04:12:47.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-zcvw/22dc-prexy-zcvw-mediumSquareAt3X.jpg",
-        "alt": "Trump Warns Iran to 'Behave' After Meeting With Israel's Eisenkot",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26322549542366-e1797995741618.jpg?w=900",
+        "alt": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-3-hollywood-pays-tribute-to-clint-eastwood-after-death",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "Hollywood pays tribute to Clint Eastwood after death at 96",
+      "summary": "Clint Eastwood died at age 96 on Tuesday evening, prompting tributes from actors, filmmakers, politicians and fans around the world. The Oscar-winning actor and director directed about 40 films and starred in numerous others during a career spanning seven decades. Arnold Schwarzenegger said Eastwood had been his childhood idol before becoming a close friend, mentor and source of inspiration during his Hollywood career. Schwarzenegger recalled watching Eastwood as a teenager in Austria before moving to America.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Hollywood, Los Angeles, California, United States",
+      "location": {
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.foxnews.com/entertainment/hollywood-mourns-clint-eastwood-stars-share-emotional-memories-legendary-actor",
+      "published_at": "2026-12-23T05:11:32.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/clint-eastwood-morgan-freeman.jpg?ve=1&tl=1",
+        "alt": "Hollywood pays tribute to Clint Eastwood after death at 96",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "top-4-trump-says-he-and-israel-s-eisenkot-have",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "Trump Says He and Israel's Eisenkot Have 'No Immediate Plan' for New Military Action Against Iran",
+      "summary": "President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran. Trump made the comments in Palm Beach, Florida, after meeting with Eisenkot for more than an hour of talks. Eisenkot earlier this month replaced longtime Israeli Prime Minister Benjamin Netanyahu. Trump asserted that Iran is weakened militarily and economically and that new action was not needed at the moment.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "Palm Beach, Florida, United States",
+      "location": {
+        "name": "Palm Beach, Florida",
+        "latitude": 26.82339,
+        "longitude": -80.13865,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+      "published_at": "2026-12-23T06:11:14.000Z",
+      "image": null
+    },
+    {
+      "id": "top-5-on-israeli-streets-and-u-s-media-netanyahu",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "On Israeli Streets and U.S. Media, Netanyahu Campaigns Against New Government",
+      "summary": "Netanyahu, the former prime minister, is campaigning on Israeli streets and in U.S. media to remove the new government. He took his campaign to American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Israel",
+      "location": {
+        "name": "Israel",
+        "latitude": 31,
+        "longitude": 34.85,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "published_at": "2026-12-22T23:21:32.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
+        "alt": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-clint-eastwood-american-cinema-figure-for-seven-decades",
+      "id": "top-6-russian-air-strikes-kill-at-least-seven-in",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 1,
+      "rank": 5,
+      "role": "card",
+      "headline": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "summary": "Russian air attacks on Kyiv and Zaporizhzhia killed at least seven people and injured more than a dozen, according to Ukrainian authorities. The attacks came before the first of three 48-hour ceasefires due to begin Wednesday night, as both sides stepped up attacks, including on bridges. Kyiv was hit by jet-powered drones and at least a dozen ballistic missiles, while Ukrainian drone strikes shut down a bridge between Russian-occupied mainland Ukraine and Crimea, according to Vladimir Saldo, the Moscow-installed governor.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Kyiv, Ukraine",
+      "location": {
+        "name": "Kyiv, Ukraine",
+        "latitude": 50.4501,
+        "longitude": 30.5234,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T03:54:52.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
+        "alt": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-1-clint-eastwood-american-cinema-figure-for-seven-decades",
+      "category": "us",
+      "category_label": "US",
+      "rank": 0,
       "role": "card",
       "headline": "Clint Eastwood, American cinema figure for seven decades, dies at 96",
       "summary": "Clint Eastwood died on Tuesday 22 December at the age of 96 at his ranch in Carmel, California. He led the revival of the western genre, including low-budget spaghetti westerns, and later featured in the Dirty Harry movies. Over a career spanning seven decades, he also became a prominent American director of the post-war era. The films he oversaw included Unforgiven, Mystic River, Million Dollar Baby and Letters from Iwo Jima.",
@@ -182,117 +308,13 @@
       }
     },
     {
-      "id": "top-3-trump-warns-chip-export-bill-could-drive-stocks",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "Trump warns chip export bill could drive stocks down 'substantially'",
-      "summary": "President Trump warned that a bill unanimously passed by Congress restricting exports of advanced microchips and manufacturing equipment could severely lower stocks. The Wall Street Journal reported Tuesday, after an interview with Trump, that he was skeptical of the bill. The restrictions would affect technology going to the U.S.'s perceived adversaries, including China.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
-      "published_at": "2026-12-23T03:19:05.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_100726gn12_w.jpg?w=900",
-        "alt": "Trump warns chip export bill could drive stocks down 'substantially'",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "top-4-author-argues-sec-s-preferential-treatment-should-end",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "Author Argues SEC's Preferential Treatment Should End After Another Home Loss",
-      "summary": "Ian Miller argues that the SEC receives preferential treatment over other college football conferences, including more playoff spots, higher seeds and the benefit of the doubt. He notes Nick Saban has said winning titles does not prove a league's strength, yet the SEC has earned 11 playoff bids in the 12-team era, more than any rival. Miller cites perceptions from the Saban era, when Alabama dominated in the mid-2010s, plus large brands, fan bases, stadiums, recruiting rankings and marketing.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Birmingham, Alabama, United States",
-      "location": {
-        "name": "Birmingham, Alabama",
-        "latitude": 33.52066,
-        "longitude": -86.80249,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.foxnews.com/outkick-sports/sec-preferential-treatment-needs-end-ian-miller",
-      "published_at": "2026-12-23T03:09:05.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/hank-brown-iowa-hawkeyes-tennessee_001.jpg?ve=1&tl=1",
-        "alt": "Author Argues SEC's Preferential Treatment Should End After Another Home Loss",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-5-on-israeli-streets-and-u-s-media-netanyahu",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "On Israeli Streets and U.S. Media, Netanyahu Campaigns Against New Government",
-      "summary": "Netanyahu, the former prime minister, is campaigning on Israeli streets and in U.S. media to replace the new government. He took his campaign to American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Israel",
-      "location": {
-        "name": "Israel",
-        "latitude": 31,
-        "longitude": 34.85,
-        "precision": "country",
-        "basis": "event"
-      },
-      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-      "published_at": "2026-12-22T23:21:32.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
-        "alt": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-6-democrats-vow-to-block-reported-sale-of-american",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-      "summary": "Democratic lawmakers have vowed to stop the reported sale of the historic American Red Cross headquarters in Washington, D.C., to Donald Trump's presidential library foundation. The Washington Post reported that the General Services Administration would sell a city block to the foundation for $25 million (£20 million), less than a quarter of its assessed value. Incoming House Speaker Hakeem Jeffries criticized the deal as self-dealing, while the GSA said it followed all applicable laws.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T01:08:35.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-        "alt": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-1-former-oakland-mayor-sheng-thao-found-guilty-of",
+      "id": "us-2-former-oakland-mayor-sheng-thao-found-guilty-of",
       "category": "us",
       "category_label": "US",
-      "rank": 0,
+      "rank": 1,
       "role": "card",
       "headline": "Former Oakland Mayor Sheng Thao Found Guilty of Corruption",
-      "summary": "Sheng Thao, the former mayor of Oakland, has been found guilty of corruption. She was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022.",
+      "summary": "Former Oakland mayor Sheng Thao has been found guilty of corruption. She was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Oakland, California, United States",
@@ -304,7 +326,7 @@
         "basis": "affected"
       },
       "url": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
-      "published_at": "2026-12-23T03:05:42.000Z",
+      "published_at": "2026-12-23T03:58:02.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/02/us/00nat-oakland-mayor-trial/00nat-oakland-mayor-trial-mediumSquareAt3X.jpg",
         "alt": "Former Oakland Mayor Sheng Thao Found Guilty of Corruption",
@@ -312,10 +334,10 @@
       }
     },
     {
-      "id": "us-2-georgia-judge-disqualifies-democrat-who-voted-in-nevada",
+      "id": "us-3-georgia-judge-disqualifies-democrat-who-voted-in-nevada",
       "category": "us",
       "category_label": "US",
-      "rank": 1,
+      "rank": 2,
       "role": "card",
       "headline": "Georgia Judge Disqualifies Democrat Who Voted in Nevada Primary, Clearing Seat for Republican",
       "summary": "A Georgia judge on Tuesday removed Democrat David Dillie from his state House race, ruling that he voted in Nevada's June primary and did not meet Georgia's residency rules to hold the seat. Judge Robert S. Reeves threw out the Nov. 3 election results for House District 161, which covers parts of Effingham and Chatham counties. The ruling clears the way for Republican Bill Hitchens, who lost to Dillie by 818 votes, to keep the seat without a new election. Dillie's lawyers appealed to the Georgia Supreme Court and asked Reeves to put his ruling on hold during the appeal.",
@@ -338,13 +360,13 @@
       }
     },
     {
-      "id": "us-3-trump-taps-jarrod-agen-as-next-white-house",
+      "id": "us-4-trump-taps-jarrod-agen-as-next-white-house",
       "category": "us",
       "category_label": "US",
-      "rank": 2,
+      "rank": 3,
       "role": "card",
       "headline": "Trump taps Jarrod Agen as next White House communications director",
-      "summary": "President Donald Trump has selected Jarrod Agen to succeed Steven Cheung as White House communications director, according to an official familiar with the decision. Agen currently serves as executive director of the National Energy Dominance Council. Trump announced the move late Tuesday in a Truth Social post. Agen will join U.S. Ambassador to the United Nations Michael Waltz, the incoming press secretary, next year as part of a shake-up of Trump's press team.",
+      "summary": "President Donald Trump has selected Jarrod Agen to succeed Steven Cheung as White House communications director, according to an official familiar with the decision. Agen currently serves as executive director of the National Energy Dominance Council. Trump announced the move late Tuesday in a Truth Social post. Agen will join U.S. Ambassador to the United Nations Michael Waltz, the incoming press secretary, next year as part of changes to Trump's press team.",
       "source": "Washington Examiner",
       "lean": "lean-right",
       "location_name": "Washington, D.C., United States",
@@ -364,13 +386,13 @@
       }
     },
     {
-      "id": "us-4-clint-eastwood-ran-for-mayor-of-carmel-to",
+      "id": "us-5-clint-eastwood-ran-for-mayor-of-carmel-california",
       "category": "us",
       "category_label": "US",
-      "rank": 3,
+      "rank": 4,
       "role": "card",
-      "headline": "Clint Eastwood Ran for Mayor of Carmel to Ease Rules for Businesses",
-      "summary": "Clint Eastwood, frustrated by his seaside village's rules affecting businesses, ran for mayor of Carmel, California. He made it easier for shops to sell to tourists.",
+      "headline": "Clint Eastwood Ran for Mayor of Carmel, California, Over Business Restrictions",
+      "summary": "Clint Eastwood ran for mayor of Carmel, California, after becoming frustrated with the seaside village's restrictions on businesses. He made it easier for shops there to sell to tourists.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Carmel, California, United States",
@@ -385,68 +407,20 @@
       "published_at": "2026-12-23T03:00:37.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/22/lens/22xp-eastwood-mayor-dfrc/22xp-eastwood-mayor-dfrc-mediumSquareAt3X.jpg",
-        "alt": "Clint Eastwood Ran for Mayor of Carmel to Ease Rules for Businesses",
+        "alt": "Clint Eastwood Ran for Mayor of Carmel, California, Over Business Restrictions",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-5-cdc-releases-measles-response-plan-with-few-specifics",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "CDC Releases Measles-Response Plan With Few Specifics",
-      "summary": "Federal health officials on Tuesday released the outlines of a CDC plan to stop the continual spread of measles in the United States, but provided little information on specific next steps or additional funding. The strategy focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the United States lost its status as a nation that had eliminated ongoing measles transmission, and nearly two years after the illness began surging in the country.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Atlanta, Georgia, United States",
-      "location": {
-        "name": "Atlanta, Georgia",
-        "latitude": 33.749,
-        "longitude": -84.388,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-      "published_at": "2026-12-22T17:51:18.000Z",
-      "image": null
-    },
-    {
-      "id": "us-6-alongside-israel-s-eisenkot-trump-says-no-immediate",
+      "id": "us-6-trump-warns-chip-export-bill-could-drive-stocks",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
-      "summary": "President Trump said Tuesday there were \"no immediate plans\" to resume strikes on Iran, speaking alongside Israel's new prime minister, Eisenkot. The two met for talks in which the prospect of renewed military operations against Tehran was a priority topic. Trump also warned Iran against escalating military attacks in the Gulf.",
+      "headline": "Trump warns chip export bill could drive stocks down 'substantially'",
+      "summary": "President Trump warned that a bill unanimously passed by Congress restricting exports of advanced microchips and manufacturing equipment could lower stocks substantially. The Wall Street Journal reported Tuesday, after an interview with Trump, that he was skeptical of the bill. The restrictions would affect technology going to the U.S.'s perceived adversaries, including China.",
       "source": "The Hill",
       "lean": "center",
-      "location_name": "Iran",
-      "location": {
-        "name": "Iran",
-        "latitude": 32,
-        "longitude": 53,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
-      "published_at": "2026-12-23T01:22:47.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26356857620487-e1797989348401.jpg?w=900",
-        "alt": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "world-1-us-homeland-security-orders-somali-refugees-to-leave",
-      "category": "world",
-      "category_label": "International",
-      "rank": 0,
-      "role": "card",
-      "headline": "US homeland security orders Somali refugees to leave country or be deported",
-      "summary": "The Department of Homeland Security has ordered Somali refugees in the United States to leave the country by 15 February or face deportation. Homeland security secretary Markwayne Mullin said in a social media post on Tuesday that Somali nationals with refugee status could self-deport, collect $3,000 and receive a free flight home, or face immediate deportation and removal. The move comes as the Trump administration has grown increasingly critical of Somali refugees.",
-      "source": "The Guardian",
-      "lean": "left",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -455,19 +429,71 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-      "published_at": "2026-12-23T00:55:17.000Z",
+      "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
+      "published_at": "2026-12-23T03:19:05.000Z",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=700&quality=85&auto=format&fit=max&s=957f472c29be0bb578017cfde6825dcb",
-        "alt": "US homeland security orders Somali refugees to leave country or be deported",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_100726gn12_w.jpg?w=900",
+        "alt": "Trump warns chip export bill could drive stocks down 'substantially'",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "world-1-democrats-vow-to-block-reported-sale-of-american",
+      "category": "world",
+      "category_label": "International",
+      "rank": 0,
+      "role": "card",
+      "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+      "summary": "Democratic lawmakers have vowed to stop the reported sale of the historic American Red Cross headquarters in Washington, D.C., to Donald Trump's presidential library foundation. The Washington Post reported that the General Services Administration would sell a city block to the foundation for $25 million (£20 million), less than a quarter of its assessed value. Incoming House Speaker Hakeem Jeffries criticized the deal, while the GSA said it followed all applicable laws.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T01:08:35.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+        "alt": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-2-3-7-billion-year-old-continental-core-in",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
+      "role": "card",
+      "headline": "3.7-billion-year-old continental core in Botswana is challenging plate tectonics assumptions",
+      "summary": "An ancient continental core in eastern Botswana appears to be cracking open, surprising geologists and challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7-billion-year-old Kalahari craton there. Geologists have long considered such ancient continental cores too cold, thick and rigid to tear apart. The reactivated fault offers a rare look at how continental rifts form.",
+      "source": "The Guardian",
+      "lean": "left",
+      "location_name": "Botswana",
+      "location": {
+        "name": "Botswana",
+        "latitude": -22.3285,
+        "longitude": 24.6849,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "published_at": "2026-12-23T06:00:25.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=700&quality=85&auto=format&fit=max&s=be984182de192ec7367fa0b66fe27d87",
+        "alt": "3.7-billion-year-old continental core in Botswana is challenging plate tectonics assumptions",
         "credit": "The Guardian"
       }
     },
     {
-      "id": "world-2-white-house-confirms-businessman-served-as-unofficial-channel",
+      "id": "world-3-white-house-confirms-businessman-served-as-unofficial-channel",
       "category": "world",
       "category_label": "International",
-      "rank": 1,
+      "rank": 2,
       "role": "card",
       "headline": "White House Confirms Businessman Served as Unofficial Channel in U.S.-Iran Talks",
       "summary": "The White House confirmed that U.S.-based businessman Gaurav Srivastava, 36, has served as an unofficial conduit in discussions between the United States and Iran. A White House official called him \"one of many useful channels to Iran,\" following reports he acted as an unofficial adviser since at least September. The former FBI informant, born in India and living in the U.S. for more than a decade, faces fraud allegations and has denied wrongdoing.",
@@ -490,10 +516,36 @@
       }
     },
     {
-      "id": "world-3-us-marines-begin-joint-training-at-guantanamo-bay",
+      "id": "world-4-us-homeland-security-orders-somali-refugees-to-leave",
       "category": "world",
       "category_label": "International",
-      "rank": 2,
+      "rank": 3,
+      "role": "card",
+      "headline": "US homeland security orders Somali refugees to leave country or be deported",
+      "summary": "The Department of Homeland Security has ordered Somali refugees in the United States to leave the country by 15 February or face deportation. Homeland security secretary Markwayne Mullin said in a social media post on Tuesday that Somali nationals with refugee status could self-deport, collect $3,000 and receive a free flight home, or face immediate deportation and removal. The move comes as the Trump administration has grown increasingly critical of Somali refugees.",
+      "source": "The Guardian",
+      "lean": "left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "published_at": "2026-12-23T00:55:17.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=700&quality=85&auto=format&fit=max&s=957f472c29be0bb578017cfde6825dcb",
+        "alt": "US homeland security orders Somali refugees to leave country or be deported",
+        "credit": "The Guardian"
+      }
+    },
+    {
+      "id": "world-5-us-marines-begin-joint-training-at-guantanamo-bay",
+      "category": "world",
+      "category_label": "International",
+      "rank": 4,
       "role": "card",
       "headline": "US Marines begin joint training at Guantanamo Bay amid tensions with Cuba",
       "summary": "Joint US military training involving Marines has begun at Naval Station Guantanamo Bay, Cuba, two US defense officials said on Tuesday. US Southern Command said it is conducting maritime and amphibious training events in the Caribbean, including near the base. The training covers maritime interdiction, personnel recovery and casualty evacuation. It comes as Washington weighs potential action against Cuba's leaders following months of economic sanctions by President Donald Trump's administration against Havana.",
@@ -516,10 +568,10 @@
       }
     },
     {
-      "id": "world-4-report-nvidia-chips-found-in-iranian-drones-used",
+      "id": "world-6-report-nvidia-chips-found-in-iranian-drones-used",
       "category": "world",
       "category_label": "International",
-      "rank": 3,
+      "rank": 5,
       "role": "card",
       "headline": "Report: Nvidia Chips Found in Iranian Drones Used Against U.S. Forces in Middle East",
       "summary": "U.S. intelligence agencies reportedly found Nvidia Jetson Orin and Jetson Thor chips in Iranian drones recovered in August, according to officials cited in a report. The chips, which can power autonomous machines and robotics, were in drones used this year against U.S. military forces in the Middle East. Officials and allies traced the components through middlemen in Southeast Asia, including Malaysia, and China before they reached Tehran, despite a U.S. ban on chip sales to Iran since 1995.",
@@ -542,88 +594,10 @@
       }
     },
     {
-      "id": "world-5-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
-      "category": "world",
-      "category_label": "International",
-      "rank": 4,
-      "role": "card",
-      "headline": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-      "summary": "Thousands of Ethiopian refugees who fled fighting have been told to leave schools where they are sheltering in northern Kenya. They have been told to return home or move to other camps, while many fear a resurgence of violence. The Kenyan government intends to prepare the school facilities for classes resuming in January. Stanley Kamande, county commissioner for Marsabit, said at a briefing in Moyale last week that refugees had been given 10 days to return home to allow renovations.",
-      "source": "The Guardian",
-      "lean": "left",
-      "location_name": "Moyale, Kenya",
-      "location": {
-        "name": "Moyale, Kenya",
-        "latitude": 3.52661,
-        "longitude": 39.0561,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-      "published_at": "2026-12-22T05:00:56.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/507_141_3323_2659/master/3323.jpg?width=700&quality=85&auto=format&fit=max&s=cd87e4c2a98fa58323d4fb5986c2396c",
-        "alt": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-        "credit": "The Guardian"
-      }
-    },
-    {
-      "id": "world-6-russia-and-ukraine-step-up-attacks-on-bridges",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "Russia and Ukraine have stepped up bridge attacks ahead of the first of three 48-hour ceasefires starting Wednesday night. Traffic was suspended on a bridge connecting Russian-occupied mainland Ukraine to Crimea after 10 drones struck it, said Vladimir Saldo, the local Moscow-installed governor. Repeated missile strikes on the Kerch bridge have already partly cut links to Crimea, and Zaporizhzhia authorities warned travel on that city's bridges could become impossible. Ukraine also said it successfully launched a new domestically produced ballistic missile.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Crimea",
-      "location": {
-        "name": "Crimea",
-        "latitude": 45.3,
-        "longitude": 34.4,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T21:32:03.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-        "alt": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "sports-1-four-years-after-winter-world-cup-in-qatar",
+      "id": "sports-1-anderson-celebrates-56th-birthday-with-win-over-smith",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
-      "role": "card",
-      "headline": "Four years after winter World Cup in Qatar, questions over Saudi Arabia in 2034",
-      "summary": "Four years after Qatar hosted the 2022 World Cup in November and December, attention is turning to what a tournament in Saudi Arabia in 2034 could be like. Qatar had won hosting rights in 2010 with no mention of moving from summer, but high temperatures led to the switch. Fans in the UK watched in pubs or at home, European football reshaped its calendar, and concerns were raised about player welfare. A winter tournament is again a possibility.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Saudi Arabia",
-      "location": {
-        "name": "Saudi Arabia",
-        "latitude": 23.8859,
-        "longitude": 45.0792,
-        "precision": "country",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T15:33:06.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg",
-        "alt": "Four years after winter World Cup in Qatar, questions over Saudi Arabia in 2034",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-2-anderson-celebrates-56th-birthday-with-win-over-smith",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 1,
       "role": "card",
       "headline": "Anderson celebrates 56th birthday with win over Smith",
       "summary": "Gary Anderson beat Michael Smith 3-0 at Alexandra Palace on his 56th birthday to reach the third round of the PDC World Championship. Anderson won the title back-to-back in 2015 and 2016, while Smith won the event in 2023. Smith had averaged a tournament-high 105.98 in round one but hit only one of his 16 attempts at a double. Anderson won the first set in fewer than five minutes, including a 137 checkout.",
@@ -646,6 +620,32 @@
       }
     },
     {
+      "id": "sports-2-manchester-united-consider-move-for-england-striker-ivan",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 1,
+      "role": "card",
+      "headline": "Manchester United consider move for England striker Ivan Toney",
+      "summary": "Manchester United are considering a move for Al-Ahli and England striker Ivan Toney as they assess forwards to strengthen their squad in the January transfer window. The club, who are bottom of the Premier League, are drawing up a long list of potential signings for Mauricio Pochettino's squad. United also have firm interest in Toney's England World Cup team-mate Ollie Watkins. After playing for Al-Hilal on Monday night, Watkins said he had 'no interest' in returning to the Premier League.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "Manchester, United Kingdom",
+      "location": {
+        "name": "Manchester, England",
+        "latitude": 53.4808,
+        "longitude": -2.2426,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T19:46:42.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/df5d/live/d65ac890-fe3d-11f1-956f-bf3173795f07.jpg",
+        "alt": "Manchester United consider move for England striker Ivan Toney",
+        "credit": "BBC Sport"
+      }
+    },
+    {
       "id": "sports-3-nba-owners-unanimously-approve-las-vegas-expansion-team",
       "category": "sports",
       "category_label": "Sports",
@@ -664,14 +664,62 @@
         "basis": "event"
       },
       "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
-      "published_at": "2026-12-23T00:00:28.000Z",
+      "published_at": "2026-12-23T05:02:31.000Z",
       "image": null
     },
     {
-      "id": "sports-4-japan-2035-rugby-world-cup-would-boost-top",
+      "id": "sports-4-protect-college-sports-act-clears-way-for-22",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
+      "role": "card",
+      "headline": "Protect College Sports Act clears way for '22 recruits to play fifth NCAA season",
+      "summary": "Many athletes in lawsuits seeking a fifth and final season in college sports will be cleared to play when the Protect College Sports Act is signed into law, according to a memo sent Tuesday to universities by the NCAA national office. President Donald Trump is expected to sign the law within the next 10 days. It gives all Division I athletes a five-year window to play, beginning when they arrive on campus or turn 19, whichever comes first.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
+      "published_at": "2026-12-23T05:02:32.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-5-four-years-after-winter-world-cup-in-qatar",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 4,
+      "role": "card",
+      "headline": "Four years after winter World Cup in Qatar, questions over Saudi Arabia in 2034",
+      "summary": "Four years after Qatar hosted the 2022 World Cup in November and December, attention is turning to what a tournament in Saudi Arabia in 2034 could be like. Qatar had won hosting rights in 2010 with no mention of moving from summer, but high temperatures led to the switch. Fans in the UK watched in pubs or at home, European football reshaped its calendar, and concerns were raised about player welfare. A winter tournament is again a possibility.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "Saudi Arabia",
+      "location": {
+        "name": "Saudi Arabia",
+        "latitude": 23.8859,
+        "longitude": 45.0792,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T15:33:06.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg",
+        "alt": "Four years after winter World Cup in Qatar, questions over Saudi Arabia in 2034",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-6-japan-2035-rugby-world-cup-would-boost-top",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 5,
       "role": "card",
       "headline": "Japan 2035 Rugby World Cup would boost Top League, bid officials say",
       "summary": "Bid officials say hosting the Rugby World Cup in Japan in 2035 would boost the domestic game and open a new Asian frontier for the sport. Japan is competing with Spain and a South American bid led by Argentina. World Rugby will announce a preferred candidate in June and confirm the successful bid in November. Japanese officials say a return 16 years after 2019 would build on advances already made, including Japan Rugby League One, launched in 2022.",
@@ -690,54 +738,6 @@
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/646d/live/b4043e80-fe28-11f1-8a12-ff4890b186c7.jpg",
         "alt": "Japan 2035 Rugby World Cup would boost Top League, bid officials say",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-5-protect-college-sports-act-clears-way-for-22",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "Protect College Sports Act clears way for '22 recruits to play fifth NCAA season",
-      "summary": "Many athletes in lawsuits seeking a fifth and final season in college sports will be cleared to play when the Protect College Sports Act is signed into law, according to a memo sent Tuesday to universities by the NCAA national office. President Donald Trump is expected to sign the law within the next 10 days. It gives all Division I athletes a five-year window to play, beginning when they arrive on campus or turn 19, whichever comes first.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-      "published_at": "2026-12-23T00:00:28.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-6-brook-to-come-out-of-retirement-to-face",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "Brook to come out of retirement to face Eubank in Manchester",
-      "summary": "Former world champion Kell Brook will come out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March. Broadcaster DAZN confirmed the fight in a post on X on Tuesday. Brook, 40, retired in May 2022, three months after a sixth-round victory over Amir Khan. Eubank, 37, last fought in November 2025, when he lost a rematch with Conor Benn by unanimous decision.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Manchester, United Kingdom",
-      "location": {
-        "name": "Manchester",
-        "latitude": 53.4808,
-        "longitude": -2.2426,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T18:46:10.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/efb0/live/dd9bcfd0-fb1f-11f1-bded-df1e127ae3b6.png",
-        "alt": "Brook to come out of retirement to face Eubank in Manchester",
         "credit": "BBC Sport"
       }
     },
@@ -981,8 +981,8 @@
       "category_label": "Business",
       "rank": 3,
       "role": "card",
-      "headline": "Paul McGuinness, Former U2 Manager, Has Died",
-      "summary": "Paul McGuinness, the manager of U2, has died. He negotiated unusual, artist-friendly deals that helped the group achieve international success.",
+      "headline": "Paul McGuinness, Manager Who Helped Build U2 Into an International Act, Has Died",
+      "summary": "Paul McGuinness, the manager of U2, has died. He negotiated unusual, artist-friendly deals that helped build the group into an internationally successful act.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Dublin, Ireland",

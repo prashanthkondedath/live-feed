@@ -3,7 +3,7 @@
   "categories": [
     {
       "name": "Trends",
-      "video_count": 15
+      "video_count": 16
     },
     {
       "name": "Music",
@@ -14,12 +14,12 @@
       "video_count": 5
     },
     {
-      "name": "Education",
+      "name": "Lifestyle",
       "video_count": 4
     },
     {
-      "name": "Lifestyle",
-      "video_count": 4
+      "name": "Education",
+      "video_count": 3
     },
     {
       "name": "Fashion",
@@ -46,9 +46,9 @@
       "video_count": 1
     }
   ],
-  "edition_as_of": "2026-12-23T12:41:07.782Z",
+  "edition_as_of": "2026-12-23T15:41:12.452Z",
   "edition_date": "2026-12-23",
-  "generated_at": "2026-12-23T12:41:09Z",
+  "generated_at": "2026-12-23T15:41:15Z",
   "platform_counts": {
     "instagram": 10,
     "tiktok": 38
@@ -62,21 +62,21 @@
     "cadence": "every 3 hours",
     "error": null,
     "interval_hours": 3,
-    "last_attempted_at": "2026-12-23T12:41:03.625Z",
-    "last_success_at": "2026-12-23T12:41:07.964Z",
-    "next_scheduled_at": "2026-12-23T15:40:55Z"
+    "last_attempted_at": "2026-12-23T15:41:08.331Z",
+    "last_success_at": "2026-12-23T15:41:12.697Z",
+    "next_scheduled_at": "2026-12-23T18:40:55Z"
   },
   "schema": "trending/v1",
   "sources": [
     {
       "name": "Virlo",
       "role": "Public Instagram Reels and TikTok trend tracker",
-      "video_count": 29
+      "video_count": 30
     },
     {
       "name": "Revid",
       "role": "Public TikTok trend tracker",
-      "video_count": 19
+      "video_count": 18
     }
   ],
   "timezone": "America/Los_Angeles",
@@ -88,7 +88,7 @@
       "creator_handle": "theschoolofhardknockz",
       "description": null,
       "embed_url": "https://www.instagram.com/reel/DhQqkPtiw3e/embed/",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "Reel",
       "id": "instagram:DhQqkPtiw3e",
       "metrics": {
@@ -117,7 +117,7 @@
       "creator_handle": "totallynotcam",
       "description": null,
       "embed_url": "https://www.tiktok.com/player/v1/7721839604306955533?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7721839604306955533",
       "metrics": {
@@ -146,7 +146,7 @@
       "creator_handle": "halina_valynets",
       "description": "A step-by-step baking tutorial demonstrates making Christmas sourdough bread using bread flour, salt, cold water, and sourdough starter. The process details stretch-and-fold techniques to build gluten, overnight proofing in the fridge, coating the exterior in sesame seeds, scorin",
       "embed_url": "https://www.tiktok.com/player/v1/7717374943079583007?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7717374943079583007",
       "metrics": {
@@ -170,12 +170,41 @@
       "video_id": "7717374943079583007"
     },
     {
+      "category": "Lifestyle",
+      "creator": "@nottheworstcleaner",
+      "creator_handle": "nottheworstcleaner",
+      "description": null,
+      "embed_url": "https://www.tiktok.com/player/v1/7722236530714053909?autoplay=1&music_info=1&description=1",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
+      "format": "TikTok",
+      "id": "tiktok:7722236530714053909",
+      "metrics": {
+        "comments": null,
+        "likes": null,
+        "views": 1919259
+      },
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40nottheworstcleaner%2Fvideo%2F7722236530714053909",
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "posted_at": "2026-12-22T00:00:00.000Z",
+      "rank": 4,
+      "source": "Virlo",
+      "thumbnail": {
+        "aspect_ratio": "9:16",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjIyMzY1MzA3MTQwNTM5MDk",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7722236530714053909.jpg"
+      },
+      "title": "Home and cleaning — trending this week",
+      "url": "https://www.tiktok.com/@nottheworstcleaner/video/7722236530714053909",
+      "video_id": "7722236530714053909"
+    },
+    {
       "category": "Trends",
       "creator": "@elisabeth.reynes",
       "creator_handle": "elisabeth.reynes",
       "description": "Show a montage of photos or clips of yourself and a partner or child from years ago compared to now to show how you have grown up, using the 'losing our baby faces together' text overlay.",
       "embed_url": "https://www.instagram.com/reel/Dg553lIN2I6/embed/",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "Reel",
       "id": "instagram:Dg553lIN2I6",
       "metrics": {
@@ -187,7 +216,7 @@
       "platform": "instagram",
       "platform_label": "Instagram",
       "posted_at": "2026-12-08T00:00:00.000Z",
-      "rank": 4,
+      "rank": 5,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -204,7 +233,7 @@
       "creator_handle": "juliesufi",
       "description": null,
       "embed_url": "https://www.instagram.com/reel/DhMLJJzTRJc/embed/",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "Reel",
       "id": "instagram:DhMLJJzTRJc",
       "metrics": {
@@ -216,7 +245,7 @@
       "platform": "instagram",
       "platform_label": "Instagram",
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 5,
+      "rank": 6,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -228,12 +257,41 @@
       "video_id": "DhMLJJzTRJc"
     },
     {
+      "category": "Trends",
+      "creator": "@amanda.smith.realtor",
+      "creator_handle": "amanda.smith.realtor",
+      "description": null,
+      "embed_url": "https://www.tiktok.com/player/v1/7721855135630085407?autoplay=1&music_info=1&description=1",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
+      "format": "TikTok",
+      "id": "tiktok:7721855135630085407",
+      "metrics": {
+        "comments": null,
+        "likes": null,
+        "views": 1900000
+      },
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40amanda.smith.realtor%2Fvideo%2F7721855135630085407",
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "posted_at": "2026-12-21T00:00:00.000Z",
+      "rank": 7,
+      "source": "Virlo",
+      "thumbnail": {
+        "aspect_ratio": "9:16",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjE4NTUxMzU2MzAwODU0MDc",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721855135630085407.webp"
+      },
+      "title": "Real estate — trending this week",
+      "url": "https://www.tiktok.com/@amanda.smith.realtor/video/7721855135630085407",
+      "video_id": "7721855135630085407"
+    },
+    {
       "category": "Fashion",
       "creator": "@pocaeve",
       "creator_handle": "pocaeve",
       "description": null,
       "embed_url": "https://www.tiktok.com/player/v1/7721922653111536910?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7721922653111536910",
       "metrics": {
@@ -245,7 +303,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-22T00:00:00.000Z",
-      "rank": 6,
+      "rank": 8,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -262,7 +320,7 @@
       "creator_handle": "carterpcs",
       "description": null,
       "embed_url": "https://www.tiktok.com/player/v1/7721603549158821151?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7721603549158821151",
       "metrics": {
@@ -274,7 +332,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 7,
+      "rank": 9,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -291,7 +349,7 @@
       "creator_handle": "fishxzs",
       "description": null,
       "embed_url": "https://www.tiktok.com/player/v1/7721834023319833870?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7721834023319833870",
       "metrics": {
@@ -303,7 +361,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 8,
+      "rank": 10,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -316,11 +374,40 @@
     },
     {
       "category": "Sports",
+      "creator": "@kivenro",
+      "creator_handle": "kivenro",
+      "description": null,
+      "embed_url": "https://www.tiktok.com/player/v1/7722174751417830689?autoplay=1&music_info=1&description=1",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
+      "format": "TikTok",
+      "id": "tiktok:7722174751417830689",
+      "metrics": {
+        "comments": null,
+        "likes": null,
+        "views": 1056225
+      },
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40kivenro%2Fvideo%2F7722174751417830689",
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "posted_at": "2026-12-22T00:00:00.000Z",
+      "rank": 11,
+      "source": "Virlo",
+      "thumbnail": {
+        "aspect_ratio": "9:16",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjIxNzQ3NTE0MTc4MzA2ODk",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7722174751417830689.jpg"
+      },
+      "title": "Fitness — trending this week",
+      "url": "https://www.tiktok.com/@kivenro/video/7722174751417830689",
+      "video_id": "7722174751417830689"
+    },
+    {
+      "category": "Sports",
       "creator": "@f1",
       "creator_handle": "f1",
       "description": null,
       "embed_url": "https://www.tiktok.com/player/v1/7720657962615704854?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7720657962615704854",
       "metrics": {
@@ -332,7 +419,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-22T00:00:00.000Z",
-      "rank": 9,
+      "rank": 12,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -349,7 +436,7 @@
       "creator_handle": "theworkoutwitch_",
       "description": null,
       "embed_url": "https://www.instagram.com/reel/DhNiS4wsu7c/embed/",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "Reel",
       "id": "instagram:DhNiS4wsu7c",
       "metrics": {
@@ -361,7 +448,7 @@
       "platform": "instagram",
       "platform_label": "Instagram",
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 10,
+      "rank": 13,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -373,12 +460,41 @@
       "video_id": "DhNiS4wsu7c"
     },
     {
+      "category": "Trends",
+      "creator": "@ricewithsmalleyes",
+      "creator_handle": "ricewithsmalleyes",
+      "description": null,
+      "embed_url": "https://www.tiktok.com/player/v1/7721996821555383572?autoplay=1&music_info=1&description=1",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
+      "format": "TikTok",
+      "id": "tiktok:7721996821555383572",
+      "metrics": {
+        "comments": null,
+        "likes": null,
+        "views": 956777
+      },
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40ricewithsmalleyes%2Fvideo%2F7721996821555383572",
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "posted_at": "2026-12-22T00:00:00.000Z",
+      "rank": 14,
+      "source": "Virlo",
+      "thumbnail": {
+        "aspect_ratio": "9:16",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjE5OTY4MjE1NTUzODM1NzI",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721996821555383572.jpg"
+      },
+      "title": "Relationships and dating — trending this week",
+      "url": "https://www.tiktok.com/@ricewithsmalleyes/video/7721996821555383572",
+      "video_id": "7721996821555383572"
+    },
+    {
       "category": "Food",
       "creator": "@kerionsa27",
       "creator_handle": "kerionsa27",
       "description": "Preparation and cooking of unusual seafood items, starting with scrubbing and boiling a wild-caught crab that still retains algae and parasites. The host then boils a giant isopod before taste-testing its interior meat, and finally prepares a fresh swordfish fillet by seasoning a",
       "embed_url": "https://www.tiktok.com/player/v1/7714207065689853198?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7714207065689853198",
       "metrics": {
@@ -390,7 +506,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-01T13:00:00.000Z",
-      "rank": 11,
+      "rank": 15,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -407,7 +523,7 @@
       "creator_handle": "domingoolivo",
       "description": null,
       "embed_url": "https://www.instagram.com/reel/DhOJyKboRGQ/embed/",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "Reel",
       "id": "instagram:DhOJyKboRGQ",
       "metrics": {
@@ -419,7 +535,7 @@
       "platform": "instagram",
       "platform_label": "Instagram",
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 12,
+      "rank": 16,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -431,41 +547,12 @@
       "video_id": "DhOJyKboRGQ"
     },
     {
-      "category": "Lifestyle",
-      "creator": "@leahlandis",
-      "creator_handle": "leahlandis",
-      "description": null,
-      "embed_url": "https://www.tiktok.com/player/v1/7721889920079482125?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
-      "format": "TikTok",
-      "id": "tiktok:7721889920079482125",
-      "metrics": {
-        "comments": null,
-        "likes": null,
-        "views": 846159
-      },
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40leahlandis%2Fvideo%2F7721889920079482125",
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 13,
-      "source": "Virlo",
-      "thumbnail": {
-        "aspect_ratio": "9:16",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjE4ODk5MjAwNzk0ODIxMjU",
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721889920079482125.jpg"
-      },
-      "title": "Home and cleaning — trending this week",
-      "url": "https://www.tiktok.com/@leahlandis/video/7721889920079482125",
-      "video_id": "7721889920079482125"
-    },
-    {
       "category": "Food",
       "creator": "@soyrafacarbajal",
       "creator_handle": "soyrafacarbajal",
       "description": null,
       "embed_url": "https://www.tiktok.com/player/v1/7721580820602834194?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7721580820602834194",
       "metrics": {
@@ -477,7 +564,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 14,
+      "rank": 17,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -494,7 +581,7 @@
       "creator_handle": "good.girl.ella",
       "description": null,
       "embed_url": "https://www.instagram.com/reel/DhMqS3gosL8/embed/",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "Reel",
       "id": "instagram:DhMqS3gosL8",
       "metrics": {
@@ -506,7 +593,7 @@
       "platform": "instagram",
       "platform_label": "Instagram",
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 15,
+      "rank": 18,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -523,7 +610,7 @@
       "creator_handle": "mkiatipis",
       "description": "A competitive indoor 1v1 streetball basketball challenge features an energetic handheld visual style with trash-talking and sideline commentary comparing a player to streetball legend \"The Professor.\" Onlookers give harsh advice, roast the players' moves and conditioning, and che",
       "embed_url": "https://www.tiktok.com/player/v1/7718898194826022158?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7718898194826022158",
       "metrics": {
@@ -535,7 +622,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-13T21:07:41.000Z",
-      "rank": 16,
+      "rank": 19,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -547,70 +634,12 @@
       "video_id": "7718898194826022158"
     },
     {
-      "category": "Trends",
-      "creator": "@daniandblake",
-      "creator_handle": "daniandblake",
-      "description": null,
-      "embed_url": "https://www.tiktok.com/player/v1/7721586561527123220?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
-      "format": "TikTok",
-      "id": "tiktok:7721586561527123220",
-      "metrics": {
-        "comments": null,
-        "likes": null,
-        "views": 788610
-      },
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40daniandblake%2Fvideo%2F7721586561527123220",
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 17,
-      "source": "Virlo",
-      "thumbnail": {
-        "aspect_ratio": "9:16",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjE1ODY1NjE1MjcxMjMyMjA",
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721586561527123220.jpg"
-      },
-      "title": "Relationships and dating — trending this week",
-      "url": "https://www.tiktok.com/@daniandblake/video/7721586561527123220",
-      "video_id": "7721586561527123220"
-    },
-    {
-      "category": "Sports",
-      "creator": "@grac3flips",
-      "creator_handle": "grac3flips",
-      "description": null,
-      "embed_url": "https://www.tiktok.com/player/v1/7722062938617629955?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
-      "format": "TikTok",
-      "id": "tiktok:7722062938617629955",
-      "metrics": {
-        "comments": null,
-        "likes": null,
-        "views": 658844
-      },
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40grac3flips%2Fvideo%2F7722062938617629955",
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "posted_at": "2026-12-22T00:00:00.000Z",
-      "rank": 18,
-      "source": "Virlo",
-      "thumbnail": {
-        "aspect_ratio": "9:16",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjIwNjI5Mzg2MTc2Mjk5NTU",
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7722062938617629955.jpg"
-      },
-      "title": "Fitness — trending this week",
-      "url": "https://www.tiktok.com/@grac3flips/video/7722062938617629955",
-      "video_id": "7722062938617629955"
-    },
-    {
       "category": "Travel",
       "creator": "@ediepeffley",
       "creator_handle": "ediepeffley",
       "description": null,
       "embed_url": "https://www.tiktok.com/player/v1/7721899059815943454?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7721899059815943454",
       "metrics": {
@@ -622,7 +651,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 19,
+      "rank": 20,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -639,7 +668,7 @@
       "creator_handle": "irelandamvmtv",
       "description": null,
       "embed_url": "https://www.tiktok.com/player/v1/7721755533648071975?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7721755533648071975",
       "metrics": {
@@ -651,7 +680,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 20,
+      "rank": 21,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -668,7 +697,7 @@
       "creator_handle": "therealtazmin",
       "description": null,
       "embed_url": "https://www.tiktok.com/player/v1/7721807146161081614?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7721807146161081614",
       "metrics": {
@@ -680,7 +709,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 21,
+      "rank": 22,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -697,7 +726,7 @@
       "creator_handle": "daigotrend",
       "description": "Creator CiiN (Bui Thao Ly) performs a trendy lip-sync and dance to the song \"Made You Look\" indoors in front of a tripod. She smiles, gestures expressively to the music, and shows off her energetic, playful mood.",
       "embed_url": "https://www.tiktok.com/player/v1/7716757681435938068?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7716757681435938068",
       "metrics": {
@@ -709,7 +738,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-08T02:41:07.000Z",
-      "rank": 22,
+      "rank": 23,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -726,7 +755,7 @@
       "creator_handle": "christinatarotreader",
       "description": null,
       "embed_url": "https://www.tiktok.com/player/v1/7721603008156519711?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7721603008156519711",
       "metrics": {
@@ -738,7 +767,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 23,
+      "rank": 24,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -755,7 +784,7 @@
       "creator_handle": "extrawindframe",
       "description": "An explanation of why John Frusciante's guitar on the Red Hot Chili Peppers' track 'Scar Tissue' is technically out of tune. Dutch guitarist Paul Davids discovered that detuning one string slightly matches the recorded version better than standard tuning, and Frusciante confirmed",
       "embed_url": "https://www.tiktok.com/player/v1/7718227353310219541?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7718227353310219541",
       "metrics": {
@@ -767,7 +796,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-12T01:44:12.000Z",
-      "rank": 24,
+      "rank": 25,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -779,41 +808,12 @@
       "video_id": "7718227353310219541"
     },
     {
-      "category": "Trends",
-      "creator": "@faith.francka",
-      "creator_handle": "faith.francka",
-      "description": "Sit or stand still with a sad or serious expression while chaos unfolds around you in slow motion to the song 'I'm With You' by Avril Lavigne.",
-      "embed_url": "https://www.tiktok.com/player/v1/7707775763507907854?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
-      "format": "TikTok",
-      "id": "tiktok:7707775763507907854",
-      "metrics": {
-        "comments": null,
-        "likes": null,
-        "views": 3230956
-      },
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40faith.francka%2Fvideo%2F7707775763507907854",
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "posted_at": "2026-12-05T00:00:00.000Z",
-      "rank": 25,
-      "source": "Virlo",
-      "thumbnail": {
-        "aspect_ratio": "9:16",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MDc3NzU3NjM1MDc5MDc4NTQ",
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7707775763507907854.jpg"
-      },
-      "title": "Avril Lavigne I'm With You slow motion chaos",
-      "url": "https://www.tiktok.com/@faith.francka/video/7707775763507907854",
-      "video_id": "7707775763507907854"
-    },
-    {
       "category": "Entertainment",
       "creator": "@probablyprisma",
       "creator_handle": "probablyprisma",
       "description": "DIY Five Nights at Freddy's (FNAF) art build with a humorous nod to getting 'spring locked' during creation, paired with a tense FNAF-themed transcript about pounding hearts and monsters. Features a person-focused indoor tutorial shot on a tripod with an informative mood.",
       "embed_url": "https://www.tiktok.com/player/v1/7711508281142955295?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7711508281142955295",
       "metrics": {
@@ -842,7 +842,7 @@
       "creator_handle": "isabella.raso",
       "description": "Show a video of a male relative or partner acting 'nonchalant' or cool, then cut to an embarrassing or goofy clip of them from the past to the song 'Famous (I'm the One)'.",
       "embed_url": "https://www.tiktok.com/player/v1/7713486626244037940?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7713486626244037940",
       "metrics": {
@@ -871,7 +871,7 @@
       "creator_handle": "pleumschool",
       "description": "Fan-made animation work-in-progress depicting characters Elina and Nori from Barbie: Fairytopia: Mermaidia meeting for the first time. Elina introduces herself as Nalu's friend, leading to a comedic and blunt exchange from Nori in a virtual, narrative storytelling style.",
       "embed_url": "https://www.tiktok.com/player/v1/7716267867079068936?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7716267867079068936",
       "metrics": {
@@ -900,7 +900,7 @@
       "creator_handle": "bdoliver7",
       "description": "A humorous drama clip follows an unconventional new stepmother as she confronts her rebellious stepson on a balcony and meets family members who question her mental stability. Filmed indoors with a steady, group-focused camera style, the scene blends family tension and comedic st",
       "embed_url": "https://www.tiktok.com/player/v1/7715359025654746398?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7715359025654746398",
       "metrics": {
@@ -929,7 +929,7 @@
       "creator_handle": "queenandreale",
       "description": "Show a video of a male relative or partner acting 'nonchalant' or cool, then cut to an embarrassing or goofy clip of them from the past to the song 'Famous (I'm the One)'.",
       "embed_url": "https://www.tiktok.com/player/v1/7713389443331132685?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7713389443331132685",
       "metrics": {
@@ -953,41 +953,12 @@
       "video_id": "7713389443331132685"
     },
     {
-      "category": "Trends",
-      "creator": "@itsmissmimii.re",
-      "creator_handle": "itsmissmimii.re",
-      "description": null,
-      "embed_url": "https://www.tiktok.com/player/v1/7721796093331246366?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
-      "format": "TikTok",
-      "id": "tiktok:7721796093331246366",
-      "metrics": {
-        "comments": null,
-        "likes": null,
-        "views": 279524
-      },
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40itsmissmimii.re%2Fvideo%2F7721796093331246366",
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "posted_at": "2026-12-21T00:00:00.000Z",
-      "rank": 31,
-      "source": "Virlo",
-      "thumbnail": {
-        "aspect_ratio": "9:16",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjE3OTYwOTMzMzEyNDYzNjY",
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721796093331246366.jpg"
-      },
-      "title": "Real estate — trending this week",
-      "url": "https://www.tiktok.com/@itsmissmimii.re/video/7721796093331246366",
-      "video_id": "7721796093331246366"
-    },
-    {
       "category": "Education",
       "creator": "@sebbythesausage",
       "creator_handle": "sebbythesausage",
       "description": "A miniature dachshund gets dressed in a stylish quarter-zip sweater and scarf before heading out for a walk. Filmed on a tripod with humorous animal-focused framing, the owner interacts playfully with the dog as it shows off its cozy cold-weather outfit.",
       "embed_url": "https://www.tiktok.com/player/v1/7717694232026189063?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7717694232026189063",
       "metrics": {
@@ -999,7 +970,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-10T15:15:28.000Z",
-      "rank": 32,
+      "rank": 31,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1016,7 +987,7 @@
       "creator_handle": "camidalp",
       "description": "A person-focused lip sync performance set outdoors on a tripod, featuring Drake's song lyrics \"God's Plan\" about only loving their bed and mom. The overall tone is playful and happy.",
       "embed_url": "https://www.tiktok.com/player/v1/7718569274683493638?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7718569274683493638",
       "metrics": {
@@ -1028,7 +999,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-12T23:50:59.000Z",
-      "rank": 33,
+      "rank": 32,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1041,81 +1012,23 @@
     },
     {
       "category": "Trends",
-      "creator": "@robinarmstrong",
-      "creator_handle": "robinarmstrong",
-      "description": "Sit or stand still with a sad or serious expression while chaos unfolds around you in slow motion to the song 'I'm With You' by Avril Lavigne.",
-      "embed_url": "https://www.instagram.com/reel/Dgf9UrAo8iD/embed/",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
-      "format": "Reel",
-      "id": "instagram:Dgf9UrAo8iD",
-      "metrics": {
-        "comments": null,
-        "likes": null,
-        "views": 1960738
-      },
-      "oembed_url": null,
-      "platform": "instagram",
-      "platform_label": "Instagram",
-      "posted_at": "2026-12-05T00:00:00.000Z",
-      "rank": 34,
-      "source": "Virlo",
-      "thumbnail": {
-        "aspect_ratio": "9:16",
-        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnZjlVckFvOGlE",
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dgf9UrAo8iD.jpg"
-      },
-      "title": "Avril Lavigne I'm With You slow motion chaos",
-      "url": "https://www.instagram.com/reel/Dgf9UrAo8iD/",
-      "video_id": "Dgf9UrAo8iD"
-    },
-    {
-      "category": "Tech",
-      "creator": "@dailyrbxlmail",
-      "creator_handle": "dailyrbxlmail",
-      "description": "Roblox gameplay screen recording presented in a humorous comedic style, referencing news or military themes, sourced from YouTube creator GribbsGrubs.",
-      "embed_url": "https://www.tiktok.com/player/v1/7719188248974691598?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
-      "format": "TikTok",
-      "id": "tiktok:7719188248974691598",
-      "metrics": {
-        "comments": 3719,
-        "likes": 85000,
-        "views": 438200
-      },
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40dailyrbxlmail%2Fvideo%2F7719188248974691598",
-      "platform": "tiktok",
-      "platform_label": "TikTok",
-      "posted_at": "2026-12-14T15:53:37.000Z",
-      "rank": 35,
-      "source": "Revid",
-      "thumbnail": {
-        "aspect_ratio": "9:16",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTkxODgyNDg5NzQ2OTE1OTg",
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719188248974691598.png"
-      },
-      "title": "Video from: GribbsGrubs on YT. #news #roblox #dailymail #war #military",
-      "url": "https://www.tiktok.com/@dailyrbxlmail/video/7719188248974691598",
-      "video_id": "7719188248974691598"
-    },
-    {
-      "category": "Trends",
       "creator": "@anisialagness",
       "creator_handle": "anisialagness",
       "description": "Show a montage of photos or clips of yourself and a partner or child from years ago compared to now to show how you have grown up, using the 'losing our baby faces together' text overlay.",
       "embed_url": "https://www.tiktok.com/player/v1/7717164590710279438?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7717164590710279438",
       "metrics": {
         "comments": null,
         "likes": null,
-        "views": 1023711
+        "views": 1227035
       },
       "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40anisialagness%2Fvideo%2F7717164590710279438",
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-08T00:00:00.000Z",
-      "rank": 36,
+      "rank": 33,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1127,12 +1040,41 @@
       "video_id": "7717164590710279438"
     },
     {
+      "category": "Tech",
+      "creator": "@dailyrbxlmail",
+      "creator_handle": "dailyrbxlmail",
+      "description": "Roblox gameplay screen recording presented in a humorous comedic style, referencing news or military themes, sourced from YouTube creator GribbsGrubs.",
+      "embed_url": "https://www.tiktok.com/player/v1/7719188248974691598?autoplay=1&music_info=1&description=1",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
+      "format": "TikTok",
+      "id": "tiktok:7719188248974691598",
+      "metrics": {
+        "comments": 3719,
+        "likes": 85000,
+        "views": 438200
+      },
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40dailyrbxlmail%2Fvideo%2F7719188248974691598",
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "posted_at": "2026-12-14T15:53:37.000Z",
+      "rank": 34,
+      "source": "Revid",
+      "thumbnail": {
+        "aspect_ratio": "9:16",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTkxODgyNDg5NzQ2OTE1OTg",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719188248974691598.png"
+      },
+      "title": "Video from: GribbsGrubs on YT. #news #roblox #dailymail #war #military",
+      "url": "https://www.tiktok.com/@dailyrbxlmail/video/7719188248974691598",
+      "video_id": "7719188248974691598"
+    },
+    {
       "category": "Music",
       "creator": "@jaquelinearagonn",
       "creator_handle": "jaquelinearagonn",
       "description": "An outdoor, handheld dance clip humorously referencing Drake's Fortnite concert with Drake's song Hotline Bling playing in the background.",
       "embed_url": "https://www.tiktok.com/player/v1/7715995744305532191?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7715995744305532191",
       "metrics": {
@@ -1144,7 +1086,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-06T01:24:31.000Z",
-      "rank": 37,
+      "rank": 35,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1156,33 +1098,33 @@
       "video_id": "7715995744305532191"
     },
     {
-      "category": "Education",
-      "creator": "@ariisaysso",
-      "creator_handle": "ariisaysso",
-      "description": "A comedic sketch depicts a humorous relatable situation where someone claims they will be ready to leave in minutes, but continuously starts new time-consuming tasks like cooking, showering, doing laundry, and performing an absurdly elaborate medical procedure before claiming the",
-      "embed_url": "https://www.tiktok.com/player/v1/7718627773962652941?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "category": "Trends",
+      "creator": "@unicorna1ice",
+      "creator_handle": "unicorna1ice",
+      "description": "Sit or stand still with a sad or serious expression while chaos unfolds around you in slow motion to the song 'I'm With You' by Avril Lavigne.",
+      "embed_url": "https://www.tiktok.com/player/v1/7721591159394520350?autoplay=1&music_info=1&description=1",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
-      "id": "tiktok:7718627773962652941",
+      "id": "tiktok:7721591159394520350",
       "metrics": {
-        "comments": 211,
-        "likes": 75800,
-        "views": 437900
+        "comments": null,
+        "likes": null,
+        "views": 1300000
       },
-      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40ariisaysso%2Fvideo%2F7718627773962652941",
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40unicorna1ice%2Fvideo%2F7721591159394520350",
       "platform": "tiktok",
       "platform_label": "TikTok",
-      "posted_at": "2026-12-13T03:38:19.000Z",
-      "rank": 38,
-      "source": "Revid",
+      "posted_at": "2026-12-05T00:00:00.000Z",
+      "rank": 36,
+      "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
-        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTg2Mjc3NzM5NjI2NTI5NDE",
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7718627773962652941.png"
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MjE1OTExNTkzOTQ1MjAzNTA",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7721591159394520350.jpg"
       },
-      "title": "Allergic to being on time🙄 #fyp #comedy",
-      "url": "https://www.tiktok.com/@ariisaysso/video/7718627773962652941",
-      "video_id": "7718627773962652941"
+      "title": "Avril Lavigne I'm With You slow motion chaos",
+      "url": "https://www.tiktok.com/@unicorna1ice/video/7721591159394520350",
+      "video_id": "7721591159394520350"
     },
     {
       "category": "Sports",
@@ -1190,7 +1132,7 @@
       "creator_handle": "bleacherreport",
       "description": "Fans react with excitement while watching the end of an NBA Cup game featuring the Boston Celtics and Atlanta Hawks on television. The clip highlights the final moments as a shot clock violation is taken, accompanied by humorous commentary about the players' earnings.",
       "embed_url": "https://www.tiktok.com/player/v1/7717130237296807199?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7717130237296807199",
       "metrics": {
@@ -1202,7 +1144,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-09T02:46:48.000Z",
-      "rank": 39,
+      "rank": 37,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1219,7 +1161,7 @@
       "creator_handle": "asep.junaedi58",
       "description": "Monkeys throw rocks at a fruit outdoors with an unexpected reaction. Tripod-shot animal comedy with a humorous tone.",
       "embed_url": "https://www.tiktok.com/player/v1/7712481991366642964?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7712481991366642964",
       "metrics": {
@@ -1231,7 +1173,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-11-26T14:09:12.000Z",
-      "rank": 40,
+      "rank": 38,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1248,7 +1190,7 @@
       "creator_handle": "houseofhighlights",
       "description": "Kylian Mbappé dazzles on the pitch during a Champions League match, soloing past defenders and scoring against Arsenal while commentators celebrate his brilliance. The outdoor footage uses steady cam tracking to capture his movement with an excited, storytelling mood.",
       "embed_url": "https://www.tiktok.com/player/v1/7717405200683732237?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7717405200683732237",
       "metrics": {
@@ -1260,7 +1202,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-09T20:33:50.000Z",
-      "rank": 41,
+      "rank": 39,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1277,7 +1219,7 @@
       "creator_handle": "twill.3",
       "description": "Lip-sync to the rhythmic 'Who's that?' audio while touching your face or chin, then transition to a different outfit, location, or reveal a partner on the beat.",
       "embed_url": "https://www.tiktok.com/player/v1/7719593008529722638?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7719593008529722638",
       "metrics": {
@@ -1289,7 +1231,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-11-27T00:00:00.000Z",
-      "rank": 42,
+      "rank": 40,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1306,7 +1248,7 @@
       "creator_handle": "paramountpicturesuk",
       "description": "Official trailer for KPopTheDebut following aspiring singer Lizzy Lee, who turns down medical school and lies to her father to audition in Korea for a global K-pop girl group competition. Features person-focused, steady-cam storytelling with an inspirational mood across mixed set",
       "embed_url": "https://www.tiktok.com/player/v1/7711373131264445729?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7711373131264445729",
       "metrics": {
@@ -1318,7 +1260,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-11-23T14:25:56.000Z",
-      "rank": 43,
+      "rank": 41,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1335,7 +1277,7 @@
       "creator_handle": "espn",
       "description": "Basketball footage captured indoors at Chase Center showing on-court gameplay where Liang passes to Yaxel, who drives to the basket for a layup. The commentary highlights the exciting moment and questions whether the basket counts, presented from a group-focused tripod perspectiv",
       "embed_url": "https://www.tiktok.com/player/v1/7713806481761570079?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7713806481761570079",
       "metrics": {
@@ -1347,7 +1289,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-11-30T03:49:03.000Z",
-      "rank": 44,
+      "rank": 42,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1359,12 +1301,41 @@
       "video_id": "7713806481761570079"
     },
     {
+      "category": "Trends",
+      "creator": "@unicornglitterfart6776",
+      "creator_handle": "unicornglitterfart6776",
+      "description": "Lip-sync to the rhythmic 'Who's that?' audio while touching your face or chin, then transition to a different outfit, location, or reveal a partner on the beat.",
+      "embed_url": "https://www.tiktok.com/player/v1/7719704831337794847?autoplay=1&music_info=1&description=1",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
+      "format": "TikTok",
+      "id": "tiktok:7719704831337794847",
+      "metrics": {
+        "comments": null,
+        "likes": null,
+        "views": 2251146
+      },
+      "oembed_url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40unicornglitterfart6776%2Fvideo%2F7719704831337794847",
+      "platform": "tiktok",
+      "platform_label": "TikTok",
+      "posted_at": "2026-11-27T00:00:00.000Z",
+      "rank": 43,
+      "source": "Virlo",
+      "thumbnail": {
+        "aspect_ratio": "9:16",
+        "dashboard_path": "./blobs/dGh1bWIvdGlrdG9rLTc3MTk3MDQ4MzEzMzc3OTQ4NDc",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/tiktok-7719704831337794847.jpg"
+      },
+      "title": "Who's that Onty Siyere transition",
+      "url": "https://www.tiktok.com/@unicornglitterfart6776/video/7719704831337794847",
+      "video_id": "7719704831337794847"
+    },
+    {
       "category": "Fashion",
       "creator": "@logik0007",
       "creator_handle": "logik0007",
       "description": "A speaker examines the concept of stimulus cultural diffusion in fashion, arguing against the claim that Japanese culture perfectly adapts American streetwear. Explaining how styles like workwear adapt globally through shared socio-economic concepts, the speaker contrasts this wi",
       "embed_url": "https://www.tiktok.com/player/v1/7715562164613811478?autoplay=1&music_info=1&description=1",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "TikTok",
       "id": "tiktok:7715562164613811478",
       "metrics": {
@@ -1376,7 +1347,7 @@
       "platform": "tiktok",
       "platform_label": "TikTok",
       "posted_at": "2026-12-04T21:21:52.000Z",
-      "rank": 45,
+      "rank": 44,
       "source": "Revid",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1389,32 +1360,32 @@
     },
     {
       "category": "Trends",
-      "creator": "@rollingincandytcg",
-      "creator_handle": "rollingincandytcg",
-      "description": "Lip-sync to the 'Huss Huss Huss' audio about not going to parties, then perform a specific dance involving pointing at your chest, waving hands by your head, and stepping side-to-side.",
-      "embed_url": "https://www.instagram.com/reel/DhNt4GhRJmm/embed/",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "creator": "@voici",
+      "creator_handle": "voici",
+      "description": "Sit or stand still with a sad or serious expression while chaos unfolds around you in slow motion to the song 'I'm With You' by Avril Lavigne.",
+      "embed_url": "https://www.instagram.com/reel/Dg68wbfoj1E/embed/",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "Reel",
-      "id": "instagram:DhNt4GhRJmm",
+      "id": "instagram:Dg68wbfoj1E",
       "metrics": {
         "comments": null,
         "likes": null,
-        "views": 3346272
+        "views": 382080
       },
       "oembed_url": null,
       "platform": "instagram",
       "platform_label": "Instagram",
-      "posted_at": "2026-11-20T00:00:00.000Z",
-      "rank": 46,
+      "posted_at": "2026-12-05T00:00:00.000Z",
+      "rank": 45,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
-        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoTnQ0R2hSSm1t",
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhNt4GhRJmm.jpg"
+        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnNjh3YmZvajFF",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-Dg68wbfoj1E.jpg"
       },
-      "title": "In this town everybody goes out partying except me",
-      "url": "https://www.instagram.com/reel/DhNt4GhRJmm/",
-      "video_id": "DhNt4GhRJmm"
+      "title": "Avril Lavigne I'm With You slow motion chaos",
+      "url": "https://www.instagram.com/reel/Dg68wbfoj1E/",
+      "video_id": "Dg68wbfoj1E"
     },
     {
       "category": "Trends",
@@ -1422,7 +1393,7 @@
       "creator_handle": "eemanxrx",
       "description": "Use a randomized dating filter to generate a fictional partner's traits (age, height, job, etc.) and react to the results, often by telling a story to a parent or the camera about meeting this person.",
       "embed_url": "https://www.instagram.com/reel/DffMe4FilH_/embed/",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "Reel",
       "id": "instagram:DffMe4FilH_",
       "metrics": {
@@ -1434,7 +1405,7 @@
       "platform": "instagram",
       "platform_label": "Instagram",
       "posted_at": "2026-11-11T00:00:00.000Z",
-      "rank": 47,
+      "rank": 46,
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
@@ -1447,17 +1418,46 @@
     },
     {
       "category": "Trends",
-      "creator": "@entertainmenttonight",
-      "creator_handle": "entertainmenttonight",
+      "creator": "@glamouraura._",
+      "creator_handle": "glamouraura._",
       "description": "Close your eyes while using a face-pinching filter that makes a blue hand appear to pinch your cheek, then react as if you can actually feel the physical sensation.",
-      "embed_url": "https://www.instagram.com/reel/DgJyIQVhAJD/embed/",
-      "fetched_at": "2026-12-23T12:41:05.015Z",
+      "embed_url": "https://www.instagram.com/reel/DhMw_k7TmqD/embed/",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
       "format": "Reel",
-      "id": "instagram:DgJyIQVhAJD",
+      "id": "instagram:DhMw_k7TmqD",
       "metrics": {
         "comments": null,
         "likes": null,
-        "views": 468861
+        "views": 556433
+      },
+      "oembed_url": null,
+      "platform": "instagram",
+      "platform_label": "Instagram",
+      "posted_at": "2026-11-20T00:00:00.000Z",
+      "rank": 47,
+      "source": "Virlo",
+      "thumbnail": {
+        "aspect_ratio": "9:16",
+        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoTXdfazdUbXFE",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhMw_k7TmqD.jpg"
+      },
+      "title": "Apparently if you close your eyes you can feel it",
+      "url": "https://www.instagram.com/reel/DhMw_k7TmqD/",
+      "video_id": "DhMw_k7TmqD"
+    },
+    {
+      "category": "Trends",
+      "creator": "@villetwist",
+      "creator_handle": "villetwist",
+      "description": "Lip-sync to the 'Huss Huss Huss' audio about not going to parties, then perform a specific dance involving pointing at your chest, waving hands by your head, and stepping side-to-side.",
+      "embed_url": "https://www.instagram.com/reel/DhQUIVQnMIP/embed/",
+      "fetched_at": "2026-12-23T15:41:09.975Z",
+      "format": "Reel",
+      "id": "instagram:DhQUIVQnMIP",
+      "metrics": {
+        "comments": null,
+        "likes": null,
+        "views": 274277
       },
       "oembed_url": null,
       "platform": "instagram",
@@ -1467,12 +1467,12 @@
       "source": "Virlo",
       "thumbnail": {
         "aspect_ratio": "9:16",
-        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURnSnlJUVZoQUpE",
-        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DgJyIQVhAJD.jpg"
+        "dashboard_path": "./blobs/dGh1bWIvaW5zdGFncmFtLURoUVVJVlFuTUlQ",
+        "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/thumbnails/trending/instagram-DhQUIVQnMIP.jpg"
       },
-      "title": "Apparently if you close your eyes you can feel it",
-      "url": "https://www.instagram.com/reel/DgJyIQVhAJD/",
-      "video_id": "DgJyIQVhAJD"
+      "title": "In this town everybody goes out partying except me",
+      "url": "https://www.instagram.com/reel/DhQUIVQnMIP/",
+      "video_id": "DhQUIVQnMIP"
     }
   ]
 }

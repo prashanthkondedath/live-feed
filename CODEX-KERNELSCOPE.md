@@ -284,6 +284,45 @@ JSON `icon` values are name strings. Map them to inline SVG line icons
 | `clock` | clock |
 | `activity` | pulse/activity line |
 
+## 5A. Visual assets (logo, favicon, hero, icons) — use exact URLs
+
+The feed ships a matching asset set. `kernelscope.json` → `assets` is the
+manifest and the **only** source of asset URLs:
+
+- `assets.logo.public_url` — Kernelscope mark (rounded-square SVG)
+- `assets.favicon.public_url` — favicon SVG
+- `assets.hero.public_url` — 1200×630 hero/OG panel SVG (kernel layers +
+  heatmap motif)
+- `assets.icons[]` — `{ id, label, path, public_url }` for every icon.
+  Components, what's-new features and fundamental shifts reference an
+  `icon_id`; resolve `icon_id → assets.icons[].public_url`. Never build an
+  asset URL by string concatenation, never guess a filename, never use the
+  manifest `path` as a URL — use `public_url` verbatim, exactly as published.
+  (Constructed asset URLs 404; this rule exists because it has bitten before.)
+
+How to use them:
+
+- **Icons are `currentColor` single-stroke SVGs** (24×24 viewBox). Preferred:
+  inline the SVG markup in the DOM (fetch the `public_url` once at build time
+  or bundle the files) so `color` in CSS themes them for light/dark mode and
+  hover/selected states. If you use `<img src="public_url">` instead, the icon
+  renders in the inherited default colour (black) and will not follow dark
+  mode — only do that inside a fixed-colour chip, or apply a CSS filter.
+  Size icons 20–28px in cards, 16–18px inline; keep stroke weight as authored.
+- **Logo:** nav wordmark companion and footer; `<img>` is fine (self-coloured).
+- **Favicon:** `<link rel="icon" type="image/svg+xml" href="…favicon public_url…">`
+  using the exact manifest URL, or download it into the app's public folder at
+  build time.
+- **Hero/OG:** use `assets.hero.public_url` for `og:image` / `twitter:image`
+  (absolute URL required — the manifest URL already is) and optionally as a
+  hero-side illustration panel. It is dark; place it on dark or neutral ground.
+- **Fallback if an asset 404s:** hide the icon slot (keep layout), fall back to
+  the generic `spark` icon from the manifest, and log the failing `icon_id`.
+  Never substitute a guessed URL, an emoji, or a hotlinked third-party icon.
+  A missing icon must never break the card or shift the layout.
+- Cache assets aggressively (they change rarely); cache-busting is for the
+  JSON, not the SVGs.
+
 ## 6. Acceptance checklist
 
 - [ ] Page renders entirely from fetched `kernelscope.json`; grep the app
@@ -308,3 +347,7 @@ JSON `icon` values are name strings. Map them to inline SVG line icons
 - [ ] Simulate a feed update: edit a local copy (e.g. bump stable version,
       change a heatmap intensity) and confirm the page reflects it with zero
       code changes. Simulate fetch failure: cached copy renders with note.
+- [ ] Assets: logo/favicon/hero/icons all load from exact `assets` manifest
+      `public_url` values (grep: no constructed asset URLs); icons theme with
+      light/dark via `currentColor`; a deliberately broken icon id falls back
+      gracefully with no layout shift.

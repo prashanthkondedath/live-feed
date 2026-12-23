@@ -1,6 +1,6 @@
 {
  "schema": "kernelscope/v1",
- "generated_at": "2026-12-23T19:18:59Z",
+ "generated_at": "2026-12-23T19:20:40Z",
  "edition_date": "2026-12-23",
  "timezone": "America/Los_Angeles",
  "as_of": "2026-12-23T19:05:24Z",
@@ -1156,7 +1156,8 @@
     "title": "HDMI 2.1 on by default (AMD)",
     "summary": "AMDGPU enables HDMI 2.1 Fixed Rate Link by default on supported GPUs, unlocking 4K/120Hz and 8K/60Hz with VRR/ALLM.",
     "why_it_matters": "Years of licensing friction end; high-refresh TVs and monitors just work on AMD hardware.",
-    "subsystem": "drivers/gpu/drm/amd"
+    "subsystem": "drivers/gpu/drm/amd",
+    "icon_id": "display"
    },
    {
     "id": "io-uring-dmabuf",
@@ -1164,7 +1165,8 @@
     "title": "GPU to NVMe, no RAM copy",
     "summary": "io_uring can read/write DMA-BUF buffers directly to/from block devices (NVMe first), moving data GPU-memory to storage without copying through system RAM.",
     "why_it_matters": "A zero-copy data plane for AI and video pipelines; the CPU stops being the courier.",
-    "subsystem": "io_uring / block"
+    "subsystem": "io_uring / block",
+    "icon_id": "bolt"
    },
    {
     "id": "tcp-roccet",
@@ -1172,7 +1174,8 @@
     "title": "TCP ROCCET for cellular",
     "summary": "New CUBIC-based congestion control that watches RTT and ACK rate to cut bufferbloat on 4G/5G links while keeping throughput.",
     "why_it_matters": "Lower latency on mobile networks without giving up bandwidth.",
-    "subsystem": "net/ipv4"
+    "subsystem": "net/ipv4",
+    "icon_id": "signal"
    },
    {
     "id": "steal-governor",
@@ -1180,7 +1183,8 @@
     "title": "steal_governor for VMs",
     "summary": "New driver helps over-committed virtual machines dynamically adjust vCPU usage to reduce host contention.",
     "why_it_matters": "Cloud hosts can pack VMs denser with fewer latency surprises.",
-    "subsystem": "virt / cpufreq"
+    "subsystem": "virt / cpufreq",
+    "icon_id": "gauge"
    },
    {
     "id": "rust-binder",
@@ -1188,7 +1192,8 @@
     "title": "Binder is Rust-only",
     "summary": "The C implementation of Android's Binder IPC driver is removed; the Rust implementation is now the only one in mainline.",
     "why_it_matters": "A core, historically vulnerability-dense Android path is memory-safe-language-only upstream.",
-    "subsystem": "drivers/android, rust"
+    "subsystem": "drivers/android, rust",
+    "icon_id": "shield"
    },
    {
     "id": "ebpf-sched-ext",
@@ -1196,7 +1201,8 @@
     "title": "Programmable scheduling + eBPF",
     "summary": "sched_ext gains proxy execution and lazy preemption; BPF loop verification improves.",
     "why_it_matters": "Scheduling policy moves into loadable BPF programs instead of fixed heuristics.",
-    "subsystem": "kernel/sched, kernel/bpf"
+    "subsystem": "kernel/sched, kernel/bpf",
+    "icon_id": "cpu"
    },
    {
     "id": "close-range",
@@ -1204,7 +1210,8 @@
     "title": "Faster file-descriptor closing",
     "summary": "New close_range() flags (CLOSE_RANGE_EXCEPT, CLOSE_RANGE_CLOEXEC_ONLY) close descriptors faster and more flexibly.",
     "why_it_matters": "Process startup/teardown in containers and sandboxes gets cheaper.",
-    "subsystem": "fs / core"
+    "subsystem": "fs / core",
+    "icon_id": "layers"
    },
    {
     "id": "ext4-iomap-hardware",
@@ -1212,7 +1219,8 @@
     "title": "ext4 + new silicon wave",
     "summary": "ext4 buffered_iomap for faster large writes; early Apple M4/A18 Pro, Google Tensor G5, Snapdragon X2, AMD Zen 6 and Intel Nova Lake groundwork.",
     "why_it_matters": "Storage performance plus the usual proof that new hardware lands in mainline first.",
-    "subsystem": "fs/ext4, arch, drivers"
+    "subsystem": "fs/ext4, arch, drivers",
+    "icon_id": "drive"
    }
   ]
  },
@@ -2356,7 +2364,8 @@
    "title": "Rust stops being experimental",
    "verdict": "A core Android IPC path is now Rust-only in mainline.",
    "evidence": "7.4 deleted the C Binder driver (Carlos Llamas, Google); the Rust Binder (largely Alice Ryhl) remains. Binder was deemed Android's most vulnerability-dense component.",
-   "implication": "Past 7.4, Binder requires a Rust toolchain; stable trees keep C Binder fixes separately. Memory-safe languages are now load-bearing, not optional."
+   "implication": "Past 7.4, Binder requires a Rust toolchain; stable trees keep C Binder fixes separately. Memory-safe languages are now load-bearing, not optional.",
+   "icon_id": "shield"
   },
   {
    "id": "ai-process",
@@ -2364,7 +2373,8 @@
    "title": "AI changed the development process itself",
    "verdict": "The bottleneck moved from writing patches to reviewing them.",
    "evidence": "7.4: 23,816 non-merge changesets, nearly 3,500 contributors, over 1,000 first-timers, busiest cycle ever. Kroah-Hartman reports 2026 accepted changes +40%, bug fixes +200%, security fixes +500%.",
-   "implication": "Maintainer review capacity and false-positive filtering are the constraint. Expect tooling, tests (ext4 KUnit) and process rules for AI-generated patches to keep tightening."
+   "implication": "Maintainer review capacity and false-positive filtering are the constraint. Expect tooling, tests (ext4 KUnit) and process rules for AI-generated patches to keep tightening.",
+   "icon_id": "spark"
   },
   {
    "id": "zero-copy",
@@ -2372,7 +2382,8 @@
    "title": "Data paths bypass the CPU and RAM",
    "verdict": "The kernel is becoming a zero-copy data plane between accelerators and storage.",
    "evidence": "io_uring DMA-BUF to NVMe transfers in 7.4 move data GPU-memory to storage without copying through system RAM.",
-   "implication": "AI/video pipelines stop paying copy tax; kernel value shifts to orchestrating DMA between devices."
+   "implication": "AI/video pipelines stop paying copy tax; kernel value shifts to orchestrating DMA between devices.",
+   "icon_id": "bolt"
   },
   {
    "id": "programmable-scheduling",
@@ -2380,7 +2391,8 @@
    "title": "Scheduling becomes programmable",
    "verdict": "Policy moves out of fixed heuristics into loadable BPF programs.",
    "evidence": "sched_ext proxy execution and lazy preemption, steal_governor for over-committed VMs, BPF loop-verification improvements in 7.4.",
-   "implication": "Hyperscalers and distros can ship workload-specific schedulers without forking the kernel."
+   "implication": "Hyperscalers and distros can ship workload-specific schedulers without forking the kernel.",
+   "icon_id": "cpu"
   },
   {
    "id": "cellular-hardware",
@@ -2388,7 +2400,8 @@
    "title": "Networking adapts to cellular; hardware wave continues",
    "verdict": "TCP learns mobile-network reality while new silicon lands first in mainline.",
    "evidence": "TCP ROCCET (CUBIC-based anti-bufferbloat for 4G/5G); AMD HDMI 2.1 by default; early Apple M4/A18 Pro, Tensor G5, Snapdragon X2, Zen 6 and Nova Lake groundwork.",
-   "implication": "Latency on real-world links improves, and mainline remains where new hardware support appears first."
+   "implication": "Latency on real-world links improves, and mainline remains where new hardware support appears first.",
+   "icon_id": "signal"
   }
  ],
  "next_release_watchlist": {
@@ -2448,7 +2461,8 @@
     "cgroups / CPU bandwidth",
     "load balancing, NUMA"
    ],
-   "start_here": "kernel/sched/fair.c and Documentation/scheduler/"
+   "start_here": "kernel/sched/fair.c and Documentation/scheduler/",
+   "icon_id": "cpu"
   },
   {
    "id": "memory",
@@ -2463,7 +2477,8 @@
     "reclaim, swap, OOM killer",
     "THP, NUMA, KSM"
    ],
-   "start_here": "mm/page_alloc.c and Documentation/mm/"
+   "start_here": "mm/page_alloc.c and Documentation/mm/",
+   "icon_id": "layers"
   },
   {
    "id": "vfs-filesystems",
@@ -2478,7 +2493,8 @@
     "iomap, direct I/O",
     "FUSE"
    ],
-   "start_here": "fs/namei.c, fs/ext4/ and Documentation/filesystems/"
+   "start_here": "fs/namei.c, fs/ext4/ and Documentation/filesystems/",
+   "icon_id": "folder"
   },
   {
    "id": "networking",
@@ -2493,7 +2509,8 @@
     "cfg80211/mac80211 Wi-Fi",
     "XDP, nftables"
    ],
-   "start_here": "net/core/dev.c, net/mac80211/ and Documentation/networking/"
+   "start_here": "net/core/dev.c, net/mac80211/ and Documentation/networking/",
+   "icon_id": "globe"
   },
   {
    "id": "drivers",
@@ -2508,7 +2525,8 @@
     "DMA, interrupts, runtime PM",
     "DRM/KMS graphics"
    ],
-   "start_here": "drivers/base/ and Documentation/driver-api/"
+   "start_here": "drivers/base/ and Documentation/driver-api/",
+   "icon_id": "plug"
   },
   {
    "id": "arch-boot",
@@ -2523,7 +2541,8 @@
     "context switch, atomics",
     "KASLR, mitigations"
    ],
-   "start_here": "arch/arm64/kernel/head.S and Documentation/arch/"
+   "start_here": "arch/arm64/kernel/head.S and Documentation/arch/",
+   "icon_id": "compass"
   },
   {
    "id": "security",
@@ -2538,7 +2557,8 @@
     "lockdown, IMA",
     "hardening, KASAN/KCSAN"
    ],
-   "start_here": "security/landlock/ and Documentation/security/"
+   "start_here": "security/landlock/ and Documentation/security/",
+   "icon_id": "shield"
   },
   {
    "id": "ebpf",
@@ -2553,7 +2573,8 @@
     "maps, ring buffers",
     "sched_ext"
    ],
-   "start_here": "kernel/bpf/verifier.c and Documentation/bpf/"
+   "start_here": "kernel/bpf/verifier.c and Documentation/bpf/",
+   "icon_id": "spark"
   },
   {
    "id": "io-uring-block",
@@ -2568,7 +2589,8 @@
     "NVMe, DMA-BUF zero-copy",
     "I/O schedulers"
    ],
-   "start_here": "io_uring/io_uring.c and Documentation/block/"
+   "start_here": "io_uring/io_uring.c and Documentation/block/",
+   "icon_id": "bolt"
   },
   {
    "id": "power-thermal",
@@ -2583,7 +2605,8 @@
     "thermal zones, cooling",
     "runtime PM"
    ],
-   "start_here": "drivers/cpufreq/ and Documentation/power/"
+   "start_here": "drivers/cpufreq/ and Documentation/power/",
+   "icon_id": "battery"
   },
   {
    "id": "kvm",
@@ -2598,7 +2621,8 @@
     "VFIO device passthrough",
     "confidential computing (TDX, SEV-SNP, CCA)"
    ],
-   "start_here": "virt/kvm/kvm_main.c and Documentation/virt/kvm/"
+   "start_here": "virt/kvm/kvm_main.c and Documentation/virt/kvm/",
+   "icon_id": "window"
   },
   {
    "id": "rust",
@@ -2613,7 +2637,8 @@
     "Nova NVIDIA GPU driver",
     "pin-init, error handling"
    ],
-   "start_here": "rust/kernel/ and Documentation/rust/"
+   "start_here": "rust/kernel/ and Documentation/rust/",
+   "icon_id": "gem"
   },
   {
    "id": "interrupts-time",
@@ -2628,7 +2653,8 @@
     "clocksource/clockevent",
     "softirqs, workqueues"
    ],
-   "start_here": "kernel/irq/ and Documentation/core-api/"
+   "start_here": "kernel/irq/ and Documentation/core-api/",
+   "icon_id": "clock"
   },
   {
    "id": "tracing",
@@ -2643,7 +2669,8 @@
     "tracepoints, kprobes",
     "BPF observability"
    ],
-   "start_here": "kernel/trace/ and tools/perf/"
+   "start_here": "kernel/trace/ and tools/perf/",
+   "icon_id": "activity"
   }
  ],
  "how_it_works": {
@@ -2810,5 +2837,202 @@
    "definition": "Android's IPC mechanism; Rust-only in mainline since 7.4."
   }
  ],
- "attribution": "Kernelscope data feed. Kernel release data from kernel.org; development statistics from LWN.net; feature summaries from KernelNewbies. Linux is a trademark of Linus Torvalds. This feed is an independent summary, not affiliated with kernel.org or the Linux Foundation."
+ "attribution": "Kernelscope data feed. Kernel release data from kernel.org; development statistics from LWN.net; feature summaries from KernelNewbies. Linux is a trademark of Linus Torvalds. This feed is an independent summary, not affiliated with kernel.org or the Linux Foundation.",
+ "assets": {
+  "note": "Exact public URLs for Kernelscope visual assets. Use public_url verbatim; never construct or guess asset URLs. Icon entries in components/features/fundamental_shifts reference icon_id, resolved through icons[] below.",
+  "logo": {
+   "id": "logo",
+   "label": "Kernelscope logo",
+   "path": "kernelscope-assets/logo.svg",
+   "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/logo.svg"
+  },
+  "favicon": {
+   "id": "favicon",
+   "label": "Kernelscope favicon",
+   "path": "kernelscope-assets/favicon.svg",
+   "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/favicon.svg"
+  },
+  "hero": {
+   "id": "hero",
+   "label": "Kernelscope hero / OG panel (1200x630)",
+   "path": "kernelscope-assets/hero.svg",
+   "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/hero.svg"
+  },
+  "icons": [
+   {
+    "id": "activity",
+    "label": "Activity",
+    "path": "kernelscope-assets/icons/activity.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/activity.svg"
+   },
+   {
+    "id": "battery",
+    "label": "Battery",
+    "path": "kernelscope-assets/icons/battery.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/battery.svg"
+   },
+   {
+    "id": "bolt",
+    "label": "Bolt",
+    "path": "kernelscope-assets/icons/bolt.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/bolt.svg"
+   },
+   {
+    "id": "clock",
+    "label": "Clock",
+    "path": "kernelscope-assets/icons/clock.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/clock.svg"
+   },
+   {
+    "id": "companies",
+    "label": "Companies",
+    "path": "kernelscope-assets/icons/companies.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/companies.svg"
+   },
+   {
+    "id": "compass",
+    "label": "Compass",
+    "path": "kernelscope-assets/icons/compass.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/compass.svg"
+   },
+   {
+    "id": "contributors",
+    "label": "Contributors",
+    "path": "kernelscope-assets/icons/contributors.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/contributors.svg"
+   },
+   {
+    "id": "cpu",
+    "label": "Cpu",
+    "path": "kernelscope-assets/icons/cpu.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/cpu.svg"
+   },
+   {
+    "id": "display",
+    "label": "Display",
+    "path": "kernelscope-assets/icons/display.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/display.svg"
+   },
+   {
+    "id": "drive",
+    "label": "Drive",
+    "path": "kernelscope-assets/icons/drive.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/drive.svg"
+   },
+   {
+    "id": "external-link",
+    "label": "External Link",
+    "path": "kernelscope-assets/icons/external-link.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/external-link.svg"
+   },
+   {
+    "id": "folder",
+    "label": "Folder",
+    "path": "kernelscope-assets/icons/folder.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/folder.svg"
+   },
+   {
+    "id": "fundamental-shifts",
+    "label": "Fundamental Shifts",
+    "path": "kernelscope-assets/icons/fundamental-shifts.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/fundamental-shifts.svg"
+   },
+   {
+    "id": "gauge",
+    "label": "Gauge",
+    "path": "kernelscope-assets/icons/gauge.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/gauge.svg"
+   },
+   {
+    "id": "gem",
+    "label": "Gem",
+    "path": "kernelscope-assets/icons/gem.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/gem.svg"
+   },
+   {
+    "id": "get-started",
+    "label": "Get Started",
+    "path": "kernelscope-assets/icons/get-started.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/get-started.svg"
+   },
+   {
+    "id": "globe",
+    "label": "Globe",
+    "path": "kernelscope-assets/icons/globe.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/globe.svg"
+   },
+   {
+    "id": "heatmap",
+    "label": "Heatmap",
+    "path": "kernelscope-assets/icons/heatmap.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/heatmap.svg"
+   },
+   {
+    "id": "kernel",
+    "label": "Kernel",
+    "path": "kernelscope-assets/icons/kernel.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/kernel.svg"
+   },
+   {
+    "id": "layers",
+    "label": "Layers",
+    "path": "kernelscope-assets/icons/layers.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/layers.svg"
+   },
+   {
+    "id": "learn",
+    "label": "Learn",
+    "path": "kernelscope-assets/icons/learn.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/learn.svg"
+   },
+   {
+    "id": "live",
+    "label": "Live",
+    "path": "kernelscope-assets/icons/live.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/live.svg"
+   },
+   {
+    "id": "plug",
+    "label": "Plug",
+    "path": "kernelscope-assets/icons/plug.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/plug.svg"
+   },
+   {
+    "id": "refresh",
+    "label": "Refresh",
+    "path": "kernelscope-assets/icons/refresh.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/refresh.svg"
+   },
+   {
+    "id": "search",
+    "label": "Search",
+    "path": "kernelscope-assets/icons/search.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/search.svg"
+   },
+   {
+    "id": "shield",
+    "label": "Shield",
+    "path": "kernelscope-assets/icons/shield.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/shield.svg"
+   },
+   {
+    "id": "signal",
+    "label": "Signal",
+    "path": "kernelscope-assets/icons/signal.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/signal.svg"
+   },
+   {
+    "id": "spark",
+    "label": "Spark",
+    "path": "kernelscope-assets/icons/spark.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/spark.svg"
+   },
+   {
+    "id": "window",
+    "label": "Window",
+    "path": "kernelscope-assets/icons/window.svg",
+    "public_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/kernelscope-assets/icons/window.svg"
+   }
+  ]
+ }
 }

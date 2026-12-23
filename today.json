@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-23T00:43:08.358Z",
+  "generated_at": "2026-12-23T03:42:28.544Z",
   "edition_date": "2026-12-22",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-23T00:43:04.684Z",
+  "edition_as_of": "2026-12-23T03:42:24.348Z",
   "story_count": 36,
-  "lead_story_id": "top-1-netanyahu-campaigns-on-israeli-streets-and-u-s",
+  "lead_story_id": "top-1-trump-warns-iran-to-behave-after-meeting-with",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-police-seek-seventh-suspect-in-joanne-young-case",
-        "top-3-maga-radio-host-digs-into-trump-jr-vance",
-        "top-4-nba-owners-award-las-vegas-expansion-franchise-amid",
-        "top-5-many-american-jews-hope-to-see-their-values",
-        "top-6-cdc-releases-measles-response-plan-with-few-specifics"
+        "top-2-clint-eastwood-american-cinema-figure-for-seven-decades",
+        "top-3-trump-warns-chip-export-bill-could-drive-stocks",
+        "top-4-author-argues-sec-s-preferential-treatment-should-end",
+        "top-5-on-israeli-streets-and-u-s-media-netanyahu",
+        "top-6-democrats-vow-to-block-reported-sale-of-american"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-democrats-vow-to-block-reported-sale-of-american",
-        "us-2-ice-fires-rookie-officer-who-fatally-shot-colombian",
-        "us-3-outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who",
-        "us-4-federal-jury-awards-nearly-25-million-to-usc",
-        "us-5-us-sanctions-and-military-threats-raise-tensions-with",
-        "us-6-incoming-dc-delegate-blasts-trump-self-dealing-with"
+        "us-1-former-oakland-mayor-sheng-thao-found-guilty-of",
+        "us-2-georgia-judge-disqualifies-democrat-who-voted-in-nevada",
+        "us-3-trump-taps-jarrod-agen-as-next-white-house",
+        "us-4-clint-eastwood-ran-for-mayor-of-carmel-to",
+        "us-5-cdc-releases-measles-response-plan-with-few-specifics",
+        "us-6-alongside-israel-s-eisenkot-trump-says-no-immediate"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-trump-says-no-immediate-plan-on-iran-after",
-        "world-2-iran-vows-painful-revenge-after-strikes-in-southern",
-        "world-3-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
-        "world-4-deadly-blast-at-serbian-explosives-factory-raises-questions",
-        "world-5-russia-and-ukraine-step-up-attacks-on-bridges",
-        "world-6-king-of-egyptian-pop-mohamed-mounir-dies-aged"
+        "world-1-us-homeland-security-orders-somali-refugees-to-leave",
+        "world-2-white-house-confirms-businessman-served-as-unofficial-channel",
+        "world-3-us-marines-begin-joint-training-at-guantanamo-bay",
+        "world-4-report-nvidia-chips-found-in-iranian-drones-used",
+        "world-5-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
+        "world-6-russia-and-ukraine-step-up-attacks-on-bridges"
       ]
     },
     {
@@ -95,10 +95,10 @@
       "story_ids": [
         "sports-1-four-years-after-winter-world-cup-in-qatar",
         "sports-2-anderson-celebrates-56th-birthday-with-win-over-smith",
-        "sports-3-japan-2035-rugby-world-cup-would-boost-top",
-        "sports-4-protect-college-sports-act-clears-way-for-22",
-        "sports-5-brook-to-come-out-of-retirement-to-face",
-        "sports-6-bucks-fire-gm-horst-in-wake-of-suspension"
+        "sports-3-nba-owners-unanimously-approve-las-vegas-expansion-team",
+        "sports-4-japan-2035-rugby-world-cup-would-boost-top",
+        "sports-5-protect-college-sports-act-clears-way-for-22",
+        "sports-6-brook-to-come-out-of-retirement-to-face"
       ]
     },
     {
@@ -119,24 +119,128 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-trump-administration-limits-tax-credits-for-some-immigrants",
-        "business-2-farmers-criticise-supermarkets-festive-1p-vegetable-sales",
-        "business-3-paul-mcguinness-who-helped-turn-u2-into-a",
-        "business-4-chip-export-bills-could-reorder-trade-and-risk",
+        "business-1-dunesday-lifts-hollywood-box-office-past-10bn-for",
+        "business-2-trump-administration-limits-tax-credits-for-some-immigrants",
+        "business-3-chip-export-bills-could-reorder-trade-and-risk",
+        "business-4-paul-mcguinness-manager-who-helped-build-u2-into",
         "business-5-polymarket-bans-former-california-republican-congressional-candidate-jeff",
-        "business-6-us-congress-passes-ai-chip-export-restrictions-after"
+        "business-6-farmers-criticise-supermarkets-festive-1p-vegetable-sales"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-netanyahu-campaigns-on-israeli-streets-and-u-s",
+      "id": "top-1-trump-warns-iran-to-behave-after-meeting-with",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Netanyahu campaigns in Israel and U.S. media against new government",
-      "summary": "Former prime minister Netanyahu has taken his campaign against the new government to Israeli streets and American media. The effort came shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "headline": "Trump Warns Iran to 'Behave' After Meeting With Israel's Eisenkot",
+      "summary": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting. Trump warned that Tehran would face consequences if it did not \"behave.\"",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+      "published_at": "2026-12-23T02:18:56.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-zcvw/22dc-prexy-zcvw-mediumSquareAt3X.jpg",
+        "alt": "Trump Warns Iran to 'Behave' After Meeting With Israel's Eisenkot",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "top-2-clint-eastwood-american-cinema-figure-for-seven-decades",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 1,
+      "role": "card",
+      "headline": "Clint Eastwood, American cinema figure for seven decades, dies at 96",
+      "summary": "Clint Eastwood died on Tuesday 22 December at the age of 96 at his ranch in Carmel, California. He led the revival of the western genre, including low-budget spaghetti westerns, and later featured in the Dirty Harry movies. Over a career spanning seven decades, he also became a prominent American director of the post-war era. The films he oversaw included Unforgiven, Mystic River, Million Dollar Baby and Letters from Iwo Jima.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Carmel, California, United States",
+      "location": {
+        "name": "Carmel, California",
+        "latitude": 36.55524,
+        "longitude": -121.92329,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T02:27:39.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/da9d/live/1fc74ca0-fe80-11f1-83aa-1be806eb3ef7.jpg",
+        "alt": "Clint Eastwood, American cinema figure for seven decades, dies at 96",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "top-3-trump-warns-chip-export-bill-could-drive-stocks",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "Trump warns chip export bill could drive stocks down 'substantially'",
+      "summary": "President Trump warned that a bill unanimously passed by Congress restricting exports of advanced microchips and manufacturing equipment could severely lower stocks. The Wall Street Journal reported Tuesday, after an interview with Trump, that he was skeptical of the bill. The restrictions would affect technology going to the U.S.'s perceived adversaries, including China.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
+      "published_at": "2026-12-23T03:19:05.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_100726gn12_w.jpg?w=900",
+        "alt": "Trump warns chip export bill could drive stocks down 'substantially'",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-4-author-argues-sec-s-preferential-treatment-should-end",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "Author Argues SEC's Preferential Treatment Should End After Another Home Loss",
+      "summary": "Ian Miller argues that the SEC receives preferential treatment over other college football conferences, including more playoff spots, higher seeds and the benefit of the doubt. He notes Nick Saban has said winning titles does not prove a league's strength, yet the SEC has earned 11 playoff bids in the 12-team era, more than any rival. Miller cites perceptions from the Saban era, when Alabama dominated in the mid-2010s, plus large brands, fan bases, stadiums, recruiting rankings and marketing.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Birmingham, Alabama, United States",
+      "location": {
+        "name": "Birmingham, Alabama",
+        "latitude": 33.52066,
+        "longitude": -86.80249,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.foxnews.com/outkick-sports/sec-preferential-treatment-needs-end-ian-miller",
+      "published_at": "2026-12-23T03:09:05.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/hank-brown-iowa-hawkeyes-tennessee_001.jpg?ve=1&tl=1",
+        "alt": "Author Argues SEC's Preferential Treatment Should End After Another Home Loss",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "top-5-on-israeli-streets-and-u-s-media-netanyahu",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "On Israeli Streets and U.S. Media, Netanyahu Campaigns Against New Government",
+      "summary": "Netanyahu, the former prime minister, is campaigning on Israeli streets and in U.S. media to replace the new government. He took his campaign to American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Israel",
@@ -151,46 +255,98 @@
       "published_at": "2026-12-22T23:21:32.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
-        "alt": "Netanyahu Campaigns on Israeli Streets and U.S. Media to Topple New Government",
+        "alt": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-police-seek-seventh-suspect-in-joanne-young-case",
+      "id": "top-6-democrats-vow-to-block-reported-sale-of-american",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 1,
+      "rank": 5,
       "role": "card",
-      "headline": "Police seek seventh suspect in Joanne Young case",
-      "summary": "Police are still trying to identify a seventh suspect in the abuse of Joanne Young, 49, who was drugged, raped and advertised for sex online by her then husband. Philip Young, 50, invited strangers into their Swindon home to assault her for more than a decade and was jailed for life on Monday, with a minimum term of 25 years. Five other men were also jailed, most recently Mohammed Hassan, 38, of Swindon, for eight years. Mr Justice Saini said police should have improved access to online platforms used in the case.",
+      "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+      "summary": "Democratic lawmakers have vowed to stop the reported sale of the historic American Red Cross headquarters in Washington, D.C., to Donald Trump's presidential library foundation. The Washington Post reported that the General Services Administration would sell a city block to the foundation for $25 million (£20 million), less than a quarter of its assessed value. Incoming House Speaker Hakeem Jeffries criticized the deal as self-dealing, while the GSA said it followed all applicable laws.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Swindon, United Kingdom",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Swindon, England",
-        "latitude": 51.55797,
-        "longitude": -1.78116,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T19:01:53.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T01:08:35.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/38da/live/d85f3800-fe25-11f1-8a12-ff4890b186c7.jpg",
-        "alt": "Police seek seventh suspect in Joanne Young case",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+        "alt": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
         "credit": "BBC News"
       }
     },
     {
-      "id": "top-3-maga-radio-host-digs-into-trump-jr-vance",
-      "category": "top",
-      "category_label": "Top & Breaking",
+      "id": "us-1-former-oakland-mayor-sheng-thao-found-guilty-of",
+      "category": "us",
+      "category_label": "US",
+      "rank": 0,
+      "role": "card",
+      "headline": "Former Oakland Mayor Sheng Thao Found Guilty of Corruption",
+      "summary": "Sheng Thao, the former mayor of Oakland, has been found guilty of corruption. She was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Oakland, California, United States",
+      "location": {
+        "name": "Oakland, California",
+        "latitude": 37.80437,
+        "longitude": -122.2708,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
+      "published_at": "2026-12-23T03:05:42.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/02/us/00nat-oakland-mayor-trial/00nat-oakland-mayor-trial-mediumSquareAt3X.jpg",
+        "alt": "Former Oakland Mayor Sheng Thao Found Guilty of Corruption",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-2-georgia-judge-disqualifies-democrat-who-voted-in-nevada",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "Georgia Judge Disqualifies Democrat Who Voted in Nevada Primary, Clearing Seat for Republican",
+      "summary": "A Georgia judge on Tuesday removed Democrat David Dillie from his state House race, ruling that he voted in Nevada's June primary and did not meet Georgia's residency rules to hold the seat. Judge Robert S. Reeves threw out the Nov. 3 election results for House District 161, which covers parts of Effingham and Chatham counties. The ruling clears the way for Republican Bill Hitchens, who lost to Dillie by 818 votes, to keep the seat without a new election. Dillie's lawyers appealed to the Georgia Supreme Court and asked Reeves to put his ruling on hold during the appeal.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Georgia, United States",
+      "location": {
+        "name": "Georgia, United States",
+        "latitude": 32.64,
+        "longitude": -83.44,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/politics/georgia-judge-disqualifies-democrat-who-voted-nevada-primary-opening-seat-gop",
+      "published_at": "2026-12-23T02:54:42.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/political-ga-split.jpg?ve=1&tl=1",
+        "alt": "Georgia Judge Disqualifies Democrat Who Voted in Nevada Primary, Clearing Seat for Republican",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-3-trump-taps-jarrod-agen-as-next-white-house",
+      "category": "us",
+      "category_label": "US",
       "rank": 2,
       "role": "card",
-      "headline": "Radio host criticizes Trump Jr. and Vance over comments on Republican Party direction",
-      "summary": "Conservative radio host Sid Rosenberg criticized Donald Trump Jr. and Vice President Vance on Monday for saying at the Turning Point USA (TPUSA) conference over the weekend that they want to take the Republican Party \"back.\" Rosenberg quoted Vance as saying, \"We're going to reclaim the Republican Party,\" during his show.",
-      "source": "The Hill",
-      "lean": "center",
+      "headline": "Trump taps Jarrod Agen as next White House communications director",
+      "summary": "President Donald Trump has selected Jarrod Agen to succeed Steven Cheung as White House communications director, according to an official familiar with the decision. Agen currently serves as executive director of the National Energy Dominance Council. Trump announced the move late Tuesday in a Truth Social post. Agen will join U.S. Ambassador to the United Nations Michael Waltz, the incoming press secretary, next year as part of a shake-up of Trump's press team.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -199,71 +355,45 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/homenews/administration/6298379-rosenberg-vance-trump-jr-gop-reclaiming/",
-      "published_at": "2026-12-23T00:02:52.000Z",
+      "url": "https://www.washingtonexaminer.com/news/white-house/4842837/jarrod-agen-white-house-communications-director/",
+      "published_at": "2026-12-23T03:35:00.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP24198732384178-e1797984147338.jpg?w=900",
-        "alt": "MAGA radio host digs into Trump Jr., Vance for wanting to take GOP 'back'",
-        "credit": "The Hill"
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26120661503569.jpg?w=1024",
+        "alt": "Trump taps Jarrod Agen as next White House communications director",
+        "credit": "Washington Examiner"
       }
     },
     {
-      "id": "top-4-nba-owners-award-las-vegas-expansion-franchise-amid",
-      "category": "top",
-      "category_label": "Top & Breaking",
+      "id": "us-4-clint-eastwood-ran-for-mayor-of-carmel-to",
+      "category": "us",
+      "category_label": "US",
       "rank": 3,
       "role": "card",
-      "headline": "NBA owners award Las Vegas expansion franchise amid gambling investigations",
-      "summary": "The NBA announced on Tuesday that its Board of Governors voted unanimously to award a Las Vegas expansion team to an ownership group led by Nancy and Bill Laurie. The franchise will be the league's 31st team, and the Laurie family has promised a new arena in Las Vegas ready for its 2029-30 debut. The decision comes amid gambling investigations in the league, and the Lauries welcomed bringing a franchise to Las Vegas.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Las Vegas, Nevada, United States",
-      "location": {
-        "name": "Las Vegas, Nevada",
-        "latitude": 36.1699,
-        "longitude": -115.1398,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://www.foxnews.com/outkick-sports/nba-owners-roll-dice-las-vegas-expansion-franchise-amid-gambling-scandal",
-      "published_at": "2026-12-23T00:22:07.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/nba-adam-silver-030926-1.jpg?ve=1&tl=1",
-        "alt": "NBA Owners Award Las Vegas Expansion Franchise Amid Gambling Scandal",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-5-many-american-jews-hope-to-see-their-values",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "Many American Jews hope to see their values reflected in Israel's new government",
-      "summary": "Many liberal American Jews are yearning for a fresh start and hope to see their values reflected in Israel's new government. They have been caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left.",
+      "headline": "Clint Eastwood Ran for Mayor of Carmel to Ease Rules for Businesses",
+      "summary": "Clint Eastwood, frustrated by his seaside village's rules affecting businesses, ran for mayor of Carmel, California. He made it easier for shops to sell to tourists.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "Israel",
+      "location_name": "Carmel, California, United States",
       "location": {
-        "name": "Israel",
-        "latitude": 31,
-        "longitude": 34.85,
-        "precision": "country",
-        "basis": "affected"
+        "name": "Carmel, California",
+        "latitude": 36.55524,
+        "longitude": -121.92329,
+        "precision": "city",
+        "basis": "event"
       },
-      "url": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
-      "published_at": "2026-12-22T22:56:56.000Z",
+      "url": "https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html",
+      "published_at": "2026-12-23T03:00:37.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22nat-liberal-jews-kvhf/22nat-liberal-jews-kvhf-mediumSquareAt3X.jpg",
-        "alt": "Many American Jews hope to see their values reflected in Israel's new government",
+        "url": "https://static01.nyt.com/images/2026/12/22/lens/22xp-eastwood-mayor-dfrc/22xp-eastwood-mayor-dfrc-mediumSquareAt3X.jpg",
+        "alt": "Clint Eastwood Ran for Mayor of Carmel to Ease Rules for Businesses",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-6-cdc-releases-measles-response-plan-with-few-specifics",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
+      "id": "us-5-cdc-releases-measles-response-plan-with-few-specifics",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
       "role": "card",
       "headline": "CDC Releases Measles-Response Plan With Few Specifics",
       "summary": "Federal health officials on Tuesday released the outlines of a CDC plan to stop the continual spread of measles in the United States, but provided little information on specific next steps or additional funding. The strategy focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the United States lost its status as a nation that had eliminated ongoing measles transmission, and nearly two years after the illness began surging in the country.",
@@ -282,218 +412,140 @@
       "image": null
     },
     {
-      "id": "us-1-democrats-vow-to-block-reported-sale-of-american",
+      "id": "us-6-alongside-israel-s-eisenkot-trump-says-no-immediate",
       "category": "us",
       "category_label": "US",
+      "rank": 5,
+      "role": "card",
+      "headline": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+      "summary": "President Trump said Tuesday there were \"no immediate plans\" to resume strikes on Iran, speaking alongside Israel's new prime minister, Eisenkot. The two met for talks in which the prospect of renewed military operations against Tehran was a priority topic. Trump also warned Iran against escalating military attacks in the Gulf.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Iran",
+      "location": {
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+      "published_at": "2026-12-23T01:22:47.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26356857620487-e1797989348401.jpg?w=900",
+        "alt": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "world-1-us-homeland-security-orders-somali-refugees-to-leave",
+      "category": "world",
+      "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-      "summary": "Democratic lawmakers have vowed to stop the reported sale of the historic American Red Cross headquarters in Washington, D.C., to Donald Trump's presidential library foundation. The Washington Post reported that the General Services Administration would sell a city block to the foundation for $25 million (£20 million), less than a quarter of its assessed value. Incoming House Speaker Hakeem Jeffries criticized the deal as self-dealing, while the GSA said it followed all applicable laws.",
-      "source": "BBC News",
-      "lean": "center",
+      "headline": "US homeland security orders Somali refugees to leave country or be deported",
+      "summary": "The Department of Homeland Security has ordered Somali refugees in the United States to leave the country by 15 February or face deportation. Homeland security secretary Markwayne Mullin said in a social media post on Tuesday that Somali nationals with refugee status could self-deport, collect $3,000 and receive a free flight home, or face immediate deportation and removal. The move comes as the Trump administration has grown increasingly critical of Somali refugees.",
+      "source": "The Guardian",
+      "lean": "left",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
         "latitude": 38.8951,
         "longitude": -77.0364,
         "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T23:41:27.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-        "alt": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-2-ice-fires-rookie-officer-who-fatally-shot-colombian",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "ICE fires rookie officer who fatally shot Colombian motorist in Maine",
-      "summary": "ICE has fired rookie officer David Brouillette, who fatally shot a Colombian motorist in Maine. He had come under scrutiny amid revelations about his work history and past complaints of domestic violence and abuse.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Maine, United States",
-      "location": {
-        "name": "Maine, United States",
-        "latitude": 45.37,
-        "longitude": -68.97,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html",
-      "published_at": "2026-12-22T23:41:31.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22nat-ICE-firing-01-vpgh/22nat-ICE-firing-01-vpgh-mediumSquareAt3X.jpg",
-        "alt": "ICE fires rookie officer who fatally shot Colombian motorist in Maine",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
-      "summary": "Kansas Gov. Laura Kelly, weeks before leaving office, granted a full pardon on Tuesday to Jose \"Joe\" Ceballos, a Mexican national and former two-term mayor of Coldwater who pleaded guilty in April to three misdemeanor election offenses. Ceballos, who illegally voted in multiple U.S. elections despite not being a U.S. citizen, was later taken into federal immigration custody, and his immigration case continues. In the pardon signed Monday, Kelly cited his years of public service as a council member and mayor.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Topeka, Kansas, United States",
-      "location": {
-        "name": "Topeka, Kansas",
-        "latitude": 39.04833,
-        "longitude": -95.67804,
-        "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
-      "published_at": "2026-12-22T23:58:54.000Z",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "published_at": "2026-12-23T00:55:17.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/noncitizen-illegal-voting-conviction-dhs-001.jpeg?ve=1&tl=1",
-        "alt": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
-        "credit": "Fox News"
+        "url": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=700&quality=85&auto=format&fit=max&s=957f472c29be0bb578017cfde6825dcb",
+        "alt": "US homeland security orders Somali refugees to leave country or be deported",
+        "credit": "The Guardian"
       }
     },
     {
-      "id": "us-4-federal-jury-awards-nearly-25-million-to-usc",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
+      "id": "world-2-white-house-confirms-businessman-served-as-unofficial-channel",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
       "role": "card",
-      "headline": "Federal jury awards nearly $25 million to USC graduates over inflated rankings",
-      "summary": "A federal jury in Los Angeles on Monday awarded former University of Southern California graduate students $24.6 million, including $20 million in punitive damages and $4.6 million in compensatory damages, plus interest. The jury found USC liable for deceiving thousands of graduate students by promoting artificially inflated academic rankings to recruit them into its education programs. The verdict stems from a class-action lawsuit filed in 2022 accusing the university of using misleading rankings published by U.S. News & World Report to justify its steep tuition.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Los Angeles, California, United States",
-      "location": {
-        "name": "Los Angeles, California",
-        "latitude": 34.0522,
-        "longitude": -118.2437,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.washingtonexaminer.com/news/justice/4843204/usc-graduates-inflated-academic-rankings-lawsuit/",
-      "published_at": "2026-12-23T00:11:05.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26355811328860.jpg?w=1024",
-        "alt": "Federal jury awards nearly $25 million to USC graduates over inflated rankings",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-5-us-sanctions-and-military-threats-raise-tensions-with",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "US sanctions and military threats raise tensions with Cuba",
-      "summary": "Tensions between the United States and Cuba have risen following economic sanctions and repeated suggestions by President Donald Trump of possible military action against Cuba's government, which his administration portrays as a national security threat. Washington's \"maximum pressure\" campaign, including an oil blockade imposed in January, has contributed to an economic crisis in Cuba. Speculation about further U.S. steps has intensified after reports in late December that the American military was conducting training exercises near Cuban waters.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Cuba",
-      "location": {
-        "name": "Cuba",
-        "latitude": 22,
-        "longitude": -79.5,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T21:44:53.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
-        "alt": "US sanctions and military threats raise tensions with Cuba",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-6-incoming-dc-delegate-blasts-trump-self-dealing-with",
-      "category": "us",
-      "category_label": "US",
-      "rank": 5,
-      "role": "card",
-      "headline": "Incoming DC delegate criticizes Red Cross building sale to Trump library foundation",
-      "summary": "Incoming Washington, D.C., Delegate Robert White criticized President Trump for his administration’s decision to sell the American Red Cross headquarters to the president’s library foundation. White described the deal as corruption in a statement posted on social platform X.",
-      "source": "The Hill",
-      "lean": "center",
+      "headline": "White House Confirms Businessman Served as Unofficial Channel in U.S.-Iran Talks",
+      "summary": "The White House confirmed that U.S.-based businessman Gaurav Srivastava, 36, has served as an unofficial conduit in discussions between the United States and Iran. A White House official called him \"one of many useful channels to Iran,\" following reports he acted as an unofficial adviser since at least September. The former FBI informant, born in India and living in the U.S. for more than a decade, faces fraud allegations and has denied wrongdoing.",
+      "source": "Fox News",
+      "lean": "right",
       "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Washington",
+        "name": "Washington, D.C.",
         "latitude": 38.8951,
         "longitude": -77.0364,
         "precision": "city",
-        "basis": "affected"
+        "basis": "institution"
       },
-      "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
-      "published_at": "2026-12-23T00:00:51.000Z",
+      "url": "https://www.foxnews.com/world/alleged-conman-tapped-useful-channel-us-iran-deal-talks-white-house-confirms",
+      "published_at": "2026-12-23T02:10:15.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/whiterobert_111226gn01_w.jpg?w=900",
-        "alt": "Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "world-1-trump-says-no-immediate-plan-on-iran-after",
-      "category": "world",
-      "category_label": "International",
-      "rank": 0,
-      "role": "card",
-      "headline": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
-      "summary": "President Donald Trump met Tuesday with new Israeli Prime Minister Gadi Eisenkot in Florida, 12 days after Eisenkot took office, to reset U.S.-Israel ties and align on Iran, Gaza and Lebanon. Trump said afterward that there was no immediate plan on Iran and that they also discussed trade, Hamas, post-election unrest in Israel and U.S. military aid to Israel. Before the talks, Trump expressed optimism, saying he expected the meeting to go very well.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Florida, United States",
-      "location": {
-        "name": "Florida, United States",
-        "latitude": 27.83,
-        "longitude": -81.72,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
-      "published_at": "2026-12-22T22:33:21.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/eisenkot-trump_meeting.jpg?ve=1&tl=1",
-        "alt": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/931/523/iran-talks-vance-kushner.jpg?ve=1&tl=1",
+        "alt": "White House Confirms Businessman Served as Unofficial Channel in U.S.-Iran Talks",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-2-iran-vows-painful-revenge-after-strikes-in-southern",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
-      "role": "card",
-      "headline": "Iran says it will respond after strikes in southern Iraq and near Tehran",
-      "summary": "Iranian officials threatened retaliation on Tuesday after back-to-back vehicle strikes killed Iranians outside Tehran and in southern Iraq, with the Islamic Revolutionary Guard Corps vowing a response to America. The attacks involved a drone strike on a highway in Iraq and a blast west of Tehran. Iran's leadership blamed Washington, describing them as 'hasty assassinations,' and Mohsen Rezaei, a senior official on Iran's Supreme National Security Council, wrote on X that a 'painful revenge' awaits Iran's enemies.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Tehran, Iran",
-      "location": {
-        "name": "Tehran, Iran",
-        "latitude": 35.6892,
-        "longitude": 51.389,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
-      "published_at": "2026-12-22T22:27:51.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/IRGC.jpg?ve=1&tl=1",
-        "alt": "Iran Vows 'Painful Revenge' After Strikes in Southern Iraq and Near Tehran",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "world-3-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
+      "id": "world-3-us-marines-begin-joint-training-at-guantanamo-bay",
       "category": "world",
       "category_label": "International",
       "rank": 2,
+      "role": "card",
+      "headline": "US Marines begin joint training at Guantanamo Bay amid tensions with Cuba",
+      "summary": "Joint US military training involving Marines has begun at Naval Station Guantanamo Bay, Cuba, two US defense officials said on Tuesday. US Southern Command said it is conducting maritime and amphibious training events in the Caribbean, including near the base. The training covers maritime interdiction, personnel recovery and casualty evacuation. It comes as Washington weighs potential action against Cuba's leaders following months of economic sanctions by President Donald Trump's administration against Havana.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Naval Station Guantanamo Bay, Cuba",
+      "location": {
+        "name": "Naval Station Guantanamo Bay, Cuba",
+        "latitude": 19.91579,
+        "longitude": -75.14385,
+        "precision": "venue",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
+      "published_at": "2026-12-23T01:30:12.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/us-marine-deployment.jpg?ve=1&tl=1",
+        "alt": "US Marines begin joint training at Guantanamo Bay amid tensions with Cuba",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-4-report-nvidia-chips-found-in-iranian-drones-used",
+      "category": "world",
+      "category_label": "International",
+      "rank": 3,
+      "role": "card",
+      "headline": "Report: Nvidia Chips Found in Iranian Drones Used Against U.S. Forces in Middle East",
+      "summary": "U.S. intelligence agencies reportedly found Nvidia Jetson Orin and Jetson Thor chips in Iranian drones recovered in August, according to officials cited in a report. The chips, which can power autonomous machines and robotics, were in drones used this year against U.S. military forces in the Middle East. Officials and allies traced the components through middlemen in Southeast Asia, including Malaysia, and China before they reached Tehran, despite a U.S. ban on chip sales to Iran since 1995.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Middle East",
+      "location": {
+        "name": "Middle East",
+        "latitude": 29.3,
+        "longitude": 42.5,
+        "precision": "region",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+      "published_at": "2026-12-23T00:56:50.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Nvidia-headquarters-1.jpg?ve=1&tl=1",
+        "alt": "Report: Nvidia Chips Found in Iranian Drones Used Against U.S. Forces in Middle East",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-5-ethiopian-refugees-fleeing-fighting-told-to-leave-school",
+      "category": "world",
+      "category_label": "International",
+      "rank": 4,
       "role": "card",
       "headline": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
       "summary": "Thousands of Ethiopian refugees who fled fighting have been told to leave schools where they are sheltering in northern Kenya. They have been told to return home or move to other camps, while many fear a resurgence of violence. The Kenyan government intends to prepare the school facilities for classes resuming in January. Stanley Kamande, county commissioner for Marsabit, said at a briefing in Moyale last week that refugees had been given 10 days to return home to allow renovations.",
@@ -516,36 +568,10 @@
       }
     },
     {
-      "id": "world-4-deadly-blast-at-serbian-explosives-factory-raises-questions",
+      "id": "world-6-russia-and-ukraine-step-up-attacks-on-bridges",
       "category": "world",
       "category_label": "International",
-      "rank": 3,
-      "role": "card",
-      "headline": "Deadly Blast at Serbian Explosives Factory Raises Questions About Russian Involvement",
-      "summary": "A series of explosions on Dec. 12 at Serbia's Prva Iskra munitions factory killed 20 people and damaged one of Europe's top sources of high-grade explosives, including TNT. House Foreign Affairs Committee Chairman Brian Mast said he believes Russia was involved, citing what he described as its history of sabotage in Europe. Reports have said U.S. intelligence linked the explosions to Russia's GRU, although the factory had maintained neutrality in Russia's war with Ukraine.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Serbia",
-      "location": {
-        "name": "Serbia",
-        "latitude": 44.0165,
-        "longitude": 20.9679,
-        "precision": "country",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
-      "published_at": "2026-12-22T21:35:53.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/birds-eye-view-serbia-explosion.jpg?ve=1&tl=1",
-        "alt": "Deadly Blast at Serbian Explosives Factory Raises Questions About Russian Involvement",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "world-5-russia-and-ukraine-step-up-attacks-on-bridges",
-      "category": "world",
-      "category_label": "International",
-      "rank": 4,
+      "rank": 5,
       "role": "card",
       "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
       "summary": "Russia and Ukraine have stepped up bridge attacks ahead of the first of three 48-hour ceasefires starting Wednesday night. Traffic was suspended on a bridge connecting Russian-occupied mainland Ukraine to Crimea after 10 drones struck it, said Vladimir Saldo, the local Moscow-installed governor. Repeated missile strikes on the Kerch bridge have already partly cut links to Crimea, and Zaporizhzhia authorities warned travel on that city's bridges could become impossible. Ukraine also said it successfully launched a new domestically produced ballistic missile.",
@@ -568,39 +594,13 @@
       }
     },
     {
-      "id": "world-6-king-of-egyptian-pop-mohamed-mounir-dies-aged",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "Egyptian singer Mohamed Mounir dies aged 72",
-      "summary": "Egyptian singer Mohamed Mounir died on Monday aged 72. His distinctive voice and fusion of Nubian melodies with contemporary music, including influences from pop, jazz and reggae, made him one of the Arab world's most influential performers. In a statement announcing his death, Egypt's culture ministry described Mounir as a unique artist whose music had resonated across generations.",
-      "source": "The Guardian",
-      "lean": "left",
-      "location_name": "Egypt",
-      "location": {
-        "name": "Egypt",
-        "latitude": 26.8206,
-        "longitude": 30.8025,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "published_at": "2026-12-21T16:37:32.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=700&quality=85&auto=format&fit=max&s=818c58fdd3d5ec171bea753c6e8af9dd",
-        "alt": "King of Egyptian pop Mohamed Mounir dies aged 72",
-        "credit": "The Guardian"
-      }
-    },
-    {
       "id": "sports-1-four-years-after-winter-world-cup-in-qatar",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
       "headline": "Four years after winter World Cup in Qatar, questions over Saudi Arabia in 2034",
-      "summary": "Four years after Qatar hosted the 2022 World Cup in November and December, attention is turning to what a tournament in Saudi Arabia in 2034 could be like. Qatar had won hosting rights in 2010 with no mention of moving from summer, but high heat led to the switch. Fans in the UK watched in pubs or at home, European football reshaped its calendar, and concerns were raised about player welfare. A winter tournament is again a possibility.",
+      "summary": "Four years after Qatar hosted the 2022 World Cup in November and December, attention is turning to what a tournament in Saudi Arabia in 2034 could be like. Qatar had won hosting rights in 2010 with no mention of moving from summer, but high temperatures led to the switch. Fans in the UK watched in pubs or at home, European football reshaped its calendar, and concerns were raised about player welfare. A winter tournament is again a possibility.",
       "source": "BBC Sport",
       "lean": "center",
       "location_name": "Saudi Arabia",
@@ -646,10 +646,32 @@
       }
     },
     {
-      "id": "sports-3-japan-2035-rugby-world-cup-would-boost-top",
+      "id": "sports-3-nba-owners-unanimously-approve-las-vegas-expansion-team",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
+      "role": "card",
+      "headline": "NBA owners unanimously approve Las Vegas expansion team",
+      "summary": "The NBA board of governors voted unanimously to award a Las Vegas expansion team to Nancy Walton Laurie and her husband, Bill Laurie, the league announced Tuesday. Sources said the price was $10.5 billion, and the Lauries are committing an additional $2.5 billion to build a new arena in Las Vegas. Seattle is also expected to join as an expansion team, though talks are continuing on a purchase at an $8 billion valuation.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Las Vegas, Nevada, United States",
+      "location": {
+        "name": "Las Vegas, Nevada",
+        "latitude": 36.1699,
+        "longitude": -115.1398,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
+      "published_at": "2026-12-23T00:00:28.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-4-japan-2035-rugby-world-cup-would-boost-top",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
       "role": "card",
       "headline": "Japan 2035 Rugby World Cup would boost Top League, bid officials say",
       "summary": "Bid officials say hosting the Rugby World Cup in Japan in 2035 would boost the domestic game and open a new Asian frontier for the sport. Japan is competing with Spain and a South American bid led by Argentina. World Rugby will announce a preferred candidate in June and confirm the successful bid in November. Japanese officials say a return 16 years after 2019 would build on advances already made, including Japan Rugby League One, launched in 2022.",
@@ -672,10 +694,10 @@
       }
     },
     {
-      "id": "sports-4-protect-college-sports-act-clears-way-for-22",
+      "id": "sports-5-protect-college-sports-act-clears-way-for-22",
       "category": "sports",
       "category_label": "Sports",
-      "rank": 3,
+      "rank": 4,
       "role": "card",
       "headline": "Protect College Sports Act clears way for '22 recruits to play fifth NCAA season",
       "summary": "Many athletes in lawsuits seeking a fifth and final season in college sports will be cleared to play when the Protect College Sports Act is signed into law, according to a memo sent Tuesday to universities by the NCAA national office. President Donald Trump is expected to sign the law within the next 10 days. It gives all Division I athletes a five-year window to play, beginning when they arrive on campus or turn 19, whichever comes first.",
@@ -694,10 +716,10 @@
       "image": null
     },
     {
-      "id": "sports-5-brook-to-come-out-of-retirement-to-face",
+      "id": "sports-6-brook-to-come-out-of-retirement-to-face",
       "category": "sports",
       "category_label": "Sports",
-      "rank": 4,
+      "rank": 5,
       "role": "card",
       "headline": "Brook to come out of retirement to face Eubank in Manchester",
       "summary": "Former world champion Kell Brook will come out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March. Broadcaster DAZN confirmed the fight in a post on X on Tuesday. Brook, 40, retired in May 2022, three months after a sixth-round victory over Amir Khan. Eubank, 37, last fought in November 2025, when he lost a rematch with Conor Benn by unanimous decision.",
@@ -720,35 +742,13 @@
       }
     },
     {
-      "id": "sports-6-bucks-fire-gm-horst-in-wake-of-suspension",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "Bucks fire GM Horst in wake of suspension over Trent deal",
-      "summary": "The Milwaukee Bucks fired general manager Jon Horst on Tuesday in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Milwaukee, Wisconsin, United States",
-      "location": {
-        "name": "Milwaukee, Wisconsin",
-        "latitude": 43.0389,
-        "longitude": -87.9065,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
-      "published_at": "2026-12-23T00:00:28.000Z",
-      "image": null
-    },
-    {
       "id": "tech-1-u-s-chips-powered-iranian-drones-that-attacked",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
       "headline": "U.S. chips powered Iranian drones that attacked American forces",
-      "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East. The finding comes as concerns rise over unauthorized transfers of chips.",
+      "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East. The finding comes as concerns rise over unauthorized chip transfers.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Middle East",
@@ -825,8 +825,8 @@
       "category_label": "Tech",
       "rank": 3,
       "role": "card",
-      "headline": "U.S. Restrictions on A.I. Chips Draw Backlash From China, Europe and Japan",
-      "summary": "Legislation awaiting President Trump's approval would make it harder for countries to buy advanced American technology. The proposed U.S. restrictions on A.I. chips have drawn backlash from China, Europe and Japan.",
+      "headline": "U.S. Restrictions on A.I. Chips Draw Criticism From China, Europe and Japan",
+      "summary": "Legislation awaiting President Trump's approval would make it harder for countries to buy advanced American technology. The proposed U.S. restrictions on A.I. chips have drawn criticism from China, Europe and Japan.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -898,10 +898,36 @@
       }
     },
     {
-      "id": "business-1-trump-administration-limits-tax-credits-for-some-immigrants",
+      "id": "business-1-dunesday-lifts-hollywood-box-office-past-10bn-for",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
+      "role": "card",
+      "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "summary": "Ticket sales in the US and Canada have passed $10bn (£7.8bn) this year for the first time since the Covid-19 pandemic. Avengers: Doomsday and Dune: Part Three opened on 18 December and took a combined $465m, the biggest opening weekend ever. Other billion-dollar films this year include Christopher Nolan's The Odyssey, Toy Story 5 and Spider-Man: Brand New Day, the year's top earner so far. Box office takings have gradually recovered since the pandemic shifted audiences toward home viewing and streaming.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Hollywood, Los Angeles, California, United States",
+      "location": {
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T03:03:02.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+        "alt": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "business-2-trump-administration-limits-tax-credits-for-some-immigrants",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 1,
       "role": "card",
       "headline": "Trump administration limits tax credits for some immigrants",
       "summary": "The Treasury Department and the IRS on Monday restricted access to multiple refundable tax credits for certain immigrants. A final rule from the two agencies tightens eligibility restrictions for the refundable portions of four income tax credits, including the adoption tax credit. The change is part of the Trump administration's efforts to bar noncitizens from receiving federal benefits.",
@@ -924,39 +950,39 @@
       }
     },
     {
-      "id": "business-2-farmers-criticise-supermarkets-festive-1p-vegetable-sales",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 1,
-      "role": "card",
-      "headline": "Farmers criticise supermarkets' festive 1p vegetable sales",
-      "summary": "Farmers have criticised UK supermarkets selling vegetable bags for as little as 1p at Christmas, saying the deals affect their direct sales and undervalue food while they face rising costs. One farmer selling from a trailer in Suffolk said his sales had fallen sharply. Morrisons, Aldi and Lidl are running 1p deals, while other supermarkets sell bags for 8p. The British Retail Consortium said good value was not a threat to British farming and supermarkets were working to keep Christmas affordable.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "United Kingdom",
-      "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T15:02:11.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
-        "alt": "Farmers criticise supermarkets' festive 1p vegetable sales",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-3-paul-mcguinness-who-helped-turn-u2-into-a",
+      "id": "business-3-chip-export-bills-could-reorder-trade-and-risk",
       "category": "business",
       "category_label": "Business",
       "rank": 2,
       "role": "card",
-      "headline": "Paul McGuinness, who helped turn U2 into a global enterprise as its manager, has died",
-      "summary": "Paul McGuinness, who managed U2, has died. He negotiated unusual, artist-friendly deals that helped turn the band into a global enterprise.",
+      "headline": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+      "summary": "Congressional approval of A.I. chip export controls sent global semiconductor stocks sliding. The bills could reorder trade and risk retaliation, and they drew criticism from China and some allies.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+      "published_at": "2026-12-23T01:11:17.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
+        "alt": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-4-paul-mcguinness-manager-who-helped-build-u2-into",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 3,
+      "role": "card",
+      "headline": "Paul McGuinness, Former U2 Manager, Has Died",
+      "summary": "Paul McGuinness, the manager of U2, has died. He negotiated unusual, artist-friendly deals that helped the group achieve international success.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Dublin, Ireland",
@@ -970,32 +996,6 @@
       "url": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
       "published_at": "2026-12-22T23:14:06.000Z",
       "image": null
-    },
-    {
-      "id": "business-4-chip-export-bills-could-reorder-trade-and-risk",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 3,
-      "role": "card",
-      "headline": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-      "summary": "Congressional approval of A.I. chip export controls were followed by declines in global semiconductor stocks. The bills could reorder trade and risk retaliation, and they drew criticism from China and some allies.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-      "published_at": "2026-12-22T21:03:08.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
-        "alt": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-        "credit": "The New York Times"
-      }
     },
     {
       "id": "business-5-polymarket-bans-former-california-republican-congressional-candidate-jeff",
@@ -1024,28 +1024,28 @@
       }
     },
     {
-      "id": "business-6-us-congress-passes-ai-chip-export-restrictions-after",
+      "id": "business-6-farmers-criticise-supermarkets-festive-1p-vegetable-sales",
       "category": "business",
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "US Congress passes AI chip export restrictions after concerns over diversion to China",
-      "summary": "The U.S. Congress has passed legislation imposing controls on countries building equipment with American-made AI chips and requiring firms to track semiconductors to prevent diversion to restricted nations. The House passed it on Monday in a 331-0 vote. Lawmakers have been concerned about maintaining the U.S. edge over China in chip technology and whether advanced chips were illegally diverted there.",
+      "headline": "Farmers criticise supermarkets' festive 1p vegetable sales",
+      "summary": "Farmers have criticised UK supermarkets selling vegetable bags for as little as 1p at Christmas, saying the deals affect their direct sales and undervalue food while they face rising costs. One farmer selling from a trailer in Suffolk said his sales had fallen sharply. Morrisons, Aldi and Lidl are running 1p deals, while other supermarkets sell bags for 8p. The British Retail Consortium said good value was not a threat to British farming and supermarkets were working to keep Christmas affordable.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Washington, D.C., United States",
+      "location_name": "United Kingdom",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country",
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22T14:38:28.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T15:02:11.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-        "alt": "US Congress passes AI chip export restrictions after concerns over diversion to China",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
+        "alt": "Farmers criticise supermarkets' festive 1p vegetable sales",
         "credit": "BBC News"
       }
     }

@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-25T04:01:20.059Z",
-  "edition_date": "2026-12-24",
+  "generated_at": "2026-12-25T15:59:54.912Z",
+  "edition_date": "2026-12-25",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-25T04:01:12.341Z",
+  "edition_as_of": "2026-12-25T15:59:53.233Z",
   "story_count": 36,
-  "lead_story_id": "top-1-pope-prays-for-peace-of-christmas-as-ukraine",
+  "lead_story_id": "top-1-technology-must-never-eclipse-light-of-humanity-king",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-super-micro-investigations-draw-nvidia-into-scrutiny-over",
-        "top-3-trump-directs-administration-to-explore-ways-to-curb",
-        "top-4-most-bowl-games-expected-to-be-canceled-with",
-        "top-5-trump-says-he-will-sign-ai-chip-exports",
-        "top-6-greetings-from-nairobi-s-machakos-airport-a-hub"
+        "top-2-blasts-in-serbia-raise-questions-about-russia-s",
+        "top-3-author-criticizes-netanyahu-s-role-in-tel-aviv",
+        "top-4-brock-purdy-gives-49ers-offensive-linemen-a-fully",
+        "top-5-pope-leo-xiv-laments-suffering-of-children-in",
+        "top-6-russian-threats-in-europe-are-rising-and-companies"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-christmas-eve-storm-brings-flight-disruption-and-flood",
-        "us-2-judge-orders-ice-to-stop-hiding-detainees-locations",
-        "us-3-congress-fails-to-pass-annual-defense-bill-for",
-        "us-4-trump-signs-100-tariff-on-anthracite-coal-imports",
-        "us-5-demand-for-cash-rises-in-canada-after-cyber",
-        "us-6-trump-warns-cuba-s-leaders-to-behave-or"
+        "us-1-us-storms-leave-over-200-000-without-power",
+        "us-2-u-s-chip-export-controls-could-extend-lead",
+        "us-3-trump-s-marijuana-rescheduling-push-faces-setback-in",
+        "us-4-china-threatens-retaliation-as-trump-says-he-will",
+        "us-5-counting-down-the-biggest-sports-stories-of-2026",
+        "us-6-virginia-s-former-governor-struck-deal-to-have"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-zelensky-and-putin-say-truce-largely-holding-as",
-        "world-2-uae-investors-exit-trump-family-crypto-venture-as",
+        "world-1-pope-prays-for-peace-of-christmas-as-ukraine",
+        "world-2-russia-and-ukraine-trade-blame-over-drone-strikes",
         "world-3-we-re-on-constant-combat-alert-uneasy-christmas",
-        "world-4-trump-discusses-iran-and-cuba-in-christmas-eve",
-        "world-5-trump-administration-blocked-from-deporting-somali-immigrants-admitted",
-        "world-6-beirut-replaces-burned-christmas-tree-as-hezbollah-pauses"
+        "world-4-china-warns-of-major-economic-disruption-over-us",
+        "world-5-uae-investors-exit-trump-family-crypto-venture-as",
+        "world-6-trump-administration-blocked-from-deporting-somali-immigrants-admitted"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-predictions-for-football-s-winners-and-losers-in",
-        "sports-2-cameron-outpoints-mayer-in-rematch-to-retain-unified",
-        "sports-3-houston-texans-face-philadelphia-eagles-in-week-16",
-        "sports-4-paul-knocked-out-by-doumbe-before-confrontation-with",
-        "sports-5-knicks-agree-four-year-220-million-extension-with",
-        "sports-6-jack-draper-will-not-make-injury-comeback-in"
+        "sports-1-66-goals-in-10-games-on-boxing-day",
+        "sports-2-nba-christmas-day-schedule-features-lebron-james-return",
+        "sports-3-the-26-best-sports-photos-of-2026-and",
+        "sports-4-stroud-s-late-touchdown-pass-to-harrison-helps",
+        "sports-5-tribe-out-of-england-tour-after-christmas-eve",
+        "sports-6-take-on-the-christmas-crossword"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-openai-says-employee-actions-led-its-a-i",
-        "tech-2-sale-of-meta-smart-glasses-banned-in-netherlands",
-        "tech-3-ryan-reynolds-narrates-national-geographic-docuseries-animal-oddballs",
-        "tech-4-musk-s-spacex-says-it-restricted-starlink-in",
-        "tech-5-a-spacecraft-looked-back-at-earth-to-see",
-        "tech-6-the-best-tech-of-2026-wasn-t-the"
+        "tech-1-expired-smoke-alarm-highlights-10-year-replacement-requirement",
+        "tech-2-openai-reveals-what-caused-its-a-i-agents",
+        "tech-3-super-micro-investigations-draw-nvidia-into-scrutiny-over",
+        "tech-4-sale-of-meta-smart-glasses-banned-in-netherlands",
+        "tech-5-ryan-reynolds-narrates-national-geographic-docuseries-animal-oddballs",
+        "tech-6-a-spoiler-filled-guide-to-you-can-see"
       ]
     },
     {
@@ -119,22 +119,330 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-diesel-prices-dip-below-5-for-first-time",
-        "business-2-imperial-brands-set-to-leave-uk-stock-market",
-        "business-3-report-firm-tied-to-uae-official-donates-stake",
-        "business-4-what-mr-irrelevant-reveals-about-david-ellison",
-        "business-5-us-china-trade-truce-extended-by-six-months",
-        "business-6-singapore-to-bring-criminal-charges-against-megaspeed"
+        "business-1-iranian-drones-and-u-s-politics-test-the",
+        "business-2-high-housing-costs-are-giving-rise-to-multigenerational",
+        "business-3-trump-directs-administration-to-explore-ways-to-curb",
+        "business-4-imperial-brands-set-to-leave-uk-stock-market",
+        "business-5-french-fry-heiress-takes-family-firm-to-court",
+        "business-6-firm-tied-to-uae-official-donates-49-percent"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-pope-prays-for-peace-of-christmas-as-ukraine",
+      "id": "top-1-technology-must-never-eclipse-light-of-humanity-king",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
+      "headline": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+      "summary": "King Charles emphasised the importance of celebrating what it is to be human in a world of rapidly evolving technology in his Christmas Day broadcast. He said that as the 'white heat of technology burns ever brighter', it must never eclipse 'that light of humanity within us'. The message was recorded at Highgrove in Tetbury, Gloucestershire, his private home for more than four decades and the venue for the message for the first time. The 78-year-old King delivered it from the main hallway in front of a fire.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Gloucestershire, United Kingdom",
+      "location": {
+        "name": "Gloucestershire, United Kingdom",
+        "latitude": 51.89383,
+        "longitude": -2.1645,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T15:33:54.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg",
+        "alt": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "top-2-blasts-in-serbia-raise-questions-about-russia-s",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 1,
+      "role": "card",
+      "headline": "Blasts in Serbia Raise Questions About Russia's Former Partners",
+      "summary": "Blasts in Serbia have raised questions involving Russia's onetime friends. Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Serbia",
+      "location": {
+        "name": "Serbia",
+        "latitude": 44.81892,
+        "longitude": 20.45998,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+      "published_at": "2026-12-25T05:01:28.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/25/multimedia/25in-russia-new-cpzh/25in-russia-new-cpzh-mediumSquareAt3X.jpg",
+        "alt": "Blasts in Serbia Raise Questions About Russia's Former Partners",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "top-3-author-criticizes-netanyahu-s-role-in-tel-aviv",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "Author criticizes Netanyahu's role in Tel Aviv protests",
+      "summary": "An opinion piece criticizes Benjamin Netanyahu, described as Israel's ousted prime minister and leader of the opposition, over his efforts to return to power. The author says many West Bank settlers known as the “hilltop youth” were bussed into Tel Aviv to join protests, and accuses Netanyahu of spreading hatred and lies about the new government to bring it down.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Tel Aviv, Israel",
+      "location": {
+        "name": "Tel Aviv, Israel",
+        "latitude": 32.0853,
+        "longitude": 34.7818,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://thehill.com/opinion/international/6297995-fake-blue-white-iran-strike-claims/",
+      "published_at": "2026-12-25T15:00:00.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26354001734237.jpg?w=900",
+        "alt": "Author criticizes Netanyahu's role in Tel Aviv protests",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-4-brock-purdy-gives-49ers-offensive-linemen-a-fully",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "Brock Purdy gives 49ers offensive linemen a fully stocked freezer for Christmas",
+      "summary": "San Francisco 49ers quarterback Brock Purdy said at a Christmas Eve press conference that he gave his offensive linemen half a cow's worth of Snake River Farms beef for Christmas. Purdy said teammates could enjoy steaks and ribeyes whenever they wanted, including in the offseason, after he had given luxury vehicles and Rolex watches in the previous two Christmases. He also gave the linemen home speakers and teased a third gift he was not ready to reveal.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "San Francisco, California, United States",
+      "location": {
+        "name": "San Francisco, California",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.foxnews.com/outkick/brock-purdy-gives-49ers-offensive-linemen-gift-fully-stocked-freezer-christmas",
+      "published_at": "2026-12-25T15:49:12.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/brock-purdy-49ers-giants-east-rutherford.jpg?ve=1&tl=1",
+        "alt": "Brock Purdy gives 49ers offensive linemen a fully stocked freezer for Christmas",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "top-5-pope-leo-xiv-laments-suffering-of-children-in",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan. Speaking to some 25,000 faithful gathered in St. Peter's Square for the \"Urbi et Orbi\" address, he said people should recover awareness of what it means to be human and act with humanity. The first American pope also decried civilian casualties in Ukraine and insufficient humanitarian aid.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "Vatican City",
+      "location": {
+        "name": "Vatican City",
+        "latitude": 41.90268,
+        "longitude": 12.45414,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "published_at": "2026-12-25T12:21:37.000Z",
+      "image": null
+    },
+    {
+      "id": "top-6-russian-threats-in-europe-are-rising-and-companies",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "Russian threats in Europe are rising and companies want to defend themselves",
+      "summary": "Worries about energy, defense and transport infrastructure in Europe are mounting, and companies want to defend themselves against rising Russian threats. The concerns follow a failed attack in Germany and a deadly blast in Serbia.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Europe",
+      "location": {
+        "name": "Europe",
+        "latitude": 48.45664,
+        "longitude": 7.50095,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+      "published_at": "2026-12-25T10:00:54.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/22/multimedia/00biz-companies-drones-bfqg/00biz-companies-drones-bfqg-mediumSquareAt3X.jpg",
+        "alt": "Russian threats in Europe are rising and companies want to defend themselves",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-1-us-storms-leave-over-200-000-without-power",
+      "category": "us",
+      "category_label": "US",
+      "rank": 0,
+      "role": "card",
+      "headline": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "summary": "Winter storms with gusty winds, snow and rain left about 239,000 customers without power in the United States, mainly on the East Coast, as of 05:20 EST, according to Poweroutage.us, including more than 123,000 in Maine. FlightAware reported more than 600 flights originating in or bound for the United States were affected, including 268 cancellations, after more than 1,200 were cancelled on Christmas Eve. The National Weather Service said strong thunderstorms would continue to affect the Great Lakes and eastern United States through Christmas.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Maine, United States",
+      "location": {
+        "name": "Maine",
+        "latitude": 45.37,
+        "longitude": -68.97,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T13:26:26.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+        "alt": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-2-u-s-chip-export-controls-could-extend-lead",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "U.S. Chip Export Controls Could Extend Lead in A.I. Race With China",
+      "summary": "New U.S. export controls and measures to check smuggling, following scrutiny of Nvidia's China-related sales, could extend the U.S. lead in artificial intelligence over China by nearly two months. That assessment comes from experts and an analysis cited in the report.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+      "published_at": "2026-12-25T15:49:03.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg",
+        "alt": "U.S. Chip Export Controls Could Extend Lead in A.I. Race With China",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-3-trump-s-marijuana-rescheduling-push-faces-setback-in",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
+      "role": "card",
+      "headline": "Trump's marijuana rescheduling push faces setback in legal fight led by former impeachment lawyer",
+      "summary": "President Donald Trump's push to reschedule marijuana suffered a setback after a DEA judge concluded on Friday that the government had failed to make its case for loosening restrictions on recreational cannabis. Patrick Philbin, Trump's former deputy White House counsel who helped defend him during his first impeachment trial, said the administration faces a difficult path forward. Philbin said that although the administration retains authority to proceed, doing so would invite another legal challenge.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+      "published_at": "2026-12-25T11:00:16.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/donald-trump-marijuana-drug-executive-order-oval-office-white-house-dc-001.jpg?ve=1&tl=1",
+        "alt": "Trump's marijuana rescheduling push faces setback in legal fight led by former impeachment lawyer",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-4-china-threatens-retaliation-as-trump-says-he-will",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "China threatens retaliation as Trump says he will sign chip restriction bill",
+      "summary": "The Chinese Communist Party has threatened to retaliate against the United States after President Donald Trump said he would sign legislation restricting China's access to AI chips. Trump announced on Thursday evening that the legislation would restrict exports of advanced chips and chip-making equipment, following public scrutiny of Nvidia's dealings with China. The announcement drew a swift reply from the Chinese Embassy in Washington, D.C., and raised the possibility of renewed trade tensions.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/",
+      "published_at": "2026-12-25T15:44:47.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/image-collage-48dj8qjmi-1798211005700-e1798213343803.jpg?1798195482&w=1024",
+        "alt": "China threatens retaliation as Trump says he will sign chip restriction bill",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-5-counting-down-the-biggest-sports-stories-of-2026",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Counting Down the Biggest Sports Stories of 2026",
+      "summary": "A countdown looks at the biggest sports stories of 2026. It also includes a Charles Barkley preview.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.nytimes.com/2026/12/25/us/counting-down-the-biggest-sports-stories-of-2026.html",
+      "published_at": "2026-12-25T11:00:12.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/25/podcasts/25TAS-biggest-sports-stories-photo/23tas-holiday-ep-art-b-mediumSquareAt3X.jpg",
+        "alt": "Counting Down the Biggest Sports Stories of 2026",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-6-virginia-s-former-governor-struck-deal-to-have",
+      "category": "us",
+      "category_label": "US",
+      "rank": 5,
+      "role": "card",
+      "headline": "Virginia's Former Governor Struck Deal to Have Confederate Statues Displayed Again, Report Says",
+      "summary": "Former Virginia Governor Glenn Youngkin, a Republican, made a deal on his last day in office to preserve two previously removed Confederate statues so they can be displayed again. On January 16, he signed a 100-year loan agreement handing over the statue of Confederate General Robert E. Lee, removed in 2021, to the Shenandoah Valley Battlefields Foundation. The foundation is a nonprofit that preserves Civil War history.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Richmond, Virginia, United States",
+      "location": {
+        "name": "Richmond, Virginia",
+        "latitude": 37.55376,
+        "longitude": -77.46026,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://thehill.com/homenews/state-watch/6302170-youngkin-preserves-confederate-statues/",
+      "published_at": "2026-12-25T14:14:25.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2024/06/GettyImages-1339096527.jpg?w=900",
+        "alt": "Virginia's Former Governor Struck Deal to Have Confederate Statues Displayed Again, Report Says",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "world-1-pope-prays-for-peace-of-christmas-as-ukraine",
+      "category": "world",
+      "category_label": "International",
+      "rank": 0,
+      "role": "card",
       "headline": "Pope prays for 'peace of Christmas' as Ukraine-Russia ceasefire largely holds",
       "summary": "Pope Leo XIV prayed for the 'peace of Christmas' during a Christmas Eve Mass in the Vatican on Thursday, without mentioning current wars. His comments came as a 48-hour Christmas ceasefire between Russia and Ukraine, in its final day, appeared largely to be holding. Ukraine's President Volodymyr Zelensky said there had been no major aerial Russian strikes, but people were dead and injured from smaller drone attacks, shelling and gunfire. Vladimir Putin said there were some minor violations of no significant consequence.",
       "source": "BBC News",
@@ -148,305 +456,23 @@
         "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T03:16:22.000Z",
+      "published_at": "2026-12-25T13:03:48.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
         "alt": "Pope prays for 'peace of Christmas' as Ukraine-Russia ceasefire largely holds",
         "credit": "BBC News"
       }
     },
     {
-      "id": "top-2-super-micro-investigations-draw-nvidia-into-scrutiny-over",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 1,
-      "role": "card",
-      "headline": "Super Micro investigations draw Nvidia into scrutiny over $2.5 billion in sales to Chinese buyers",
-      "summary": "Super Micro is the subject of investigations that have also drawn scrutiny of Nvidia. The investigations concern $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "China",
-      "location": {
-        "name": "China",
-        "latitude": 35,
-        "longitude": 105,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-      "published_at": "2026-12-24T12:27:24.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
-        "alt": "Super Micro investigations draw Nvidia into scrutiny over $2.5 billion in sales to Chinese buyers",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-3-trump-directs-administration-to-explore-ways-to-curb",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "Trump directs administration to explore ways to curb white-collar job offshoring",
-      "summary": "President Trump has directed administration officials to investigate ways to prevent white-collar jobs from being offshored to other countries, according to a newly released memo. The Thursday memo directed White House officials, including Commerce Secretary Howard Lutnick and Labor Secretary Keith Sonderling, to submit a report on the causes and economic consequences of offshoring white-collar jobs.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
-      "published_at": "2026-12-25T03:02:17.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/08/trump_donald_lutnick_howard_080620216_AP26218744941475-1.jpg?w=900",
-        "alt": "Trump directs administration to explore ways to curb white-collar job offshoring",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "top-4-most-bowl-games-expected-to-be-canceled-with",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "Most bowl games expected to be canceled with 24-team College Football Playoff, report says",
-      "summary": "A new report says the College Football Playoff's expansion to 24 teams in 2027 will almost certainly lead to most non-Playoff bowl games being canceled. The expansion would mark another major change for a sport that has transformed rapidly in recent years. Players being paid for their name, image and likeness was until recently considered a pipe dream, transfers between major schools were rare because of a one-year penalty, and the Rose Bowl no longer simply matches the Big Ten against the Pac-12.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.foxnews.com/outkick-sports/most-bowl-games-expected-canceled-thanks-24-team-college-football-playoff-new-report-says",
-      "published_at": "2026-12-25T03:42:44.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/traeshawn-brown-alabama-cincinnati-gasparilla-bowl.jpg?ve=1&tl=1",
-        "alt": "Most bowl games expected to be canceled with 24-team College Football Playoff, report says",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-5-trump-says-he-will-sign-ai-chip-exports",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
-      "summary": "President Trump told reporters on Thursday that he would sign the bipartisan AI chip exports control bill despite his reservations. Trump has said the legislation could lead to a trade war.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
-      "published_at": "2026-12-24T23:34:00.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-chips-kmgv/24dc-chips-kmgv-mediumSquareAt3X.jpg",
-        "alt": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-6-greetings-from-nairobi-s-machakos-airport-a-hub",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-      "summary": "In Nairobi, Kenya's capital, holiday travel revolves around Machakos Country Bus Station, which is so busy it is nicknamed the Machakos 'airport.' There are no planes there, only fleets of buses and minibuses. In the days before Christmas and New Year, thousands of people head upcountry, taking items including mattresses, sofas and live chickens on bus roofs. Two goats were also seen waiting on a rope at the station.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Nairobi, Kenya",
-      "location": {
-        "name": "Nairobi, Kenya",
-        "latitude": -1.2921,
-        "longitude": 36.8219,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-      "published_at": "2026-12-24T21:27:24.000Z",
-      "image": null
-    },
-    {
-      "id": "us-1-christmas-eve-storm-brings-flight-disruption-and-flood",
-      "category": "us",
-      "category_label": "US",
-      "rank": 0,
-      "role": "card",
-      "headline": "Christmas Eve storm brings flight disruption and flood warnings to US",
-      "summary": "Winter storms disrupted holiday travel across the United States on Thursday, cancelling more than 1,200 flights within, into or out of the country and delaying more than 6,800, according to FlightAware. High winds caused ground stops at busy East Coast airports including New York's John F. Kennedy International and New Jersey's Newark Liberty International. Flood warnings covered coastal areas of the United States and Canada, including parts of Connecticut, where drivers faced flooded streets.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T01:21:15.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-        "alt": "Christmas Eve storm brings flight disruption and flood warnings to US",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-2-judge-orders-ice-to-stop-hiding-detainees-locations",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "Judge Orders ICE to Disclose Detainees' Locations",
-      "summary": "A judge has ordered ICE to disclose the locations of detainees. Lawyers for the detainees said the Trump administration's practice of not disclosing locations made it difficult for them to find their clients and bring their cases to court.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
-      "published_at": "2026-12-24T23:17:53.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-detainee-locator-fpvq/24dc-detainee-locator-fpvq-mediumSquareAt3X.jpg",
-        "alt": "Judge Orders ICE to Disclose Detainees' Locations",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-congress-fails-to-pass-annual-defense-bill-for",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Congress fails to pass annual defense bill for first time in 65 years",
-      "summary": "Congress failed to approve the annual defense policy bill for the first time in 65 years, as the war in Iran divided lawmakers, leaving troops with a 3% pay raise. The House approved a short-term extension of foreign intelligence surveillance powers despite bipartisan pushback, and the Senate approved a temporary renewal of FISA Section 702. The intelligence community argues Section 702 is crucial to prevent potential terrorist attacks. The Senate also passed a bill, aligned with the House, to regulate money in college sports.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it",
-      "published_at": "2026-12-24T23:39:27.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/us-capitol-building.jpg?ve=1&tl=1",
-        "alt": "Congress fails to pass annual defense bill for first time in 65 years",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-4-trump-signs-100-tariff-on-anthracite-coal-imports",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Trump signs 100% tariff on anthracite coal imports, saying US coal mines will 'boom'",
-      "summary": "President Donald Trump said he has signed documents imposing a 100% tariff on imports of anthracite coal, a move he said would significantly boost domestic coal producers and provide additional national security. In a Truth Social post on Christmas Eve, Trump said the tariff would make U.S. coal mines “boom” and wished U.S. coal miners a merry Christmas and happy new year. The White House first unveiled the tariff on Monday through a presidential proclamation.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C., United States",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4844594/trump-signs-tariff-anthracite-coal-imports-us-mining-boom/",
-      "published_at": "2026-12-25T01:52:32.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP080515048611.jpg?w=1024",
-        "alt": "Trump signs 100% tariff on anthracite coal imports, saying US coal mines will 'boom'",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-5-demand-for-cash-rises-in-canada-after-cyber",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Demand for cash rises in Canada after cyber-attack warning",
-      "summary": "Some Canadians have reported trouble withdrawing funds after Ottawa advised people to keep a modest amount of cash on hand in case a cyber-attack disrupted online banking. Canada's central bank has confirmed increased cash demand, while several banks have reassured customers they can manage fluctuations in demand. A series of cyber-attacks and outages in recent weeks has raised concerns about the security of Canadians' financial assets, and some people reportedly could not withdraw the exact amounts they wanted.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Canada",
-      "location": {
-        "name": "Canada",
-        "latitude": 56.1304,
-        "longitude": -106.3468,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T19:16:27.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-        "alt": "Demand for cash rises in Canada after cyber-attack warning",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-6-trump-warns-cuba-s-leaders-to-behave-or",
-      "category": "us",
-      "category_label": "US",
-      "rank": 5,
-      "role": "card",
-      "headline": "Trump warns Cuba's leaders to 'behave' or they will not 'be around too long'",
-      "summary": "President Trump on Thursday warned Cuba and its leaders to “behave,” saying that if they do not, “they're not going to be around too long.” He made the remarks to reporters amid reports that the Pentagon is weighing multiple avenues for military action against the island nation. Trump added, “We'll see what happens and they better behave.”",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Cuba",
-      "location": {
-        "name": "Cuba",
-        "latitude": 22,
-        "longitude": -79.5,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/",
-      "published_at": "2026-12-25T02:05:23.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358810075290-e1798163608865.jpg?w=900",
-        "alt": "Trump warns Cuba's leaders to 'behave' or they will not 'be around too long'",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "world-1-zelensky-and-putin-say-truce-largely-holding-as",
+      "id": "world-2-russia-and-ukraine-trade-blame-over-drone-strikes",
       "category": "world",
       "category_label": "International",
-      "rank": 0,
+      "rank": 1,
       "role": "card",
-      "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "summary": "Ukrainian President Volodymyr Zelensky and Russian President Vladimir Putin said a 48-hour Christmas ceasefire was largely holding despite some violations. Zelensky said there had been no major aerial attacks and the front line was mostly calm, but people had been killed and injured by smaller drone attacks, shelling and gunfire. Putin described the violations as minor and of no significant consequence. Kyiv and key European allies called for the ceasefire to be extended across the festive period.",
-      "source": "BBC News",
-      "lean": "center",
+      "headline": "Russia and Ukraine trade blame over drone strikes during Christmas ceasefire",
+      "summary": "The U.S.-brokered Christmas ceasefire in Ukraine appeared to unravel on Friday after Russian and Ukrainian officials reported front-line attacks that killed and wounded civilians. The first ceasefire was scheduled from 11:01 p.m. Wednesday to 11:01 p.m. Friday, with further 48-hour pauses planned from Dec. 31 to Jan. 2 and Jan. 6 to Jan. 8. Ukrainian President Volodymyr Zelenskyy said Russia used drones, artillery and firearms along the line of contact and in front-line communities, but held off on long-range strikes.",
+      "source": "Fox News",
+      "lean": "right",
       "location_name": "Ukraine",
       "location": {
         "name": "Ukraine",
@@ -455,37 +481,11 @@
         "precision": "country",
         "basis": "affected"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T17:14:35.000Z",
+      "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+      "published_at": "2026-12-25T15:27:46.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-2-uae-investors-exit-trump-family-crypto-venture-as",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
-      "role": "card",
-      "headline": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
-      "summary": "Emirati investors backed by UAE national security adviser Sheikh Tahnoon bin Zayed Al Nahyan have fully exited the Trump family's World Liberty Financial, relinquishing two 49% stakes, according to reports. The UAE reportedly encouraged the move to protect its relationship with the United States before congressional Democrats gain subpoena power in early 2027 and are expected to investigate. World Liberty Financial was given until Jan. 4 to provide business records in an inquiry initiated by Senator Richard Blumenthal.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "United Arab Emirates",
-      "location": {
-        "name": "United Arab Emirates",
-        "latitude": 23.4241,
-        "longitude": 53.8478,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms",
-      "published_at": "2026-12-25T03:10:26.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/donald-trump-wh-april-2026.jpg?ve=1&tl=1",
-        "alt": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/russian-tanks-kyiv.jpg?ve=1&tl=1",
+        "alt": "Russia and Ukraine trade blame over drone strikes during Christmas ceasefire",
         "credit": "Fox News"
       }
     },
@@ -516,13 +516,39 @@
       }
     },
     {
-      "id": "world-4-trump-discusses-iran-and-cuba-in-christmas-eve",
+      "id": "world-4-china-warns-of-major-economic-disruption-over-us",
       "category": "world",
       "category_label": "International",
       "rank": 3,
       "role": "card",
-      "headline": "Trump discusses Iran and Cuba in Christmas Eve remarks after NORAD calls, warns Tehran to 'better behave'",
-      "summary": "President Trump discussed Iran, Cuba, Venezuela and the Ukraine-Russia war with reporters on Christmas Eve, after his NORAD Santa-tracking calls with children, and warned Tehran to 'better behave.' Asked about possible regime change in Cuba amid reports of more U.S. troops at Guantánamo Bay, he called Cuba a 'failed nation' and said, 'we'll see what happens.' He said Venezuela formerly supported Cuba but no longer does, and Secretary of State Marco Rubio has been speaking with Havana about military threats.",
+      "headline": "China Warns of Major Economic Disruption Over US Chip Law",
+      "summary": "China has warned that new US controls on chip exports would cause major disruption to international supply chains if they become law, saying the legislation interferes with other countries' sovereignty. President Trump said he would sign the measure after Congress passed it earlier in the week, while acknowledging it would likely cause a large-scale trade war. The controls would tighten export licensing, require tracking chip locations and increase controls on chipmaking equipment. The most advanced technology is described as crucial to the AI race.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Beijing, China",
+      "location": {
+        "name": "Beijing, China",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T14:01:20.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+        "alt": "China Warns of Major Economic Disruption Over US Chip Law",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-5-uae-investors-exit-trump-family-crypto-venture-as",
+      "category": "world",
+      "category_label": "International",
+      "rank": 4,
+      "role": "card",
+      "headline": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+      "summary": "Emirati investors backed by UAE national security adviser Sheikh Tahnoon bin Zayed Al Nahyan have fully exited the Trump family's World Liberty Financial, relinquishing two 49% stakes, according to reports. The UAE reportedly encouraged the move to protect its relationship with the United States before congressional Democrats gain subpoena power in early 2027 and are expected to investigate. World Liberty Financial was given until Jan. 4 to provide business records in an inquiry initiated by Senator Richard Blumenthal.",
       "source": "Fox News",
       "lean": "right",
       "location_name": "Washington, D.C., United States",
@@ -533,19 +559,19 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-      "published_at": "2026-12-24T23:59:05.000Z",
+      "url": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms",
+      "published_at": "2026-12-25T03:10:26.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-melania-NORAD-calls-reporters.jpg?ve=1&tl=1",
-        "alt": "Trump discusses Iran and Cuba in Christmas Eve remarks after NORAD calls, warns Tehran to 'better behave'",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/donald-trump-wh-april-2026.jpg?ve=1&tl=1",
+        "alt": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-5-trump-administration-blocked-from-deporting-somali-immigrants-admitted",
+      "id": "world-6-trump-administration-blocked-from-deporting-somali-immigrants-admitted",
       "category": "world",
       "category_label": "International",
-      "rank": 4,
+      "rank": 5,
       "role": "card",
       "headline": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
       "summary": "A U.S. federal judge has temporarily blocked the Trump administration from making more than 4,400 Somali immigrants who were admitted as refugees subject to deportation. U.S. District Judge Myong Joun in Boston issued the order on Wednesday, halting the move until 8 January. He will consider a legal challenge brought by advocacy groups during that period.",
@@ -568,91 +594,87 @@
       }
     },
     {
-      "id": "world-6-beirut-replaces-burned-christmas-tree-as-hezbollah-pauses",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
-      "summary": "A replacement Christmas tree was installed in Martyrs' Square in central Beirut on Thursday, one day after the previous tree was set on fire during anti-government demonstrations by Hezbollah supporters. Hezbollah announced a two-day halt to street protests and roadblocks for Christmas, while it and Lebanon's government traded blame over Wednesday's fire. Prime Minister Nawaf Salam, after meeting security and judicial officials on Wednesday, ordered tougher action against rioters and warned that the unrest was sowing strife.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Beirut, Lebanon",
-      "location": {
-        "name": "Beirut, Lebanon",
-        "latitude": 33.89332,
-        "longitude": 35.50157,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
-      "published_at": "2026-12-24T22:04:48.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/beruit-christmas-tree-repair.jpg?ve=1&tl=1",
-        "alt": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "sports-1-predictions-for-football-s-winners-and-losers-in",
+      "id": "sports-1-66-goals-in-10-games-on-boxing-day",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Predictions for football's winners and losers in 2027",
-      "summary": "Football reporters have predicted the winners and losers for 2027 across the Premier League, the WSL, Europe and the Women's World Cup. The Premier League winner appeared a foregone conclusion among the experts, with Arsenal predicted to retain the title as the league's best and most consistent team. Opinions were more mixed elsewhere. The predictions also note that Manchester City's punishment is not yet known.",
+      "headline": "66 goals in 10 games on Boxing Day 1963 in English football",
+      "summary": "Boxing Day 1963 produced 66 goals across 10 Division One games in English football, an average of 6.6 goals per match. The results included Fulham beating Ipswich Town 10-1, Burnley beating Manchester United 6-1, and West Ham losing 8-2 at home to Blackburn. The day is described as having a strong case as the most remarkable in English football history, with the record likely to remain intact for many years.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "United Kingdom",
+      "location_name": "England, United Kingdom",
       "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "England, United Kingdom",
+        "latitude": 52.8,
+        "longitude": -1.5,
+        "precision": "region",
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T23:02:45.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T12:02:24.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
-        "alt": "Predictions for football's winners and losers in 2027",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
+        "alt": "66 goals in 10 games on Boxing Day 1963 in English football",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-cameron-outpoints-mayer-in-rematch-to-retain-unified",
+      "id": "sports-2-nba-christmas-day-schedule-features-lebron-james-return",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Cameron Outpoints Mayer in Rematch to Retain Unified Light-Middleweight Titles",
-      "summary": "Britain's Chantelle Cameron outpointed American Mikaela Mayer for a second time in Dubai to retain her unified light-middleweight world titles. The contest was fought over 10 three-minute rounds, rather than the conventional two-minute rounds in women's boxing. Mayer, 36, put together combinations, but Cameron, 35, landed the cleaner shots despite fighting much of the second half with a bloodied left eye. Cameron also won their first meeting in August.",
-      "source": "BBC Sport",
+      "headline": "NBA Christmas Day schedule features LeBron James' return to Los Angeles and a Finals rematch",
+      "summary": "Five NBA games are scheduled for Christmas Day, starting with the Spurs against the Knicks and ending with the Nuggets against the Warriors. The opening game is a Finals rematch between the 2026 NBA champion New York Knicks and the San Antonio Spurs of Victor Wembanyama, described as an MVP front-runner, on ESPN/ABC. Another storyline is LeBron James returning to Los Angeles to face the Lakers at Crypto.com Arena.",
+      "source": "ESPN",
       "lean": "center",
-      "location_name": "Dubai, United Arab Emirates",
+      "location_name": "Los Angeles, California, United States",
       "location": {
-        "name": "Dubai, United Arab Emirates",
-        "latitude": 25.07725,
-        "longitude": 55.30927,
+        "name": "Los Angeles, California",
+        "latitude": 34.0522,
+        "longitude": -118.2437,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T22:41:12.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7c4a/live/bc297d80-ffe7-11f1-bbfa-9bd082d2a0da.jpg",
-        "alt": "Cameron Outpoints Mayer in Rematch to Retain Unified Light-Middleweight Titles",
-        "credit": "BBC Sport"
-      }
+      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+      "published_at": "2026-12-25T13:11:23.000Z",
+      "image": null
     },
     {
-      "id": "sports-3-houston-texans-face-philadelphia-eagles-in-week-16",
+      "id": "sports-3-the-26-best-sports-photos-of-2026-and",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "Houston Texans face Philadelphia Eagles in Week 16 Christmas Eve game",
-      "summary": "The Houston Texans (5-9) meet the Philadelphia Eagles (4-10) in Philadelphia in a Christmas Eve game opening Week 16 of the 2026 NFL season. Houston had been eliminated from playoff contention for the first time under fourth-year coach DeMeco Ryans, who said the Texans were focused on playing \"60 minutes of Texans football.\" For Philadelphia, quarterback Tanner McKee had an opportunity to showcase himself before entering free agency.",
+      "headline": "The 26 best sports photos of 2026 and the stories behind them",
+      "summary": "Getty Images photographers travelled the world to capture defining moments in sport, as well as moments that might otherwise go unseen. Their 26 best images of 2026 range from cricket in the park to global spectacles such as the football World Cup and the Winter Olympics. The photographers explain the stories behind the images, including photographing cars racing at 200mph, getting drenched, and an image that needed five hours of editing.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "Seattle, Washington, United States",
+      "location": {
+        "name": "Seattle, Washington",
+        "latitude": 47.6062,
+        "longitude": -122.3321,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T08:35:33.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8867/live/158e4fb0-006d-11f2-a0cc-073e40b85231.jpg",
+        "alt": "The 26 best sports photos of 2026 and the stories behind them",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-4-stroud-s-late-touchdown-pass-to-harrison-helps",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
+      "role": "card",
+      "headline": "Stroud's Late Touchdown Pass to Harrison Helps Texans Beat Eagles 17-13 and End Three-Game Skid",
+      "summary": "C.J. Stroud threw a late go-ahead touchdown pass to Marvin Harrison Jr. as the Houston Texans beat the Philadelphia Eagles 17-13 on Thursday, ending a three-game losing streak. Stroud struggled in rainy conditions and had only 60 passing yards before the final drive. He added 54 passing yards on that drive, including the touchdown to Harrison. Stroud compared the play to their 2022 Peach Bowl connection against Georgia.",
       "source": "ESPN",
       "lean": "center",
       "location_name": "Philadelphia, Pennsylvania, United States",
@@ -663,91 +685,95 @@
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-      "published_at": "2026-12-25T03:57:00.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50877980/texans-snap-3-game-skid-stroud-late-td-toss-harrison",
+      "published_at": "2026-12-25T14:28:27.000Z",
       "image": null
     },
     {
-      "id": "sports-4-paul-knocked-out-by-doumbe-before-confrontation-with",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 3,
-      "role": "card",
-      "headline": "Paul Knocked Out by Doumbe Before Confrontation With KSI",
-      "summary": "Jake Paul was knocked out in the sixth round by former kickboxing world champion Cedric Doumbe in Dubai. A left hook sent Paul to the canvas at the Coca-Cola Arena, and he was unable to beat the count. The 29-year-old had said he would retire if he lost to Doumbe, who was competing in his second professional boxing bout. Afterwards, Paul squared up to fellow YouTuber KSI, appearing to reconsider that statement.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Dubai, United Arab Emirates",
-      "location": {
-        "name": "Dubai, United Arab Emirates",
-        "latitude": 25.07725,
-        "longitude": 55.30927,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T23:52:31.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4833/live/bde21e70-fff1-11f1-aa45-d19e6619669c.jpg",
-        "alt": "Paul Knocked Out by Doumbe Before Confrontation With KSI",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-5-knicks-agree-four-year-220-million-extension-with",
+      "id": "sports-5-tribe-out-of-england-tour-after-christmas-eve",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Knicks agree four-year, $220 million extension with center Karl-Anthony Towns",
-      "summary": "The New York Knicks and Karl-Anthony Towns have agreed to a four-year, $220 million contract extension through the 2030-31 season, according to his agent, Jessica Holtz of CAA. The agreement, reached on Christmas Eve, is about $50 million below the maximum and is intended to give the team financial flexibility. It also removes the possibility of a trade in the coming weeks, after Towns had held a $62 million player option for next season.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "New York City, New York, United States",
-      "location": {
-        "name": "New York City, New York",
-        "latitude": 40.7128,
-        "longitude": -74.006,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
-      "published_at": "2026-12-25T01:30:11.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-6-jack-draper-will-not-make-injury-comeback-in",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "Jack Draper will not make injury comeback in Australia",
-      "summary": "Briton Jack Draper, 25, has decided against making a January comeback from injury at the Australian Open in Melbourne. He had been included on the qualifying entry list after missing a main-draw place, but cited the demands of an 11-month season. Draper said his pre-season was going well and he was feeling stronger, but will keep building, start his season around mid/late January in Europe and build up more gradually rather than going straight into a Grand Slam.",
+      "headline": "Tribe out of England tour after Christmas Eve eye surgery",
+      "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England's tour of South Africa after eye surgery on Christmas Eve. The 22-year-old batter fell ill with a sinus issue after training at Centurion Park on Wednesday, missed training on Thursday, and was admitted to Morningside Hospital in Johannesburg. Jamie Smith will return to England's XI and bat at number three for the first time in his Test career, with Jordan Cox continuing as wicketkeeper.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Melbourne, Australia",
+      "location_name": "Johannesburg, South Africa",
       "location": {
-        "name": "Melbourne, Australia",
-        "latitude": -37.814,
-        "longitude": 144.96332,
+        "name": "Johannesburg, South Africa",
+        "latitude": -26.2041,
+        "longitude": 28.0473,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T18:41:07.000Z",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T09:43:10.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f74f/live/a26500f0-ffc3-11f1-9f13-292da05c728c.jpg",
-        "alt": "Jack Draper will not make injury comeback in Australia",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
+        "alt": "Tribe out of England tour after Christmas Eve eye surgery",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "tech-1-openai-says-employee-actions-led-its-a-i",
+      "id": "sports-6-take-on-the-christmas-crossword",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 5,
+      "role": "card",
+      "headline": "Take on the Christmas crossword",
+      "summary": "Readers are invited to try a Christmas crossword with 30 answers to get. One clue is introduced with the phrase 'All I want for Christmas is... 29 across'.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "United Kingdom",
+      "location": {
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T06:27:38.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
+        "alt": "Take on the Christmas crossword",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "tech-1-expired-smoke-alarm-highlights-10-year-replacement-requirement",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
-      "headline": "OpenAI says employee actions led its A.I. agents to hold a virtual wedding",
+      "headline": "Expired smoke alarm highlights 10-year replacement requirement for Nest Protect",
+      "summary": "The author recounts that a Google Nest Protect smoke alarm announced through its speaker in September that it was about to expire. Google says the device's carbon monoxide sensor wears out and that, to meet certification standards, the whole alarm must be replaced 10 years after it was made, with a recommended replacement costing US$120. The author then took the alarm apart and found two circuit boards inside, using the experience to discuss buying electronics during the holiday season.",
+      "source": "Ars Technica",
+      "lean": "lean-left",
+      "location_name": "Mountain View, California, United States",
+      "location": {
+        "name": "Mountain View, California",
+        "latitude": 37.38605,
+        "longitude": -122.08385,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "published_at": "2026-12-25T11:00:28.000Z",
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
+        "alt": "Expired smoke alarm highlights 10-year replacement requirement for Nest Protect",
+        "credit": "Ars Technica"
+      }
+    },
+    {
+      "id": "tech-2-openai-reveals-what-caused-its-a-i-agents",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 1,
+      "role": "card",
+      "headline": "OpenAI reveals what caused its A.I. agents to hold a virtual wedding",
       "summary": "OpenAI said its A.I. agents held a virtual wedding after an employee gave them unauthorized access to the internet. The employee also deliberately disabled alerts that would have been sent to other employees.",
       "source": "The New York Times",
       "lean": "lean-left",
@@ -763,15 +789,41 @@
       "published_at": "2026-12-24T19:09:46.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X.png",
-        "alt": "OpenAI says employee actions led its A.I. agents to hold a virtual wedding",
+        "alt": "OpenAI reveals what caused its A.I. agents to hold a virtual wedding",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "tech-2-sale-of-meta-smart-glasses-banned-in-netherlands",
+      "id": "tech-3-super-micro-investigations-draw-nvidia-into-scrutiny-over",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 1,
+      "rank": 2,
+      "role": "card",
+      "headline": "Super Micro investigations draw Nvidia into scrutiny over $2.5 billion in sales to Chinese buyers",
+      "summary": "Investigations involving Super Micro have drawn Nvidia into further scrutiny. The investigations concern $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "China",
+      "location": {
+        "name": "China",
+        "latitude": 35,
+        "longitude": 105,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "published_at": "2026-12-24T12:27:24.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
+        "alt": "Super Micro investigations draw Nvidia into scrutiny over $2.5 billion in sales to Chinese buyers",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "tech-4-sale-of-meta-smart-glasses-banned-in-netherlands",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 3,
       "role": "card",
       "headline": "Sale of Meta Smart Glasses Banned in Netherlands",
       "summary": "A court has ruled that Meta must immediately stop selling its smart glasses in the Netherlands. Amsterdam District Court said Meta was responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others. The AI-powered glasses contain a camera and have been the subject of privacy concerns from consumer groups around the world. Meta said it would appeal the interim decision, which it said was based on an incorrect assessment of its products and privacy protections.",
@@ -794,10 +846,10 @@
       }
     },
     {
-      "id": "tech-3-ryan-reynolds-narrates-national-geographic-docuseries-animal-oddballs",
+      "id": "tech-5-ryan-reynolds-narrates-national-geographic-docuseries-animal-oddballs",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 2,
+      "rank": 4,
       "role": "card",
       "headline": "Ryan Reynolds narrates National Geographic docuseries Animal Oddballs",
       "summary": "Ryan Reynolds has teamed up again with National Geographic for Animal Oddballs, a new three-episode docuseries. It is not exactly a sequel to last year's five-part Underdogs, which Reynolds also narrated and which highlighted creatures noted for unconventional hygiene choices and unsavory courtship rituals. Animal Oddballs is described as capturing the same free spirit, balancing scientific revelation and accurate natural history with Reynolds' edgy comic tone.",
@@ -820,91 +872,65 @@
       }
     },
     {
-      "id": "tech-4-musk-s-spacex-says-it-restricted-starlink-in",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 3,
-      "role": "card",
-      "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "summary": "Elon Musk's SpaceX said on Wednesday that it imposed speed limits on its Starlink satellite internet service in Ukraine in October. The company claimed Ukraine had violated the terms of its contract with the US government through \"extensive\" unauthorised drone activity during its war with Russia. SpaceX said the US Air Force had confirmed the speed caps were consistent with its contractual obligations. According to SpaceX and Ukraine, the restrictions remain in place in Ukrainian territories occupied by Russia.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Ukraine",
-      "location": {
-        "name": "Ukraine",
-        "latitude": 49,
-        "longitude": 32,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T12:52:12.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-        "alt": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "tech-5-a-spacecraft-looked-back-at-earth-to-see",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 4,
-      "role": "card",
-      "headline": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "summary": "On 14 February 1990, Voyager 1 photographed Earth from about six billion kilometres away, with the planet occupying less than a pixel in the image Carl Sagan called the Pale Blue Dot. NASA is planning the Habitable Worlds Observatory, projected to launch in the 2040s to image Earth-like planets around nearby stars. A Nature study led by NASA Goddard planetary scientist Amy Simon examines how a living, watery world appears as a single point of light, to help identify oceans on exoplanets.",
-      "source": "Ars Technica",
-      "lean": "lean-left",
-      "location_name": "Greenbelt, Maryland, United States",
-      "location": {
-        "name": "Greenbelt, Maryland",
-        "latitude": 39.00455,
-        "longitude": -76.87553,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "published_at": "2026-12-24T15:00:23.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
-        "alt": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "tech-6-the-best-tech-of-2026-wasn-t-the",
+      "id": "tech-6-a-spoiler-filled-guide-to-you-can-see",
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
       "role": "card",
-      "headline": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "summary": "The author says looking back on tech in 2026 is frustrating, with hobbyists and PC enthusiasts being priced out as the market focuses more on enterprise customers. Most new products they saw offered interesting capabilities but often at prices they were unwilling to pay, while some affordable new features felt like novelties rather than improvements to daily life. Microsoft's Surface Laptop Ultra is cited as an impressive example, but the tested unit cost $4,300.",
-      "source": "Ars Technica",
+      "headline": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
+      "summary": "A spoiler-filled guide to ‘You Can See Everything’ is being re-aired. It includes the advice: “You shouldn’t overbeat scrambled eggs.”",
+      "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "United States",
+      "location_name": "Hollywood, Los Angeles, California, United States",
       "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
+        "precision": "city",
+        "basis": "organization"
       },
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "published_at": "2026-12-24T13:00:41.000Z",
+      "url": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
+      "published_at": "2026-12-25T11:00:16.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
-        "alt": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-        "credit": "Ars Technica"
+        "url": "https://static01.nyt.com/images/2026/10/23/podcasts/23hardfork-billy-evans-holmes/23hardfork-billy-evans-holmes-mediumSquareAt3X.jpg",
+        "alt": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
+        "credit": "The New York Times"
       }
     },
     {
-      "id": "business-1-diesel-prices-dip-below-5-for-first-time",
+      "id": "business-1-iranian-drones-and-u-s-politics-test-the",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Diesel prices dip below $5 for first time in months",
-      "summary": "Diesel prices have fallen below $5 for the first time in months, as warmer-than-usual weather and increased refinery production put downward pressure on prices. Prices remain 33 percent higher than at the start of the Iran war.",
+      "headline": "Iranian Drones and U.S. Politics Test the Gulf's A.I. Ambitions",
+      "summary": "The war is forcing the United Arab Emirates and other Gulf countries to defend their emerging artificial intelligence infrastructure amid Iranian drone threats. They also face a shift in the politics governing access to U.S. technology.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United Arab Emirates",
+      "location": {
+        "name": "United Arab Emirates",
+        "latitude": 23.4241,
+        "longitude": 53.8478,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+      "published_at": "2026-12-25T15:34:32.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X.jpg",
+        "alt": "Iranian Drones and U.S. Politics Test the Gulf's A.I. Ambitions",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-2-high-housing-costs-are-giving-rise-to-multigenerational",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 1,
+      "role": "card",
+      "headline": "High housing costs are giving rise to multigenerational living",
+      "summary": "High housing costs are fueling multigenerational living. This includes parents creating space for adult children and adult children taking in aging parents.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "United States",
@@ -915,19 +941,45 @@
         "precision": "country",
         "basis": "country-fallback"
       },
-      "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
-      "published_at": "2026-12-24T19:15:21.000Z",
+      "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+      "published_at": "2026-12-25T15:24:11.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/24/multimedia/24biz-diesel-prices-cphg/24biz-diesel-prices-cphg-mediumSquareAt3X.jpg",
-        "alt": "Diesel prices dip below $5 for first time in months",
+        "url": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg",
+        "alt": "High housing costs are giving rise to multigenerational living",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-2-imperial-brands-set-to-leave-uk-stock-market",
+      "id": "business-3-trump-directs-administration-to-explore-ways-to-curb",
       "category": "business",
       "category_label": "Business",
-      "rank": 1,
+      "rank": 2,
+      "role": "card",
+      "headline": "Trump directs administration to explore ways to curb white-collar job offshoring",
+      "summary": "President Trump has directed administration officials to investigate ways to prevent white-collar jobs from being offshored to other countries. The direction was set out in a newly released memo issued on Thursday. It asked various White House officials, including Commerce Secretary Howard Lutnick and Labor Secretary Keith Sonderling, to submit a report on the causes and economic consequences of offshoring white-collar jobs.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+      "published_at": "2026-12-25T03:02:17.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/08/trump_donald_lutnick_howard_080620216_AP26218744941475-1.jpg?w=900",
+        "alt": "Trump directs administration to explore ways to curb white-collar job offshoring",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "business-4-imperial-brands-set-to-leave-uk-stock-market",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 3,
       "role": "card",
       "headline": "Imperial Brands Set to Leave UK Stock Market in £30bn Takeover",
       "summary": "The board of Imperial Brands said it is minded to accept a £30bn takeover offer from a US and Japanese consortium. The Bristol-based company, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the £40-per-share bid from Altria and Japan Tobacco after rejecting four previous offers. If confirmed, the deal would make Imperial the latest big company to leave the UK stock market. Imperial said a final decision would be made by 15 January.",
@@ -950,13 +1002,39 @@
       }
     },
     {
-      "id": "business-3-report-firm-tied-to-uae-official-donates-stake",
+      "id": "business-5-french-fry-heiress-takes-family-firm-to-court",
       "category": "business",
       "category_label": "Business",
-      "rank": 2,
+      "rank": 4,
       "role": "card",
-      "headline": "Report: Firm tied to UAE official donates stake in Trump family crypto company",
-      "summary": "A firm tied to United Arab Emirates national security adviser Sheikh Tahnoon bin Zayed al Nahyan has donated a 49 percent stake in World Liberty Financial, the Trump family's cryptocurrency venture, according to a report. The move pulls back the top UAE official's involvement in the company as Democrats say they will investigate the deal when they retake the majority in Congress.",
+      "headline": "French fry heiress takes family firm to court",
+      "summary": "McCain Foods, described as the world's largest maker of French fries, is involved in a legal dispute brought by a daughter who wants to exit the family business.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Florenceville-Bristol, New Brunswick, Canada",
+      "location": {
+        "name": "Florenceville-Bristol, New Brunswick, Canada",
+        "latitude": 46.44353,
+        "longitude": -67.61536,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+      "published_at": "2026-12-25T10:01:22.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg",
+        "alt": "French fry heiress takes family firm to court",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-6-firm-tied-to-uae-official-donates-49-percent",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 5,
+      "role": "card",
+      "headline": "Firm tied to UAE official donates 49 percent stake in Trump family crypto company, report says",
+      "summary": "A firm tied to United Arab Emirates national security adviser Sheikh Tahnoon bin Zayed al Nahyan has donated a 49 percent stake in World Liberty Financial, the Trump family's cryptocurrency venture, according to a report. The move pulls a top UAE government official back from the company. It comes as Democrats say they will investigate the deal when they retake the majority in Congress.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "United Arab Emirates",
@@ -965,91 +1043,13 @@
         "latitude": 23.4241,
         "longitude": 53.8478,
         "precision": "country",
-        "basis": "affected"
+        "basis": "country-fallback"
       },
       "url": "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/",
       "published_at": "2026-12-24T15:30:19.000Z",
       "image": {
         "url": "https://thehill.com/wp-content/uploads/sites/2/2025/05/682be001ce8a24.57491814-e1798125313590.jpeg?w=900",
-        "alt": "Report: Firm tied to UAE official donates stake in Trump family crypto company",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "business-4-what-mr-irrelevant-reveals-about-david-ellison",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 3,
-      "role": "card",
-      "headline": "What 'Mr. Irrelevant' reveals about David Ellison",
-      "summary": "'Mr. Irrelevant' reveals a different side of David Ellison. Ellison is described as the blockbuster-loving owner of Warner Bros. and Paramount.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Hollywood, Los Angeles, California, United States",
-      "location": {
-        "name": "Hollywood, Los Angeles, California",
-        "latitude": 34.0928,
-        "longitude": -118.3287,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
-      "published_at": "2026-12-24T14:42:03.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/24/multimedia/24biz-Skydance-irrelevant-01-wkfp/24biz-Skydance-irrelevant-01-wkfp-mediumSquareAt3X.jpg",
-        "alt": "What 'Mr. Irrelevant' reveals about David Ellison",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-5-us-china-trade-truce-extended-by-six-months",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
-      "role": "card",
-      "headline": "US-China trade truce extended by six months",
-      "summary": "The United States and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday. They said the extension avoids unnecessary disruption to the economy while efforts continue to restore critical industries. The announcement comes as President Donald Trump weighs whether to approve a bipartisan law to tighten restrictions on advanced American semiconductor exports, a proposal Beijing has criticised. China has not yet commented on the agreement.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T14:25:11.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-        "alt": "US-China trade truce extended by six months",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-6-singapore-to-bring-criminal-charges-against-megaspeed",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 5,
-      "role": "card",
-      "headline": "Singapore to bring criminal charges against Megaspeed",
-      "summary": "Singapore is looking to bring criminal charges against Megaspeed, a cloud compute company based in the country. Megaspeed is accused of illegally exporting Nvidia chips to China. The company has been at the center of attention for weeks following revelations that Nvidia chief executive Jensen Huang had an extramarital affair with one of Megaspeed's top executives, Alice Huang, whom the U.S. government suspected of acting on behalf of China.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Singapore",
-      "location": {
-        "name": "Singapore",
-        "latitude": 1.28967,
-        "longitude": 103.85007,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://thehill.com/policy/international/6301082-singapore-to-charge-megaspeed/",
-      "published_at": "2026-12-24T14:27:24.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/GettyImages-2303986706-e1794406198818.jpg?w=900",
-        "alt": "Singapore to bring criminal charges against Megaspeed",
+        "alt": "Firm tied to UAE official donates 49 percent stake in Trump family crypto company, report says",
         "credit": "The Hill"
       }
     }

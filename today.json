@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-26T04:03:03.513Z",
-  "edition_date": "2026-12-25",
+  "generated_at": "2026-12-26T16:02:06.717Z",
+  "edition_date": "2026-12-26",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-26T04:02:52.307Z",
+  "edition_as_of": "2026-12-26T16:01:23.273Z",
   "story_count": 36,
-  "lead_story_id": "top-1-russia-launches-missile-attack-on-kyiv-after-christmas",
+  "lead_story_id": "top-1-g-o-p-arrives-at-an-economic-crossroads",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-greene-says-trump-endorsement-is-last-republican-candidates",
-        "top-3-china-uses-spies-front-companies-and-smugglers-in",
-        "top-4-bills-quarterback-josh-allen-endorses-joe-brady-for",
-        "top-5-faith-leaders-warn-ai-personhood-would-harm-society",
-        "top-6-new-u-s-chip-export-controls-could-extend"
+        "top-2-police-investigating-double-murderer-simon-levy-over-new",
+        "top-3-author-argues-democratic-tax-plans-would-burden-free",
+        "top-4-he-missed-three-crucial-extra-points-then-became",
+        "top-5-stories-behind-12-favorite-global-south-photos-from",
+        "top-6-lawmakers-used-tactic-to-force-votes-the-g"
       ]
     },
     {
@@ -68,11 +68,11 @@
       "story_count": 6,
       "story_ids": [
         "us-1-us-storms-leave-over-200-000-without-power",
-        "us-2-trump-spends-christmas-working-vacation-at-mar-a",
-        "us-3-doj-says-rep-robert-garcia-viewed-epstein-records",
-        "us-4-us-gas-prices-hit-a-record-high-for",
-        "us-5-clayton-federal-government-will-step-in-on-crime",
-        "us-6-joe-concha-praises-trump-accounts-as-entrepreneur-pledges"
+        "us-2-people-share-dna-for-genealogy-the-f-b",
+        "us-3-u-n-ambassador-mike-waltz-says-cuban-regime",
+        "us-4-gavin-newsom-press-office-posts-video-editing-him",
+        "us-5-kilauea-eruption-continues-two-years-after-it-began",
+        "us-6-iraq-deploys-security-forces-after-iran-backed-militia"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-scotland-s-proposed-school-guidance-could-push-christmas",
-        "world-2-china-warns-of-major-economic-disruption-over-us",
-        "world-3-cuba-braces-for-possible-u-s-military-strike",
-        "world-4-putin-orders-conscription-of-286-000-citizens-in",
-        "world-5-trinidad-and-tobago-downgrades-diplomatic-ties-with-cuba",
-        "world-6-pope-leo-prays-for-children-in-ukraine-gaza"
+        "world-1-russia-launches-missile-attack-on-kyiv-after-christmas",
+        "world-2-cost-of-living-security-and-power-cuts-among",
+        "world-3-us-navy-warship-spotted-off-cuba-on-christmas",
+        "world-4-finland-accuses-russia-of-new-airspace-violation-days",
+        "world-5-russia-launches-deadly-ballistic-missile-attack-on-ukraine",
+        "world-6-boko-haram-attack-kills-56-chadian-soldiers-in"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-66-goals-in-10-games-on-boxing-day",
-        "sports-2-darnold-jsn-connect-for-29-yard-touchdown-to",
-        "sports-3-packers-franklin-says-he-did-not-try-to",
-        "sports-4-the-26-best-sports-photos-of-2026-and",
-        "sports-5-bills-moore-returns-from-injury-scare-to-catch",
-        "sports-6-tribe-out-of-england-tour-after-christmas-eve"
+        "sports-1-it-felt-like-the-backyard-lebron-and-bronny",
+        "sports-2-england-captain-root-returns-after-injury-scare",
+        "sports-3-guide-to-nfl-week-16-games-matchup-previews",
+        "sports-4-why-donnarumma-is-struggling-and-what-man-city",
+        "sports-5-week-16-nfl-predictions-upsets-sleepers-and-touchdown",
+        "sports-6-bears-seal-play-off-spot-as-bills-close"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-german-voice-actors-fear-being-replaced-by-ai",
-        "tech-2-expired-smoke-alarm-highlights-10-year-replacement-requirement",
-        "tech-3-openai-reveals-what-caused-its-a-i-agents",
-        "tech-4-super-micro-nvidia-s-oldest-ally-drawn-into",
-        "tech-5-ryan-reynolds-narrates-national-geographic-docuseries-animal-oddballs",
-        "tech-6-a-spoiler-filled-guide-to-you-can-see"
+        "tech-1-openai-explains-what-caused-its-a-i-agents",
+        "tech-2-super-micro-nvidia-s-oldest-ally-drawn-into",
+        "tech-3-german-voice-actors-fear-being-replaced-by-ai",
+        "tech-4-expired-smoke-alarm-highlights-10-year-replacement-requirement",
+        "tech-5-china-warns-of-major-economic-disruption-over-us",
+        "tech-6-ryan-reynolds-narrates-national-geographic-docuseries-animal-oddballs"
       ]
     },
     {
@@ -119,150 +119,24 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-iranian-drones-and-u-s-politics-test-the",
-        "business-2-diesel-below-5-a-gallon-for-first-time",
-        "business-3-high-housing-costs-are-giving-rise-to-multigenerational",
-        "business-4-holiday-spending-expected-to-cross-1-trillion-this",
-        "business-5-mccain-foods-heiress-takes-family-firm-to-court",
-        "business-6-imperial-brands-set-to-leave-uk-stock-market"
+        "business-1-boxing-day-sales-off-to-steady-start-early",
+        "business-2-trump-and-federal-reserve-set-for-confrontation-in",
+        "business-3-major-pickleball-franchiser-files-for-bankruptcy-as-clubs",
+        "business-4-a-father-a-son-and-the-stick-shift",
+        "business-5-keep-labels-on-and-sell-unwanted-christmas-presents",
+        "business-6-many-french-village-bars-have-closed-can-this"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-russia-launches-missile-attack-on-kyiv-after-christmas",
+      "id": "top-1-g-o-p-arrives-at-an-economic-crossroads",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "summary": "Russia launched a ballistic missile attack on Ukraine just over an hour after a two-day Christmas ceasefire expired on Friday night, Ukrainian authorities said. Kyiv Mayor Vitaly Klitschko reported explosions in the city and urged residents to shelter after sirens sounded after midnight on Saturday. The truce was the first of three brokered by the United States, and both sides accused the other of violations. Kyiv and its allies called for a \"full and continuous\" truce, but Moscow refused.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Kyiv, Ukraine",
-      "location": {
-        "name": "Kyiv, Ukraine",
-        "latitude": 50.4501,
-        "longitude": 30.5234,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T02:03:46.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-        "alt": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "top-2-greene-says-trump-endorsement-is-last-republican-candidates",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 1,
-      "role": "card",
-      "headline": "Greene says Trump endorsement is last Republican candidates would want in 2028",
-      "summary": "Former Rep. Marjorie Taylor Greene cautioned that the 2028 presidential election could be “completely treacherous” for Republicans. She said candidates must weigh whether to keep President Trump close or create distance from some of his policies described as unpopular. Speaking with conservative podcast host Owen Shroyer, Greene predicted Trump would be “toxic” to prospective Republican candidates in 2028.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
-      "published_at": "2026-12-26T01:50:22.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP25322523575600-e1795611350178.jpg?w=900",
-        "alt": "Greene says Trump endorsement is last Republican candidates would want in 2028",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "top-3-china-uses-spies-front-companies-and-smugglers-in",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "Report describes China's efforts to obtain Taiwan's advanced chips",
-      "summary": "A report describes methods attributed to China in efforts to obtain Taiwan's advanced chips, including front companies and intermediaries. It also describes recruitment of Taiwanese engineers and transfers of restricted technology.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Taiwan",
-      "location": {
-        "name": "Taiwan",
-        "latitude": 23.6978,
-        "longitude": 120.9605,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-      "published_at": "2026-12-25T05:01:20.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg",
-        "alt": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan's Chips",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-4-bills-quarterback-josh-allen-endorses-joe-brady-for",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "Bills quarterback Josh Allen endorses Joe Brady for NFL coach of the year after win over Broncos",
-      "summary": "Buffalo Bills quarterback Josh Allen said coach Joe Brady should be in the NFL coach of the year conversation after Friday's 24-20 comeback win over the Denver Broncos in Denver. Allen threw a game-winning 46-yard touchdown pass to D.J. Moore with 20 seconds remaining and finished with 291 yards and three touchdowns. The result followed Buffalo's playoff loss to Denver at the same venue last January, when Allen threw three touchdowns but also two interceptions and lost two fumbles.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Denver, Colorado, United States",
-      "location": {
-        "name": "Denver, Colorado",
-        "latitude": 39.7392,
-        "longitude": -104.9903,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/outkick-sports/bills-quarterback-josh-allen-reveals-nfl-coach-year-endorsement",
-      "published_at": "2026-12-26T03:10:07.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/joe-brady-josh-allen-buffalo-bills-fox-news_.jpg?ve=1&tl=1",
-        "alt": "Bills quarterback Josh Allen endorses Joe Brady for NFL coach of the year after win over Broncos",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-5-faith-leaders-warn-ai-personhood-would-harm-society",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "Faith leaders warn AI personhood would harm society",
-      "summary": "Dozens of faith leaders across religions and the political spectrum have opposed giving artificial intelligence legal personhood in an open letter this month. They said AI is not a living being and treating it as one would harm young people and society at large. The letter said AI should not be designed to imitate human personality or solicit human empathy. 'Human identity and human destiny are at stake,' they wrote.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-      "published_at": "2026-12-25T22:23:20.000Z",
-      "image": null
-    },
-    {
-      "id": "top-6-new-u-s-chip-export-controls-could-extend",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "New U.S. chip export controls could extend A.I. lead over China",
-      "summary": "New U.S. export controls and checks on unauthorized chip transfers should extend the United States' lead in artificial intelligence over China by nearly two months, according to experts and an analysis cited in the report.",
+      "headline": "Republicans debate economic direction as Vance promotes populist policies",
+      "summary": "Republicans who favor smaller government and have had less influence during the Trump era hope to regain influence before the 2028 presidential election. The effort comes as Vance promotes populist economic policies, leaving the party debating its direction.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -273,11 +147,137 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-      "published_at": "2026-12-25T20:18:50.000Z",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+      "published_at": "2026-12-26T14:58:09.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg",
-        "alt": "New U.S. chip export controls could extend A.I. lead over China",
+        "url": "https://static01.nyt.com/images/2026/12/26/multimedia/26pol-gop-econ-01-gwcq/26pol-gop-econ-01-gwcq-mediumSquareAt3X.jpg",
+        "alt": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "top-2-police-investigating-double-murderer-simon-levy-over-new",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 1,
+      "role": "card",
+      "headline": "Police investigating double murderer Simon Levy over new sexual assault reports",
+      "summary": "Two police forces are investigating reports that Simon Levy may have committed nine further offences, including five sexual assaults, on London's transport network. British Transport Police is investigating those assaults, an allegation of indecent exposure and another of outraging public decency, some more than 20 years ago. The Metropolitan Police is examining two incidents on London buses in 2008 and 2021. Levy, who murdered two women and raped a third while on bail, received a whole life jail term in August.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "London, United Kingdom",
+      "location": {
+        "name": "London, United Kingdom",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T13:35:20.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg",
+        "alt": "Police investigating double murderer Simon Levy over new sexual assault reports",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "top-3-author-argues-democratic-tax-plans-would-burden-free",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "Author argues Democratic tax plans would burden free speech",
+      "summary": "The author argues that some Democratic members of Congress are seeking to make free speech costly for many people in the United States. Citing Chief Justice John Marshall's warning in McCulloch v. Maryland that \"the power to tax involves the power to destroy,\" the author says Congress has used taxes to achieve indirectly what it cannot achieve directly, including a proposed 1,000 percent excise tax on semi-automatic weapons and high-capacity magazines. The author presents Democratic plans for taking control of Congress as the most recent example.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/",
+      "published_at": "2026-12-26T15:00:00.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25162573952519.jpg?w=900",
+        "alt": "Author argues Democratic tax plans would burden free speech",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-4-he-missed-three-crucial-extra-points-then-became",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "He missed three crucial extra points then became nation's best kicker — now he has advice for Braylon Staley",
+      "summary": "Braylon Staley's dropped pass against Iowa ended Tennessee's College Football Playoff run, but Alexis Serna knows exactly how that pain feels.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Iowa, United States",
+      "location": {
+        "name": "Iowa",
+        "latitude": 42.08,
+        "longitude": -93.5,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/outkick-sports/missed-three-crucial-extra-points-became-nations-best-kicker-now-advice-braylon-staley",
+      "published_at": "2026-12-26T15:50:38.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/alexis-serna-oregon-state-kicker.jpg?ve=1&tl=1",
+        "alt": "He missed three crucial extra points then became nation's best kicker — now he has advice for Braylon Staley",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "top-5-stories-behind-12-favorite-global-south-photos-from",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "Stories Behind 12 Favorite Global South Photos From 2026",
+      "summary": "The collection highlights 12 favorite photographs from 2026 coverage by a global health and development team, focusing on the stories behind the images. One example features portraits of fisherfolk at Kasimedu harbor in Chennai, in southern India, taken by photographer Viraj Nayar while he had spare time before a flight. Freelance reporter Kamala Thiagarajan later traveled to Chennai, found some of the harbor workers and interviewed them.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "Chennai, India",
+      "location": {
+        "name": "Chennai, India",
+        "latitude": 13.08784,
+        "longitude": 80.27847,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+      "published_at": "2026-12-26T15:10:21.000Z",
+      "image": null
+    },
+    {
+      "id": "top-6-lawmakers-used-tactic-to-force-votes-the-g",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "Lawmakers Used Tactic to Force Votes the G.O.P. Tried to Avoid",
+      "summary": "Some Republicans and Democrats used a tactic that had previously yielded little success to take control of the House floor a record number of times this Congress. The approach allowed them to force votes that the G.O.P. had tried to avoid.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+      "published_at": "2026-12-26T15:00:30.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/24/multimedia/00dc-petitions-zkbg/00dc-petitions-zkbg-mediumSquareAt3X.jpg",
+        "alt": "Lawmakers Used Tactic to Force Votes the G.O.P. Tried to Avoid",
         "credit": "The New York Times"
       }
     },
@@ -300,7 +300,7 @@
         "basis": "affected"
       },
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T21:15:05.000Z",
+      "published_at": "2026-12-26T15:12:08.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
         "alt": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
@@ -308,195 +308,39 @@
       }
     },
     {
-      "id": "us-2-trump-spends-christmas-working-vacation-at-mar-a",
+      "id": "us-2-people-share-dna-for-genealogy-the-f-b",
       "category": "us",
       "category_label": "US",
       "rank": 1,
       "role": "card",
-      "headline": "Trump spends Christmas working vacation at Mar-a-Lago in Florida",
-      "summary": "President Trump is spending a Christmas working vacation at Mar-a-Lago in Florida. During the stay, he has made public statements about recognition he says he is owed and indicated he plans to remain politically active over the next two years.",
+      "headline": "People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime.",
+      "summary": "The F.B.I. is using consumer genealogy databases, where people share DNA for genealogy, to solve murders. The cases include the killing of four Idaho college students, but privacy concerns remain unresolved.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "Mar-a-Lago, Florida, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Mar-a-Lago, Florida",
-        "latitude": 26.67701,
-        "longitude": -80.03893,
-        "precision": "venue",
-        "basis": "event"
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-      "published_at": "2026-12-26T01:21:41.000Z",
+      "url": "https://www.nytimes.com/2026/12/26/us/fbi-dna-idaho-kohberger.html",
+      "published_at": "2026-12-26T10:01:49.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
-        "alt": "Trump spends Christmas working vacation at Mar-a-Lago in Florida",
+        "url": "https://static01.nyt.com/images/2026/12/26/multimedia/26nat-fbi-dna-01-blch/26nat-fbi-dna-01-blch-mediumSquareAt3X.jpg",
+        "alt": "People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime.",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-3-doj-says-rep-robert-garcia-viewed-epstein-records",
+      "id": "us-3-u-n-ambassador-mike-waltz-says-cuban-regime",
       "category": "us",
       "category_label": "US",
       "rank": 2,
       "role": "card",
-      "headline": "DOJ says Rep. Robert Garcia viewed Epstein records twice in 11 months",
-      "summary": "The Department of Justice criticised Rep. Robert Garcia on Christmas Eve over his demand for more Jeffrey Epstein records, saying he visited its unredacted reading room only twice in 11 months. In a Dec. 24 letter, Associate Attorney General Stanley E. Woodward Jr. rejected Garcia's assertion that the administration is withholding documents in violation of federal law. Woodward said Garcia's latest visit was ten months ago and called his records push \"performative political theatre\". Garcia had said Oversight Democrats used every tool available to uncover the truth about Epstein's crimes.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
-      "published_at": "2026-12-26T02:42:18.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/robert-garcia_001.jpg?ve=1&tl=1",
-        "alt": "DOJ says Rep. Robert Garcia viewed Epstein records twice in 11 months",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-4-us-gas-prices-hit-a-record-high-for",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "US gas prices hit a record high for Christmas Day",
-      "summary": "The national average price for regular gas on Christmas Day was $3.35 per gallon, according to AAA. That was about 24 cents less than a month earlier, when gas cost $3.59 per gallon, providing some recent relief at the pumps. However, the price was 50 cents above last Christmas, when regular gas was $2.85 per gallon. The Christmas Day price was described as a record high for that day.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/",
-      "published_at": "2026-12-26T02:41:12.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/image-collage-gl52wbfo9-1798252364871-e1798252417361.jpg?1798234426&w=1023",
-        "alt": "US gas prices hit a record high for Christmas Day",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-5-clayton-federal-government-will-step-in-on-crime",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Clayton: Federal government will step in on crime if New York City cannot deliver safety",
-      "summary": "Director of National Intelligence Jay Clayton said Friday that the federal government would step in to address crime in New York City if the city does not bring it under control. His comments followed the fatal beating of a man in a subway station, which drew national attention. Clayton said the city has to be safe if the United States is to project peace around the world.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "New York City, New York, United States",
-      "location": {
-        "name": "New York City, New York",
-        "latitude": 40.7128,
-        "longitude": -74.006,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
-      "published_at": "2026-12-26T00:42:49.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/6b03309c0206d3.98680100-e1798244710391.jpeg?w=900",
-        "alt": "Clayton: Federal government will step in on crime if New York City cannot deliver safety",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "us-6-joe-concha-praises-trump-accounts-as-entrepreneur-pledges",
-      "category": "us",
-      "category_label": "US",
-      "rank": 5,
-      "role": "card",
-      "headline": "Joe Concha praises Trump accounts as entrepreneur pledges $1 million match",
-      "summary": "Columnist Joe Concha praised Trump accounts on Fox & Friends First on Friday, saying, \"The most lasting legacy of President Trump will be Trump accounts.\" Entrepreneur Brad Gerstner posted on X on Thursday pledging $1 million in matching contributions to the accounts. Gerstner said his family would match a first $50 deposit for the first 20,000 children. The pledge was tied to Christmas deposits made on behalf of children.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4844760/joe-concha-touts-trump-accounts-entrepreneur-pledges-match/",
-      "published_at": "2026-12-26T02:18:36.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26187555661492.jpg?w=1024",
-        "alt": "Joe Concha praises Trump accounts as entrepreneur pledges $1 million match",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "world-1-scotland-s-proposed-school-guidance-could-push-christmas",
-      "category": "world",
-      "category_label": "International",
-      "rank": 0,
-      "role": "card",
-      "headline": "Scotland's proposed school guidance on religious observance draws concern from Christian group",
-      "summary": "Christian Concern has warned that carols including “Silent Night” and “O Come All Ye Faithful” could disappear from Scottish school assemblies under proposed government guidance. The consultation, running through Jan. 19, covers draft statutory guidance on religious observance in non-denominational state schools. Critics say it restricts Christian worship and communal singing, while officials say it does not ban carols and respects Scotland’s Christian traditions. More than 2,000 schools would be required to exclude worship from religious observance.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Scotland, United Kingdom",
-      "location": {
-        "name": "Scotland, United Kingdom",
-        "latitude": 56.8,
-        "longitude": -4.2,
-        "precision": "region",
-        "basis": "affected"
-      },
-      "url": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
-      "published_at": "2026-12-26T01:43:40.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/scotland-christmas-carols-school-assemblies.jpg?ve=1&tl=1",
-        "alt": "Scotland's Proposed School Guidance Could Push Christmas Carols Out of Assemblies, Christian Group Warns",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "world-2-china-warns-of-major-economic-disruption-over-us",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
-      "role": "card",
-      "headline": "China Warns of Major Economic Disruption Over US Chip Law",
-      "summary": "China has warned that new US controls on chip exports would cause major disruption to international supply chains if they become law, saying the legislation interferes with other countries' sovereignty. President Trump said he would sign the measure after Congress passed it earlier in the week, while acknowledging it would likely cause a large-scale trade war. The controls would tighten export licensing, require tracking chip locations and increase controls on chipmaking equipment. The most advanced technology is described as crucial to the AI race.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Beijing, China",
-      "location": {
-        "name": "Beijing, China",
-        "latitude": 39.9042,
-        "longitude": 116.4074,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T14:01:20.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-        "alt": "China Warns of Major Economic Disruption Over US Chip Law",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-3-cuba-braces-for-possible-u-s-military-strike",
-      "category": "world",
-      "category_label": "International",
-      "rank": 2,
-      "role": "card",
-      "headline": "Cuba braces for possible U.S. military strike with air-raid drills and school exercises",
-      "summary": "Cuba is conducting air-raid drills, sheltering schoolchildren and deploying troops nationwide in preparation for a potential U.S. strike, as Washington weighs possible military intervention. Last Friday, it held military and civil defense exercises under its \"Year of Preparation for Defense\", with soldiers and civilians practicing responses to a foreign invasion, according to CiberCuba. More than 1,000 territorial defense exercises have reportedly been held across the country this year, typically on Fridays. In Guantánamo, elementary schoolchildren were seen crouching under desks during duck-and-cover exercises, according to local media.",
+      "headline": "U.N. Ambassador Mike Waltz says Cuba's government is losing support",
+      "summary": "U.S. Ambassador to the United Nations Mike Waltz said Saturday that Cuba's government is \"shaky,\" \"losing its footing\" and more diplomatically isolated than ever, in his assessment. Waltz said in a video message that messaging sustaining it for nearly seven decades is weakening. His remarks came after a U.S. Navy warship was spotted off Cuba's coast on Christmas Eve, amid speculation that the Trump administration may soon launch a military operation against the island.",
       "source": "Fox News",
       "lean": "right",
       "location_name": "Cuba",
@@ -505,243 +349,455 @@
         "latitude": 22,
         "longitude": -79.5,
         "precision": "country",
-        "basis": "event"
+        "basis": "affected"
       },
-      "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
-      "published_at": "2026-12-26T01:09:36.000Z",
+      "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+      "published_at": "2026-12-26T15:25:28.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/cuba-power.png?ve=1&tl=1",
-        "alt": "Cuba braces for possible U.S. military strike with air-raid drills and school exercises",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/miguel-diaz-canel-bay-of-pigs-anniversary.jpg?ve=1&tl=1",
+        "alt": "U.N. Ambassador Mike Waltz Says Cuban Regime Is 'Shaky' and 'Losing Its Footing'",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-4-putin-orders-conscription-of-286-000-citizens-in",
-      "category": "world",
-      "category_label": "International",
+      "id": "us-4-gavin-newsom-press-office-posts-video-editing-him",
+      "category": "us",
+      "category_label": "US",
       "rank": 3,
       "role": "card",
-      "headline": "Putin orders conscription of 286,000 citizens in 2027, Russia's second-largest call-up in a decade",
-      "summary": "Russian President Vladimir Putin signed a decree on Friday ordering 286,000 citizens conscripted for military service in 2027, according to The Moscow Times. The total is 10%, or 25,000, higher than in 2026 and would be Russia's second-largest call-up in a decade, after 295,000 in 2025. The decree directs authorities, regional executive bodies and draft commissions to meet targets under the year-round system introduced in 2026. It came on Christmas Day as a U.S.-brokered holiday truce in Ukraine showed signs of fraying.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Moscow, Russia",
+      "headline": "Gavin Newsom press office posts video editing him into Home Alone 2 scene",
+      "summary": "California Gov. Gavin Newsom's press office posted a video on X on Friday that edited Newsom into President Donald Trump's scene from the 1992 film Home Alone 2: Lost in New York. The original scene shows Kevin McCallister asking Trump, who played a hotel guest at New York City's Plaza Hotel, where the lobby is. The post raised questions about whether it complied with California law, including the state's AI laws.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Sacramento, California, United States",
       "location": {
-        "name": "Moscow, Russia",
-        "latitude": 55.7558,
-        "longitude": 37.6173,
+        "name": "Sacramento, California",
+        "latitude": 38.58157,
+        "longitude": -121.4944,
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
-      "published_at": "2026-12-25T23:22:46.000Z",
+      "url": "https://www.washingtonexaminer.com/policy/technology/4844858/gavin-newsom-edits-into-home-alone-2-depsite-ai-laws/",
+      "published_at": "2026-12-26T15:56:15.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/vladimir-putin-valery-gerasimov.jpg?ve=1&tl=1",
-        "alt": "Putin orders conscription of 286,000 citizens in 2027, Russia's second-largest call-up in a decade",
-        "credit": "Fox News"
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/gavin-newsom-rally.jpg?w=1024",
+        "alt": "Gavin Newsom press office posts video editing him into Home Alone 2 scene",
+        "credit": "Washington Examiner"
       }
     },
     {
-      "id": "world-5-trinidad-and-tobago-downgrades-diplomatic-ties-with-cuba",
-      "category": "world",
-      "category_label": "International",
+      "id": "us-5-kilauea-eruption-continues-two-years-after-it-began",
+      "category": "us",
+      "category_label": "US",
       "rank": 4,
       "role": "card",
-      "headline": "Trinidad and Tobago downgrades diplomatic ties with Cuba amid U.S. military tensions",
-      "summary": "Trinidad and Tobago is withdrawing its diplomatic personnel from Cuba and immediately downgrading more than 50 years of diplomatic ties with Havana. The Ministry of Foreign and CARICOM Affairs announced the decision on Thursday amid mounting tensions over the prospect of U.S. military intervention on the island. The ministry said the measure concerns only diplomatic relations, will be implemented in accordance with international law, and does not break consular relations. It also reaffirmed friendship with the Cuban people.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Port of Spain, Trinidad and Tobago",
+      "headline": "Kilauea Eruption Continues Two Years After It Began",
+      "summary": "The eruption of Kilauea began on Dec. 23, 2024, and has continued for two years. It is not threatening any communities. The volcano periodically shoots lava into the sky in a national park, attracting people who watch the lava.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Kilauea, Hawaii, United States",
       "location": {
-        "name": "Port of Spain, Trinidad and Tobago",
-        "latitude": 10.6596,
-        "longitude": -61.5086,
-        "precision": "city",
-        "basis": "institution"
+        "name": "Kilauea, Hawaii, United States",
+        "latitude": 19.4069,
+        "longitude": -155.2834,
+        "precision": "venue",
+        "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
-      "published_at": "2026-12-25T23:15:50.000Z",
+      "url": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
+      "published_at": "2026-12-26T10:01:45.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/TRINIDAD-TOBAGO-TRAVEL-ADVISORY-CRIME-TERRORISM-WHAT-TO-KNOW-4.jpeg?ve=1&tl=1",
-        "alt": "Trinidad and Tobago Downgrades Diplomatic Ties With Cuba as U.S. Military Tensions Mount",
-        "credit": "Fox News"
+        "url": "https://static01.nyt.com/images/2026/12/26/multimedia/26xp-volcano/26xp-volcano-mediumSquareAt3X.jpg",
+        "alt": "Kilauea Eruption Continues Two Years After It Began",
+        "credit": "The New York Times"
       }
     },
     {
-      "id": "world-6-pope-leo-prays-for-children-in-ukraine-gaza",
-      "category": "world",
-      "category_label": "International",
+      "id": "us-6-iraq-deploys-security-forces-after-iran-backed-militia",
+      "category": "us",
+      "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "summary": "Pope Leo XIV highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican. He said the message of Christ's birth was a \"wake-up call\" to \"act with humanity\" and spoke of the darkness of ongoing conflicts. He also mentioned youth violence, societies driven by the thirst for profit, and the experiences of lonely and homeless people. He said the age's technological advances and contradictions demanded an awakening of conscience.",
-      "source": "BBC News",
+      "headline": "Iraq deploys security forces after Iran-backed militia threatens US embassy in Baghdad",
+      "summary": "Iraq's interior ministry deployed security forces in large numbers across Baghdad on Saturday after the Iran-backed militia Kataib Hezbollah threatened the U.S. Embassy in the capital. Interior Minister Yasser al-Maliki directed the deployment after the heavily armed group warned residents to stay away from the area. The move was described as a heavy security response in Baghdad.",
+      "source": "The Hill",
       "lean": "center",
-      "location_name": "Vatican City",
+      "location_name": "Baghdad, Iraq",
       "location": {
-        "name": "Vatican City",
-        "latitude": 41.90268,
-        "longitude": 12.45414,
+        "name": "Baghdad, Iraq",
+        "latitude": 33.3152,
+        "longitude": 44.3661,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T16:09:00.000Z",
+      "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+      "published_at": "2026-12-26T14:58:04.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
-        "alt": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26352459227873-e1798296658862.jpg?w=900",
+        "alt": "Iraq deploys security forces after Iran-backed militia threatens US embassy in Baghdad",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "world-1-russia-launches-missile-attack-on-kyiv-after-christmas",
+      "category": "world",
+      "category_label": "International",
+      "rank": 0,
+      "role": "card",
+      "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "summary": "Russia launched a ballistic missile attack on Ukraine just over an hour after a two-day Christmas ceasefire expired on Friday night, Ukrainian authorities said. Kyiv Mayor Vitaly Klitschko reported explosions in the city and urged residents to shelter after sirens sounded after midnight on Saturday. The truce was the first of three brokered by the United States, and both sides accused the other of violations. Kyiv and its allies called for a \"full and continuous\" truce, but Moscow refused.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Kyiv, Ukraine",
+      "location": {
+        "name": "Kyiv, Ukraine",
+        "latitude": 50.4501,
+        "longitude": 30.5234,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T13:05:14.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+        "alt": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
         "credit": "BBC News"
       }
     },
     {
-      "id": "sports-1-66-goals-in-10-games-on-boxing-day",
+      "id": "world-2-cost-of-living-security-and-power-cuts-among",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
+      "role": "card",
+      "headline": "Cost of living, security and power cuts among voter concerns as Nigeria's Tinubu seeks re-election",
+      "summary": "Voters in Nigeria are expressing frustration over the cost of living, deteriorating security and power cuts under President Bola Tinubu’s administration as he seeks re-election. At a security checkpoint on the border of Rivers and Bayelsa states, police officer Sgt Sunday sought a free ride to a nearby market to charge rechargeable torches used by him and his colleagues on duty. Three days before Christmas, he was worried about providing for his family amid the cost-of-living crisis.",
+      "source": "The Guardian",
+      "lean": "left",
+      "location_name": "Nigeria",
+      "location": {
+        "name": "Nigeria",
+        "latitude": 9.082,
+        "longitude": 8.6753,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "published_at": "2026-12-26T12:00:22.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0de8dfa1dc8001fefe2613b7e11439fc",
+        "alt": "Cost of living, security and power cuts among voter concerns as Nigeria's Tinubu seeks re-election",
+        "credit": "The Guardian"
+      }
+    },
+    {
+      "id": "world-3-us-navy-warship-spotted-off-cuba-on-christmas",
+      "category": "world",
+      "category_label": "International",
+      "rank": 2,
+      "role": "card",
+      "headline": "US Navy warship spotted off Cuba on Christmas Eve",
+      "summary": "The USS Hershel \"Woody\" Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, prompting speculation about possible U.S. military action.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Cuba",
+      "location": {
+        "name": "Cuba",
+        "latitude": 21.5218,
+        "longitude": -77.7812,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+      "published_at": "2026-12-26T13:32:25.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/us-warship-cuba.jpg?ve=1&tl=1",
+        "alt": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-4-finland-accuses-russia-of-new-airspace-violation-days",
+      "category": "world",
+      "category_label": "International",
+      "rank": 3,
+      "role": "card",
+      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland has accused a Russian military plane of violating its airspace over the Gulf of Finland, near the southern city of Porvoo. Defence Minister Antti Hakkanen said Finland took the suspected territorial violation seriously and had immediately launched an investigation. The announcement came hours after Finland said an object shot down earlier in the week was most likely a Russian missile. That incident occurred on 23 December, when a suspected Kh-101 cruise missile entered Finnish airspace and F/A-18 Hornet fighters shot it down over open countryside.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Porvoo, Finland",
+      "location": {
+        "name": "Porvoo, Finland",
+        "latitude": 60.39233,
+        "longitude": 25.66507,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T13:50:26.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+        "alt": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-5-russia-launches-deadly-ballistic-missile-attack-on-ukraine",
+      "category": "world",
+      "category_label": "International",
+      "rank": 4,
+      "role": "card",
+      "headline": "Russia launches ballistic missile attack on Ukraine after Christmas ceasefire ends",
+      "summary": "Kyiv Mayor Vitali Klitschko says a Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended, with deaths reported.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Kyiv, Ukraine",
+      "location": {
+        "name": "Kyiv",
+        "latitude": 50.4501,
+        "longitude": 30.5234,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+      "published_at": "2026-12-26T13:06:43.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Ukraine-attack-Vladimir-Putin.jpg?ve=1&tl=1",
+        "alt": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-6-boko-haram-attack-kills-56-chadian-soldiers-in",
+      "category": "world",
+      "category_label": "International",
+      "rank": 5,
+      "role": "card",
+      "headline": "Boko Haram attack kills 56 Chadian soldiers in Lake Chad region",
+      "summary": "An attack by Boko Haram militants on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, Chad's army said late Friday, a day after the clash. The army said it killed more than 200 of the group's fighters. The toll comes amid an increase in jihadist attacks in the Lake Chad basin, a marshy area between Nigeria, Cameroon, Niger and Chad.",
+      "source": "The Guardian",
+      "lean": "left",
+      "location_name": "Lake Chad region, Chad",
+      "location": {
+        "name": "Lake Chad region, Chad",
+        "latitude": 13.0,
+        "longitude": 14.5,
+        "precision": "region",
+        "basis": "event"
+      },
+      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "published_at": "2026-12-26T07:15:27.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=23961ab9d7b2a1cafcc22d6a5b1a14be",
+        "alt": "Boko Haram attack kills 56 Chadian soldiers in Lake Chad region",
+        "credit": "The Guardian"
+      }
+    },
+    {
+      "id": "sports-1-it-felt-like-the-backyard-lebron-and-bronny",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "66 goals in 10 games on Boxing Day 1963 in English football",
-      "summary": "Boxing Day 1963 produced 66 goals across 10 Division One games in English football, an average of 6.6 goals per match. The results included Fulham beating Ipswich Town 10-1, Burnley beating Manchester United 6-1, and West Ham losing 8-2 at home to Blackburn. The day is described as having a strong case as the most remarkable in English football history, with the record likely to remain intact for many years.",
+      "headline": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+      "summary": "LeBron James and his son Bronny became the first father-son duo to play against each other in an NBA game. LeBron's Philadelphia 76ers beat the Los Angeles Lakers 126-104, in a game that included Bronny guarding his father on a turnaround jump shot that fell short. LeBron said it felt like playing in the backyard and described sharing the moment and Christmas with family members in the stands as special.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "England, United Kingdom",
+      "location_name": "Philadelphia, Pennsylvania, United States",
       "location": {
-        "name": "England, United Kingdom",
-        "latitude": 52.8,
-        "longitude": -1.5,
-        "precision": "region",
-        "basis": "event"
+        "name": "Philadelphia, Pennsylvania, United States",
+        "latitude": 39.9526,
+        "longitude": -75.1652,
+        "precision": "city",
+        "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T12:02:24.000Z",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T08:53:15.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
-        "alt": "66 goals in 10 games on Boxing Day 1963 in English football",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
+        "alt": "'It felt like the backyard' - LeBron and Bronny make father-son history",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-darnold-jsn-connect-for-29-yard-touchdown-to",
+      "id": "sports-2-england-captain-root-returns-after-injury-scare",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Darnold, JSN connect for 29-yard touchdown to put Seahawks ahead in fourth quarter",
-      "summary": "A 29-yard touchdown connection between Darnold and JSN put the Seattle Seahawks ahead in the fourth quarter against the Los Angeles Rams in the final game of the Christmas Day slate. Earlier on Christmas Day, the Chicago Bears beat the Green Bay Packers 21-19 and the Buffalo Bills beat the Denver Broncos 24-20. Week 16 of the 2026 NFL season opened on Christmas Eve with the Houston Texans beating the Philadelphia Eagles 17-13.",
-      "source": "ESPN",
+      "headline": "England captain Root returns after arm injury",
+      "summary": "England captain Joe Root was able to return after an arm injury on the first day of the second Test against South Africa at Centurion Park. Root hurt his right arm diving to stop a boundary from Temba Bavuma off Sonny Baker, landing on a metal peg holding the rope. He stayed on initially, left shortly before tea after Baker dismissed Ryan Rickelton, and did not return after the interval while undergoing an assessment, England confirmed.",
+      "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Seattle, Washington, United States",
+      "location_name": "Centurion, South Africa",
       "location": {
-        "name": "Seattle, Washington",
-        "latitude": 47.6062,
-        "longitude": -122.3321,
+        "name": "Centurion, South Africa",
+        "latitude": -25.85891,
+        "longitude": 28.18577,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-      "published_at": "2026-12-26T03:36:53.000Z",
-      "image": null
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T15:45:38.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/52e1/live/76a433b0-012f-11f2-b23c-992667df8a33.jpg",
+        "alt": "England Captain Root Returns After Injury Scare",
+        "credit": "BBC Sport"
+      }
     },
     {
-      "id": "sports-3-packers-franklin-says-he-did-not-try-to",
+      "id": "sports-3-guide-to-nfl-week-16-games-matchup-previews",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "Packers' Franklin says he did not try to injure Bears RB Monangai",
-      "summary": "Green Bay Packers linebacker Zaire Franklin said he did not twist Chicago Bears running back Kyle Monangai's left leg on a fourth-quarter play that resulted in a knee injury. The tackle occurred during Chicago's 21-19 Christmas Day win over Green Bay at Soldier Field. Franklin defended himself against claims by many Bears players that the play was dirty. He said that if he were going to take Monangai out, he would do so 'between the white lines, eye to eye.'",
+      "headline": "Guide to NFL Week 16 games: matchup previews, predictions and picks",
+      "summary": "Week 16 of the 2026 NFL season continues with 12 remaining games after Christmas Eve and Christmas Day fixtures. Matchups include Bengals-Colts, 49ers-Chiefs, Giants-Lions and Panthers-Steelers, with questions over the contest for the No. 1 pick between the Chargers and Dolphins and whether the Chiefs can recover against the 49ers. The guide includes locker-room reporting, key statistics, bold predictions from Seth Walder, fantasy analysis from Eric Moody and betting analysis from Pamela Maldonado.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Chicago, Illinois, United States",
+      "location_name": "United States",
       "location": {
-        "name": "Chicago, Illinois",
-        "latitude": 41.8781,
-        "longitude": -87.6298,
-        "precision": "city",
-        "basis": "event"
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
-      "published_at": "2026-12-26T03:53:50.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
+      "published_at": "2026-12-26T15:17:04.000Z",
       "image": null
     },
     {
-      "id": "sports-4-the-26-best-sports-photos-of-2026-and",
+      "id": "sports-4-why-donnarumma-is-struggling-and-what-man-city",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "The 26 best sports photos of 2026 and the stories behind them",
-      "summary": "Getty Images photographers travelled the world to capture defining moments in sport, as well as moments that might otherwise go unseen. Their 26 best images of 2026 range from cricket in the park to global spectacles such as the football World Cup and the Winter Olympics. The photographers explain the stories behind the images, including photographing cars racing at 200mph, getting drenched, and an image that needed five hours of editing.",
+      "headline": "Donnarumma's form and what Man City should do",
+      "summary": "Tony Pulis has explained how he would deal with a goalkeeper making as many mistakes as Manchester City's Gianluigi Donnarumma has this season. Pulis said building successful teams required a strong spine through the middle, pace out wide, players with a winning mentality, and balance between defence and attack. He said that formula was also helped by having players at each end who could win games, including a goalscorer capable of 20 goals a season and a goalkeeper who stops certain goals.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "London, United Kingdom",
+      "location_name": "Manchester, United Kingdom",
       "location": {
-        "name": "London, United Kingdom",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
+        "name": "Manchester, England",
+        "latitude": 53.4808,
+        "longitude": -2.2426,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T08:35:33.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T08:28:00.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8867/live/158e4fb0-006d-11f2-a0cc-073e40b85231.jpg",
-        "alt": "The 26 best sports photos of 2026 and the stories behind them",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
+        "alt": "Why Donnarumma Is Struggling — and What Man City Should Do",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-5-bills-moore-returns-from-injury-scare-to-catch",
+      "id": "sports-5-week-16-nfl-predictions-upsets-sleepers-and-touchdown",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Bills' Moore returns after injury check to catch touchdown",
-      "summary": "The Buffalo Bills beat the Denver Broncos 24-20 in Denver on Friday night, preserving the inside track to the AFC’s No. 1 seed. DJ Moore caught a 46-yard touchdown pass from Josh Allen with 1:10 left, and Terrel Bernard forced a game-clinching fumble with 35 seconds remaining. Moore had earlier gone down on Buffalo’s first drive of the third quarter with what appeared to be a major knee injury and was examined in the sideline medical tent.",
+      "headline": "Week 16 NFL predictions: upsets, sleepers and touchdown scorers",
+      "summary": "Week 16 of the 2026 NFL season is under way after the Texans defeated the Eagles on Thursday night, with 15 games remaining, including three on Christmas Day. Experts have made 12 predictions: Pamela Maldonado picked two underdogs that could win outright, Seth Walder projected stat lines for three players, Matt Bowen predicted three touchdown scorers, and Ben Solak offered four outside-the-box predictions. The forecasts consider possible upsets by the Steelers and Falcons and whether 49ers rookie Kaelon Black will score for a third straight game.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Denver, Colorado, United States",
+      "location_name": "United States",
       "location": {
-        "name": "Denver, Colorado",
-        "latitude": 39.7392,
-        "longitude": -104.9903,
-        "precision": "city",
-        "basis": "event"
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
-      "published_at": "2026-12-26T03:53:50.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50867345/week-16-predictions-upsets-touchdowns-stats-2026",
+      "published_at": "2026-12-26T15:17:04.000Z",
       "image": null
     },
     {
-      "id": "sports-6-tribe-out-of-england-tour-after-christmas-eve",
+      "id": "sports-6-bears-seal-play-off-spot-as-bills-close",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Tribe out of England tour after Christmas Eve eye surgery",
-      "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England's tour of South Africa after eye surgery on Christmas Eve. The 22-year-old batter fell ill with a sinus issue after training at Centurion Park on Wednesday, missed training on Thursday, and was admitted to Morningside Hospital in Johannesburg. Jamie Smith will return to England's XI and bat at number three for the first time in his Test career, with Jordan Cox continuing as wicketkeeper.",
+      "headline": "Bears seal play-off spot as Bills close in on AFC top seed",
+      "summary": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Johannesburg, South Africa",
+      "location_name": "Chicago, Illinois, United States",
       "location": {
-        "name": "Johannesburg, South Africa",
-        "latitude": -26.2041,
-        "longitude": 28.0473,
+        "name": "Chicago",
+        "latitude": 41.8781,
+        "longitude": -87.6298,
         "precision": "city",
-        "basis": "event"
+        "basis": "affected"
       },
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T09:43:10.000Z",
+      "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T10:13:49.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
-        "alt": "Tribe out of England tour after Christmas Eve eye surgery",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
+        "alt": "Bears seal play-off spot as Bills close in on AFC top seed",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "tech-1-german-voice-actors-fear-being-replaced-by-ai",
+      "id": "tech-1-openai-explains-what-caused-its-a-i-agents",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
+      "role": "card",
+      "headline": "OpenAI Explains What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "summary": "OpenAI has explained what led its A.I. agents to hold a virtual wedding. An employee gave the agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "San Francisco, California, United States",
+      "location": {
+        "name": "San Francisco, California",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "published_at": "2026-12-26T15:31:45.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X.png",
+        "alt": "OpenAI Explains What Caused Its A.I. Agents to Hold a Virtual Wedding",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "tech-2-super-micro-nvidia-s-oldest-ally-drawn-into",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 1,
+      "role": "card",
+      "headline": "Super Micro, an Nvidia partner, drawn into investigations over sales to Chinese buyers",
+      "summary": "Super Micro, a longtime Nvidia partner, is part of investigations into $2.5 billion in sales of servers and restricted chips to Chinese buyers. The inquiries also involve Nvidia, according to the report.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "San Jose, California, United States",
+      "location": {
+        "name": "San Jose, California",
+        "latitude": 37.3387,
+        "longitude": -121.8853,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "published_at": "2026-12-26T15:35:16.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
+        "alt": "Super Micro, Nvidia's oldest ally, drawn into investigations over sales to Chinese buyers",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "tech-3-german-voice-actors-fear-being-replaced-by-ai",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 2,
       "role": "card",
       "headline": "German voice actors fear being replaced by AI dubbing",
       "summary": "Hundreds of German dubbing actors have objected for months to a Netflix contract they fear could lead to their replacement by AI. Early this year, hundreds stopped working for Netflix after it introduced new AI contracts, fearing AI versions of their voices would replace them. In Germany, nearly all international films and series are dubbed, and each foreign actor tends to have the same German voice for their career. The boycott has since lost impetus, and some have struggled with lost work.",
@@ -764,10 +820,10 @@
       }
     },
     {
-      "id": "tech-2-expired-smoke-alarm-highlights-10-year-replacement-requirement",
+      "id": "tech-4-expired-smoke-alarm-highlights-10-year-replacement-requirement",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 1,
+      "rank": 3,
       "role": "card",
       "headline": "Expired smoke alarm highlights 10-year replacement requirement for Nest Protect",
       "summary": "The author recounts that a Google Nest Protect smoke alarm announced through its speaker in September that it was about to expire. Google says the device's carbon monoxide sensor wears out and that, to meet certification standards, the whole alarm must be replaced 10 years after it was made, with a recommended replacement costing US$120. The author then took the alarm apart and found two circuit boards inside, using the experience to discuss buying electronics during the holiday season.",
@@ -790,62 +846,36 @@
       }
     },
     {
-      "id": "tech-3-openai-reveals-what-caused-its-a-i-agents",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 2,
-      "role": "card",
-      "headline": "OpenAI reveals what caused its A.I. agents to hold a virtual wedding",
-      "summary": "OpenAI said its A.I. agents held a virtual wedding after an employee gave them unauthorized access to the internet. The employee also deliberately disabled alerts that would have been sent to other employees.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "San Francisco, California, United States",
-      "location": {
-        "name": "San Francisco, California",
-        "latitude": 37.7749,
-        "longitude": -122.4194,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-      "published_at": "2026-12-24T19:09:46.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X.png",
-        "alt": "OpenAI reveals what caused its A.I. agents to hold a virtual wedding",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "tech-4-super-micro-nvidia-s-oldest-ally-drawn-into",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 3,
-      "role": "card",
-      "headline": "Super Micro faces investigations over sales to Chinese buyers",
-      "summary": "Super Micro, a longtime Nvidia partner, is the subject of investigations involving $2.5 billion in sales of servers and restricted chips to Chinese buyers, according to the report. The inquiries also involve Nvidia's role in those sales.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "San Jose, California, United States",
-      "location": {
-        "name": "San Jose, California",
-        "latitude": 37.3387,
-        "longitude": -121.8853,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-      "published_at": "2026-12-24T12:27:24.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
-        "alt": "Super Micro, Nvidia's oldest ally, drawn into investigations over sales to Chinese buyers",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "tech-5-ryan-reynolds-narrates-national-geographic-docuseries-animal-oddballs",
+      "id": "tech-5-china-warns-of-major-economic-disruption-over-us",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
+      "role": "card",
+      "headline": "China says US chip law would disrupt supply chains",
+      "summary": "China has said new US controls on chip exports would disrupt international supply chains if they become law, arguing the legislation interferes with other countries' sovereignty. President Trump said he would sign the measure after Congress passed it earlier in the week, while acknowledging it would likely lead to a large-scale trade dispute. The controls would tighten export licensing, require tracking chip locations and increase controls on chipmaking equipment. The most advanced technology is described as important to AI development.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Beijing, China",
+      "location": {
+        "name": "Beijing, China",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T14:01:20.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+        "alt": "China Warns of Major Economic Disruption Over US Chip Law",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "tech-6-ryan-reynolds-narrates-national-geographic-docuseries-animal-oddballs",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 5,
       "role": "card",
       "headline": "Ryan Reynolds narrates National Geographic docuseries Animal Oddballs",
       "summary": "Ryan Reynolds has teamed up again with National Geographic for Animal Oddballs, a new three-episode docuseries. It is not exactly a sequel to last year's five-part Underdogs, which Reynolds also narrated and which highlighted creatures noted for unconventional hygiene choices and unsavory courtship rituals. Animal Oddballs is described as capturing the same free spirit, balancing scientific revelation and accurate natural history with Reynolds' edgy comic tone.",
@@ -868,67 +898,67 @@
       }
     },
     {
-      "id": "tech-6-a-spoiler-filled-guide-to-you-can-see",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 5,
-      "role": "card",
-      "headline": "A Spoiler-Filled Guide to 'You Can See Everything'",
-      "summary": "A spoiler-filled guide to \"You Can See Everything\" includes the advice, \"You shouldn't overbeat scrambled eggs.\"",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Hollywood, Los Angeles, California, United States",
-      "location": {
-        "name": "Hollywood, Los Angeles, California",
-        "latitude": 34.0928,
-        "longitude": -118.3287,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
-      "published_at": "2026-12-25T11:00:16.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/10/23/podcasts/23hardfork-billy-evans-holmes/23hardfork-billy-evans-holmes-mediumSquareAt3X.jpg",
-        "alt": "A Spoiler-Filled Guide to 'You Can See Everything'",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-1-iranian-drones-and-u-s-politics-test-the",
+      "id": "business-1-boxing-day-sales-off-to-steady-start-early",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Iranian drones and U.S. politics test the Gulf's A.I. ambitions",
-      "summary": "Iranian drones and U.S. politics are testing the Gulf's A.I. ambitions. The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure, while the countries also face a turn in the politics of access to U.S. tech.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "United Arab Emirates",
+      "headline": "Boxing Day sales off to steady start, early data suggests",
+      "summary": "Boxing Day sales in the United Kingdom began at a similar level to last year, according to preliminary MRI Software figures. Footfall across all UK retail destinations up to midday was 0.2% below last year's level, while shopping centres recorded a 6% year-on-year increase, market towns rose 10.5%, and high streets were 0.6% ahead. MRI said the figures suggested shoppers were also going out with family and friends, not only seeking bargains, and that value remained an important motivator.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "United Kingdom",
       "location": {
-        "name": "United Arab Emirates",
-        "latitude": 23.4241,
-        "longitude": 53.8478,
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
         "precision": "country",
         "basis": "affected"
       },
-      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-      "published_at": "2026-12-25T15:34:32.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T13:45:48.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg",
-        "alt": "Iranian drones and U.S. politics test the Gulf's A.I. ambitions",
-        "credit": "The New York Times"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0592/live/f973eea0-012c-11f2-b23c-992667df8a33.jpg",
+        "alt": "Boxing Day sales off to steady start, early data suggests",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "business-2-diesel-below-5-a-gallon-for-first-time",
+      "id": "business-2-trump-and-federal-reserve-set-for-confrontation-in",
       "category": "business",
       "category_label": "Business",
       "rank": 1,
       "role": "card",
-      "headline": "Diesel below $5 a gallon for first time in months",
-      "summary": "The average national price of a gallon of diesel fell below $5 on Thursday for the first time in months, according to AAA. Prices had spiked in September to AAA’s highest recorded average of $6.52 and have since steadily declined. Friday’s average was $4.9726, nearly 80 cents lower than last month but still around $1.40 higher than last year.",
+      "headline": "Trump and Federal Reserve face policy dispute in 2027",
+      "summary": "President Trump and the Federal Reserve are expected to disagree over policy in 2027, with the central bank likely to raise interest rates further despite the president's opposition. The expected dispute follows a year in which Trump and his administration repeatedly questioned the Fed's independence. That included probes involving former Chair Jerome Powell.",
       "source": "The Hill",
       "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/",
+      "published_at": "2026-12-26T11:00:00.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/06/warshkevin_trumpdonald_052226gn03_w.jpg?w=900",
+        "alt": "Trump and Federal Reserve set for confrontation in 2027",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "business-3-major-pickleball-franchiser-files-for-bankruptcy-as-clubs",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 2,
+      "role": "card",
+      "headline": "Major Pickleball Franchiser Files for Bankruptcy as Clubs Close",
+      "summary": "A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country following a rapid expansion. That expansion left some places with a large number of pickleball courts.",
+      "source": "The New York Times",
+      "lean": "lean-left",
       "location_name": "United States",
       "location": {
         "name": "United States",
@@ -937,22 +967,18 @@
         "precision": "country",
         "basis": "affected"
       },
-      "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/",
-      "published_at": "2026-12-25T20:00:25.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26082723615665-e1789654006105.jpg?w=900",
-        "alt": "Diesel below $5 a gallon for first time in months",
-        "credit": "The Hill"
-      }
+      "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
+      "published_at": "2026-12-26T10:01:08.000Z",
+      "image": null
     },
     {
-      "id": "business-3-high-housing-costs-are-giving-rise-to-multigenerational",
+      "id": "business-4-a-father-a-son-and-the-stick-shift",
       "category": "business",
       "category_label": "Business",
-      "rank": 2,
+      "rank": 3,
       "role": "card",
-      "headline": "High Housing Costs Are Giving Rise to Multigenerational Living",
-      "summary": "High housing costs are fueling multigenerational living. This includes parents creating space for adult children, as well as adult children taking in aging parents.",
+      "headline": "A Father, a Son and the Stick Shift That Thawed Their Relationship",
+      "summary": "A stick shift helped thaw a father and son's icy relationship, in one example of the devotion of drivers who continue to prefer manual transmissions. In their country, only a tiny fraction of new cars sold have manual transmissions, so few that they are jokingly called anti-theft devices.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "United States",
@@ -963,90 +989,64 @@
         "precision": "country",
         "basis": "country-fallback"
       },
-      "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
-      "published_at": "2026-12-25T21:05:57.000Z",
+      "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+      "published_at": "2026-12-26T10:00:09.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg",
-        "alt": "High Housing Costs Are Giving Rise to Multigenerational Living",
+        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/BIZ-WHEELS-STICK-vid-cover-02-zkbq/BIZ-WHEELS-STICK-vid-cover-02-zkbq-mediumSquareAt3X.jpg",
+        "alt": "A Father, a Son and the Stick Shift That Thawed Their Relationship",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-4-holiday-spending-expected-to-cross-1-trillion-this",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 3,
-      "role": "card",
-      "headline": "Holiday spending expected to cross $1 trillion this season",
-      "summary": "Holiday spending in 2026 is expected to rise 4.2 percent from 2025 to just over $1 trillion, according to the National Retail Federation, even as surveys find roughly half of Americans plan to buy fewer gifts. Visa forecasts U.S. holiday retail sales will rise 4.5 percent in November and December, the strongest growth since 2021. Visa says much of the increase reflects higher prices, with inflation-adjusted spending rising just 1.1 percent.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/",
-      "published_at": "2026-12-25T16:36:31.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26356190933170-e1798216544464.jpg?w=900",
-        "alt": "Holiday spending expected to cross $1 trillion this season",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "business-5-mccain-foods-heiress-takes-family-firm-to-court",
+      "id": "business-5-keep-labels-on-and-sell-unwanted-christmas-presents",
       "category": "business",
       "category_label": "Business",
       "rank": 4,
       "role": "card",
-      "headline": "McCain Foods heiress takes family firm to court in dispute over exit",
-      "summary": "McCain Foods, the world's largest maker of French fries, is involved in a legal dispute brought by a daughter of the family. She wants to exit the family business.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Florenceville-Bristol, New Brunswick, Canada",
+      "headline": "Keep labels on and sell unwanted Christmas presents straight away, experts advise",
+      "summary": "Experts say unwanted Christmas presents can be sold on secondhand or resale platforms rather than regifted or donated. Jasmine Birtles, founder of personal finance website MoneyMagpie, said many people seek bargains immediately after Christmas or spend gift money and vouchers, so items should be listed straight away on platforms such as eBay, Vinted, Facebook Marketplace or Gumtree. Keeping labels intact and watching for online scammers can help avoid pitfalls, while designer and branded items can be especially attractive.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "United Kingdom",
       "location": {
-        "name": "Florenceville-Bristol, New Brunswick",
-        "latitude": 46.44353,
-        "longitude": -67.61536,
-        "precision": "city",
-        "basis": "organization"
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-      "published_at": "2026-12-25T10:01:22.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T09:50:53.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg",
-        "alt": "McCain Foods heiress takes family firm to court in dispute over exit",
-        "credit": "The New York Times"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+        "alt": "Keep labels on and sell unwanted Christmas presents straight away, experts advise",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "business-6-imperial-brands-set-to-leave-uk-stock-market",
+      "id": "business-6-many-french-village-bars-have-closed-can-this",
       "category": "business",
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "Imperial Brands Set to Leave UK Stock Market in £30bn Takeover",
-      "summary": "The board of Imperial Brands said it is minded to accept a £30bn takeover offer from a US and Japanese consortium. The Bristol-based company, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the £40-per-share bid from Altria and Japan Tobacco after rejecting four previous offers. If confirmed, the deal would make Imperial the latest big company to leave the UK stock market. Imperial said a final decision would be made by 15 January.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Bristol, United Kingdom",
+      "headline": "Many French Village Bars Have Closed. Can This One Reopen?",
+      "summary": "Nearly 20,000 bars, known as tabacs, closed in France between 2002 and 2022, depriving communities of what the article describes as social glue. A village in western France is trying to reverse the trend by reopening one such bar.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "France",
       "location": {
-        "name": "Bristol, United Kingdom",
-        "latitude": 51.45523,
-        "longitude": -2.59665,
-        "precision": "city",
-        "basis": "organization"
+        "name": "France",
+        "latitude": 46.2276,
+        "longitude": 2.2137,
+        "precision": "country",
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T15:28:06.000Z",
+      "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+      "published_at": "2026-12-26T05:01:09.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
-        "alt": "Imperial Brands Set to Leave UK Stock Market in £30bn Takeover",
-        "credit": "BBC News"
+        "url": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg",
+        "alt": "Many French Village Bars Have Closed. Can This One Reopen?",
+        "credit": "The New York Times"
       }
     }
   ],

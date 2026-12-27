@@ -1,9 +1,9 @@
 {
  "schema": "kernelscope/v1",
- "generated_at": "2026-12-24T16:41:05Z",
- "edition_date": "2026-12-24",
+ "generated_at": "2026-12-27T16:41:05Z",
+ "edition_date": "2026-12-27",
  "timezone": "America/Los_Angeles",
- "as_of": "2026-12-24T16:41:05Z",
+ "as_of": "2026-12-27T16:41:05Z",
  "meta": {
   "name": "Kernelscope",
   "description": "All the data needed to populate the Kernelscope Linux kernel dashboard: live releases, contribution heatmap, companies and contributors, fundamental shifts, component explorer, how-it-works and get-started roadmap. Data only; rendering instructions live in CODEX-KERNELSCOPE.md.",
@@ -133,7 +133,7 @@
   ]
  },
  "live": {
-  "fetched_at": "2026-12-24T16:41:05Z",
+  "fetched_at": "2026-12-27T16:41:05Z",
   "releases": [
    {
     "moniker": "mainline",
@@ -254,6 +254,13 @@
    }
   ],
   "recent_merges": [
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-24T17:07:45Z",
+    "sha_short": "a79543c10b",
+    "subject": "Merge tag 'gfs2-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/gfs2/linux-gfs2",
+    "url": "https://github.com/torvalds/linux/commit/a79543c10b2022bbe6bc557a4c2f945f3b959e9e"
+   },
    {
     "author": "Linus Torvalds",
     "date": "2026-12-24T03:21:28Z",
@@ -456,29 +463,9 @@
     "sha_short": "ee58f9b0ec",
     "subject": "Merge tag 'trace-ring-buffer-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
     "url": "https://github.com/torvalds/linux/commit/ee58f9b0ecfdc18f6c54a3595bd55a0a832a6573"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T21:19:34Z",
-    "sha_short": "3fc2757da5",
-    "subject": "Merge tag 'trace-rv-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
-    "url": "https://github.com/torvalds/linux/commit/3fc2757da5b5b408ea257b3208b060008242a150"
    }
   ],
   "commit_activity_52w": [
-   {
-    "week_epoch": 1766880000,
-    "total": 536,
-    "days": [
-     39,
-     118,
-     116,
-     96,
-     29,
-     100,
-     38
-    ]
-   },
    {
     "week_epoch": 1767484800,
     "total": 1472,
@@ -806,13 +793,13 @@
    },
    {
     "week_epoch": 1782604800,
-    "total": 1703,
+    "total": 1702,
     "days": [
      91,
      305,
      306,
      296,
-     309,
+     308,
      273,
      123
     ]
@@ -858,13 +845,13 @@
    },
    {
     "week_epoch": 1785024000,
-    "total": 1978,
+    "total": 1977,
     "days": [
      142,
      328,
      294,
      347,
-     354,
+     353,
      333,
      180
     ]
@@ -988,13 +975,13 @@
    },
    {
     "week_epoch": 1791072000,
-    "total": 1699,
+    "total": 1698,
     "days": [
      101,
      264,
      254,
      335,
-     277,
+     276,
      341,
      127
     ]
@@ -1014,11 +1001,11 @@
    },
    {
     "week_epoch": 1792281600,
-    "total": 1408,
+    "total": 1409,
     "days": [
      107,
      275,
-     255,
+     256,
      234,
      210,
      187,
@@ -1040,14 +1027,14 @@
    },
    {
     "week_epoch": 1793491200,
-    "total": 1344,
+    "total": 1343,
     "days": [
      102,
      227,
      197,
      243,
      298,
-     188,
+     187,
      89
     ]
    },
@@ -1057,19 +1044,19 @@
     "days": [
      65,
      271,
-     217,
+     216,
      238,
-     196,
+     197,
      231,
      98
     ]
    },
    {
     "week_epoch": 1794700800,
-    "total": 1527,
+    "total": 1528,
     "days": [
      104,
-     278,
+     279,
      201,
      244,
      290,
@@ -1079,50 +1066,50 @@
    },
    {
     "week_epoch": 1795305600,
-    "total": 1565,
+    "total": 1567,
     "days": [
      107,
      300,
      280,
      236,
-     252,
+     254,
      292,
      98
     ]
    },
    {
     "week_epoch": 1795910400,
-    "total": 1722,
+    "total": 1725,
     "days": [
      156,
      308,
-     251,
+     252,
      303,
      246,
-     307,
+     309,
      151
     ]
    },
    {
     "week_epoch": 1796515200,
-    "total": 1765,
+    "total": 1766,
     "days": [
      135,
      362,
      269,
      318,
      305,
-     247,
+     248,
      129
     ]
    },
    {
     "week_epoch": 1797120000,
-    "total": 1127,
+    "total": 1126,
     "days": [
      113,
      279,
-     212,
+     211,
      236,
      125,
      118,
@@ -1131,12 +1118,25 @@
    },
    {
     "week_epoch": 1797724800,
-    "total": 258,
+    "total": 260,
     "days": [
      48,
      55,
      105,
      50,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "week_epoch": 1798329600,
+    "total": 0,
+    "days": [
+     0,
+     0,
+     0,
+     0,
      0,
      0,
      0

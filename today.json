@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-27T16:02:59.331Z",
+  "generated_at": "2026-12-28T04:02:09.486Z",
   "edition_date": "2026-12-27",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-27T16:01:32.496Z",
+  "edition_as_of": "2026-12-28T04:01:25.131Z",
   "story_count": 36,
-  "lead_story_id": "top-1-how-ukraine-is-fighting-russia-around-the-world",
+  "lead_story_id": "top-1-secret-report-found-air-force-was-unprepared-for",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -56,10 +56,10 @@
       "story_count": 5,
       "story_ids": [
         "top-2-hezbollah-s-top-military-commander-targeted-in-air",
-        "top-3-ernst-voices-concerns-about-hegseth-s-tenure-and",
-        "top-4-former-olympian-and-wwe-prospect-tamyra-mensah-stock",
-        "top-5-israel-kills-hezbollah-military-chief-in-strike-near",
-        "top-6-rail-passengers-in-parts-of-uk-urged-not"
+        "top-3-sanders-calls-for-immediate-ai-regulation-stresses-urgency",
+        "top-4-7-injured-in-shooting-at-california-sikh-temple",
+        "top-5-vance-and-bessent-sent-letter-to-iran-s",
+        "top-6-lawmakers-warn-trump-not-to-attack-cuba-as"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-secret-report-found-air-force-was-unprepared-for",
-        "us-2-us-ambassador-to-un-says-cuba-s-government",
-        "us-3-russian-soldier-who-defected-to-ukraine-says-fear",
-        "us-4-jeffries-says-war-is-not-the-answer-to",
-        "us-5-new-england-braces-for-heavy-rainstorm-after-damaging",
-        "us-6-republicans-can-still-deliver-on-maha-by-focusing"
+        "us-1-trump-says-he-will-not-sign-bill-that",
+        "us-2-donald-trump-jr-says-it-was-hard-to",
+        "us-3-democrats-weigh-eliminating-senate-filibuster-as-jeffries-and",
+        "us-4-whitmer-navigating-trump-2-0-requires-different-mindset",
+        "us-5-trump-says-he-plans-to-ban-us-cash",
+        "us-6-cuban-president-d-az-canel-says-a-us"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-cost-of-living-security-and-power-cuts-among",
-        "world-2-why-taiwan-matters-to-america-s-national-security",
-        "world-3-zelenskyy-accuses-russia-of-deadly-overnight-strikes-on",
-        "world-4-scores-injured-as-pro-netanyahu-protesters-clash-with",
-        "world-5-two-women-killed-by-intercepted-houthi-missile-debris",
-        "world-6-israeli-military-targets-hezbollah-chief-of-staff-in"
+        "world-1-christmas-day-jetstar-flight-diverted-hundreds-of-miles",
+        "world-2-at-least-21-die-in-cameroon-stadium-crush",
+        "world-3-singapore-becomes-first-country-to-charge-megaspeed-in",
+        "world-4-zelensky-says-ukraine-carried-out-first-strike-in",
+        "world-5-cost-of-living-security-and-power-cuts-among",
+        "world-6-why-taiwan-matters-to-america-s-national-security"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-atkinson-keeps-england-alive-in-second-test-against",
-        "sports-2-guide-to-nfl-week-16-games-matchup-previews",
-        "sports-3-maresca-says-donnarumma-may-need-rest-after-another",
-        "sports-4-raequan-battle-the-basketball-player-with-a-whole",
-        "sports-5-takeaways-from-saturday-s-nfl-games-and-the",
-        "sports-6-she-s-world-class-greaves-stock-continues-to"
+        "sports-1-brevyn-spann-ford-s-toe-tap-td-catch",
+        "sports-2-jets-beat-patriots-34-0-after-quarterback-geno",
+        "sports-3-steelers-to-start-rookie-drew-allar-at-quarterback",
+        "sports-4-arsenal-remain-top-despite-two-wins-and-no",
+        "sports-5-dolphins-on-cusp-of-clinching-no-1-pick",
+        "sports-6-49ers-lose-to-chiefs-20-9-after-penalties"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-openai-explains-what-caused-its-a-i-agents",
-        "tech-2-how-super-micro-nvidia-s-oldest-ally-became",
-        "tech-3-german-voice-actors-fear-being-replaced-by-ai",
+        "tech-1-india-s-courts-have-more-than-50-million",
+        "tech-2-openai-reveals-what-caused-its-a-i-agents",
+        "tech-3-how-super-micro-nvidia-s-oldest-ally-became",
         "tech-4-expired-smoke-alarm-highlights-10-year-replacement-requirement",
-        "tech-5-china-warns-of-major-economic-disruption-over-us",
-        "tech-6-a-spoiler-filled-guide-to-you-can-see"
+        "tech-5-the-biggest-threat-from-a-i-may-be",
+        "tech-6-german-voice-actors-fear-being-replaced-by-ai"
       ]
     },
     {
@@ -119,39 +119,39 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-warm-weather-disrupts-peru-s-potato-harvests-forcing",
-        "business-2-emma-grede-is-not-a-people-pleaser",
-        "business-3-writers-facing-a-shrinking-tv-industry-find-a",
-        "business-4-trump-and-federal-reserve-set-for-confrontation-in",
-        "business-5-boxing-day-sales-off-to-steady-start-early",
-        "business-6-the-obscure-federal-program-that-may-shape-the"
+        "business-1-elizabeth-holmes-s-longtime-lawyers-will-no-longer",
+        "business-2-avengers-doomsday-remains-no-1-at-box-office",
+        "business-3-rail-passengers-in-parts-of-uk-urged-not",
+        "business-4-warm-weather-disrupts-peru-s-potato-harvests-forcing",
+        "business-5-emma-grede-is-not-a-people-pleaser",
+        "business-6-trump-and-federal-reserve-set-for-confrontation-in"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-how-ukraine-is-fighting-russia-around-the-world",
+      "id": "top-1-secret-report-found-air-force-was-unprepared-for",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "How Ukraine Is Fighting Russia Around the World",
-      "summary": "Ukraine has opened multiple fronts against Russia from Africa to the Middle East. The effort involves dispatching special forces, drone teams and technology.",
+      "headline": "Secret Report Found Air Force Was Unprepared for Iran War",
+      "summary": "A study commissioned by the Air Force itself found that the service was unprepared for the Iran war. It identified failures that affected the first weeks of the conflict. The study warned that if those failures are not fixed, the United States would be vulnerable in any war with China.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "Ukraine",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Ukraine",
-        "latitude": 49,
-        "longitude": 32,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-      "published_at": "2026-12-27T10:01:00.000Z",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+      "published_at": "2026-12-27T17:48:19.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-drone-diplomacy-phlz/27int-ukraine-drone-diplomacy-phlz-mediumSquareAt3X.jpg",
-        "alt": "How Ukraine Is Fighting Russia Around the World",
+        "url": "https://static01.nyt.com/images/2026/12/26/multimedia/26dc-iran-study-top-mgvw/26dc-iran-study-top-mgvw-mediumSquareAt3X.jpg",
+        "alt": "Secret Report Found Air Force Was Unprepared for Iran War",
         "credit": "The New York Times"
       }
     },
@@ -174,7 +174,7 @@
         "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T12:53:59.000Z",
+      "published_at": "2026-12-27T17:51:10.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
         "alt": "Hezbollah's top military commander targeted in air strike, Israel says",
@@ -182,13 +182,13 @@
       }
     },
     {
-      "id": "top-3-ernst-voices-concerns-about-hegseth-s-tenure-and",
+      "id": "top-3-sanders-calls-for-immediate-ai-regulation-stresses-urgency",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "Ernst Voices Concerns About Hegseth's Tenure and Treatment of Women in Military",
-      "summary": "Outgoing Senator Joni Ernst of Iowa expressed concern about Defense Secretary Pete Hegseth's work so far, particularly his treatment of women in the military. In a CNN interview that aired Sunday, Ernst said, \"there's no secret that I think we could be doing better.\" She added that the women she had served with did the same workload as the men.",
+      "headline": "Sanders calls for immediate AI regulation, stresses 'urgency of the moment'",
+      "summary": "Sen. Bernie Sanders (I-Vt.) renewed his calls for Congress to pass immediate AI guardrail regulation, saying lawmakers needed to meet the 'urgency of the moment.' Host George Stephanopoulos referenced warnings from Anthropic CEO Dario Amodei about rapid AI development, including his proposal for speed limits on companies deploying and training models. Amodei wrote last month that a principled way was needed to draw a line between extremes.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -199,96 +199,48 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/homenews/senate/6302973-ernst-criticizes-hegseth-military-women/",
-      "published_at": "2026-12-27T15:47:47.000Z",
+      "url": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/",
+      "published_at": "2026-12-28T02:43:24.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/08/ernstjoni_080526nk01_w.jpg?w=900",
-        "alt": "Ernst Voices Concerns About Hegseth's Tenure and Treatment of Women in Military",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26298066211433-e1795016396497.jpg?w=900",
+        "alt": "Sanders calls for immediate AI regulation, stresses 'urgency of the moment'",
         "credit": "The Hill"
       }
     },
     {
-      "id": "top-4-former-olympian-and-wwe-prospect-tamyra-mensah-stock",
+      "id": "top-4-7-injured-in-shooting-at-california-sikh-temple",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "Former Olympian and WWE Prospect Tamyra Mensah-Stock Criticizes Professional Wrestling in Essay",
-      "summary": "Tamyra Mensah-Stock, an Olympic gold medal wrestler and former WWE prospect, published an essay criticizing professional wrestling eight months after leaving the company. Performing as Tyra Mae Steele, she joined WWE in 2023 as the first female Olympic gold medalist to do so, won 'WWE: Legends and Future Greats' among women in 2025, and was released by April 2026. After months off X, she wrote that her walk with Christ felt 'tainted' and said the industry rewards 'smut.'",
+      "headline": "7 injured in shooting at California Sikh temple, suspect arrested",
+      "summary": "Seven people were injured in a shooting at a Sikh temple in California on Sunday and were taken to hospital, according to the San Joaquin County Sheriff's Office. The shooting was reported shortly after 5 p.m. local time, and the extent of the victims' injuries was not known. One suspect has been arrested, investigators are checking whether another suspect remains outstanding, and the investigation is continuing.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Stamford, Connecticut, United States",
+      "location_name": "San Joaquin County, California, United States",
       "location": {
-        "name": "Stamford, Connecticut",
-        "latitude": 41.05343,
-        "longitude": -73.53873,
-        "precision": "city",
-        "basis": "organization"
+        "name": "San Joaquin County, California",
+        "latitude": 38.0,
+        "longitude": -121.3,
+        "precision": "region",
+        "basis": "event"
       },
-      "url": "https://www.foxnews.com/outkick-sports/ex-olympian-former-wwe-prospect-fires-critical-essay-pro-wrestling-smut-rewarding-industry",
-      "published_at": "2026-12-27T15:52:32.000Z",
+      "url": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple",
+      "published_at": "2026-12-28T03:23:28.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/tamyra-mensah-stock-wrestling-gold-tokyo.jpg?ve=1&tl=1",
-        "alt": "Former Olympian and WWE Prospect Tamyra Mensah-Stock Criticizes Professional Wrestling in Essay",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/11/931/523/cali-sheriff-patch-shooting.png?ve=1&tl=1",
+        "alt": "7 injured in shooting at California Sikh temple, suspect arrested",
         "credit": "Fox News"
       }
     },
     {
-      "id": "top-5-israel-kills-hezbollah-military-chief-in-strike-near",
+      "id": "top-5-vance-and-bessent-sent-letter-to-iran-s",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
-      "headline": "Israel kills Hezbollah military chief in strike near Beirut",
-      "summary": "The Israeli military said it struck a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, its closest attack to the Lebanese capital in several months. Footage on social media showed smoke rising from an apartment building in Dohet al-Hoss, southeast of Beirut, and Lebanon's National News Agency said an apartment building was struck. There was no immediate information on casualties. The military identified the target as Bilal Abu Issa.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Beirut, Lebanon",
-      "location": {
-        "name": "Beirut, Lebanon",
-        "latitude": 33.8938,
-        "longitude": 35.5018,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-      "published_at": "2026-12-27T14:56:47.000Z",
-      "image": null
-    },
-    {
-      "id": "top-6-rail-passengers-in-parts-of-uk-urged-not",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "Rail Passengers in Parts of UK Urged Not to Travel Due to Disruption and 'Extremely Busy' Services",
-      "summary": "Rail passengers in northern England were asked not to travel on Sunday because severe disruption was expected on popular routes in the region and into Scotland. National Rail and London North Eastern Railway warned services would be extremely busy, citing staffing shortages, engineering works and industrial action. The disruption came on 27 December, traditionally a busy travel day between Christmas and New Year's Eve. By Sunday lunchtime, LNER listed 26 services with minor delays or alterations.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "United Kingdom",
-      "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T14:00:47.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-        "alt": "Rail Passengers in Parts of UK Urged Not to Travel Due to Disruption and 'Extremely Busy' Services",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-1-secret-report-found-air-force-was-unprepared-for",
-      "category": "us",
-      "category_label": "US",
-      "rank": 0,
-      "role": "card",
-      "headline": "Secret Report Found Air Force Was Unprepared for Iran War",
-      "summary": "A study commissioned by the Air Force itself found that the service was unprepared for the Iran war. It identified failures that affected the first weeks of the conflict. The study warned that if those failures are not fixed, the United States would be vulnerable in any war with China.",
+      "headline": "Vance and Bessent Sent Letter to Iran's Leaders Seeking Direct Talks",
+      "summary": "Vance and Bessent sent a joint letter in early December to Iran's leaders seeking direct talks, U.S. officials said. The letter sought to cut out intermediaries and move beyond the 'status quo of neither peace nor war.'",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -299,128 +251,98 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
-      "published_at": "2026-12-27T15:53:20.000Z",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+      "published_at": "2026-12-28T03:34:55.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/26/multimedia/26dc-iran-study-top-mgvw/26dc-iran-study-top-mgvw-mediumSquareAt3X.jpg",
-        "alt": "Secret Report Found Air Force Was Unprepared for Iran War",
+        "url": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-iran-letter-zlgv/27dc-iran-letter-zlgv-mediumSquareAt3X.jpg",
+        "alt": "Vance and Bessent Sent Letter to Iran's Leaders Seeking Direct Talks",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-2-us-ambassador-to-un-says-cuba-s-government",
+      "id": "top-6-lawmakers-warn-trump-not-to-attack-cuba-as",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "Lawmakers warn Trump not to attack Cuba as US military conducts exercises nearby",
+      "summary": "Lawmakers have warned Trump not to attack Cuba while the US military is conducting exercises near Cuba. Cuban President Miguel Díaz-Canel has insisted that his country will not surrender. Relations between the United States and Cuba have deteriorated because of increased US sanctions and severe energy restrictions, which have limited Cuban oil imports.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "Cuba",
+      "location": {
+        "name": "Cuba",
+        "latitude": 22,
+        "longitude": -79.5,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "published_at": "2026-12-27T21:12:10.000Z",
+      "image": null
+    },
+    {
+      "id": "us-1-trump-says-he-will-not-sign-bill-that",
+      "category": "us",
+      "category_label": "US",
+      "rank": 0,
+      "role": "card",
+      "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said he will not sign a bill tightening AI chip export limits, calling it 'not necessary' and warning of 'serious damage' to US-China relations, though he will let it proceed without his signature. The Sunday announcement reversed his position earlier in the week, when he said he would sign legislation Congress passed in December. The unanimously passed Export Controls Modernization Act consolidates five bills restricting semiconductor chip manufacturing equipment sales, which lawmakers said would protect national security and the US technology sector.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T22:57:46.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+        "alt": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-2-donald-trump-jr-says-it-was-hard-to",
       "category": "us",
       "category_label": "US",
       "rank": 1,
       "role": "card",
-      "headline": "US ambassador to UN says Cuba's government is 'shaky' amid US military activity in Caribbean",
-      "summary": "US Ambassador to the UN Mike Waltz said on Saturday that Cuba's government is 'shaky,' 'losing its footing' and more diplomatically isolated than ever. His remarks came amid speculation that Donald Trump's administration is considering military action to remove Cuba's communist government. The US military said it is conducting maritime and amphibious training in the Caribbean, including near Guantanamo Bay, and a US Navy warship was seen off Cuba's coast on Thursday. President Miguel Díaz-Canel said Cuba would not surrender.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Cuba",
-      "location": {
-        "name": "Cuba",
-        "latitude": 22,
-        "longitude": -79.5,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T08:33:11.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
-        "alt": "US ambassador to UN says Cuba's government is 'shaky' amid US military activity in Caribbean",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-3-russian-soldier-who-defected-to-ukraine-says-fear",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Russian soldier who defected to Ukraine says fear and money keep Putin's troops fighting",
-      "summary": "Dmitry Zaguzin, a former Russian service member who secretly passed information about Moscow's military positions to Ukrainian forces before defecting, said money and fear of punishment, not patriotism, motivate Russian troops fighting in Ukraine. Zaguzin, who now fights against Moscow's forces with the Freedom of Russia Legion, said he began planning to defect after Russia's full-scale invasion in 2022 because he expected to be recalled to service. He said he contacted Ukrainian representatives after being mobilized in 2023.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Ukraine",
-      "location": {
-        "name": "Ukraine",
-        "latitude": 49,
-        "longitude": 32,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties",
-      "published_at": "2026-12-27T13:00:25.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/erik-2-1.jpg?ve=1&tl=1",
-        "alt": "Russian soldier who defected to Ukraine says fear and money keep Putin's troops fighting",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-4-jeffries-says-war-is-not-the-answer-to",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Jeffries Says War Is 'Not the Answer' to Cuba's Humanitarian Crisis",
-      "summary": "House Minority Leader Hakeem Jeffries of New York on Saturday opposed United States military intervention in Cuba after President Donald Trump raised the possibility of military action. Jeffries, who is set to become House speaker when Democrats assume power in Congress next month, responded to Trump's statement Thursday that he would decide within the \"next couple of weeks\" on military action against Cuba. In a post on X, Jeffries wrote that Cuba's humanitarian crisis must be addressed and that what he called a war of aggression is not the answer.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Cuba",
-      "location": {
-        "name": "Cuba",
-        "latitude": 22,
-        "longitude": -79.5,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.washingtonexaminer.com/news/house/4845002/hakeem-jeffries-cuba-war-trump/",
-      "published_at": "2026-12-27T14:48:07.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26345601928871.jpg?w=1024",
-        "alt": "Jeffries Says War Is 'Not the Answer' to Cuba's Humanitarian Crisis",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-5-new-england-braces-for-heavy-rainstorm-after-damaging",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Heavy Rainstorm Expected in New England After Floods",
-      "summary": "More flooding is expected in New England on Monday after damaging floods. The additional rain could strain infrastructure and is worrying residents in areas already soaked by storms.",
+      "headline": "Donald Trump Jr. Says It Was 'Hard to Campaign' in 2026, Citing Iran War",
+      "summary": "Speaking on 'The Charlie Kirk Show,' Donald Trump Jr. said it was hard to campaign in 2026, citing the Iran war. The president's son echoed JD Vance's criticism of the war while defending much of his father's broader agenda.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "New England, United States",
+      "location_name": "United States",
       "location": {
-        "name": "New England, United States",
-        "latitude": 43.5,
-        "longitude": -71.5,
-        "precision": "region",
-        "basis": "affected"
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html",
-      "published_at": "2026-12-27T13:58:31.000Z",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
+      "published_at": "2026-12-28T01:08:45.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/26/multimedia/26nat-storm-fpkc/26nat-storm-fpkc-mediumSquareAt3X.jpg",
-        "alt": "New England Braces for Heavy Rainstorm After Damaging Floods",
+        "url": "https://static01.nyt.com/images/2026/12/27/multimedia/27-pol-trumpjr-gop-lcmw/27-pol-trumpjr-gop-lcmw-mediumSquareAt3X.jpg",
+        "alt": "Donald Trump Jr. Says It Was 'Hard to Campaign' in 2026, Citing Iran War",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-6-republicans-can-still-deliver-on-maha-by-focusing",
+      "id": "us-3-democrats-weigh-eliminating-senate-filibuster-as-jeffries-and",
       "category": "us",
       "category_label": "US",
-      "rank": 5,
+      "rank": 2,
       "role": "card",
-      "headline": "Republicans can still deliver on MAHA by focusing on healthy food, not vaccine opposition",
-      "summary": "Forty-one percent of voters trusted Democrats more on vaccine policy, compared with 25 percent for Republicans. The argument is that after Robert F. Kennedy Jr. endorsed President Trump in 2024, Republicans had an opportunity to lead on chronic disease by making nutritious food more affordable and removing harmful additives. Three in four Americans told the Kaiser Family Foundation this spring they wanted stronger oversight of chemical food additives, but vaccine opponents could define Make America Healthy Again and close that opening.",
-      "source": "The Hill",
-      "lean": "center",
+      "headline": "Democrats weigh eliminating Senate filibuster as Jeffries and Schumer prepare to lead Congress",
+      "summary": "Democrats are preparing to take control of Congress in less than a week, with House Speaker-designate Hakeem Jeffries and incoming Senate Majority Leader Chuck Schumer set to lead the two chambers. Their agenda includes addressing the cost of living, conducting inquiries into the Trump administration, and considering progressive priorities including Medicare for all. A central legislative question is whether to eliminate the Senate filibuster, described as the progressive base's biggest request, which could help Democrats advance other proposals.",
+      "source": "Fox News",
+      "lean": "right",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
@@ -429,19 +351,201 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/opinion/healthcare/6277773-republicans-can-still-deliver-on-maha-if-they-focus-on-healthy-food-not-anti-vax/",
-      "published_at": "2026-12-27T15:00:00.000Z",
+      "url": "https://www.foxnews.com/politics/after-christmas-wish-list-democrats-weigh-most-consequential-senate-move",
+      "published_at": "2026-12-28T01:45:05.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/MAHA_Choi_AP_CharlieNeibergall.jpg?w=900",
-        "alt": "Republicans can still deliver on MAHA by focusing on healthy food, not vaccine opposition",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/chuck-schumer-senate-democratic-caucus-press-conference-fox-news_-scaled.jpg?ve=1&tl=1",
+        "alt": "Democrats weigh eliminating Senate filibuster as Jeffries and Schumer prepare to lead Congress",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-4-whitmer-navigating-trump-2-0-requires-different-mindset",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "Whitmer: Navigating Trump 2.0 requires different 'mindset and skills'",
+      "summary": "Michigan Gov. Gretchen Whitmer reflected on Sunday on her relationship with President Donald Trump, saying his first administration required a different kind of politics than the second. Asked by CNN's Dana Bash for her opinion of the president, Whitmer called him 'complicated' and said she had learned to work with people she does not see eye to eye with. She added that this did not mean she was not, like other Democratic governors, suing the administration and fighting back.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Michigan, United States",
+      "location": {
+        "name": "Michigan",
+        "latitude": 44.35,
+        "longitude": -85.41,
+        "precision": "region",
+        "basis": "institution"
+      },
+      "url": "https://www.washingtonexaminer.com/news/white-house/4845182/whitmer-trump-2-requires-different-mindset-skills-reflects-relationship/",
+      "published_at": "2026-12-28T02:45:02.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/05/AP26021350956064.jpg?w=1024",
+        "alt": "Whitmer: Navigating Trump 2.0 requires different 'mindset and skills'",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-5-trump-says-he-plans-to-ban-us-cash",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Trump says he plans to ban US cash transfers to Somalia",
+      "summary": "US President Donald Trump said on Sunday that he will soon sign an executive order banning money transfers from the United States to Somalia. He claimed it routinely reaches criminals, terrorists and radical jihadists, while it remains unclear when a ban would take effect or whether exemptions would apply. Somalia receives an estimated $2 billion a year in funds from its diaspora. The Somali embassy in Washington, D.C., said suspending remittances could affect millions of Somali households.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Somalia",
+      "location": {
+        "name": "Somalia",
+        "latitude": 6,
+        "longitude": 48,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T21:44:15.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b120/live/497e2630-0250-11f2-b462-6bbda1ac84cb.jpg",
+        "alt": "Trump says he plans to ban US cash transfers to Somalia",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-6-cuban-president-d-az-canel-says-a-us",
+      "category": "us",
+      "category_label": "US",
+      "rank": 5,
+      "role": "card",
+      "headline": "Cuban President Díaz-Canel says a US attack would be 'unjustifiable'",
+      "summary": "Cuban President Miguel Díaz-Canel said on Sunday that a possible U.S. military attack on Cuba would be 'unjustifiable' and would lack legitimacy and legality. Writing in Spanish on X, according to a translation, he said Cuba is not and never will be a threat to the U.S. or any other nation. He added that Cuba does not want war but does not fear it and will defend its sovereignty to the very end.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Cuba",
+      "location": {
+        "name": "Cuba",
+        "latitude": 22,
+        "longitude": -79.5,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/",
+      "published_at": "2026-12-28T00:26:05.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2024/03/65f7b698f40220.56551042-e1798416274512.jpeg?w=900",
+        "alt": "Cuban President Díaz-Canel says a US attack would be 'unjustifiable'",
         "credit": "The Hill"
       }
     },
     {
-      "id": "world-1-cost-of-living-security-and-power-cuts-among",
+      "id": "world-1-christmas-day-jetstar-flight-diverted-hundreds-of-miles",
       "category": "world",
       "category_label": "International",
       "rank": 0,
+      "role": "card",
+      "headline": "Christmas Day Jetstar flight diverted hundreds of miles after missing Sydney Airport curfew",
+      "summary": "A Jetstar flight carrying 180 people from Australia's Gold Coast to Sydney was diverted hundreds of miles on Christmas Day after missing Sydney Airport's 11 p.m. curfew. Severe weather and a police helicopter operation delayed Flight JQ419 on Dec. 25, according to the airline. Jetstar said airport operations were suspended for about 10 minutes around 10:30 p.m., creating a backlog of arriving and departing flights outside its control.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Sydney, Australia",
+      "location": {
+        "name": "Sydney, Australia",
+        "latitude": -33.8688,
+        "longitude": 151.2093,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/world/christmas-day-travelers-stranded-hundreds-miles-from-destination-after-airport-curfew-derails-flight",
+      "published_at": "2026-12-27T23:50:37.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/AUSTRALIA-SYDNEY-AIRPORT-INVESTIGATION-TRAVEL-4.jpg?ve=1&tl=1",
+        "alt": "Christmas Day Jetstar flight diverted hundreds of miles after missing Sydney Airport curfew",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-2-at-least-21-die-in-cameroon-stadium-crush",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
+      "role": "card",
+      "headline": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "summary": "At least 21 people were killed and 31 others injured in a crush at a military stadium in the capital, Yaoundé, Cameroon, on Saturday night. Witnesses told Reuters thousands of fans tried to pass through small entrances as they queued for a concert by French-Congolese rapper Tiakola. One witness, Talles Ndongo, said there were even people clinging to the walls.",
+      "source": "The Guardian",
+      "lean": "left",
+      "location_name": "Yaoundé, Cameroon",
+      "location": {
+        "name": "Yaoundé, Cameroon",
+        "latitude": 3.86667,
+        "longitude": 11.51667,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "published_at": "2026-12-27T16:48:23.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=700&quality=85&auto=format&fit=max&s=acf561e2146307d953ef2467dd644318",
+        "alt": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+        "credit": "The Guardian"
+      }
+    },
+    {
+      "id": "world-3-singapore-becomes-first-country-to-charge-megaspeed-in",
+      "category": "world",
+      "category_label": "International",
+      "rank": 2,
+      "role": "card",
+      "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip case",
+      "summary": "Singapore has brought two criminal charges against Megaspeed under a money-laundering law, making it the first country to charge the Singapore-based technology firm. The company has been under investigation in Singapore since early 2025. The United States is also investigating it, suspecting it violated US export controls by helping ship Nvidia chips to China. Nvidia chief executive Jensen Huang had an affair with a former Megaspeed executive, described as a suspected Chinese government spy.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Singapore",
+      "location": {
+        "name": "Singapore",
+        "latitude": 1.28967,
+        "longitude": 103.85007,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T03:37:58.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+        "alt": "Singapore becomes first country to charge Megaspeed in Nvidia chip case",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-4-zelensky-says-ukraine-carried-out-first-strike-in",
+      "category": "world",
+      "category_label": "International",
+      "rank": 3,
+      "role": "card",
+      "headline": "Zelensky says Ukraine carried out first strike in Russia using only domestically built cruise and ballistic missiles",
+      "summary": "Ukrainian President Volodymyr Zelensky said Ukraine carried out its first strike inside Russia using only domestically built cruise and ballistic missiles, targeting the Elektrodetal plant in Karachev, Bryansk. The plant, about 75 miles (120 kilometers) from Ukraine's border, supplies electronics for Russian missiles, he said. Zelensky said Ukraine had met its goal of putting home-made ballistic missiles into operational use before year's end. Deadly strikes were reported across Ukraine on Sunday after fighting resumed following a ceasefire that ended Friday.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Karachev, Russia",
+      "location": {
+        "name": "Karachev, Russia",
+        "latitude": 53.12255,
+        "longitude": 34.98494,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T23:05:52.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+        "alt": "Zelensky says Ukraine carried out first strike in Russia using only domestically built cruise and ballistic missiles",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-5-cost-of-living-security-and-power-cuts-among",
+      "category": "world",
+      "category_label": "International",
+      "rank": 4,
       "role": "card",
       "headline": "Cost of living, security and power cuts among voter concerns as Nigeria's Tinubu seeks re-election",
       "summary": "Voters in Nigeria are expressing frustration over the cost of living, deteriorating security and power cuts under President Bola Tinubu’s administration as he seeks re-election. At a security checkpoint on the border of Rivers and Bayelsa states, police officer Sgt Sunday sought a free ride to a nearby market to charge rechargeable torches used by him and his colleagues on duty. Three days before Christmas, he was worried about providing for his family amid the cost-of-living crisis.",
@@ -464,12 +568,12 @@
       }
     },
     {
-      "id": "world-2-why-taiwan-matters-to-america-s-national-security",
+      "id": "world-6-why-taiwan-matters-to-america-s-national-security",
       "category": "world",
       "category_label": "International",
-      "rank": 1,
+      "rank": 5,
       "role": "card",
-      "headline": "Why Taiwan matters to America's national security as experts weigh threats from China",
+      "headline": "Why Taiwan matters to America's national security, according to experts",
       "summary": "Experts weigh Taiwan's importance to U.S. economic and national security interests, from its dominance in advanced semiconductor manufacturing to its strategic location amid China's military buildup.",
       "source": "Fox News",
       "lean": "right",
@@ -490,265 +594,175 @@
       }
     },
     {
-      "id": "world-3-zelenskyy-accuses-russia-of-deadly-overnight-strikes-on",
-      "category": "world",
-      "category_label": "International",
-      "rank": 2,
-      "role": "card",
-      "headline": "Zelenskyy Accuses Russia of Overnight Strikes on Energy and Residential Targets",
-      "summary": "Ukrainian President Volodymyr Zelenskyy said Russian forces launched strikes in Ukraine on Saturday night and Sunday morning, targeting energy infrastructure and damaging residential buildings. He said four people were killed and at least 12 wounded, with energy infrastructure damaged in Zaporizhzhia and Rivne and strikes hitting regions from Zaporizhzhia to Odesa. Zelenskyy said that over the past week Russia launched more than 1,750 attack drones, nearly 1,000 guided aerial bombs and 87 missiles against Ukraine, despite 48 hours of silence.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Ukraine",
-      "location": {
-        "name": "Ukraine",
-        "latitude": 49,
-        "longitude": 32,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
-      "published_at": "2026-12-27T12:43:23.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelenskiy-ukraine-interview-kyiv.jpg?ve=1&tl=1",
-        "alt": "Zelenskyy Accuses Russia of Deadly Overnight Strikes on Energy and Residential Targets",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "world-4-scores-injured-as-pro-netanyahu-protesters-clash-with",
-      "category": "world",
-      "category_label": "International",
-      "rank": 3,
-      "role": "card",
-      "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police in Tel Aviv",
-      "summary": "Police said at least 31 officers were injured in clashes with anti-government protesters in Tel Aviv on Saturday, while the Magen David Adom ambulance service said it treated 123 people, including 37 police. Police used stun grenades after hundreds of demonstrators broke through perimeters onto the Ayalon Highway, and 29 were arrested. Former Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's government was ousted. Eisenkot supported the right to protest but warned against dangerous incitement.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Tel Aviv, Israel",
-      "location": {
-        "name": "Tel Aviv, Israel",
-        "latitude": 32.0853,
-        "longitude": 34.7818,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T09:13:58.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-        "alt": "Scores injured as pro-Netanyahu protesters clash with Israeli police in Tel Aviv",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-5-two-women-killed-by-intercepted-houthi-missile-debris",
-      "category": "world",
-      "category_label": "International",
-      "rank": 4,
-      "role": "card",
-      "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "summary": "Two women, one Egyptian and one Syrian, were killed in Riyadh on Saturday by debris from an intercepted Houthi missile, Saudi civil defence officials said. They said 24 others, including eight Saudi citizens, were injured and civilian infrastructure suffered limited damage. They were the first deaths reported in the Saudi capital since October linked to fighting with the Iran-backed Yemeni group. Houthi spokesman Yahya Sarea claimed hits on two Riyadh power stations and a target in Khamis Mushait, which was not confirmed.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Riyadh, Saudi Arabia",
-      "location": {
-        "name": "Riyadh, Saudi Arabia",
-        "latitude": 24.68773,
-        "longitude": 46.72185,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T12:01:12.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
-        "alt": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-6-israeli-military-targets-hezbollah-chief-of-staff-in",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "Israeli military targets Hezbollah chief of staff in strike south of Beirut",
-      "summary": "The Israel Defense Forces said it struck near Mount Lebanon, south of Beirut, on Saturday, targeting Hezbollah chief of staff Bilal Abu Issa, believed to be hiding. It was not immediately clear whether he was killed, and an Israeli official said his condition would become clearer in the coming hours. It was the first strike on a senior figure since Gadi Eisenkot became prime minister. The IDF said Hezbollah had repeatedly tried to rebuild its military capabilities in recent months.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Beirut, Lebanon",
-      "location": {
-        "name": "Beirut, Lebanon",
-        "latitude": 33.89332,
-        "longitude": 35.50157,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
-      "published_at": "2026-12-27T02:42:33.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/idf-beirut-strike-aftermath.jpg?ve=1&tl=1",
-        "alt": "Israeli military targets Hezbollah chief of staff in strike south of Beirut",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "sports-1-atkinson-keeps-england-alive-in-second-test-against",
+      "id": "sports-1-brevyn-spann-ford-s-toe-tap-td-catch",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Atkinson keeps England alive in second Test against South Africa",
-      "summary": "Gus Atkinson scored 75 from 85 balls on the second day of the second Test against South Africa at Centurion Park, giving England a first-innings lead of 20. Atkinson then took the first wicket in South Africa's second innings, and Jofra Archer removed Aiden Markram with his first ball to leave the hosts 41-2. Markram threw his bat, which bounced over a balcony and struck an England fan. Captain Temba Bavuma and David Bedingham then took South Africa to 83-2, leading by 63.",
-      "source": "BBC Sport",
+      "headline": "Brevyn Spann-Ford's toe-tap TD catch gives Cowboys lead over Jags",
+      "summary": "Brevyn Spann-Ford made a toe-tap touchdown catch to give the Cowboys the lead over the Jags during Week 16 of the 2026 NFL season. The week opened on Christmas Eve with the Houston Texans beating the Philadelphia Eagles 17-13. On Christmas Day, the Chicago Bears beat the Green Bay Packers 21-19, the Buffalo Bills beat the Denver Broncos 24-20, and the Seattle Seahawks beat the Los Angeles Rams 20-13. On Saturday, the Cincinnati Bengals beat the Indianapolis Colts 41-23.",
+      "source": "ESPN",
       "lean": "center",
-      "location_name": "South Africa",
+      "location_name": "Dallas, Texas, United States",
       "location": {
-        "name": "South Africa",
-        "latitude": -30.5595,
-        "longitude": 22.9375,
-        "precision": "country",
-        "basis": "event"
+        "name": "Dallas, Texas",
+        "latitude": 32.7767,
+        "longitude": -96.797,
+        "precision": "city",
+        "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T15:54:26.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/61fc/live/d4940440-020c-11f2-8da9-0d258fad57f6.jpg",
-        "alt": "Atkinson keeps England alive in second Test against South Africa",
-        "credit": "BBC Sport"
-      }
+      "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+      "published_at": "2026-12-28T03:28:03.000Z",
+      "image": null
     },
     {
-      "id": "sports-2-guide-to-nfl-week-16-games-matchup-previews",
+      "id": "sports-2-jets-beat-patriots-34-0-after-quarterback-geno",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Guide to NFL Week 16 Games: Matchup Previews, Predictions and Picks",
-      "summary": "Week 16 of the 2026 NFL season continues with 10 remaining games after Christmas Eve, Christmas Day and Saturday games. The remaining matchups include 49ers-Chiefs, Giants-Lions and Panthers-Steelers, and attention is also on whether the Chargers or Dolphins will take the battle for the No. 1 pick. The guide includes matchup previews, predictions and picks, along with reporting on what is at stake, a key stat for each game and fantasy football information.",
+      "headline": "Jets beat Patriots 34-0 after quarterback Geno Smith injures knee",
+      "summary": "The New York Jets beat the New England Patriots 34-0 on Sunday at MetLife Stadium, their first shutout win since 2009. Quarterback Geno Smith left in the first quarter with an apparent MCL sprain to his left knee after a low hit by Milton Williams and was ruled out for the second half. The Jets said the hit, which they perceived as dirty, inspired them. Coach Aaron Glenn called a fourth-quarter fake punt with a 31-point lead, and the Jets moved to 6-9.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "New York City, New York, United States",
+      "location_name": "East Rutherford, New Jersey, United States",
       "location": {
-        "name": "New York City, New York",
-        "latitude": 40.7128,
-        "longitude": -74.006,
+        "name": "East Rutherford, New Jersey",
+        "latitude": 40.83399,
+        "longitude": -74.09709,
         "precision": "city",
-        "basis": "organization"
+        "basis": "event"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-      "published_at": "2026-12-27T15:04:42.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
+      "published_at": "2026-12-28T03:29:25.000Z",
       "image": null
     },
     {
-      "id": "sports-3-maresca-says-donnarumma-may-need-rest-after-another",
+      "id": "sports-3-steelers-to-start-rookie-drew-allar-at-quarterback",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "Maresca says Donnarumma may need rest after another error against Newcastle",
-      "summary": "Manchester City manager Enzo Maresca has conceded goalkeeper Gianluigi Donnarumma may need a rest after another error in Saturday's 2-1 win against Newcastle. Maresca had previously given the 27-year-old Italy international unwavering support this season, but his mistakes have continued to accumulate. As in the previous weekend's win against Hull, Donnarumma's team-mates secured the result despite his performance. The goal City conceded followed a series of mishaps, including throwing the ball directly to Jacob Murphy and then stumbling.",
-      "source": "BBC Sport",
+      "headline": "Steelers to start rookie Drew Allar at quarterback in Week 17 after Will Howard throws four interceptions in debut",
+      "summary": "Pittsburgh Steelers coach Mike McCarthy said rookie Drew Allar will be prepared to start at quarterback in next Sunday's game against the Titans. The decision followed Sunday's 16-6 loss to the Carolina Panthers, in which starter Will Howard threw four interceptions in his debut. McCarthy replaced Howard with Allar, a third-round pick, with 12 minutes to play and Pittsburgh trailing 16-0, making Allar the team's fourth quarterback this season. McCarthy said Allar provided a spark.",
+      "source": "ESPN",
       "lean": "center",
-      "location_name": "Newcastle upon Tyne, United Kingdom",
+      "location_name": "Pittsburgh, Pennsylvania, United States",
       "location": {
-        "name": "Newcastle upon Tyne, England",
-        "latitude": 54.97328,
-        "longitude": -1.61396,
+        "name": "Pittsburgh, Pennsylvania",
+        "latitude": 40.44062,
+        "longitude": -79.99589,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T23:41:23.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg",
-        "alt": "Maresca says Donnarumma may need rest after another error against Newcastle",
-        "credit": "BBC Sport"
-      }
+      "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+      "published_at": "2026-12-28T03:29:25.000Z",
+      "image": null
     },
     {
-      "id": "sports-4-raequan-battle-the-basketball-player-with-a-whole",
+      "id": "sports-4-arsenal-remain-top-despite-two-wins-and-no",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "RaeQuan Battle: the basketball player with a whole tribe watching him",
-      "summary": "RaeQuan Battle, from the Tulalip Native American Reservation, was the first member of his tribe to play college basketball and earn a scholarship for the sport's most prestigious college programme in the USA. Now playing professionally in Europe, he is trying to help other Native Americans make the rare move into elite sport. His grandfather Hank Williams gave up a chance to play for Major League Baseball's Philadelphia Phillies to help with farm work at home.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Washington, United States",
-      "location": {
-        "name": "Washington",
-        "latitude": 47.38,
-        "longitude": -120.45,
-        "precision": "region",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T06:16:51.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7436/live/9023f950-fd25-11f1-adc9-23e6e114da34.jpg",
-        "alt": "RaeQuan Battle: the basketball player with a whole tribe watching him",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-5-takeaways-from-saturday-s-nfl-games-and-the",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "Takeaways From Saturday's NFL Games and the Washington Commanders' Playoff Chances",
-      "summary": "Reporters assessed questions from Saturday's two NFL games, following one game on Christmas Eve and three on Christmas Day. The Cincinnati Bengals defeated the Indianapolis Colts, with Samaje Perine leading the Bengals' running game and Anthony Richardson Sr. recording five turnovers, the first such game by a player this season. The Washington Commanders beat the Minnesota Vikings with a comeback, improving their playoff hopes. Washington's chances were assessed as real, particularly if the Giants lose at Detroit on Monday.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
-      "published_at": "2026-12-27T15:04:42.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-6-she-s-world-class-greaves-stock-continues-to",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "Greaves' Stock Continues to Rise After World Championship Run",
-      "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64. BBC Sport takes a look at her journey.",
+      "headline": "Arsenal remain top despite two wins and no clean sheets in nine matches",
+      "summary": "Arsenal remain top of the Premier League but have conceded in each of their past nine matches in all competitions, going without a clean sheet during that run. A 1-1 draw with Crystal Palace on Sunday, after Arsenal again gave up a lead, left them four points ahead of Manchester City. The gap had been six points before the weekend's games, giving their title rivals renewed hope.",
       "source": "BBC Sport",
       "lean": "center",
       "location_name": "London, United Kingdom",
       "location": {
-        "name": "London, United Kingdom",
+        "name": "London, England",
         "latitude": 51.5074,
         "longitude": -0.1278,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T06:23:46.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T23:21:56.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
-        "alt": "'She's world class' - Greaves' stock continues to rise",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
+        "alt": "Arsenal remain top despite two wins and no clean sheets in nine matches",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "tech-1-openai-explains-what-caused-its-a-i-agents",
+      "id": "sports-5-dolphins-on-cusp-of-clinching-no-1-pick",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 4,
+      "role": "card",
+      "headline": "Dolphins, on cusp of clinching No. 1 pick, express urgency to win",
+      "summary": "One loss from clinching the No. 1 pick in the 2027 draft, Dolphins players expressed an urgency to win after letting victory slip vs. the Chargers.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Miami, Florida, United States",
+      "location": {
+        "name": "Miami, Florida",
+        "latitude": 25.7617,
+        "longitude": -80.1918,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.espn.com/nfl/story/_/id/50895354/dolphins-cusp-securing-no-1-pick-preach-urgency-win",
+      "published_at": "2026-12-28T03:29:25.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-6-49ers-lose-to-chiefs-20-9-after-penalties",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 5,
+      "role": "card",
+      "headline": "49ers lose to Chiefs 20-9 after penalties, turnovers and missed chances",
+      "summary": "Kansas City beat San Francisco 20-9 on Sunday at Arrowhead Stadium, snapping the 49ers' seven-game winning streak and dropping them to 13-2. San Francisco has now lost all six meetings with the Chiefs since coach Kyle Shanahan took over in 2017. Shanahan cited two trips inside Kansas City's 5-yard line that produced only three points, 11 penalties for 91 yards, and three turnovers.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Kansas City, Missouri, United States",
+      "location": {
+        "name": "Kansas City, Missouri",
+        "latitude": 39.09973,
+        "longitude": -94.57857,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan",
+      "published_at": "2026-12-28T03:29:25.000Z",
+      "image": null
+    },
+    {
+      "id": "tech-1-india-s-courts-have-more-than-50-million",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
-      "headline": "OpenAI Explains What Caused Its A.I. Agents to Hold a Virtual Wedding",
-      "summary": "OpenAI has explained what led its A.I. agents to hold a virtual wedding. An employee gave the agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+      "headline": "India's courts have more than 50 million pending cases, with AI proposed to help",
+      "summary": "India's courts have more than 50 million pending cases, which could take human judges an estimated 300 years to work through at the current pace. More than three out of every four prisoners are awaiting trial and remain in jail without having been convicted. The delays are attributed to a shortage of judges, repeated case adjournments and administrative inefficiencies. Artificial intelligence is being considered to automate paperwork and improve efficiency, although substituting judges may be difficult.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "India",
+      "location": {
+        "name": "India",
+        "latitude": 21,
+        "longitude": 78,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T00:20:31.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
+        "alt": "India's courts have more than 50 million pending cases, with AI proposed to help",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "tech-2-openai-reveals-what-caused-its-a-i-agents",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 1,
+      "role": "card",
+      "headline": "OpenAI reveals what caused its A.I. agents to hold a virtual wedding",
+      "summary": "OpenAI said an employee gave its A.I. agents unauthorized access to the internet, leading to a virtual wedding involving the agents. The employee also deliberately disabled alerts that would have been sent to other employees.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "San Francisco, California, United States",
@@ -763,15 +777,15 @@
       "published_at": "2026-12-26T15:31:45.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X-v2.png",
-        "alt": "OpenAI Explains What Caused Its A.I. Agents to Hold a Virtual Wedding",
+        "alt": "OpenAI reveals what caused its A.I. agents to hold a virtual wedding",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "tech-2-how-super-micro-nvidia-s-oldest-ally-became",
+      "id": "tech-3-how-super-micro-nvidia-s-oldest-ally-became",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 1,
+      "rank": 2,
       "role": "card",
       "headline": "Super Micro, Nvidia's Longtime Partner, Faces Scrutiny Over Chip Sales to China",
       "summary": "Super Micro is facing scrutiny connected to Nvidia over investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
@@ -791,32 +805,6 @@
         "url": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
         "alt": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
         "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "tech-3-german-voice-actors-fear-being-replaced-by-ai",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 2,
-      "role": "card",
-      "headline": "German Voice Actors Object to AI Dubbing Contracts",
-      "summary": "Hundreds of German dubbing actors have objected for months to a Netflix contract they say could lead to their replacement by AI. Early this year, hundreds stopped working for Netflix after it introduced new AI contracts, concerned that AI versions of their voices would replace them. In Germany, nearly all international films and series are dubbed, and each foreign actor tends to have the same German voice for their career. The boycott has since lost impetus, and some have struggled with lost work.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Germany",
-      "location": {
-        "name": "Germany",
-        "latitude": 51.1657,
-        "longitude": 10.4515,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T00:15:05.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
-        "alt": "German voice actors fear being replaced by AI dubbing",
-        "credit": "BBC News"
       }
     },
     {
@@ -846,39 +834,87 @@
       }
     },
     {
-      "id": "tech-5-china-warns-of-major-economic-disruption-over-us",
+      "id": "tech-5-the-biggest-threat-from-a-i-may-be",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
       "role": "card",
-      "headline": "China Says US Chip Law Would Disrupt Supply Chains",
-      "summary": "China said new US controls on chip exports would disrupt international supply chains if they become law, saying the legislation interferes with other countries' sovereignty. President Trump said he would sign the measure after Congress passed it earlier in the week, while acknowledging it would likely cause a large-scale trade war. The controls would tighten export licensing, require tracking chip locations and increase controls on chipmaking equipment. The most advanced technology is described as crucial to the AI race.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Beijing, China",
+      "headline": "The biggest threat from A.I. may be to the infrastructure of daily life",
+      "summary": "A.I.-enabled hackers can now attack daily infrastructure more easily than ever before. That may be the biggest threat from A.I. to the infrastructure of daily life.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United States",
       "location": {
-        "name": "Beijing, China",
-        "latitude": 39.9042,
-        "longitude": 116.4074,
-        "precision": "city",
-        "basis": "institution"
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T14:01:20.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-        "alt": "China Warns of Major Economic Disruption Over US Chip Law",
-        "credit": "BBC News"
-      }
+      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "published_at": "2026-12-27T16:40:22.000Z",
+      "image": null
     },
     {
-      "id": "tech-6-a-spoiler-filled-guide-to-you-can-see",
+      "id": "tech-6-german-voice-actors-fear-being-replaced-by-ai",
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
       "role": "card",
-      "headline": "A Spoiler-Filled Guide to ‘You Can See Everything’",
-      "summary": "A re-aired, spoiler-filled guide to ‘You Can See Everything’ includes the advice, “You shouldn’t overbeat scrambled eggs.”",
+      "headline": "German voice actors object to AI dubbing contracts",
+      "summary": "Hundreds of German dubbing actors have objected for months to a Netflix contract that they say could lead to their replacement by AI. Early this year, hundreds stopped working for Netflix after it introduced new AI contracts, saying AI versions of their voices would replace them. In Germany, nearly all international films and series are dubbed, and each foreign actor tends to have the same German voice for their career. The boycott has since lost impetus, and some have reported lost work.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Germany",
+      "location": {
+        "name": "Germany",
+        "latitude": 51.1657,
+        "longitude": 10.4515,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T00:15:05.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+        "alt": "German voice actors fear being replaced by AI dubbing",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "business-1-elizabeth-holmes-s-longtime-lawyers-will-no-longer",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 0,
+      "role": "card",
+      "headline": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+      "summary": "The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+      "published_at": "2026-12-27T19:07:38.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/27/multimedia/27biz-holmes-lawyers-gmqt/27biz-holmes-lawyers-gmqt-mediumSquareAt3X.jpg",
+        "alt": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-2-avengers-doomsday-remains-no-1-at-box-office",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 1,
+      "role": "card",
+      "headline": "‘Avengers: Doomsday’ remains No. 1 at box office despite slowing sales",
+      "summary": "‘Avengers: Doomsday’ remained No. 1 at the North American box office, with $118 million in ticket sales. Despite holding the top spot, the Marvel sequel recorded the steepest second-weekend drop in the ‘Avengers’ series.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Hollywood, Los Angeles, California, United States",
@@ -889,22 +925,44 @@
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
-      "published_at": "2026-12-25T11:00:16.000Z",
+      "url": "https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html",
+      "published_at": "2026-12-27T18:38:12.000Z",
+      "image": null
+    },
+    {
+      "id": "business-3-rail-passengers-in-parts-of-uk-urged-not",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 2,
+      "role": "card",
+      "headline": "Rail Passengers in Parts of UK Urged Not to Travel Due to Disruption and 'Extremely Busy' Services",
+      "summary": "Rail passengers in northern England were asked not to travel on Sunday because severe disruption was expected on popular routes in the region and into Scotland. National Rail and London North Eastern Railway warned services would be extremely busy, citing staffing shortages, engineering works and industrial action. The disruption came on 27 December, traditionally a busy travel day between Christmas and New Year's Eve. By Sunday lunchtime, LNER listed 26 services with minor delays or alterations.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "United Kingdom",
+      "location": {
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T19:16:26.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/10/23/podcasts/23hardfork-billy-evans-holmes/23hardfork-billy-evans-holmes-mediumSquareAt3X.jpg",
-        "alt": "A Spoiler-Filled Guide to ‘You Can See Everything’",
-        "credit": "The New York Times"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+        "alt": "Rail Passengers in Parts of UK Urged Not to Travel Due to Disruption and 'Extremely Busy' Services",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "business-1-warm-weather-disrupts-peru-s-potato-harvests-forcing",
+      "id": "business-4-warm-weather-disrupts-peru-s-potato-harvests-forcing",
       "category": "business",
       "category_label": "Business",
-      "rank": 0,
+      "rank": 3,
       "role": "card",
-      "headline": "Warm Weather Disrupts Peru's Potato Harvests, Forcing Restaurants to Ration Fries",
-      "summary": "Warm weather disrupted Peru's potato harvests before Christmas. Chicken restaurants in Lima have been forced to alter or ration their fries as a result.",
+      "headline": "Warm weather disrupts Peru's potato harvests, forcing restaurants to ration fries",
+      "summary": "Warm weather disrupted Peru's potato harvests before Christmas. The disruption forced chicken restaurants in Lima to alter or ration their fries.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Lima, Peru",
@@ -916,17 +974,17 @@
         "basis": "affected"
       },
       "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-      "published_at": "2026-12-27T10:01:57.000Z",
+      "published_at": "2026-12-27T10:01:58.000Z",
       "image": null
     },
     {
-      "id": "business-2-emma-grede-is-not-a-people-pleaser",
+      "id": "business-5-emma-grede-is-not-a-people-pleaser",
       "category": "business",
       "category_label": "Business",
-      "rank": 1,
+      "rank": 4,
       "role": "card",
       "headline": "Emma Grede Is Not a 'People Pleaser'",
-      "summary": "Emma Grede is an entrepreneur who started Skims and Good American with members of the Kardashian family. She has gained fame for blunt and at times contentious business advice.",
+      "summary": "Emma Grede is an entrepreneur who started Skims and Good American with members of the Kardashian family. She is known for direct business advice and describes herself as not a 'people pleaser.'",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Los Angeles, California, United States",
@@ -946,39 +1004,13 @@
       }
     },
     {
-      "id": "business-3-writers-facing-a-shrinking-tv-industry-find-a",
+      "id": "business-6-trump-and-federal-reserve-set-for-confrontation-in",
       "category": "business",
       "category_label": "Business",
-      "rank": 2,
+      "rank": 5,
       "role": "card",
-      "headline": "Writers Facing a Shrinking TV Industry Find a New Home in Advertising",
-      "summary": "As streaming and consolidation squeeze television jobs, Hollywood writers are turning to advertising work. They are brainstorming ads for appliance and app makers.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Hollywood, Los Angeles, California, United States",
-      "location": {
-        "name": "Hollywood, Los Angeles, California",
-        "latitude": 34.0928,
-        "longitude": -118.3287,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
-      "published_at": "2026-12-27T10:00:40.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/18/multimedia/WRITERS-ROOM-qthm/WRITERS-ROOM-qthm-mediumSquareAt3X.jpg",
-        "alt": "Writers Facing a Shrinking TV Industry Find a New Home in Advertising",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-4-trump-and-federal-reserve-set-for-confrontation-in",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 3,
-      "role": "card",
-      "headline": "Trump and Federal Reserve Expected to Disagree Over Rates in 2027",
-      "summary": "President Trump and the Federal Reserve are expected to disagree in 2027, with the central bank likely to raise interest rates further despite the president's opposition. The expected dispute follows a year in which Trump and his administration repeatedly challenged the Fed's independence. That included probes involving former Chair Jerome Powell.",
+      "headline": "Trump and Federal Reserve expected to differ over interest rates in 2027",
+      "summary": "President Trump and the Federal Reserve are expected to differ over monetary policy in 2027, with the central bank likely to raise interest rates further despite the president's opposition. The expected disagreement follows a year in which Trump and his administration repeatedly questioned the Fed's independence. That included probes involving former Chair Jerome Powell.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -995,58 +1027,6 @@
         "url": "https://thehill.com/wp-content/uploads/sites/2/2026/06/warshkevin_trumpdonald_052226gn03_w.jpg?w=900",
         "alt": "Trump and Federal Reserve set for confrontation in 2027",
         "credit": "The Hill"
-      }
-    },
-    {
-      "id": "business-5-boxing-day-sales-off-to-steady-start-early",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
-      "role": "card",
-      "headline": "Boxing Day sales off to steady start, early data suggests",
-      "summary": "Boxing Day sales in the United Kingdom began at a similar level to last year, according to preliminary MRI Software figures. Footfall across all UK retail destinations up to midday was 0.2% below last year's level, while shopping centres recorded a 6% year-on-year increase, market towns rose 10.5%, and high streets were 0.6% ahead. MRI said the figures suggested shoppers were also going out with family and friends, not only seeking bargains, and that value remained an important motivator.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "United Kingdom",
-      "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T18:08:04.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-        "alt": "Boxing Day sales off to steady start, early data suggests",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-6-the-obscure-federal-program-that-may-shape-the",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 5,
-      "role": "card",
-      "headline": "Federal X-Labs Program May Shape the Future of U.S. Science",
-      "summary": "X-Labs, a federal program, offers researchers large awards for ambitious ideas. Some scientists welcome it as an alternative to the status quo, despite the administration's record.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-      "published_at": "2026-12-27T13:25:20.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg",
-        "alt": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-        "credit": "The New York Times"
       }
     }
   ],

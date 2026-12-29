@@ -1,9 +1,9 @@
 {
  "schema": "kernelscope/v1",
- "generated_at": "2026-12-27T16:41:05Z",
- "edition_date": "2026-12-27",
+ "generated_at": "2026-12-29T16:41:04Z",
+ "edition_date": "2026-12-29",
  "timezone": "America/Los_Angeles",
- "as_of": "2026-12-27T16:41:05Z",
+ "as_of": "2026-12-29T16:41:04Z",
  "meta": {
   "name": "Kernelscope",
   "description": "All the data needed to populate the Kernelscope Linux kernel dashboard: live releases, contribution heatmap, companies and contributors, fundamental shifts, component explorer, how-it-works and get-started roadmap. Data only; rendering instructions live in CODEX-KERNELSCOPE.md.",
@@ -133,7 +133,7 @@
   ]
  },
  "live": {
-  "fetched_at": "2026-12-27T16:41:05Z",
+  "fetched_at": "2026-12-29T16:41:04Z",
   "releases": [
    {
     "moniker": "mainline",
@@ -217,13 +217,13 @@
    },
    {
     "moniker": "linux-next",
-    "version": "next-20261221",
-    "released_date": "2026-12-21",
+    "version": "next-20261229",
+    "released_date": "2026-12-29",
     "is_eol": false,
     "source_url": null,
     "changelog_url": null,
-    "gitweb_url": "https://git.kernel.org/next/linux-next/h/next-20261221",
-    "plain_english": "Integration tree where subsystem branches are combined and tested before the next merge window. For developers, not daily use."
+    "gitweb_url": "https://git.kernel.org/next/linux-next/h/next-20261229",
+    "plain_english": "Integration tree tested before the next merge window. For developers, not daily use."
    }
   ],
   "release_cycle": [
@@ -256,10 +256,122 @@
   "recent_merges": [
    {
     "author": "Linus Torvalds",
+    "date": "2026-12-28T17:56:02Z",
+    "sha_short": "ec4bfec84a",
+    "subject": "Merge tag 'scsi-misc' of git://git.kernel.org/pub/scm/linux/kernel/git/jejb/scsi",
+    "url": "https://github.com/torvalds/linux/commit/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:49:19Z",
+    "sha_short": "2f51b68ea3",
+    "subject": "Merge tag 'tty-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/tty",
+    "url": "https://github.com/torvalds/linux/commit/2f51b68ea3e150874379de6d0090944d35049613"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:47:21Z",
+    "sha_short": "8561eff870",
+    "subject": "Merge tag 'usb-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/usb",
+    "url": "https://github.com/torvalds/linux/commit/8561eff870a7fdd00d8b29d410dcc2ec6ec08221"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:45:56Z",
+    "sha_short": "9308e13ca6",
+    "subject": "Merge tag 'char-misc-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/char-misc",
+    "url": "https://github.com/torvalds/linux/commit/9308e13ca6c9c3dd7ca9e566f8fc613bf2200032"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:41:18Z",
+    "sha_short": "7112cf659a",
+    "subject": "Merge tag 'staging-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/gregkh/staging",
+    "url": "https://github.com/torvalds/linux/commit/7112cf659a39c4c32d22ca8a3309d8ca5d983ed4"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:40:51Z",
+    "sha_short": "b7d5acbd2e",
+    "subject": "Merge tag 'input-for-v7.5-rc0' of git://git.kernel.org/pub/scm/linux/kernel/git/dtor/input",
+    "url": "https://github.com/torvalds/linux/commit/b7d5acbd2ed2d948459701c0bb964db388121a71"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:40:08Z",
+    "sha_short": "69f3c82228",
+    "subject": "Merge tag 'i2c-7.5-part2' of git://git.kernel.org/pub/scm/linux/kernel/git/andi.shyti/linux",
+    "url": "https://github.com/torvalds/linux/commit/69f3c82228c459545d24bba5726f2c5f136a4857"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:38:44Z",
+    "sha_short": "256ab06661",
+    "subject": "Merge tag 'hyperv-next-signed-20261226' of git://git.kernel.org/pub/scm/linux/kernel/git/hyperv/linux",
+    "url": "https://github.com/torvalds/linux/commit/256ab066618e6a2d747aba4747cc0ab08d82668a"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:38:27Z",
+    "sha_short": "2e14f3d144",
+    "subject": "Merge tag 'loongarch-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/chenhuacai/linux-loongson",
+    "url": "https://github.com/torvalds/linux/commit/2e14f3d14478dd9bc4382b3721dbf23214f3e8d6"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:38:07Z",
+    "sha_short": "f4926f2c98",
+    "subject": "Merge tag 'parisc-for-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/deller/parisc-linux",
+    "url": "https://github.com/torvalds/linux/commit/f4926f2c984cb8a3c6c769eaefe443f1f144c3e0"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:37:52Z",
+    "sha_short": "9bf17775f0",
+    "subject": "Merge tag 'cocci-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/jlawall/linux",
+    "url": "https://github.com/torvalds/linux/commit/9bf17775f06fe084c2e9bee5888b0dc37e69a9cf"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:37:37Z",
+    "sha_short": "64e3f430cf",
+    "subject": "Merge tag 'tomoyo-pr-20261225' of git://git.code.sf.net/p/tomoyo/tomoyo",
+    "url": "https://github.com/torvalds/linux/commit/64e3f430cffabb28129adf708798bed0b4e01a8b"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:37:14Z",
+    "sha_short": "2e492187fb",
+    "subject": "Merge tag 'ntfs3_for_7.5' of https://github.com/Paragon-Software-Group/linux-ntfs3",
+    "url": "https://github.com/torvalds/linux/commit/2e492187fbb8dc24587f824715dd68312431a399"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-28T17:35:53Z",
+    "sha_short": "29cdc8230e",
+    "subject": "Merge tag 'f2fs-for-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/jaegeuk/f2fs",
+    "url": "https://github.com/torvalds/linux/commit/29cdc8230e135a3389a081d86a1a38c7af37b028"
+   },
+   {
+    "author": "Linus Torvalds",
     "date": "2026-12-24T17:07:45Z",
     "sha_short": "a79543c10b",
     "subject": "Merge tag 'gfs2-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/gfs2/linux-gfs2",
     "url": "https://github.com/torvalds/linux/commit/a79543c10b2022bbe6bc557a4c2f945f3b959e9e"
+   },
+   {
+    "author": "Andi Shyti",
+    "date": "2026-12-24T13:18:18Z",
+    "sha_short": "cf3cc1e3da",
+    "subject": "Merge tag 'rust-i2c-for-7.5' of https://github.com/ikrtn/linux into i2c/i2c",
+    "url": "https://github.com/torvalds/linux/commit/cf3cc1e3da3a03aed56b09fc91d9667aad103e89"
+   },
+   {
+    "author": "Dmitry Torokhov",
+    "date": "2026-12-24T05:21:45Z",
+    "sha_short": "5dc4958ddc",
+    "subject": "Merge branch 'next' into for-linus",
+    "url": "https://github.com/torvalds/linux/commit/5dc4958ddcfbc9aab02dc9852bd36cda4d149514"
    },
    {
     "author": "Linus Torvalds",
@@ -351,118 +463,6 @@
     "sha_short": "8e6c3adc3a",
     "subject": "Merge tag 'asm-generic-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/arnd/asm-generic",
     "url": "https://github.com/torvalds/linux/commit/8e6c3adc3a617e5bc13163945af4cbece30ee0f3"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-24T00:05:49Z",
-    "sha_short": "fb988904e2",
-    "subject": "Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm",
-    "url": "https://github.com/torvalds/linux/commit/fb988904e27938e4fa5ac818b33c99faafed94bd"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T23:46:37Z",
-    "sha_short": "9d410ea8db",
-    "subject": "Merge tag 'livepatching-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/livepatching/livepatching",
-    "url": "https://github.com/torvalds/linux/commit/9d410ea8db8d81e9c82abe1949f06a515f196d84"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T23:32:35Z",
-    "sha_short": "82b2a2eebc",
-    "subject": "Merge tag 'pci-v7.5-changes' of git://git.kernel.org/pub/scm/linux/kernel/git/pci/pci",
-    "url": "https://github.com/torvalds/linux/commit/82b2a2eebcde98efd5791b269cb9b037b57da4f9"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T23:11:37Z",
-    "sha_short": "7f47d5989f",
-    "subject": "Merge tag 'for-linus-7.5-2' of https://github.com/cminyard/linux-ipmi",
-    "url": "https://github.com/torvalds/linux/commit/7f47d5989fa0014a1ad036b4012af29475f59e23"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T23:10:42Z",
-    "sha_short": "ad76644d3c",
-    "subject": "Merge tag 'rpmsg-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/remoteproc/linux",
-    "url": "https://github.com/torvalds/linux/commit/ad76644d3cad2f3a82ad83309a77020d96e71e14"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T23:10:09Z",
-    "sha_short": "78986c5082",
-    "subject": "Merge tag 'rproc-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/remoteproc/linux",
-    "url": "https://github.com/torvalds/linux/commit/78986c5082469998bcaf33d21c8459ef6b84f091"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T23:08:24Z",
-    "sha_short": "c45b73cd9f",
-    "subject": "Merge tag 'fbdev-for-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/deller/linux-fbdev",
-    "url": "https://github.com/torvalds/linux/commit/c45b73cd9ffad7f15712c9bc735a967c8f14e7b8"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T23:06:15Z",
-    "sha_short": "47c288728a",
-    "subject": "Merge tag 'platform-drivers-x86-v7.5-1' of git://git.kernel.org/pub/scm/linux/kernel/git/pdx86/platform-drivers-x86",
-    "url": "https://github.com/torvalds/linux/commit/47c288728a64eb14e1a8f739bcb6309dcb0173e7"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T22:18:15Z",
-    "sha_short": "e6b0eb4665",
-    "subject": "Merge tag 'bootconfig-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
-    "url": "https://github.com/torvalds/linux/commit/e6b0eb46651d498776aabd3d00e438187db6f289"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T22:17:18Z",
-    "sha_short": "3f602e6ea4",
-    "subject": "Merge tag 'probes-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
-    "url": "https://github.com/torvalds/linux/commit/3f602e6ea4b6a6609707a6c65f9efd6d958fa480"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T21:53:59Z",
-    "sha_short": "9a88e54b75",
-    "subject": "Merge tag 'trace-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
-    "url": "https://github.com/torvalds/linux/commit/9a88e54b751d5e6e155aee61bcae29cef695724c"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T21:39:10Z",
-    "sha_short": "896ac38c09",
-    "subject": "Merge tag 'trace-user-events-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
-    "url": "https://github.com/torvalds/linux/commit/896ac38c09cc89d110f9a342561b9e7edf965e65"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T21:38:12Z",
-    "sha_short": "9f849f9ba0",
-    "subject": "Merge tag 'ktest-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/rostedt/linux-ktest",
-    "url": "https://github.com/torvalds/linux/commit/9f849f9ba01cde5db6fb212b6a50fd9c05c6371b"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T21:38:01Z",
-    "sha_short": "aca89b54b4",
-    "subject": "Merge tag 'trace-latency-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
-    "url": "https://github.com/torvalds/linux/commit/aca89b54b46de919b4053961cd97e95cf21e6db7"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T21:37:03Z",
-    "sha_short": "0717870209",
-    "subject": "Merge tag 'ftrace-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
-    "url": "https://github.com/torvalds/linux/commit/07178702098e0093802a251e3f8701d8fa1e8c78"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-23T21:21:33Z",
-    "sha_short": "ee58f9b0ec",
-    "subject": "Merge tag 'trace-ring-buffer-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
-    "url": "https://github.com/torvalds/linux/commit/ee58f9b0ecfdc18f6c54a3595bd55a0a832a6573"
    }
   ],
   "commit_activity_52w": [
@@ -832,10 +832,10 @@
    },
    {
     "week_epoch": 1784419200,
-    "total": 1828,
+    "total": 1829,
     "days": [
      98,
-     270,
+     271,
      336,
      307,
      383,
@@ -884,13 +884,13 @@
    },
    {
     "week_epoch": 1786838400,
-    "total": 1416,
+    "total": 1417,
     "days": [
      82,
      211,
      230,
      194,
-     218,
+     219,
      395,
      86
     ]
@@ -910,13 +910,13 @@
    },
    {
     "week_epoch": 1788048000,
-    "total": 2480,
+    "total": 2481,
     "days": [
      145,
      385,
      452,
      365,
-     406,
+     407,
      576,
      151
     ]
@@ -936,14 +936,14 @@
    },
    {
     "week_epoch": 1789257600,
-    "total": 2311,
+    "total": 2312,
     "days": [
      114,
      293,
      490,
      573,
      374,
-     378,
+     379,
      89
     ]
    },
@@ -965,176 +965,176 @@
     "total": 1988,
     "days": [
      136,
-     377,
+     376,
      265,
      410,
      344,
-     332,
+     333,
      124
     ]
    },
    {
     "week_epoch": 1791072000,
-    "total": 1698,
+    "total": 1704,
     "days": [
-     101,
-     264,
-     254,
+     103,
+     265,
+     255,
      335,
      276,
-     341,
+     343,
      127
     ]
    },
    {
     "week_epoch": 1791676800,
-    "total": 1855,
+    "total": 1861,
     "days": [
      190,
-     220,
+     222,
      466,
-     301,
+     303,
      304,
      264,
-     110
+     112
     ]
    },
    {
     "week_epoch": 1792281600,
-    "total": 1409,
+    "total": 1430,
     "days": [
      107,
-     275,
-     256,
-     234,
-     210,
+     280,
+     262,
+     235,
+     218,
      187,
-     140
+     141
     ]
    },
    {
     "week_epoch": 1792886400,
-    "total": 1774,
+    "total": 1800,
     "days": [
-     125,
-     257,
-     289,
-     237,
+     130,
+     259,
+     292,
+     242,
      265,
-     338,
-     263
+     344,
+     268
     ]
    },
    {
     "week_epoch": 1793491200,
-    "total": 1343,
+    "total": 1375,
     "days": [
-     102,
-     227,
-     197,
-     243,
-     298,
-     187,
-     89
+     103,
+     232,
+     204,
+     249,
+     302,
+     193,
+     92
     ]
    },
    {
     "week_epoch": 1794096000,
-    "total": 1316,
+    "total": 1354,
     "days": [
      65,
-     271,
-     216,
-     238,
-     197,
-     231,
-     98
+     278,
+     221,
+     239,
+     213,
+     233,
+     105
     ]
    },
    {
     "week_epoch": 1794700800,
-    "total": 1528,
+    "total": 1570,
     "days": [
-     104,
-     279,
-     201,
-     244,
-     290,
-     316,
-     94
-    ]
-   },
-   {
-    "week_epoch": 1795305600,
-    "total": 1567,
-    "days": [
-     107,
-     300,
-     280,
-     236,
-     254,
-     292,
+     106,
+     284,
+     205,
+     246,
+     310,
+     321,
      98
     ]
    },
    {
-    "week_epoch": 1795910400,
-    "total": 1725,
+    "week_epoch": 1795305600,
+    "total": 1649,
     "days": [
-     156,
-     308,
-     252,
-     303,
+     113,
+     310,
+     285,
      246,
-     309,
-     151
+     265,
+     324,
+     106
+    ]
+   },
+   {
+    "week_epoch": 1795910400,
+    "total": 1904,
+    "days": [
+     173,
+     329,
+     281,
+     342,
+     279,
+     338,
+     162
     ]
    },
    {
     "week_epoch": 1796515200,
-    "total": 1766,
+    "total": 1945,
     "days": [
-     135,
-     362,
-     269,
-     318,
-     305,
-     248,
-     129
+     163,
+     390,
+     302,
+     334,
+     328,
+     264,
+     164
     ]
    },
    {
     "week_epoch": 1797120000,
-    "total": 1126,
+    "total": 1273,
     "days": [
-     113,
-     279,
-     211,
+     119,
+     301,
      236,
-     125,
-     118,
-     44
+     296,
+     157,
+     119,
+     45
     ]
    },
    {
     "week_epoch": 1797724800,
-    "total": 260,
+    "total": 295,
     "days": [
      48,
      55,
-     105,
-     50,
-     2,
+     114,
+     75,
+     3,
      0,
      0
     ]
    },
    {
     "week_epoch": 1798329600,
-    "total": 0,
+    "total": 16,
     "days": [
      0,
-     0,
+     16,
      0,
      0,
      0,

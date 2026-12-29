@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2026-12-29T04:00:28.188Z",
-  "edition_date": "2026-12-28",
+  "generated_at": "2026-12-29T16:00:49.860Z",
+  "edition_date": "2026-12-29",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2026-12-29T04:00:25.378Z",
+  "edition_as_of": "2026-12-29T16:00:46.565Z",
   "story_count": 36,
-  "lead_story_id": "top-1-in-striking-cuba-trump-signals-he-will-not",
+  "lead_story_id": "top-1-u-s-attack-on-cuba-comes-after-year",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-analysts-question-whether-cuba-s-drones-and-weapons",
-        "top-3-coons-calls-on-rubio-to-publicly-testify-before",
-        "top-4-wife-of-mexico-soccer-star-julian-quinones-dies",
-        "top-5-u-s-strikes-on-cuba-divide-potential-2028",
-        "top-6-cubans-in-florida-rejoice-see-glimmer-of-hope"
+        "top-2-uk-can-t-support-us-strikes-on-cuba",
+        "top-3-behind-the-mirage-of-a-red-florida-and",
+        "top-4-protesters-demonstrate-outside-white-house-after-us-strike",
+        "top-5-scholars-reflect-on-scott-colom-s-historic-mississippi",
+        "top-6-more-than-100-international-law-experts-say-us"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-trump-chose-a-limited-strike-on-cuba-but",
-        "us-2-woman-who-was-fatally-shot-by-police-in",
-        "us-3-no-more-wars-protesters-rally-near-white-house",
-        "us-4-vance-misses-second-major-trump-military-announcement-in",
-        "us-5-newsom-ally-joins-california-s-top-court-as",
-        "us-6-us-military-strikes-iranian-sea-drone-possibly-trying"
+        "us-1-pope-leo-xiv-s-household-welcomes-puppy-max",
+        "us-2-how-the-rush-to-war-in-iran-led",
+        "us-3-americans-give-mixed-reactions-to-cuba-strikes",
+        "us-4-6-ways-newsom-led-california-that-could-shape",
+        "us-5-fidel-castro-s-daughter-living-in-us-reacts",
+        "us-6-federal-agents-capture-venezuelan-linked-to-maduro-regime"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-hasina-s-failed-return-attempt-tests-india-bangladesh",
-        "world-2-after-u-s-strikes-on-havana-florida-official",
-        "world-3-new-book-argues-colonialism-continued-through-international-debt",
-        "world-4-u-s-forces-destroy-iranian-sea-drone-suspected",
-        "world-5-trump-says-he-will-not-sign-bill-that",
-        "world-6-south-african-spinners-look-to-take-motorsport-to"
+        "world-1-democrats-push-war-powers-measure-after-trump-s",
+        "world-2-russia-ukraine-to-swap-700-prisoners-each-before",
+        "world-3-cuba-s-military-financial-conglomerate-gaesa-faces-pressure",
+        "world-4-new-book-argues-colonialism-continued-through-international-debt",
+        "world-5-hasina-s-failed-return-attempt-tests-india-bangladesh",
+        "world-6-putin-acknowledges-russian-cruise-missile-entered-finnish-airspace"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-sonny-baker-handles-the-heat-on-day-three",
-        "sports-2-second-seed-van-veen-out-after-gurney-comeback",
-        "sports-3-sources-buccaneers-josiah-trotter-and-eagles-jeremiah-trotter",
-        "sports-4-christian-horner-in-the-running-to-become-ferrari",
-        "sports-5-mccarthy-says-he-s-not-giving-up-playcalling",
-        "sports-6-mcnulty-everton-owners-and-moyes-share-responsibility-for"
+        "sports-1-well-known-english-cricket-figure-linked-to-spiking",
+        "sports-2-england-lose-second-test-to-south-africa-by",
+        "sports-3-seven-things-solak-thinks-brock-bowers-te-season",
+        "sports-4-paul-pogba-urges-former-manchester-united-players-to",
+        "sports-5-power-rankings-how-all-32-teams-stack-up",
+        "sports-6-chelsea-defender-wesley-fofana-apologises-to-fans"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-vr-glasses-new-xbox-and-116-inch-tvs",
-        "tech-2-u-s-coal-use-falls-despite-trump-administration",
-        "tech-3-scientists-produce-laser-light-from-fish-cells",
-        "tech-4-singapore-becomes-first-country-to-charge-megaspeed-in",
-        "tech-5-infected-ant-corpses-last-months-longer-than-other",
-        "tech-6-u-s-cities-turn-to-public-power-amid"
+        "tech-1-how-megaspeed-became-a-conduit-for-nvidia-chips",
+        "tech-2-health-news-to-watch-in-2027-after-a",
+        "tech-3-vr-glasses-new-xbox-and-116-inch-tvs",
+        "tech-4-film-technica-top-picks-for-the-best-films",
+        "tech-5-musk-altman-zuckerberg-and-others-to-testify-in",
+        "tech-6-elizabeth-holmes-seeks-to-overturn-fraud-conviction-saying"
       ]
     },
     {
@@ -119,52 +119,26 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-democratic-senators-say-lutnick-s-department-was-used",
-        "business-2-dozens-of-new-polymarket-accounts-win-bets-on",
-        "business-3-your-rights-to-return-christmas-presents",
-        "business-4-democratic-senators-press-lutnick-over-tiktok-settlement-funds",
-        "business-5-kansas-city-s-taylor-swift-era-has-been",
-        "business-6-trump-says-fed-is-bigger-enemy-to-us"
+        "business-1-what-could-make-or-break-markets-in-2027",
+        "business-2-discount-retailer-poundstretcher-on-brink-of-administration",
+        "business-3-how-we-ll-eat-in-2027-liquid-meals",
+        "business-4-dozens-of-new-polymarket-accounts-win-bets-on",
+        "business-5-democratic-senators-press-lutnick-over-tiktok-settlement-funds",
+        "business-6-your-rights-to-return-christmas-presents"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-in-striking-cuba-trump-signals-he-will-not",
+      "id": "top-1-u-s-attack-on-cuba-comes-after-year",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Trump signals active agenda following Cuba strike",
-      "summary": "President Trump has indicated, following the strike on Cuba, that he plans to continue pursuing his agenda despite a shift in the political climate against him. The report says he does not intend to govern as a lame duck in the post-midterm political environment.",
+      "headline": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+      "summary": "Monday's U.S. military strike on Cuba followed months in which Cubans endured blackouts, food lines and soaring prices amid an economic crisis. Those hardships also represent a threat to the Cuban government's survival.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "Cuba",
-      "location": {
-        "name": "Cuba",
-        "latitude": 22,
-        "longitude": -79.5,
-        "precision": "country",
-        "basis": "event"
-      },
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
-      "published_at": "2026-12-29T00:15:50.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-Trump-Cuba-qtjv/28dc-Trump-Cuba-qtjv-mediumSquareAt3X.jpg",
-        "alt": "In Striking Cuba, Trump Signals He Will Not Govern as a Lame Duck",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-2-analysts-question-whether-cuba-s-drones-and-weapons",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 1,
-      "role": "card",
-      "headline": "Analysts question whether Cuba's drones and weapons threatened the United States",
-      "summary": "The Trump administration accused Cuba of running a \"sophisticated\" and dangerous drone programme and said it justified a US military strike early on Monday. President Donald Trump said the programme included aerial drones, missiles, unmanned boats, torpedoes and other submersibles that could have threatened American forces, shipping lanes and the US mainland. Some analysts have questioned whether Cuba's military has the technical capability to launch offensive strikes against US targets, and whether it had demonstrated intent to do so.",
-      "source": "BBC News",
-      "lean": "center",
       "location_name": "Cuba",
       "location": {
         "name": "Cuba",
@@ -173,306 +147,24 @@
         "precision": "country",
         "basis": "affected"
       },
-      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T02:49:28.000Z",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+      "published_at": "2026-12-29T15:47:09.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg",
-        "alt": "Analysts question whether Cuba's drones and weapons threatened the United States",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "top-3-coons-calls-on-rubio-to-publicly-testify-before",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "Coons Calls on Rubio to Publicly Testify Before Senate Foreign Relations Committee",
-      "summary": "Sen. Chris Coons (D-Del.) on Monday pressed Secretary of State Marco Rubio to testify before the Senate Foreign Relations Committee late next month following U.S. strikes against Cuba. In a letter to Rubio, Coons requested testimony on Wednesday, January 27. Earlier on Monday, President Trump said American forces had destroyed a military facility and a naval shipyard in Havana, Cuba.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://thehill.com/homenews/senate/6305235-chris-coons-marco-rubio-publicly-testify/",
-      "published_at": "2026-12-29T03:14:39.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26272565738558-e1792685273268.jpg?w=900",
-        "alt": "Coons Calls on Rubio to Publicly Testify Before Senate Foreign Relations Committee",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "top-4-wife-of-mexico-soccer-star-julian-quinones-dies",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "Wife of Mexico soccer star Julian Quinones dies days after couple celebrated Christmas together",
-      "summary": "Ana Gabriela Amato, the wife of Mexico national team soccer player Julian Quinones, has died, his club Al Qadsiah announced on Monday. The announcement came days after the couple spent Christmas in Monterrey, Mexico, during a break in the Saudi league schedule. Amato had shared Christmas Day photos on Instagram showing the family in front of a Christmas tree. Al Qadsiah, which plays in Saudi Arabia's top soccer league, said the club extended its condolences to Quinones and his family.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Saudi Arabia",
-      "location": {
-        "name": "Saudi Arabia",
-        "latitude": 23.8859,
-        "longitude": 45.0792,
-        "precision": "country",
-        "basis": "organization"
-      },
-      "url": "https://www.foxnews.com/outkick-sports/wife-mexico-soccer-star-julian-quinones-dies-days-after-couple-celebrated-christmas-together",
-      "published_at": "2026-12-29T03:46:16.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/julian-quinones-mexico-fifa-world-cup.jpg?ve=1&tl=1",
-        "alt": "Wife of Mexico soccer star Julian Quinones dies days after couple celebrated Christmas together",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-5-u-s-strikes-on-cuba-divide-potential-2028",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "U.S. strikes on Cuba divide potential 2028 presidential candidates",
-      "summary": "U.S. airstrikes on Cuba have divided potential 2028 presidential candidates. Potential Democratic candidates demanded impeachment and subpoenas in response, while Republicans were divided.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Cuba",
-      "location": {
-        "name": "Cuba",
-        "latitude": 22,
-        "longitude": -79.5,
-        "precision": "country",
-        "basis": "event"
-      },
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
-      "published_at": "2026-12-28T23:22:33.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/28/us/28pol-cuba-2028-reaction-promo/28pol-cuba-2028-reaction-promo-mediumSquareAt3X.png",
-        "alt": "U.S. strikes on Cuba divide potential 2028 presidential candidates",
+        "url": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-crisis-bqft/29int-cuba-crisis-bqft-mediumSquareAt3X.jpg",
+        "alt": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-6-cubans-in-florida-rejoice-see-glimmer-of-hope",
+      "id": "top-2-uk-can-t-support-us-strikes-on-cuba",
       "category": "top",
       "category_label": "Top & Breaking",
-      "rank": 5,
-      "role": "card",
-      "headline": "Cubans in Florida gather in Miami after U.S. strike on Cuba",
-      "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami following the U.S. attack on a military installation in Cuba. Many in the diaspora have long called for the United States to take more steps regarding Cuba's Communist-led government, according to the report.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Miami, Florida, United States",
-      "location": {
-        "name": "Miami, Florida",
-        "latitude": 25.7617,
-        "longitude": -80.1918,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-      "published_at": "2026-12-28T23:12:47.000Z",
-      "image": null
-    },
-    {
-      "id": "us-1-trump-chose-a-limited-strike-on-cuba-but",
-      "category": "us",
-      "category_label": "US",
-      "rank": 0,
-      "role": "card",
-      "headline": "Trump chose a limited strike on Cuba, but what comes next is unclear",
-      "summary": "President Donald Trump launched an overnight strike against Cuba, justifying it on Monday on national security grounds and saying Cuba was developing drones and missiles that posed a \"new and deadly threat\" to the United States. He told reporters at his Florida estate, Mar-a-Lago, that the strikes were the first phase of a pressure campaign to establish a \"free\" Cuba. He warned the United States could escalate if Cuba retaliated, while what he wants in Cuba remains unclear.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Cuba",
-      "location": {
-        "name": "Cuba",
-        "latitude": 22,
-        "longitude": -79.5,
-        "precision": "country",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T02:51:30.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg",
-        "alt": "Trump chose a limited strike on Cuba, but what comes next is unclear",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-2-woman-who-was-fatally-shot-by-police-in",
-      "category": "us",
-      "category_label": "US",
       "rank": 1,
       "role": "card",
-      "headline": "Woman who was fatally shot by police in Oregon was unarmed, officials say",
-      "summary": "Officials said Katherine Timmerman, who was fatally shot by police in Burns, Oregon, was unarmed. Details of the shooting had remained unclear for much of the month.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Burns, Oregon, United States",
-      "location": {
-        "name": "Burns, Oregon",
-        "latitude": 43.58626,
-        "longitude": -119.0541,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
-      "published_at": "2026-12-29T02:42:29.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/28/pageoneplus/28nat-police-shooting/28nat-police-shooting-mediumSquareAt3X.jpg",
-        "alt": "Woman who was fatally shot by police in Oregon was unarmed, officials say",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-no-more-wars-protesters-rally-near-white-house",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "'No more wars': Protesters rally near White House following Cuba strikes",
-      "summary": "Protesters gathered near the White House in downtown Washington, D.C., late Monday to oppose U.S. military strikes on Cuba. Participants in Code Pink's \"Hands Off Cuba\" rally chanted slogans including \"No more sanctions, no more wars\" and \"From Havana to Palestine.\" The rally took place less than 24 hours after President Donald Trump ordered U.S. forces to strike infrastructure targets in Havana. The stated purpose was to destroy Cuba's alleged drone and missile programs, which the Cuban government disputed.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.washingtonexaminer.com/news/white-house/4846354/white-house-protest-cuba-strikes/",
-      "published_at": "2026-12-29T03:33:17.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26363048597641.jpg?w=1024",
-        "alt": "'No more wars': Protesters rally near White House following Cuba strikes",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-4-vance-misses-second-major-trump-military-announcement-in",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Vance Misses Second Major Trump Military Announcement in a Year After Cuba Strike, While Rubio Stands Beside Trump",
-      "summary": "Vice President JD Vance was absent from President Donald Trump's Mar-a-Lago appearance on Monday after a U.S. strike on a military facility in Havana Harbor, Cuba, where Secretary of State Marco Rubio stood beside Trump. It was the second time in a year Vance missed the announcement of a major U.S. military operation. A source said he was kept fully apprised of the strikes and preparations, adding Cuba was not an area where he had been particularly involved.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Palm Beach, Florida, United States",
-      "location": {
-        "name": "Palm Beach, Florida",
-        "latitude": 26.7056,
-        "longitude": -80.0364,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/politics/vance-misses-second-major-trump-military-briefing-year-cuba-strikes-rubio-flanks-trump",
-      "published_at": "2026-12-28T19:00:02.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/marco-rubio-donald-trump-jd-vance-outside.jpg?ve=1&tl=1",
-        "alt": "Vance Misses Second Major Trump Military Announcement in a Year After Cuba Strike, While Rubio Stands Beside Trump",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-5-newsom-ally-joins-california-s-top-court-as",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Newsom appointee joins California's top court as it weighs death-sentence commutations",
-      "summary": "Darrell Steinberg, a former lawmaker appointed by Gov. Gavin Newsom, was confirmed to the California Supreme Court on Monday. He may be a swing vote as the court considers Newsom's request to commute all death sentences in the state.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "San Francisco, California, United States",
-      "location": {
-        "name": "San Francisco, California",
-        "latitude": 37.7749,
-        "longitude": -122.4194,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.nytimes.com/2026/12/28/us/darrell-steinberg-california-supreme-court.html",
-      "published_at": "2026-12-29T02:35:39.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-ca-steinberg-mbvf/28nat-ca-steinberg-mbvf-mediumSquareAt3X.jpg",
-        "alt": "Newsom Ally Joins California's Top Court as It Weighs Mass Commutations",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-6-us-military-strikes-iranian-sea-drone-possibly-trying",
-      "category": "us",
-      "category_label": "US",
-      "rank": 5,
-      "role": "card",
-      "headline": "US military strikes Iranian sea drone possibly trying to lay mines in Strait of Hormuz",
-      "summary": "U.S. Central Command said U.S. forces destroyed an Iranian sea drone on Monday that was suspected of attempting to lay mines in the Strait of Hormuz. It said a U.S. military aircraft struck the unmanned vessel with precision munitions after Iran's Islamic Revolutionary Guard Corps launched it from Iran's central coastal area. The strike came as the war in Iran reached the 10-month mark on Monday. Energy shipments through the Strait of Hormuz have decreased during the conflict.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Strait of Hormuz",
-      "location": {
-        "name": "Strait of Hormuz",
-        "latitude": 26.5667,
-        "longitude": 56.25,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/",
-      "published_at": "2026-12-29T00:45:52.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26218279325196-e1788366028558.jpg?w=900",
-        "alt": "US military strikes Iranian sea drone possibly trying to lay mines in Strait of Hormuz",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "world-1-hasina-s-failed-return-attempt-tests-india-bangladesh",
-      "category": "world",
-      "category_label": "International",
-      "rank": 0,
-      "role": "card",
-      "headline": "Hasina's return attempt at India-Bangladesh border tests bilateral ties",
-      "summary": "Former prime minister Sheikh Hasina did not cross the border from India on Monday during an attempt to return to Bangladesh. Standing at the Petrapole border crossing in India, the 79-year-old spoke to reporters twice and asked why she could not enter her own country, before returning to the Indian side. Hasina fled to India in August 2024 after a student-led uprising ended her 15-year rule. Her attempt came amid tentative signs of a reset between India and Dhaka, which the report says it could affect.",
+      "headline": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "summary": "Prime Minister Andy Burnham said the UK has not seen evidence to justify US action in Cuba and cannot support it after Monday's US strike on a Havana base. He said the government was focusing on de-escalation and diplomacy and was in touch with the US and partners. President Donald Trump said the attack aimed to destroy Cuba's 'offensive drone and missile' programme and warned against retaliation. UN Secretary-General Antonio Guterres called the strikes a 'violation of international law'.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Petrapole, West Bengal, India",
-      "location": {
-        "name": "Petrapole, West Bengal",
-        "latitude": 23.003,
-        "longitude": 88.884,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T00:02:30.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
-        "alt": "Hasina's failed return attempt tests India-Bangladesh ties",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-2-after-u-s-strikes-on-havana-florida-official",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
-      "role": "card",
-      "headline": "After U.S. strikes on Havana, Florida official cites continuing drone concerns",
-      "summary": "After predawn U.S. airstrikes Monday targeted alleged drone and missile storage facilities in the Port of Havana, Florida Lt. Gov. Jay Collins said low-cost drone technology remains a concern for the U.S. homeland and that possible additional stockpiles could have survived. U.S. F-35A jets struck a weapons facility and naval shipyard after U.S. officials accused Cuba's leadership of developing naval and offensive drones. Havana and several independent experts disputed those claims and that Cuba poses a direct military threat to the United States.",
-      "source": "Fox News",
-      "lean": "right",
       "location_name": "Havana, Cuba",
       "location": {
         "name": "Havana, Cuba",
@@ -481,22 +173,352 @@
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
-      "published_at": "2026-12-29T01:33:55.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T15:51:58.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/drone-2.png?ve=1&tl=1",
-        "alt": "After U.S. Strikes on Havana, Florida Official Warns Drone Danger Is Far From Over",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/20f2/live/386033c0-0381-11f2-b462-6bbda1ac84cb.jpg",
+        "alt": "UK 'can't support' US strikes on Cuba, says Burnham",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "top-3-behind-the-mirage-of-a-red-florida-and",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "Florida's Republican results and signs of a Democratic shift, analysts say",
+      "summary": "Political scientists argue that Florida's Republican statewide results may obscure a shift toward Democrats. They say the Florida electorate shifted toward Democrats by 12 points in the statewide House vote compared with 2024, while Republicans lost their state legislative supermajority and fell to their smallest share of seats since 1996. Florida nevertheless voted Republican on Nov. 3, even as many other places voted Democratic, after years in which it was viewed as having a permanent Republican majority.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Florida, United States",
+      "location": {
+        "name": "Florida, United States",
+        "latitude": 27.83,
+        "longitude": -81.72,
+        "precision": "region",
+        "basis": "event"
+      },
+      "url": "https://thehill.com/opinion/campaign/6304829-florida-red-myth-debunked/",
+      "published_at": "2026-12-29T15:30:00.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26308116071253.jpg?w=900",
+        "alt": "Behind the mirage of a red Florida — and why the tides may be turning for Democrats",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-4-protesters-demonstrate-outside-white-house-after-us-strike",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "Protesters demonstrate outside White House after US strike on Havana",
+      "summary": "Protesters gathered outside the White House on Monday night after the U.S. strike on Havana. CodePink co-founder Medea Benjamin and her husband, Tighe Barry, wore pink raincoats reading “Hands off Cuba” and “Let Cuba live,” while demonstrator Russell Ellis carried a large Cuban flag. Police had closed H Street NW for the protest. Benjamin and Barry had previously been seen on Capitol Hill opposing the war in Iran, and Ellis was known from anti-ICE protests from Minneapolis to Newark, New Jersey.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/politics/asra-nomani-protest-inc-changes-flags-influence-network-cuba-mobilizes-nationwide",
+      "published_at": "2026-12-29T15:45:54.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-protest-codepink.jpg?ve=1&tl=1",
+        "alt": "Protesters demonstrate outside White House after US strike on Havana",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-3-new-book-argues-colonialism-continued-through-international-debt",
+      "id": "top-5-scholars-reflect-on-scott-colom-s-historic-mississippi",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "Scholars reflect on Scott Colom's historic Mississippi Senate election",
+      "summary": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon discussed the election of Scott Colom as a U.S. senator from Mississippi. Colom is the state's first Black U.S. senator in nearly 150 years. The two scholars weighed in on the historic significance of his victory in a segment originally broadcast on Nov. 19, 2026.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "Mississippi, United States",
+      "location": {
+        "name": "Mississippi, United States",
+        "latitude": 32.74,
+        "longitude": -89.67,
+        "precision": "region",
+        "basis": "event"
+      },
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+      "published_at": "2026-12-29T15:52:49.000Z",
+      "image": null
+    },
+    {
+      "id": "top-6-more-than-100-international-law-experts-say-us",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "More than 100 international law experts say US military strikes on Cuba 'manifestly unlawful'",
+      "summary": "More than 100 international law experts have signed a letter condemning U.S. strikes against Cuba on Monday. The letter calls the strikes an act of aggression and a clear violation of the United Nations Charter, and says the United States' resort to force against Cuba is straightforwardly illegal. The experts assert there is no legal basis for the U.S. attack on a military facility and a naval shipyard in Havana.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Havana, Cuba",
+      "location": {
+        "name": "Havana, Cuba",
+        "latitude": 23.13302,
+        "longitude": -82.38304,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://thehill.com/policy/defense/6305781-law-experts-condemn-us-cuba-strikes/",
+      "published_at": "2026-12-29T15:28:43.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26363131182782-e1798557252601.jpg?w=900",
+        "alt": "More than 100 international law experts say US military strikes on Cuba 'manifestly unlawful'",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "us-1-pope-leo-xiv-s-household-welcomes-puppy-max",
+      "category": "us",
+      "category_label": "US",
+      "rank": 0,
+      "role": "card",
+      "headline": "Pope Leo XIV's household welcomes puppy Max",
+      "summary": "The Vatican has welcomed Max, a six-month-old Chow Chow puppy, into Pope Leo XIV's household. Max was intended as a gift for the pope from an anonymous donor and will be cared for by the papal household, according to Vatican News. He was born on June 19, the anniversary of Pope Leo's priestly ordination. Popes do not typically have pets, as the Vatican is seen as a holy workplace and place of worship.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Vatican City",
+      "location": {
+        "name": "Vatican City",
+        "latitude": 41.90268,
+        "longitude": 12.45414,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.washingtonexaminer.com/news/world/4846591/pope-leo-new-dog-max/",
+      "published_at": "2026-12-29T15:53:59.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26363389009849-e1798558018742.jpg?w=911",
+        "alt": "Pope Leo XIV's household welcomes puppy Max",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-2-how-the-rush-to-war-in-iran-led",
+      "category": "us",
+      "category_label": "US",
+      "rank": 1,
+      "role": "card",
+      "headline": "Report examines US decision-making before Iran conflict and its consequences",
+      "summary": "The report says U.S. secrecy before the conflict with Iran bypassed normal preparations for a longer and wider conflict. It says this increased risks to troops and contributed to fatal consequences.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Iran",
+      "location": {
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html",
+      "published_at": "2026-12-29T10:01:30.000Z",
+      "image": null
+    },
+    {
+      "id": "us-3-americans-give-mixed-reactions-to-cuba-strikes",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
+      "role": "card",
+      "headline": "Americans give mixed reactions to Cuba strikes",
+      "summary": "Americans interviewed across the country gave mixed reactions to President Donald Trump's military strikes against Cuba on Monday morning. Some welcomed the action, while others worried about US involvement in another conflict and questioned the president's justifications. One Republican, who already had mixed feelings after Trump combined forces with Israel to strike Iran earlier this year, said the Cuba action made him question America's role on the world stage even more.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T15:03:20.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/14d0/live/829f7f80-0373-11f2-b462-6bbda1ac84cb.jpg",
+        "alt": "Americans give mixed reactions to Cuba strikes",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "us-4-6-ways-newsom-led-california-that-could-shape",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "6 Ways Newsom Led California That Could Shape a Presidential Campaign",
+      "summary": "Gov. Gavin Newsom's record leading California, from the death penalty to health care to homelessness, created a legacy that will help define him in future campaigns. The assessment examines six ways his leadership could shape a presidential campaign.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "California, United States",
+      "location": {
+        "name": "California, United States",
+        "latitude": 37.2,
+        "longitude": -119.61,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html",
+      "published_at": "2026-12-29T10:00:28.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/25/multimedia/00nat-newsom-legacy-zqlw/00nat-newsom-legacy-zqlw-mediumSquareAt3X.jpg",
+        "alt": "6 Ways Newsom Led California That Could Shape a Presidential Campaign",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "us-5-fidel-castro-s-daughter-living-in-us-reacts",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Fidel Castro's daughter, living in US, reacts to Cuba strikes with message to family in power",
+      "summary": "Alina Fernandez, 70, the exiled daughter of Fidel Castro who lives in Florida, said her family in Havana must “realize you have lost” after the Trump administration launched military strikes on Cuba. She told the New York Post she would have preferred the Cuban government to negotiate, but said that had not been possible. Fernandez described the government as inefficient and cruel toward Cubans, said Cuba had failed its people, and argued that dictatorships need an outside push to fall.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Florida, United States",
+      "location": {
+        "name": "Florida, United States",
+        "latitude": 27.83,
+        "longitude": -81.72,
+        "precision": "region",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
+      "published_at": "2026-12-29T13:45:04.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/alina-fernandez.jpg?ve=1&tl=1",
+        "alt": "Fidel Castro's daughter, living in US, reacts to Cuba strikes with message to family in power",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-6-federal-agents-capture-venezuelan-linked-to-maduro-regime",
+      "category": "us",
+      "category_label": "US",
+      "rank": 5,
+      "role": "card",
+      "headline": "Federal agents capture Venezuelan linked to Maduro government in bribery investigation",
+      "summary": "The Drug Enforcement Administration announced Monday evening that federal agents had captured Colombian-Venezuelan businessman Walid el Hage. DEA Administrator Terry Cole said in an X post that el Hage is accused of laundering hundreds of millions of dollars linked to Venezuelan government bribery schemes. El Hage was held in Florida in connection with Alex Saab, described as an ally of former leader Nicolas Maduro who is accused of profiting from a welfare program.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Florida, United States",
+      "location": {
+        "name": "Florida, United States",
+        "latitude": 27.83,
+        "longitude": -81.72,
+        "precision": "region",
+        "basis": "event"
+      },
+      "url": "https://www.washingtonexaminer.com/news/crime/4846521/federal-agents-capture-venezuelan-linked-maduro-regime-bribery-investigation/",
+      "published_at": "2026-12-29T15:51:42.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26351064066817_c526bc.jpg?w=1024",
+        "alt": "Federal agents capture Venezuelan linked to Maduro regime in bribery investigation",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "world-1-democrats-push-war-powers-measure-after-trump-s",
+      "category": "world",
+      "category_label": "International",
+      "rank": 0,
+      "role": "card",
+      "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "summary": "Top Democrats said they were unsatisfied with the Trump administration's justification for US military strikes in Cuba and said they could seek to curb military funding. They argued adequate justification had not been provided and said they would pursue a war powers measure to block further action, after senior members of both parties were briefed on Monday's strikes. President Trump said the 'precision strikes' on the Port of Havana aimed to destroy Cuban drones and missiles that he said threatened US security.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T01:41:10.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+        "alt": "Democrats push war powers measure after Trump's strikes on Cuba",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-2-russia-ukraine-to-swap-700-prisoners-each-before",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
+      "role": "card",
+      "headline": "Russia, Ukraine to swap 700 prisoners each before New Year's ceasefire",
+      "summary": "Russia and Ukraine plan to exchange prisoners of war on Wednesday, a day before a New Year's ceasefire scheduled from Dec. 31 to Jan. 2. Davyd Arakhamia, parliamentary head of Ukraine's governing party, told The Associated Press that negotiators had agreed on a list and that Ukraine would receive 700 prisoners. Russian Ambassador to Belarus Boris Gryzlov earlier said Russia would also receive 700, for a total of 1,400, despite ongoing strikes.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Ukraine",
+      "location": {
+        "name": "Ukraine",
+        "latitude": 49,
+        "longitude": 32,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
+      "published_at": "2026-12-29T12:50:34.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ukraine-prisoners-december.jpg?ve=1&tl=1",
+        "alt": "Russia, Ukraine to swap 700 prisoners each before New Year's ceasefire",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-3-cuba-s-military-financial-conglomerate-gaesa-faces-pressure",
       "category": "world",
       "category_label": "International",
       "rank": 2,
       "role": "card",
+      "headline": "Cuba's military financial conglomerate GAESA faces pressure from sanctions and lost oil",
+      "summary": "Experts say President Donald Trump's sanctions and the loss of Venezuelan oil are pushing GAESA, the Cuban military's financial conglomerate, toward bankruptcy. GAESA controls some of Cuba's major businesses, including hotels, ports, supermarkets, banking and money transfers from Cubans abroad. Its exact wealth is not publicly disclosed, but Secretary of State Marco Rubio said in May it held $18 billion in assets. Experts also cite declining tourism as pressure on the conglomerate, which holds overseas accounts and investments.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Cuba",
+      "location": {
+        "name": "Cuba",
+        "latitude": 22,
+        "longitude": -79.5,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/world/inside-financial-empire-behind-cubas-communist-regime",
+      "published_at": "2026-12-29T11:54:34.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/cuba-flag-capitol.jpg?ve=1&tl=1",
+        "alt": "Cuba's military financial conglomerate GAESA faces pressure from sanctions and lost oil",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-4-new-book-argues-colonialism-continued-through-international-debt",
+      "category": "world",
+      "category_label": "International",
+      "rank": 3,
+      "role": "card",
       "headline": "New book argues colonialism continued through international debt and economic ties",
-      "summary": "In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee argues that colonialism did not end with independence. The book says it has continued through international debt and economic relationships that, in the author's account, benefit former imperial powers. Chatterjee examines links between today's global economy and colonialism, including a debt system the book describes as disadvantaging poorer countries.",
+      "summary": "In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee argues that colonialism did not end with independence. The book says it has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers. Chatterjee examines the links between today's global economy and colonialism, including a debt system the book describes as disadvantaging poorer countries.",
       "source": "The Guardian",
       "lean": "left",
       "location_name": "United Kingdom",
@@ -516,91 +538,91 @@
       }
     },
     {
-      "id": "world-4-u-s-forces-destroy-iranian-sea-drone-suspected",
-      "category": "world",
-      "category_label": "International",
-      "rank": 3,
-      "role": "card",
-      "headline": "U.S. Forces Destroy Iranian Sea Drone Suspected of Attempting to Lay Mines in Strait of Hormuz",
-      "summary": "U.S. forces destroyed an Iranian sea drone on Monday after it was suspected of attempting to lay mines in the Strait of Hormuz, according to U.S. Central Command. CENTCOM said a U.S. military aircraft struck the unmanned vessel with precision munitions after Iran's Islamic Revolutionary Guard Corps launched it. The military released video of the strike in the strait, described as one of the world's most vital oil shipping routes.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Strait of Hormuz",
-      "location": {
-        "name": "Strait of Hormuz",
-        "latitude": 26.5667,
-        "longitude": 56.25,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
-      "published_at": "2026-12-29T01:15:45.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/centcom-us-military-strike-iranian-sea-drone-strait-of-hormuz.png?ve=1&tl=1",
-        "alt": "U.S. Forces Destroy Iranian Sea Drone Suspected of Attempting to Lay Mines in Strait of Hormuz",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "world-5-trump-says-he-will-not-sign-bill-that",
+      "id": "world-5-hasina-s-failed-return-attempt-tests-india-bangladesh",
       "category": "world",
       "category_label": "International",
       "rank": 4,
       "role": "card",
-      "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said he will not sign a bill tightening AI chip export limits, calling it 'not necessary' and warning of 'serious damage' to US-China relations, though he will let it proceed without his signature. The Sunday announcement reversed his position earlier in the week, when he said he would sign legislation Congress passed in December. The unanimously passed Export Controls Modernization Act consolidates five bills restricting semiconductor chip manufacturing equipment sales, which lawmakers said would protect national security and the US technology sector.",
+      "headline": "Hasina's failed return attempt tests India-Bangladesh ties",
+      "summary": "Ousted prime minister Sheikh Hasina failed to cross the border from India on Monday during an attempt to return home. Standing at the Petrapole border crossing in India, the 79-year-old spoke to reporters twice and asked why she could not enter her own country, before returning to the Indian side. Hasina fled to India in August 2024 after a student-led uprising ended her 15-year rule. Her attempt came amid tentative signs of a reset between India and Dhaka, which the attempt could affect.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Washington, D.C., United States",
+      "location_name": "Petrapole, West Bengal, India",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
+        "name": "Petrapole, West Bengal",
+        "latitude": 23.003,
+        "longitude": 88.884,
         "precision": "city",
-        "basis": "institution"
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T08:29:23.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T00:02:30.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-        "alt": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
+        "alt": "Hasina's failed return attempt tests India-Bangladesh ties",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-6-south-african-spinners-look-to-take-motorsport-to",
+      "id": "world-6-putin-acknowledges-russian-cruise-missile-entered-finnish-airspace",
       "category": "world",
       "category_label": "International",
       "rank": 5,
       "role": "card",
-      "headline": "South African spinners look to take motorsport to new heights",
-      "summary": "Spinning, a South African form of drifting, has evolved from an informal pursuit into a popular, family-oriented official motorsport attracting international attention. Modified cars moved around a gravel arena, sending up clouds of smoke that covered spectators in fine black dust. At one point, a driver and passenger jumped from a moving vehicle as it pivoted around them, before getting back in through the open doors.",
-      "source": "The Guardian",
-      "lean": "left",
-      "location_name": "South Africa",
+      "headline": "Putin acknowledges Russian cruise missile entered Finnish airspace",
+      "summary": "Russian President Vladimir Putin has acknowledged Moscow's responsibility for a cruise missile that entered Finnish airspace last week. Putin said he told Finnish President Alexander Stubb during a phone call that the incursion was due to a technical malfunction. Finland announced last week it had shot down an object thought to have been a Russian Kh-101 cruise missile on 23 December. Putin said he assured Stubb a thorough investigation would be launched and Russia would work to prevent a recurrence.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Finland",
       "location": {
-        "name": "South Africa",
-        "latitude": -30.5595,
-        "longitude": 22.9375,
+        "name": "Finland",
+        "latitude": 61.9241,
+        "longitude": 25.7482,
         "precision": "country",
         "basis": "event"
       },
-      "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-      "published_at": "2026-12-28T05:00:10.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T20:03:17.000Z",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=700&quality=85&auto=format&fit=max&s=179f4688a2498d1bfbcd26d4311a39e3",
-        "alt": "South African spinners look to take motorsport to new heights",
-        "credit": "The Guardian"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
+        "alt": "Putin acknowledges Russian cruise missile entered Finnish airspace",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "sports-1-sonny-baker-handles-the-heat-on-day-three",
+      "id": "sports-1-well-known-english-cricket-figure-linked-to-spiking",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Sonny Baker handles the heat on day three of England's second Test against South Africa",
-      "summary": "England had a difficult third day in the second Test against South Africa at Centurion Park. Stephan Shemilt wrote that Sonny Baker showed he could handle the heat, even as the touring side endured demanding conditions and smoke and the smell of cooking meat from a braai drifted across the ground.",
+      "headline": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+      "summary": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the Crown Prosecution Service. The man was questioned under caution by the Metropolitan Police after a complaint about an alleged incident at a pub in London in May 2025. Police said the allegations involve two women and relate to an incident on 22 May 2025 at a pub in the SW6 area.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "London, United Kingdom",
+      "location": {
+        "name": "London, United Kingdom",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T13:57:24.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/edc0/live/8d1ce5a0-038d-11f2-961e-b970dd85c568.jpg",
+        "alt": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-2-england-lose-second-test-to-south-africa-by",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 1,
+      "role": "card",
+      "headline": "England lose second Test to South Africa by 191 runs at Centurion Park",
+      "summary": "England lost the second Test to South Africa by 191 runs at Centurion Park, levelling the series inside four days. Chasing a record-breaking target of 409, England fell to 15-3 and 64-5 before being bowled out for 217. South Africa pace bowlers Kagiso Rabada and Anrich Nortje each took figures of 4-59. The result sets up a deciding Test in Cape Town from 3 January.",
       "source": "BBC Sport",
       "lean": "center",
       "location_name": "Centurion, South Africa",
@@ -611,48 +633,22 @@
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T19:06:37.000Z",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T13:15:53.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c008/live/620ef460-02da-11f2-84ce-9bba6ea5f2eb.jpg",
-        "alt": "Sonny Baker handles the heat on day three of England's second Test against South Africa",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f51c/live/bae8ef10-0388-11f2-961e-b970dd85c568.jpg",
+        "alt": "England lose second Test to South Africa by 191 runs at Centurion Park",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-second-seed-van-veen-out-after-gurney-comeback",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 1,
-      "role": "card",
-      "headline": "Second seed Van Veen out after Gurney comeback at PDC World Championship",
-      "summary": "Second seed Gian van Veen was eliminated from the PDC World Championship at Alexandra Palace after losing 4-3 to 31st seed Daryl Gurney. Van Veen, who lost to Luke Littler in last year's final, led 3-1 despite a 28% checkout rate. Northern Ireland's Gurney then won nine of the next 10 legs, including checkouts of 164, 104 and 110. The victory took Gurney into the last 16 for only the second time in six years.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "London, United Kingdom",
-      "location": {
-        "name": "London",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T23:10:35.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6531/live/6fe0ba00-0312-11f2-8e8b-9d69950429a6.jpg",
-        "alt": "Second seed Van Veen out after Gurney comeback at PDC World Championship",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-3-sources-buccaneers-josiah-trotter-and-eagles-jeremiah-trotter",
+      "id": "sports-3-seven-things-solak-thinks-brock-bowers-te-season",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "Sources: Buccaneers' Josiah Trotter and Eagles' Jeremiah Trotter both have torn ACLs",
-      "summary": "Brothers Jeremiah Trotter Jr. and Josiah Trotter have both sustained torn ACLs during Week 16 of their 2026 NFL seasons, according to sources. Jeremiah Trotter Jr. was injured in the Philadelphia Eagles' 17-13 loss to the Houston Texans on Thursday night, while Josiah Trotter was injured during the Tampa Bay Buccaneers' 26-9 victory over the Atlanta Falcons on Sunday. The 24-year-old Eagles linebacker was having a breakout third season and leads his team with 61 solo tackles.",
+      "headline": "Seven things Solak thinks: Brock Bowers' TE season and Jeffery Simmons for DPOY",
+      "summary": "The column kicks off NFL Week 17 with views on the impressive seasons of Brock Bowers and Jeffery Simmons, the Chiefs' Super Bowl defense and Drake Maye's eventual return. It notes that the penultimate week of the regular season could see all 14 playoff spots secured if the Bengals, Chiefs, Patriots, Steelers, Vikings, Giants and Seahawks win, and the Browns and Commanders lose. The author describes the weekly column as seven things he thinks, rather than full-scale predictions or concrete takeaways.",
       "source": "ESPN",
       "lean": "center",
       "location_name": "United States",
@@ -663,89 +659,141 @@
         "precision": "country",
         "basis": "country-fallback"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
-      "published_at": "2026-12-29T01:45:57.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears",
+      "published_at": "2026-12-29T15:49:13.000Z",
       "image": null
     },
     {
-      "id": "sports-4-christian-horner-in-the-running-to-become-ferrari",
+      "id": "sports-4-paul-pogba-urges-former-manchester-united-players-to",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "Christian Horner in the running to become Ferrari team principal",
-      "summary": "Ferrari have approached former Red Bull boss Christian Horner about their vacant team principal role, according to sources close to Ferrari. The 53-year-old is being considered by chairman John Elkann and backed by vice-chairman Piero Ferrari, but opposed by chief executive Benedetto Vigna. Ferrari have been without a team principal since Frederic Vasseur resigned on 14 December. Horner, dismissed by Red Bull in July 2025, is said to be interested if he can secure sufficient control, but no agreement has been reached.",
+      "headline": "Paul Pogba urges former Manchester United players to stop criticising squad in media",
+      "summary": "Former Manchester United midfielder Paul Pogba has urged ex-players to stop “killing” the squad in the media amid the club’s struggles. United were bottom of the Premier League before Sunday’s 2-0 win over Nottingham Forest lifted them to 17th, one point above the relegation zone. Poor performances led the club to sack Michael Carrick and replace him with Mauricio Pochettino in November. Former captain Roy Keane called the club a “circus” in October, and ex-defender Gary Neville said he had “no time” for the players.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Maranello, Italy",
+      "location_name": "Manchester, United Kingdom",
       "location": {
-        "name": "Maranello, Italy",
-        "latitude": 44.53101,
-        "longitude": 10.86888,
+        "name": "Manchester, England",
+        "latitude": 53.4808,
+        "longitude": -2.2426,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T16:25:32.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T11:39:58.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f6c0/live/a41f46d0-0202-11f2-a9ee-63164e9a10c6.jpg",
-        "alt": "Christian Horner in the running to become Ferrari team principal",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg",
+        "alt": "Paul Pogba urges former Manchester United players to stop criticising squad in media",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-5-mccarthy-says-he-s-not-giving-up-playcalling",
+      "id": "sports-5-power-rankings-how-all-32-teams-stack-up",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "McCarthy says he's not giving up playcalling, calling it in Steelers' best interest",
-      "summary": "Mike McCarthy said he plans to continue calling the Steelers' offensive plays because he feels it is in the team's best interest. He declined to elaborate after Sunday's 16-6 loss to the Carolina Panthers, but defended calls that did not emphasize second-year quarterback Will Howard's mobility. Howard threw four interceptions in his NFL debut and was benched in the fourth quarter for rookie Drew Allar, who led a touchdown drive. McCarthy said Allar will start the Week 17 game at Tennessee.",
+      "headline": "Power rankings: How all 32 teams stack up with two weeks left in the season",
+      "summary": "With two weeks left, the updated rankings order all 32 NFL teams and pick each roster's best rookie this season. In Week 16, Bears safety Dillon Thieneman recorded his fifth interception in a narrow Christmas Day win over the Packers, while Commanders linebacker Sonny Styles helped create two turnovers to defeat the Vikings. Kansas City climbed two spots after a 20-9 win over the 49ers, having fallen to No. 8 after losing to the Patriots.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Pittsburgh, Pennsylvania, United States",
+      "location_name": "New York City, New York, United States",
       "location": {
-        "name": "Pittsburgh, Pennsylvania",
-        "latitude": 40.44062,
-        "longitude": -79.99589,
+        "name": "New York City, New York",
+        "latitude": 40.7128,
+        "longitude": -74.006,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50904028/mike-mccarthy-says-continue-steelers-playcaller",
-      "published_at": "2026-12-29T01:45:57.000Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies",
+      "published_at": "2026-12-29T15:49:13.000Z",
       "image": null
     },
     {
-      "id": "sports-6-mcnulty-everton-owners-and-moyes-share-responsibility-for",
+      "id": "sports-6-chelsea-defender-wesley-fofana-apologises-to-fans",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "McNulty: Everton owners and Moyes share responsibility for club's crisis",
-      "summary": "Chief football writer Phil McNulty says Everton's absent owners are central to the club's latest crisis, but manager David Moyes also bears responsibility. The mood among supporters was illustrated near the end of the Boxing Day defeat by Sunderland, when a fan filmed thousands of empty seats at the 53,000-capacity Hill Dickinson Stadium. Only a corner containing celebrating Sunderland supporters remained full, and the clip had been viewed 1.4 million times.",
+      "headline": "Chelsea defender Wesley Fofana apologises to fans",
+      "summary": "Chelsea defender Wesley Fofana has apologised to fans, saying it was a \"mistake to stay quiet\" following an interview with YouTuber Zach Nani last month. He was criticised for comments in which he appeared to joke about his penalty miss in a Carabao Cup shootout defeat at Liverpool. Chelsea manager Xabi Alonso said Fofana had apologised to him and the matter was \"closed\", but fans continued to show disapproval toward the 26-year-old France international, including booing him when he came on as a substitute in Chelsea's 3-1 win.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Liverpool, United Kingdom",
+      "location_name": "London, United Kingdom",
       "location": {
-        "name": "Liverpool, United Kingdom",
-        "latitude": 53.4084,
-        "longitude": -2.9916,
+        "name": "London, United Kingdom",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T19:25:37.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T14:17:07.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5338/live/0ee6d650-02fc-11f2-996e-cb8d17a9da07.jpg",
-        "alt": "McNulty: Everton owners and Moyes share responsibility for club's crisis",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a113/live/5eb52350-0390-11f2-961e-b970dd85c568.jpg",
+        "alt": "Chelsea defender Wesley Fofana apologises to fans",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "tech-1-vr-glasses-new-xbox-and-116-inch-tvs",
+      "id": "tech-1-how-megaspeed-became-a-conduit-for-nvidia-chips",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
+      "role": "card",
+      "headline": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "summary": "Internal documents show how Megaspeed executive Alice Huang, with help from Mr. Huang and others, used her Singaporean company to route American A.I. chips to China, according to the documents.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Singapore",
+      "location": {
+        "name": "Singapore",
+        "latitude": 1.3521,
+        "longitude": 103.8198,
+        "precision": "country",
+        "basis": "organization"
+      },
+      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "published_at": "2026-12-29T10:01:06.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
+        "alt": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "tech-2-health-news-to-watch-in-2027-after-a",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 1,
+      "role": "card",
+      "headline": "Health news to watch in 2027 after a year under RFK Jr.",
+      "summary": "A look ahead to health news in 2027 reviews a year of change for health in the United States under RFK Jr. The review discusses the background and views of the country's top health official, who has questioned vaccine policy and does not have a medical or scientific background. The year began with the United States officially withdrawing from the World Health Organization, after the Trump administration had effectively severed ties. It says the United States has withdrawn health aid globally, while infectious threats continue to cross borders.",
+      "source": "Ars Technica",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "published_at": "2026-12-29T13:00:18.000Z",
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
+        "alt": "Health news to watch in 2027 after a year under RFK Jr.",
+        "credit": "Ars Technica"
+      }
+    },
+    {
+      "id": "tech-3-vr-glasses-new-xbox-and-116-inch-tvs",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 2,
       "role": "card",
       "headline": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
       "summary": "Five gadgets are set to launch in 2027, with VR glasses, a new Xbox and 116-inch TVs among those highlighted, alongside major expected announcements. The Consumer Electronics Show in Las Vegas in January will again open the year, with companies large and small debuting new technology. Rising hardware and component costs may cause delays and setbacks, while Meta hopes its new take on virtual reality will convert more people to the technology.",
@@ -762,149 +810,45 @@
       "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-29T01:44:59.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/566d/live/72dc7640-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c733/live/7da8e1b0-0355-11f2-857b-116d6e26972c.jpg",
         "alt": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
         "credit": "BBC News"
       }
     },
     {
-      "id": "tech-2-u-s-coal-use-falls-despite-trump-administration",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 1,
-      "role": "card",
-      "headline": "U.S. coal use falls despite Trump administration promises",
-      "summary": "The U.S. Energy Information Administration released its latest report on the U.S. power grid last week, using data through October 2026. The data show power use up 3 percent compared with the same period a year earlier, with the added demand met by a mix of generating sources. Despite the Trump administration's promises on coal, coal use fell by more than 6 percent, dropping to 15 percent of overall generation.",
-      "source": "Ars Technica",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-      "published_at": "2026-12-28T21:06:04.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
-        "alt": "U.S. coal use falls despite Trump administration promises",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "tech-3-scientists-produce-laser-light-from-fish-cells",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 2,
-      "role": "card",
-      "headline": "Scientists produce laser light from fish cells",
-      "summary": "A research team has produced laser emissions from the cells of neon tetras, a colorful aquarium fish, according to a paper published in the journal APL Photonics. The same team previously reported that iridescent peacock feathers could emit laser light when dyed multiple times, described as the first example of a biolaser cavity in the animal kingdom. Such bright iridescent colors in feathers and butterfly wings result from material structure rather than pigment molecules.",
-      "source": "Ars Technica",
-      "lean": "lean-left",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "published_at": "2026-12-28T19:35:02.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
-        "alt": "Scientists produce laser light from fish cells",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "tech-4-singapore-becomes-first-country-to-charge-megaspeed-in",
+      "id": "tech-4-film-technica-top-picks-for-the-best-films",
       "category": "tech",
       "category_label": "Tech",
       "rank": 3,
       "role": "card",
-      "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip case",
-      "summary": "Singapore has brought two criminal charges against Megaspeed under a money-laundering law, making it the first country to charge the Singapore-based technology firm. The company has been under investigation in Singapore since early 2025. The United States is also investigating it, suspecting it violated US export controls by helping ship Nvidia chips to China.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Singapore",
-      "location": {
-        "name": "Singapore",
-        "latitude": 1.28967,
-        "longitude": 103.85007,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T03:37:58.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-        "alt": "Singapore becomes first country to charge Megaspeed in Nvidia chip case",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "tech-5-infected-ant-corpses-last-months-longer-than-other",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 4,
-      "role": "card",
-      "headline": "Infected ant corpses last months longer than other arthropod remains, study finds",
-      "summary": "A paper in PeerJ found that corpses of ants infected by Cordyceps fungi last significantly longer, by months, than the remains of other infected arthropod species. There are more than 400 Cordyceps species, each targeting a particular insect, including ants, dragonflies, cockroaches, aphids or beetles. Their spores attach to a suitable host, germinate and spread through its body via tendrils called mycelia. Scientists are interested in the relationship between the fungi and their hosts and its wider ecosystem role.",
+      "headline": "Film Technica: Top picks for the best films of 2026",
+      "summary": "A year-end list selects standout films of 2026 across comedy, drama, romantic comedy, biopic, documentary, superhero blockbuster, science fiction, dystopian satire, animated fantasy, historical epic and horror. Sony, Warner Bros. and Universal each have two entries, as does Amazon MGM Studios, while Netflix has one. Smaller independent production companies are especially prominent, led by A24 with four entries. The list includes some specific references that may be considered spoilers.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "location_name": "United States",
+      "location_name": "Hollywood, Los Angeles, California, United States",
       "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
+        "precision": "city",
+        "basis": "organization"
       },
-      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-      "published_at": "2026-12-28T17:05:07.000Z",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "published_at": "2026-12-29T12:00:15.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg",
-        "alt": "Infected ant corpses last months longer than other arthropod remains, study finds",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
+        "alt": "Film Technica: Top picks for the best films of 2026",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-6-u-s-cities-turn-to-public-power-amid",
+      "id": "tech-5-musk-altman-zuckerberg-and-others-to-testify-in",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 5,
+      "rank": 4,
       "role": "card",
-      "headline": "U.S. cities turn to public power amid outages and service complaints",
-      "summary": "Some U.S. cities are turning to public power amid outages and complaints about service. Residents and local leaders citing service problems and rising electricity costs are seeking to end arrangements with investor-owned utilities, which serve most Americans.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
-      "published_at": "2026-12-28T18:18:04.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-public-power--01-blfm/20biz-public-power--01-blfm-mediumSquareAt3X.jpg",
-        "alt": "U.S. cities turn to public power amid outages and poor service",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-1-democratic-senators-say-lutnick-s-department-was-used",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 0,
-      "role": "card",
-      "headline": "Democratic Senators Say Lutnick's Department Was Used to Move TikTok Funds to Trump's Projects",
-      "summary": "Democratic senators said TikTok provided details on a legal settlement that was routed to President Trump's Washington makeover without congressional approval. According to the senators, Lutnick's department was used to move the funds to Trump's projects.",
+      "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "summary": "Musk, Altman, Zuckerberg and other tech executives are set to testify in Congress on A.I. safety in February. The hearing will be the first major hearing before the new Democratic-led House, as anxiety mounts over their technology.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -915,19 +859,119 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
-      "published_at": "2026-12-28T18:52:58.000Z",
+      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+      "published_at": "2026-12-29T15:03:19.000Z",
+      "image": null
+    },
+    {
+      "id": "tech-6-elizabeth-holmes-seeks-to-overturn-fraud-conviction-saying",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 5,
+      "role": "card",
+      "headline": "Elizabeth Holmes seeks to overturn fraud conviction, saying prosecutors hid evidence",
+      "summary": "Theranos founder Elizabeth Holmes is seeking to have her fraud conviction thrown out, saying prosecutors hid evidence. A judge is scheduled to take up next steps in the case on Tuesday.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html",
+      "published_at": "2026-12-29T10:01:50.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-tiktok-thmv/28dc-tiktok-thmv-mediumSquareAt3X.jpg",
-        "alt": "Democratic Senators Say Lutnick's Department Was Used to Move TikTok Funds to Trump's Projects",
+        "url": "https://static01.nyt.com/images/2026/12/29/multimedia/29biz-holmes-hearing-zfkv/29biz-holmes-hearing-zfkv-mediumSquareAt3X.jpg",
+        "alt": "Elizabeth Holmes seeks to overturn fraud conviction, saying prosecutors hid evidence",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-2-dozens-of-new-polymarket-accounts-win-bets-on",
+      "id": "business-1-what-could-make-or-break-markets-in-2027",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 0,
+      "role": "card",
+      "headline": "What Could Make or Break Markets in 2027",
+      "summary": "Wall Street's forecasts largely failed to anticipate the volatile market run in 2026. Strategists are now setting out what could make or break markets in 2027, and whether the year ahead brings a rally or further volatility.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "New York City, New York, United States",
+      "location": {
+        "name": "New York City, New York",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city",
+        "basis": "market"
+      },
+      "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+      "published_at": "2026-12-29T12:21:20.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/29/multimedia/29db-nyse-cmlf/29db-nyse-cmlf-mediumSquareAt3X.jpg",
+        "alt": "What Could Make or Break Markets in 2027",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-2-discount-retailer-poundstretcher-on-brink-of-administration",
       "category": "business",
       "category_label": "Business",
       "rank": 1,
+      "role": "card",
+      "headline": "Discount retailer Poundstretcher files notice ahead of possible administration",
+      "summary": "Poundstretcher, a British discount retailer with about 300 shops and approximately 3,000 staff, has filed a notice of intention to appoint administrators. The move gives the business 10 working days of protection from its creditors as efforts continue to find a new owner. The company said the decision had the full support of its shareholder, US investment firm Fortress Investment Group. It comes weeks after rival Poundland was taken over by Blackburn-based investor Salim Patel, preserving 10,500 jobs.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "United Kingdom",
+      "location": {
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country",
+        "basis": "organization"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T15:27:43.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+        "alt": "Discount retailer Poundstretcher on brink of administration",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "business-3-how-we-ll-eat-in-2027-liquid-meals",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 2,
+      "role": "card",
+      "headline": "How We'll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
+      "summary": "A food forecast for 2027 predicts liquid meals, smaller portions and smiling waiters. It calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
+      "published_at": "2026-12-29T14:43:06.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/30/dining/30Food-Forecast-Top-Art-Paper-Fortune/30Food-Forecast-Top-Art-Paper-Fortune-mediumSquareAt3X.jpg",
+        "alt": "How We'll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-4-dozens-of-new-polymarket-accounts-win-bets-on",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 3,
       "role": "card",
       "headline": "Dozens of new Polymarket accounts win bets on Cuba strikes, analysis finds",
       "summary": "Betting Intelligence reported that dozens of newly created Polymarket accounts placed winning bets on a U.S. strike on Cuba in the days and hours before Monday's military action against the island nation. The group flagged 61 accounts that wagered a combined $17,000 on whether the United States would strike Cuba by Dec. 31. Those accounts were on track to make about $143,000.",
@@ -950,36 +994,10 @@
       }
     },
     {
-      "id": "business-3-your-rights-to-return-christmas-presents",
+      "id": "business-5-democratic-senators-press-lutnick-over-tiktok-settlement-funds",
       "category": "business",
       "category_label": "Business",
-      "rank": 2,
-      "role": "card",
-      "headline": "Your rights to return Christmas presents",
-      "summary": "Consumers have various rights to returns, exchanges or refunds for Christmas presents, depending on how and where an item was bought. Protections are stronger when something is damaged or faulty, making returns and exchanges fairly straightforward. There are fewer rights when a gift is not to the recipient's taste or clothing does not fit. Many retailers are more flexible than required at this time of year, in part because goodwill can encourage customer loyalty.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "United Kingdom",
-      "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T09:25:52.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
-        "alt": "Your rights to return Christmas presents",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-4-democratic-senators-press-lutnick-over-tiktok-settlement-funds",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 3,
+      "rank": 4,
       "role": "card",
       "headline": "Democratic senators press Lutnick over TikTok settlement funds",
       "summary": "Top Democrats on the Senate Appropriations Committee are questioning Commerce Secretary Howard Lutnick about his agency's role in directing funds from a TikTok settlement to several construction projects in Washington, D.C. In a letter on Monday, Sens. Patty Murray of Washington and Chris Van Hollen of Maryland raised the issue with Lutnick. The projects include President Trump's planned triumphal arch.",
@@ -1002,51 +1020,29 @@
       }
     },
     {
-      "id": "business-5-kansas-city-s-taylor-swift-era-has-been",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
-      "role": "card",
-      "headline": "Kansas City's Taylor Swift era has been good for business",
-      "summary": "Taylor Swift has pledged her loyalty to Travis Kelce's team, and their relationship has created a mini industry in Kansas City. The beneficiaries include boutiques and hair salons, as well as a look-alike.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Kansas City, Missouri, United States",
-      "location": {
-        "name": "Kansas City, Missouri",
-        "latitude": 39.09973,
-        "longitude": -94.57857,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
-      "published_at": "2026-12-29T01:09:43.000Z",
-      "image": null
-    },
-    {
-      "id": "business-6-trump-says-fed-is-bigger-enemy-to-us",
+      "id": "business-6-your-rights-to-return-christmas-presents",
       "category": "business",
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "Trump says Fed is bigger enemy to US than China, Russia",
-      "summary": "President Trump criticized the Federal Reserve on Sunday for raising interest rates, calling the central bank a greater enemy to the United States than China or Russia. Trump said the United States should pay the lowest interest rates in the world. He argued that countries paying lower rates than the United States are being substantially subsidized by the United States and are far less credit worthy.",
-      "source": "The Hill",
+      "headline": "Your rights to return Christmas presents",
+      "summary": "Consumers have various rights to returns, exchanges or refunds for Christmas presents, depending on how and where an item was bought. Protections are stronger when something is damaged or faulty, making returns and exchanges fairly straightforward. There are fewer rights when a gift is not to the recipient's taste or clothing does not fit. Many retailers are more flexible than required at this time of year, in part because goodwill can encourage customer loyalty.",
+      "source": "BBC News",
       "lean": "center",
-      "location_name": "Washington, D.C., United States",
+      "location_name": "United Kingdom",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-      "published_at": "2026-12-28T17:42:39.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T09:25:52.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26315155021189-e1796739336284.jpg?w=900",
-        "alt": "Trump says Fed is bigger enemy to US than China, Russia",
-        "credit": "The Hill"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
+        "alt": "Your rights to return Christmas presents",
+        "credit": "BBC News"
       }
     }
   ],

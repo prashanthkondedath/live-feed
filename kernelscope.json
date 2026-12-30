@@ -1,9 +1,9 @@
 {
  "schema": "kernelscope/v1",
- "generated_at": "2026-12-29T16:41:04Z",
- "edition_date": "2026-12-29",
+ "generated_at": "2026-12-30T16:41:04Z",
+ "edition_date": "2026-12-30",
  "timezone": "America/Los_Angeles",
- "as_of": "2026-12-29T16:41:04Z",
+ "as_of": "2026-12-30T16:41:04Z",
  "meta": {
   "name": "Kernelscope",
   "description": "All the data needed to populate the Kernelscope Linux kernel dashboard: live releases, contribution heatmap, companies and contributors, fundamental shifts, component explorer, how-it-works and get-started roadmap. Data only; rendering instructions live in CODEX-KERNELSCOPE.md.",
@@ -133,7 +133,7 @@
   ]
  },
  "live": {
-  "fetched_at": "2026-12-29T16:41:04Z",
+  "fetched_at": "2026-12-30T16:41:04Z",
   "releases": [
    {
     "moniker": "mainline",
@@ -167,32 +167,32 @@
    },
    {
     "moniker": "longterm",
-    "version": "6.12.123",
-    "released_date": "2026-12-19",
+    "version": "6.12.124",
+    "released_date": "2026-12-30",
     "is_eol": false,
-    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.123",
-    "gitweb_url": "https://git.kernel.org/stable/h/v6.12.123",
+    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.124",
+    "gitweb_url": "https://git.kernel.org/stable/h/v6.12.124",
     "plain_english": "Long-lived branch, also a CIP Super-LTS. Stay and take point releases if your product is on 6.12."
    },
    {
     "moniker": "longterm",
-    "version": "6.6.166",
-    "released_date": "2026-12-19",
+    "version": "6.6.167",
+    "released_date": "2026-12-30",
     "is_eol": false,
-    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.166",
-    "gitweb_url": "https://git.kernel.org/stable/h/v6.6.166",
+    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.167",
+    "gitweb_url": "https://git.kernel.org/stable/h/v6.6.167",
     "plain_english": "Older longterm branch, still patched. Plan an eventual move to a newer longterm."
    },
    {
     "moniker": "longterm",
-    "version": "6.1.196",
-    "released_date": "2026-12-19",
+    "version": "6.1.197",
+    "released_date": "2026-12-30",
     "is_eol": false,
-    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.1.196",
-    "gitweb_url": "https://git.kernel.org/stable/h/v6.1.196",
+    "source_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+    "changelog_url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.1.197",
+    "gitweb_url": "https://git.kernel.org/stable/h/v6.1.197",
     "plain_english": "Oldest actively maintained longterm branch. Still patched, but plan migration."
    },
    {
@@ -254,6 +254,62 @@
    }
   ],
   "recent_merges": [
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-30T01:10:42Z",
+    "sha_short": "f69035c81d",
+    "subject": "Merge tag 'kgdb-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/danielt/linux",
+    "url": "https://github.com/torvalds/linux/commit/f69035c81d74357401522b7e4275fa6d7f482a85"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-30T01:10:41Z",
+    "sha_short": "e182ec0160",
+    "subject": "Merge tag 'apparmor-pr-2026-12-28' of git://git.kernel.org/pub/scm/linux/kernel/git/jj/linux-apparmor",
+    "url": "https://github.com/torvalds/linux/commit/e182ec0160947099e3c446eddca3776cc6583c79"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-30T01:10:40Z",
+    "sha_short": "41fdcfc029",
+    "subject": "Merge tag 'dmaengine-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/vkoul/dmaengine",
+    "url": "https://github.com/torvalds/linux/commit/41fdcfc029eaeaee9e7ef2516544ad487110416e"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-30T01:10:39Z",
+    "sha_short": "8123e5aca8",
+    "subject": "Merge tag 'phy-for-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/phy/linux-phy",
+    "url": "https://github.com/torvalds/linux/commit/8123e5aca8443fe750c370b8206bb4e616ece88c"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-30T01:10:38Z",
+    "sha_short": "a0bbc65add",
+    "subject": "Merge tag 'soundwire-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/vkoul/soundwire",
+    "url": "https://github.com/torvalds/linux/commit/a0bbc65addc2bb60ac75c5b179c638b60c026c43"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-30T01:10:37Z",
+    "sha_short": "86882400f0",
+    "subject": "Merge tag 'ceph-for-7.5-rc1' of https://github.com/ceph/ceph-client",
+    "url": "https://github.com/torvalds/linux/commit/86882400f06c78d6b0d771eb448004badd9c4b87"
+   },
+   {
+    "author": "Linus Torvalds",
+    "date": "2026-12-30T01:10:36Z",
+    "sha_short": "cbfa59f47d",
+    "subject": "Merge tag 'vfs-7.5-rc1.dentry.atomic.refcount' of git://git.kernel.org/pub/scm/linux/kernel/git/vfs/vfs",
+    "url": "https://github.com/torvalds/linux/commit/cbfa59f47d1c78920e9e69779740a65080491d96"
+   },
+   {
+    "author": "Christian Brauner",
+    "date": "2026-12-29T19:51:50Z",
+    "sha_short": "c4036a98a2",
+    "subject": "Merge patch series \"dcache: scale the reference count\"",
+    "url": "https://github.com/torvalds/linux/commit/c4036a98a2f89219e8cdad627e5532ff7fd45fbd"
+   },
    {
     "author": "Linus Torvalds",
     "date": "2026-12-28T17:56:02Z",
@@ -400,69 +456,6 @@
     "sha_short": "c90927d10d",
     "subject": "Merge tag 'timers-vdso-2026-12-23' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
     "url": "https://github.com/torvalds/linux/commit/c90927d10d3fc74186f8bb2953b4b79d3cb29643"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-24T02:05:10Z",
-    "sha_short": "b245fb5408",
-    "subject": "Merge tag 'timers-nohz-2026-12-23' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
-    "url": "https://github.com/torvalds/linux/commit/b245fb540850fad05dde8d900cddafb2d1736002"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-24T01:50:50Z",
-    "sha_short": "fbea2fe390",
-    "subject": "Merge tag 'timers-clocksource-2026-12-23' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
-    "url": "https://github.com/torvalds/linux/commit/fbea2fe390c67ca57515fb5d13724c12bd42442d"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-24T01:49:57Z",
-    "sha_short": "0fbfb202ce",
-    "subject": "Merge tag 'locking-futex-2026-12-23' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
-    "url": "https://github.com/torvalds/linux/commit/0fbfb202ce2fab71ba0cc269f6fb1e8b88fcee1f"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-24T01:48:58Z",
-    "sha_short": "ace23c2e37",
-    "subject": "Merge tag 'irq-msi-2026-12-23' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
-    "url": "https://github.com/torvalds/linux/commit/ace23c2e3737873f53407ab49b34d6b8d88084c8"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-24T01:36:28Z",
-    "sha_short": "2908a1eb3b",
-    "subject": "Merge tag 'irq-drivers-2026-12-23' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
-    "url": "https://github.com/torvalds/linux/commit/2908a1eb3b98dcbb5e41700e312ea9d8c6fcb9ca"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-24T01:31:10Z",
-    "sha_short": "5640390871",
-    "subject": "Merge tag 'irq-core-2026-12-23' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
-    "url": "https://github.com/torvalds/linux/commit/564039087174be8e3edb771d756c4e910ed3fc6f"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-24T01:30:16Z",
-    "sha_short": "a83dd10c68",
-    "subject": "Merge tag 'core-rseq-2026-12-23' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
-    "url": "https://github.com/torvalds/linux/commit/a83dd10c688bcabf438318cffa1c766e46d98fcc"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-24T01:10:34Z",
-    "sha_short": "2944e38512",
-    "subject": "Merge tag 'clk-for-linux-v7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/clk/linux",
-    "url": "https://github.com/torvalds/linux/commit/2944e385122fcfe95b2c26dc0016304f90eca4ba"
-   },
-   {
-    "author": "Linus Torvalds",
-    "date": "2026-12-24T00:26:05Z",
-    "sha_short": "8e6c3adc3a",
-    "subject": "Merge tag 'asm-generic-7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/arnd/asm-generic",
-    "url": "https://github.com/torvalds/linux/commit/8e6c3adc3a617e5bc13163945af4cbece30ee0f3"
    }
   ],
   "commit_activity_52w": [
@@ -481,13 +474,13 @@
    },
    {
     "week_epoch": 1768089600,
-    "total": 1510,
+    "total": 1507,
     "days": [
      129,
      246,
      321,
      253,
-     225,
+     222,
      267,
      69
     ]
@@ -559,14 +552,14 @@
    },
    {
     "week_epoch": 1771718400,
-    "total": 1643,
+    "total": 1639,
     "days": [
      58,
      364,
-     237,
-     273,
+     235,
+     272,
      301,
-     285,
+     284,
      125
     ]
    },
@@ -663,14 +656,14 @@
    },
    {
     "week_epoch": 1776556800,
-    "total": 1090,
+    "total": 1089,
     "days": [
      73,
      213,
      155,
      155,
      214,
-     200,
+     199,
      80
     ]
    },
@@ -689,12 +682,12 @@
    },
    {
     "week_epoch": 1777766400,
-    "total": 1634,
+    "total": 1633,
     "days": [
      82,
      259,
      364,
-     257,
+     256,
      265,
      294,
      113
@@ -702,14 +695,14 @@
    },
    {
     "week_epoch": 1778371200,
-    "total": 1887,
+    "total": 1886,
     "days": [
      155,
      408,
      406,
      335,
      232,
-     284,
+     283,
      67
     ]
    },
@@ -767,13 +760,13 @@
    },
    {
     "week_epoch": 1781395200,
-    "total": 1462,
+    "total": 1459,
     "days": [
      84,
      414,
      313,
-     175,
-     210,
+     174,
+     208,
      208,
      58
     ]
@@ -793,26 +786,26 @@
    },
    {
     "week_epoch": 1782604800,
-    "total": 1702,
+    "total": 1703,
     "days": [
      91,
      305,
      306,
      296,
      308,
-     273,
+     274,
      123
     ]
    },
    {
     "week_epoch": 1783209600,
-    "total": 1829,
+    "total": 1830,
     "days": [
      111,
      358,
      275,
      316,
-     346,
+     347,
      297,
      126
     ]
@@ -845,11 +838,11 @@
    },
    {
     "week_epoch": 1785024000,
-    "total": 1977,
+    "total": 1975,
     "days": [
      142,
      328,
-     294,
+     292,
      347,
      353,
      333,
@@ -871,23 +864,23 @@
    },
    {
     "week_epoch": 1786233600,
-    "total": 1438,
+    "total": 1432,
     "days": [
      66,
      249,
      284,
      216,
      253,
-     275,
+     269,
      95
     ]
    },
    {
     "week_epoch": 1786838400,
-    "total": 1417,
+    "total": 1416,
     "days": [
      82,
-     211,
+     210,
      230,
      194,
      219,
@@ -897,10 +890,10 @@
    },
    {
     "week_epoch": 1787443200,
-    "total": 1118,
+    "total": 1121,
     "days": [
      77,
-     178,
+     181,
      172,
      198,
      209,
@@ -910,23 +903,23 @@
    },
    {
     "week_epoch": 1788048000,
-    "total": 2481,
+    "total": 2491,
     "days": [
-     145,
+     146,
      385,
      452,
      365,
-     407,
-     576,
+     410,
+     582,
      151
     ]
    },
    {
     "week_epoch": 1788652800,
-    "total": 1982,
+    "total": 1978,
     "days": [
      106,
-     292,
+     288,
      411,
      330,
      387,
@@ -936,206 +929,206 @@
    },
    {
     "week_epoch": 1789257600,
-    "total": 2312,
+    "total": 2317,
     "days": [
-     114,
+     116,
      293,
-     490,
+     491,
      573,
-     374,
-     379,
+     375,
+     380,
      89
     ]
    },
    {
     "week_epoch": 1789862400,
-    "total": 2256,
+    "total": 2259,
     "days": [
      166,
      524,
-     323,
-     350,
+     322,
+     353,
      342,
-     395,
+     396,
      156
     ]
    },
    {
     "week_epoch": 1790467200,
-    "total": 1988,
+    "total": 1991,
     "days": [
-     136,
-     376,
+     137,
+     377,
      265,
      410,
-     344,
+     345,
      333,
      124
     ]
    },
    {
     "week_epoch": 1791072000,
-    "total": 1704,
+    "total": 1712,
     "days": [
      103,
      265,
      255,
-     335,
+     337,
      276,
-     343,
+     349,
      127
     ]
    },
    {
     "week_epoch": 1791676800,
-    "total": 1861,
+    "total": 1868,
     "days": [
      190,
-     222,
-     466,
-     303,
+     224,
+     467,
      304,
+     307,
      264,
      112
     ]
    },
    {
     "week_epoch": 1792281600,
-    "total": 1430,
+    "total": 1443,
     "days": [
      107,
-     280,
-     262,
-     235,
-     218,
-     187,
+     284,
+     265,
+     238,
+     220,
+     188,
      141
     ]
    },
    {
     "week_epoch": 1792886400,
-    "total": 1800,
+    "total": 1811,
     "days": [
-     130,
-     259,
+     132,
+     261,
      292,
-     242,
-     265,
-     344,
+     243,
+     266,
+     349,
      268
     ]
    },
    {
     "week_epoch": 1793491200,
-    "total": 1375,
+    "total": 1415,
     "days": [
      103,
-     232,
-     204,
-     249,
+     241,
+     218,
+     253,
      302,
-     193,
-     92
+     198,
+     100
     ]
    },
    {
     "week_epoch": 1794096000,
-    "total": 1354,
+    "total": 1383,
     "days": [
      65,
-     278,
-     221,
-     239,
-     213,
+     284,
+     233,
+     243,
+     220,
      233,
      105
     ]
    },
    {
     "week_epoch": 1794700800,
-    "total": 1570,
+    "total": 1596,
     "days": [
-     106,
-     284,
-     205,
-     246,
-     310,
-     321,
-     98
+     110,
+     287,
+     207,
+     255,
+     313,
+     324,
+     100
     ]
    },
    {
     "week_epoch": 1795305600,
-    "total": 1649,
+    "total": 1680,
     "days": [
-     113,
-     310,
-     285,
-     246,
-     265,
-     324,
+     114,
+     323,
+     293,
+     247,
+     267,
+     330,
      106
     ]
    },
    {
     "week_epoch": 1795910400,
-    "total": 1904,
+    "total": 1910,
     "days": [
      173,
-     329,
-     281,
+     330,
+     283,
      342,
-     279,
-     338,
+     281,
+     339,
      162
     ]
    },
    {
     "week_epoch": 1796515200,
-    "total": 1945,
+    "total": 1963,
     "days": [
      163,
      390,
-     302,
-     334,
-     328,
-     264,
-     164
+     303,
+     341,
+     336,
+     265,
+     165
     ]
    },
    {
     "week_epoch": 1797120000,
-    "total": 1273,
+    "total": 1313,
     "days": [
      119,
-     301,
-     236,
-     296,
+     314,
+     238,
+     297,
      157,
-     119,
+     143,
      45
     ]
    },
    {
     "week_epoch": 1797724800,
-    "total": 295,
+    "total": 302,
     "days": [
-     48,
-     55,
+     50,
+     58,
      114,
-     75,
+     76,
      3,
      0,
-     0
+     1
     ]
    },
    {
     "week_epoch": 1798329600,
-    "total": 16,
+    "total": 25,
     "days": [
      0,
      16,
-     0,
+     9,
      0,
      0,
      0,

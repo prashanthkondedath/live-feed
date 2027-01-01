@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2027-01-01T04:00:38.952Z",
-  "edition_date": "2026-12-31",
+  "generated_at": "2027-01-01T16:00:53.174Z",
+  "edition_date": "2027-01-01",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2027-01-01T04:00:34.992Z",
+  "edition_as_of": "2027-01-01T16:00:50.249Z",
   "story_count": 36,
-  "lead_story_id": "top-1-trump-to-raise-tariffs-on-canadian-cars",
+  "lead_story_id": "top-1-republicans-in-congress-face-difficult-position-between-democrats",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-trump-says-nothing-imminent-planned-for-iran-but",
-        "top-3-world-rings-in-2027-as-celebrations-span-the",
-        "top-4-canadian-auto-industry-prepares-for-new-trump-tariffs",
-        "top-5-federal-planning-panel-approves-trump-s-d-c",
-        "top-6-energy-bills-rise-for-millions-as-new-price"
+        "top-2-energy-bills-rise-for-millions-as-new-price",
+        "top-3-most-retailers-open-on-new-year-s-day",
+        "top-4-caleb-williams-makes-pro-bowl-after-lions-fans",
+        "top-5-looking-back-at-a-year-of-change-at",
+        "top-6-incoming-democrats-health-care-plans-could-conflict-with"
       ]
     },
     {
@@ -68,11 +68,11 @@
       "story_count": 6,
       "story_ids": [
         "us-1-trump-says-us-working-to-get-stranded-americans",
-        "us-2-california-supreme-court-rejects-newsom-s-request-to",
-        "us-3-california-governor-gavin-newsom-opts-state-into-trump",
-        "us-4-cubans-in-havana-want-lives-to-improve-but",
-        "us-5-house-ethics-review-faults-nancy-mace-over-housing",
-        "us-6-trump-rebukes-carlson-claim-he-was-shown-graphic"
+        "us-2-during-california-storm-altadena-tornado-flips-a-trailer",
+        "us-3-asra-nomani-why-anti-american-network-bans-saying",
+        "us-4-house-ethics-report-finds-nancy-mace-overcharged-thousands",
+        "us-5-louie-p-rez-co-founder-of-la-bamba",
+        "us-6-new-laws-on-diet-pills-pets-and-jet"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-at-least-60-dead-after-avalanche-buries-kashmir",
-        "world-2-trump-raises-us-auto-tariffs-on-canada",
-        "world-3-after-30-years-anc-domination-of-south-african",
-        "world-4-iran-says-revenge-for-khamenei-killing-is-certain",
-        "world-5-cuba-activates-nationwide-defense-system-vows-to-resist",
-        "world-6-tens-of-thousands-of-minority-arabs-flee-niger"
+        "world-1-dr-congo-agrees-one-month-humanitarian-ceasefire-with",
+        "world-2-slovenian-pm-who-lived-under-communist-rule-responds",
+        "world-3-news-of-kashmir-avalanche-did-not-reach-outside",
+        "world-4-xi-renews-taiwan-reunification-push-as-questions-mount",
+        "world-5-israeli-attacks-kill-14-palestinians-in-gaza-medics",
+        "world-6-crans-montana-marks-one-year-since-swiss-ski"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-men-s-footballers-who-could-move-in-the",
-        "sports-2-real-madrid-agree-to-sign-gabriel-16-on",
-        "sports-3-ravens-bengals-locked-in-tight-contest",
-        "sports-4-everton-to-open-talks-with-espanyol-striker-fernandez",
-        "sports-5-sources-porzingis-expected-to-forgo-nearly-20-million",
-        "sports-6-49ers-expected-to-be-without-mccaffrey-against-eagles"
+        "sports-1-pochettino-says-now-is-not-the-time-for",
+        "sports-2-cheltenham-s-new-year-s-day-meet-abandoned",
+        "sports-3-eight-players-ejected-after-missouri-baylor-fight-in",
+        "sports-4-patterson-white-can-handle-decider-says-atkinson",
+        "sports-5-usc-s-luke-wafle-agrees-to-new-2",
+        "sports-6-maresca-discusses-succeeding-guardiola-after-conversation-with-moyes"
       ]
     },
     {
@@ -106,12 +106,12 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-a-spy-warning-trump-s-silence-and-the",
-        "tech-2-trump-signs-legislation-to-ban-chinese-cars-from",
-        "tech-3-amazon-s-indigenous-breads-thought-to-be-a",
-        "tech-4-the-best-cars-driven-in-2026",
-        "tech-5-woolworths-says-cyber-attack-cost-australian-supermarket-chain",
-        "tech-6-how-megaspeed-became-a-conduit-for-nvidia-chips"
+        "tech-1-disney-rings-in-the-new-year-with-full",
+        "tech-2-prehistoric-squid-identified-as-the-thickest-of-its",
+        "tech-3-a-spy-warning-trump-s-silence-and-the",
+        "tech-4-trump-signs-legislation-to-ban-chinese-cars-from",
+        "tech-5-physical-ai-s-big-year-came-with-warning",
+        "tech-6-woolworths-says-cyber-attack-cost-australian-supermarket-chain"
       ]
     },
     {
@@ -119,24 +119,24 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-meta-a-i-chief-apologizes-to-colleagues-for",
-        "business-2-irs-business-mileage-deduction-increases-jan-1",
-        "business-3-trump-signs-law-banning-chinese-cars-in-us",
-        "business-4-fcc-approves-up-to-88-000-satellites-for",
-        "business-5-jump-in-oil-prices-serves-as-reminder-of",
-        "business-6-centcom-announces-nearly-475-million-in-iranian-cryptocurrency"
+        "business-1-federal-tax-credit-available-for-donations-to-new",
+        "business-2-aid-experts-say-trump-s-ban-on-payments",
+        "business-3-irs-business-mileage-deduction-increases-jan-1",
+        "business-4-trump-raises-us-auto-tariffs-on-canada",
+        "business-5-movie-ticket-sales-hit-a-7-year-high",
+        "business-6-fcc-approves-up-to-88-000-satellites-for"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-trump-to-raise-tariffs-on-canadian-cars",
+      "id": "top-1-republicans-in-congress-face-difficult-position-between-democrats",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Trump to Raise Tariffs on Canadian Cars",
-      "summary": "President Trump is to raise tariffs on Canadian cars. The move drew a response from Canada and raised the prospect of a further escalation in the trade dispute.",
+      "headline": "Republicans in Congress balance Democratic proposals and possible presidential vetoes",
+      "summary": "Republican lawmakers in Congress are weighing proposals from Democrats alongside positions taken by the president. The president has proposed reaching agreements on some measures while indicating he may veto others, leaving lawmakers to decide how to proceed on cooperation.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -147,119 +147,19 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-      "published_at": "2027-01-01T02:39:53.000Z",
+      "url": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
+      "published_at": "2027-01-01T10:01:33.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
-        "alt": "Trump to Raise Tariffs on Canadian Cars",
+        "url": "https://static01.nyt.com/images/2026/12/31/multimedia/31DC-Repubs-zbqv/31DC-Repubs-zbqv-mediumSquareAt3X.jpg",
+        "alt": "Republicans in Congress Face Difficult Position Between Democrats and President",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-trump-says-nothing-imminent-planned-for-iran-but",
+      "id": "top-2-energy-bills-rise-for-millions-as-new-price",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
-      "role": "card",
-      "headline": "Trump Says Nothing Imminent Planned for Iran but Warns Country Is Misbehaving",
-      "summary": "President Trump said Thursday that nothing imminent was planned regarding renewed strikes and military action against Iran, but he warned that Iran was \"misbehaving.\" He made the remarks to a reporter before heading into his New Year's Eve party at his Mar-a-Lago residence in Florida. Trump added that he had not made a commitment, but that when he did, it would be a real commitment.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Mar-a-Lago, Florida, United States",
-      "location": {
-        "name": "Mar-a-Lago, Florida",
-        "latitude": 26.67701,
-        "longitude": -80.03893,
-        "precision": "venue",
-        "basis": "event"
-      },
-      "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
-      "published_at": "2027-01-01T03:48:24.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP27001078249518-e1798771200995.jpg?w=900",
-        "alt": "Trump Says Nothing Imminent Planned for Iran but Warns Country Is Misbehaving",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "top-3-world-rings-in-2027-as-celebrations-span-the",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
-      "summary": "Crowds around the world are welcoming 2027, beginning across the Pacific in Kiritimati, Samoa, Tonga and New Zealand. Sydney held what organizers called its largest-ever fireworks and music show over the Harbour Bridge, while Athens marked the new year with fireworks over the Acropolis. Thousands on Denmark's west coast entered the icy North Sea, and shoppers in Beijing bought goat-themed merchandise ahead of the Chinese Year of the Goat in February. Roughly 1 million people were gathering in New York City's Times Square for the ball drop.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "New York City, New York, United States",
-      "location": {
-        "name": "New York City",
-        "latitude": 40.7128,
-        "longitude": -74.006,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
-      "published_at": "2027-01-01T03:21:01.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/new-years-sydney-3.png?ve=1&tl=1",
-        "alt": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-4-canadian-auto-industry-prepares-for-new-trump-tariffs",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "Canadian Auto Industry Prepares for New Trump Tariffs",
-      "summary": "Canada's auto industry is preparing for new tariffs from President Trump. Even before Trump acted, some Canadians said the mere threat of tariffs was hurting business, and some said new tariffs might stall the auto industry on both sides of the border.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Canada",
-      "location": {
-        "name": "Canada",
-        "latitude": 56.1304,
-        "longitude": -106.3468,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-      "published_at": "2027-01-01T00:21:33.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
-        "alt": "Canadian Auto Industry Prepares for New Trump Tariffs",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "top-5-federal-planning-panel-approves-trump-s-d-c",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-      "summary": "The National Capital Planning Commission voted 7 to 4 on New Year's Eve to approve President Trump's golf course plans involving an overhaul of East Potomac Park in Washington, D.C. The vote followed nearly five hours of public dissent. The approval does not immediately mean the project will break ground, as it remains blocked by a federal judge. The plan is part of Trump's efforts to remake the nation's capital without congressional approval.",
-      "source": "NPR",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-      "published_at": "2026-12-31T23:16:36.000Z",
-      "image": null
-    },
-    {
-      "id": "top-6-energy-bills-rise-for-millions-as-new-price",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 5,
       "role": "card",
       "headline": "Energy bills rise for millions as new price cap kicks in",
       "summary": "Energy bills have risen for millions of households after regulator Ofgem's new price cap increased costs by 26% for customers on variable tariffs in England, Scotland and Wales. The increase reflects higher wholesale gas prices, caused primarily by the impact of the Iran war, and comes as temperatures fall. The government will begin one-off £100 payments to more than 20 million households from Monday. Charities have warned that people will struggle to pay and that debt and illness could rise.",
@@ -274,11 +174,111 @@
         "basis": "affected"
       },
       "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T00:03:35.000Z",
+      "published_at": "2027-01-01T10:43:50.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
         "alt": "Energy bills rise for millions as new price cap kicks in",
         "credit": "BBC News"
+      }
+    },
+    {
+      "id": "top-3-most-retailers-open-on-new-year-s-day",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "Most retailers open on New Year's Day, but hours may vary",
+      "summary": "Schools, government offices and banks are closed on New Year's Day, while most major retailers across the United States will be open. Many retailers are offering discounts on older inventory to clear the way for newer products. Shoppers are advised to check local store hours before going, as schedules can differ by location, by calling ahead or checking specific schedules online for stores in their neighborhood.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://thehill.com/homenews/state-watch/6311555-new-years-day-open-closed/",
+      "published_at": "2027-01-01T15:38:24.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/06/FEATURE_walmart-plus-membership-benefits-e1798817824681.jpg?w=900",
+        "alt": "Most retailers open on New Year's Day, but hours may vary",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-4-caleb-williams-makes-pro-bowl-after-lions-fans",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "Caleb Williams makes Pro Bowl; selection could add $14 million in Bears costs",
+      "summary": "Chicago Bears quarterback Caleb Williams has received his first Pro Bowl selection. The selection followed a campaign by Detroit Lions fans and could increase the Bears' costs by an extra $14 million, according to the report.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Chicago, Illinois, United States",
+      "location": {
+        "name": "Chicago",
+        "latitude": 41.8781,
+        "longitude": -87.6298,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/outkick-sports/caleb-williams-makes-pro-bowl-lions-fans-campaign-cost-bears-extra-14-million",
+      "published_at": "2027-01-01T15:34:25.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/caleb-williams-warming-up-buffalo-bills.jpg?ve=1&tl=1",
+        "alt": "Caleb Williams makes Pro Bowl after Lions fans campaign to cost the Bears an extra $14 million",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "top-5-looking-back-at-a-year-of-change-at",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "Looking back at a year of change at the Kennedy Center",
+      "summary": "A year ago, the Kennedy Center was still hosting some performances, but as the year ends its main building sits dark with no renovation date in sight. The correspondent counts 30 separate reports this year on the center's closing, aside from dozens of brief radio pieces. Coverage ranged from court updates to an investigation into current staff plans to eventually move ticketing to Ticketmaster, drawing on current and former employees, other arts administrators and public records.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "published_at": "2027-01-01T14:44:40.000Z",
+      "image": null
+    },
+    {
+      "id": "top-6-incoming-democrats-health-care-plans-could-conflict-with",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 5,
+      "role": "card",
+      "headline": "Incoming Democrats' Health Care Plans Could Conflict With Social Security",
+      "summary": "Incoming Democrats in Congress have proposed expanding health care coverage. The report says enacting those proposals could be difficult without affecting benefits for older Americans, creating tension with Social Security funding.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+      "published_at": "2027-01-01T10:00:45.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2027/01/03/business/03entitlement-puzzle-illo/03entitlement-puzzle-illo-mediumSquareAt3X.jpg",
+        "alt": "Incoming Democrats' Health Care Plans Could Conflict With Social Security",
+        "credit": "The New York Times"
       }
     },
     {
@@ -300,154 +300,206 @@
         "basis": "affected"
       },
       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T21:46:27.000Z",
+      "published_at": "2027-01-01T10:41:37.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
         "alt": "Trump says US working to get stranded Americans out of Cuba",
         "credit": "BBC News"
       }
     },
     {
-      "id": "us-2-california-supreme-court-rejects-newsom-s-request-to",
+      "id": "us-2-during-california-storm-altadena-tornado-flips-a-trailer",
       "category": "us",
       "category_label": "US",
       "rank": 1,
       "role": "card",
-      "headline": "California Supreme Court rejects Newsom's request to clear death row",
-      "summary": "The California Supreme Court has rejected Governor Newsom's request to clear death row. The ruling means about 70 percent of the 547 prisoners on California's death row will remain sentenced to death.",
+      "headline": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+      "summary": "A tornado in Altadena, part of a storm system affecting Southern California, lifted a trailer with its owner inside and moved it about 60 feet.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "California, United States",
+      "location_name": "Altadena, California, United States",
       "location": {
-        "name": "California",
-        "latitude": 37.2,
-        "longitude": -119.61,
-        "precision": "region",
-        "basis": "institution"
+        "name": "Altadena, California",
+        "latitude": 34.1897,
+        "longitude": -118.1313,
+        "precision": "city",
+        "basis": "event"
       },
-      "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
-      "published_at": "2027-01-01T03:22:06.000Z",
+      "url": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+      "published_at": "2027-01-01T13:48:21.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X.jpg",
-        "alt": "California Supreme Court rejects Newsom's request to clear death row",
+        "url": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-tornado-trailer-glkw/01nat-tornado-trailer-glkw-mediumSquareAt3X.jpg",
+        "alt": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-3-california-governor-gavin-newsom-opts-state-into-trump",
+      "id": "us-3-asra-nomani-why-anti-american-network-bans-saying",
       "category": "us",
       "category_label": "US",
       "rank": 2,
       "role": "card",
-      "headline": "California Governor Gavin Newsom opts state into Trump federal scholarship tax credit program",
-      "summary": "California Governor Gavin Newsom announced on Thursday that the state will join the Trump administration's Federal Scholarship Tax Credit program for 2027, hours before the federal deadline. In a 31 December letter to Treasury Secretary Scott Bessent, Newsom said California had filed its election to participate. From 1 January 2027, individual taxpayers can claim a nonrefundable federal credit of up to $1,700 for qualifying contributions to approved scholarship-granting organizations. Newsom said the move is not an endorsement of school vouchers.",
+      "headline": "Opinion: Asra Nomani questions fundraising guidance from National Network on Cuba",
+      "summary": "In an opinion piece, Asra Nomani writes that the National Network on Cuba and its allies tell donors not to mention Cuba on Venmo or GoFundMe as they raise $100,000 for a caravan of aid.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Sacramento, California, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Sacramento, California",
-        "latitude": 38.58157,
-        "longitude": -121.4944,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
-      "published_at": "2027-01-01T01:50:40.000Z",
+      "url": "https://www.foxnews.com/politics/asra-nomani-why-anti-american-network-bans-saying-cuba-fundraising-efforts",
+      "published_at": "2027-01-01T13:37:55.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/newsom-tired.png?ve=1&tl=1",
-        "alt": "California Governor Gavin Newsom opts state into Trump federal scholarship tax credit program",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/cuba-protest-us-airstrikes-capitol-scaled.jpg?ve=1&tl=1",
+        "alt": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
         "credit": "Fox News"
       }
     },
     {
-      "id": "us-4-cubans-in-havana-want-lives-to-improve-but",
+      "id": "us-4-house-ethics-report-finds-nancy-mace-overcharged-thousands",
       "category": "us",
       "category_label": "US",
       "rank": 3,
       "role": "card",
-      "headline": "Cubans in Havana want lives to improve but question whether US strikes will help",
-      "summary": "In Havana, people have expressed concern about what may follow US airstrikes on Cuba, including one on a naval shipyard across the bay from the port. Fishermen Miguel Ramírez and Alexis Otero said they wanted life in Cuba to improve soon, but considered the Trump administration's military action pointless for that purpose. They described an exhausting 2026 that began with Venezuelan leader Nicolás Maduro being forced from power by US troops, followed by a year-long US oil embargo.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Havana, Cuba",
+      "headline": "House Ethics report finds Nancy Mace overcharged thousands in housing expenses",
+      "summary": "Rep. Nancy Mace likely violated congressional rules by overcharging thousands of dollars in reimbursements for expenses related to her Washington residence, according to a House Ethics Committee report released Thursday. The report focused on her use of a program intended to reimburse lawmakers' Washington housing costs and recommended she repay $11,000 in improperly paid lodging expenses. The expenses concerned a townhouse she co-owned with her ex-fiancé, Patrick Bryant, between 2023 and 2024, and Mace rejected the findings.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Havana, Cuba",
-        "latitude": 23.13302,
-        "longitude": -82.38304,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
-        "basis": "event"
+        "basis": "institution"
       },
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T21:12:28.000Z",
+      "url": "https://www.washingtonexaminer.com/news/house/4849650/nancy-mace-overcharged-thousands-housing-expenses-ethics-report/",
+      "published_at": "2027-01-01T15:41:53.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
-        "alt": "Cubans in Havana want lives to improve but question whether US strikes will help",
-        "credit": "BBC News"
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2025/09/AP24327738462291.jpg?w=1024",
+        "alt": "House Ethics report finds Nancy Mace overcharged thousands in housing expenses",
+        "credit": "Washington Examiner"
       }
     },
     {
-      "id": "us-5-house-ethics-review-faults-nancy-mace-over-housing",
+      "id": "us-5-louie-p-rez-co-founder-of-la-bamba",
       "category": "us",
       "category_label": "US",
       "rank": 4,
       "role": "card",
-      "headline": "House Ethics Review Faults Nancy Mace Over Housing Expense Charges",
-      "summary": "A House Ethics Committee report said Nancy Mace charged a special housing fund an extra $11,000 for expenses on a Washington townhouse. The report said she owned the townhouse with her fiancé at the time.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
+      "headline": "Louie Pérez, co-founder of Los Lobos, dies at 73",
+      "summary": "Louie Pérez, a co-founder of Los Lobos, has died at the age of 73, his bandmates said on Thursday. Pérez was an American songwriter, percussionist and guitarist and one of the group's founding members. Los Lobos topped the UK charts in 1987 with their cover of the Mexican folk song La Bamba. In a tribute, the band said they had shared more than five decades of music and friendship and that there were no words to express the depth of their loss.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Hollywood, Los Angeles, California, United States",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
         "precision": "city",
-        "basis": "institution"
+        "basis": "organization"
       },
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
-      "published_at": "2027-01-01T02:28:27.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T13:48:33.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/03/25/multimedia/31xp-mace/31xp-mace-mediumSquareAt3X.jpg",
-        "alt": "House Ethics Review Faults Nancy Mace Over Housing Expense Charges",
-        "credit": "The New York Times"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a784/live/b840a050-05d6-11f2-8284-810c579fb08b.jpg",
+        "alt": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "us-6-trump-rebukes-carlson-claim-he-was-shown-graphic",
+      "id": "us-6-new-laws-on-diet-pills-pets-and-jet",
       "category": "us",
       "category_label": "US",
       "rank": 5,
       "role": "card",
-      "headline": "Trump Rebukes Carlson Claim He Was Shown 'Graphic War Pornography'",
-      "summary": "Conservative commentator Tucker Carlson recently claimed that Defense Secretary Pete Hegseth ordered White House aide Natalie Harp to show President Trump \"graphic war pornography.\" Carlson's claim drew a rebuke from Trump on Thursday.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
+      "headline": "New laws on diet pills, pets and jet skis take effect on Jan. 1",
+      "summary": "Hundreds of new laws took effect around the United States on Friday, Jan. 1, as the new year began. The laws include measures concerning diet pills, pets and jet skis.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "United States",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
       },
-      "url": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
-      "published_at": "2027-01-01T01:35:29.000Z",
+      "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+      "published_at": "2027-01-01T10:01:43.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP24306179120740-e1798767228525.jpg?w=900",
-        "alt": "Trump Rebukes Carlson Claim He Was Shown 'Graphic War Pornography'",
-        "credit": "The Hill"
+        "url": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg",
+        "alt": "New laws on diet pills, pets and jet skis take effect on Jan. 1",
+        "credit": "The New York Times"
       }
     },
     {
-      "id": "world-1-at-least-60-dead-after-avalanche-buries-kashmir",
+      "id": "world-1-dr-congo-agrees-one-month-humanitarian-ceasefire-with",
       "category": "world",
       "category_label": "International",
       "rank": 0,
       "role": "card",
-      "headline": "At least 60 dead after avalanche buries Kashmir village",
-      "summary": "At least 60 people have been killed after a massive avalanche buried homes in GG Sheikh village in the Gurez valley in Indian-administered Kashmir in recent days. Federal minister Jitendra Singh put the death toll at 65 and said recovering bodies was proving difficult because of extreme weather. Roads are blocked and heavy snowfall is preventing helicopters from landing, with more snow expected in the Himalayas in coming days. One child has been found alive so far.",
+      "headline": "DR Congo agrees one-month humanitarian ceasefire with rebel groups",
+      "summary": "The Democratic Republic of the Congo government and the Front for the Refoundation of the Nation rebel alliance have agreed to a one-month ceasefire in the country's east. Described as a 'humanitarian pause,' the agreement came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. The conflict in the east has made it harder to contain an outbreak of Ebola.",
+      "source": "The Guardian",
+      "lean": "left",
+      "location_name": "Eastern Democratic Republic of the Congo",
+      "location": {
+        "name": "Eastern Democratic Republic of the Congo",
+        "latitude": -2.5,
+        "longitude": 28.5,
+        "precision": "region",
+        "basis": "event"
+      },
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "published_at": "2027-01-01T15:49:49.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=700&quality=85&auto=format&fit=max&s=bca86d65c6eded7f2eded022293adc1c",
+        "alt": "DR Congo agrees one-month 'humanitarian' ceasefire with rebel groups",
+        "credit": "The Guardian"
+      }
+    },
+    {
+      "id": "world-2-slovenian-pm-who-lived-under-communist-rule-responds",
+      "category": "world",
+      "category_label": "International",
+      "rank": 1,
+      "role": "card",
+      "headline": "Slovenian PM who lived under communist rule responds to Macron and European critics of Trump's Cuba strikes",
+      "summary": "European leaders widely criticized President Donald Trump's military strikes against Cuba, and the EU urged restraint, but several officials from countries with experience of communist rule supported the operation or declined to condemn it. Slovenian Prime Minister Janez Janša said he had experienced the brutality of a communist regime, its secret police and its military justice system firsthand. Janša said he would never oppose an action that contributes to ending a totalitarian regime.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Ljubljana, Slovenia",
+      "location": {
+        "name": "Ljubljana, Slovenia",
+        "latitude": 46.0511,
+        "longitude": 14.5051,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
+      "published_at": "2027-01-01T11:30:10.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/janez-jansa-slovenia-pm.jpg?ve=1&tl=1",
+        "alt": "Slovenian PM who lived under communist rule responds to Macron and European critics of Trump's Cuba strikes",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-3-news-of-kashmir-avalanche-did-not-reach-outside",
+      "category": "world",
+      "category_label": "International",
+      "rank": 2,
+      "role": "card",
+      "headline": "News of Kashmir avalanche did not reach outside world for days, locals say",
+      "summary": "Villagers say an avalanche on 27 December killed dozens in Indian-administered Kashmir, but news of the avalanche did not reach the outside world for days. Locals who were first to reach the scene spent four days searching through snow for survivors on their own. They said mobile networks were down and roads were blocked. The snow moved toward Hussangam in the Gurez Valley, near the Line of Control dividing Indian- and Pakistan-administered Kashmir.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "Gurez Valley, Kashmir, India",
+      "location_name": "Gurez Valley, Kashmir",
       "location": {
         "name": "Gurez Valley, Kashmir",
         "latitude": 34.63271,
@@ -455,296 +507,300 @@
         "precision": "region",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T01:43:18.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T13:10:09.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
-        "alt": "At least 60 dead after avalanche buries Kashmir village",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+        "alt": "News of Kashmir Avalanche Did Not Reach Outside World for Days, Locals Say",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-2-trump-raises-us-auto-tariffs-on-canada",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
-      "role": "card",
-      "headline": "Trump raises US auto tariffs on Canada",
-      "summary": "President Donald Trump has raised US tariffs on Canadian vehicles from 25% to 35%, signing a proclamation on Thursday that will take effect in a week. Canadian Prime Minister Mark Carney called the tariffs 'entirely unjustified'. Washington and Ottawa have both said a trade deal felt within reach, but some key issues remain unresolved. Experts say the levies could disrupt North America's automotive sector, the world's second-largest behind China's and deeply integrated between Canada, the United States and Mexico.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T23:49:15.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-        "alt": "Trump raises US auto tariffs on Canada",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "world-3-after-30-years-anc-domination-of-south-african",
-      "category": "world",
-      "category_label": "International",
-      "rank": 2,
-      "role": "card",
-      "headline": "After 30 years, ANC domination of South African politics is fading",
-      "summary": "South Africa's African National Congress (ANC) was in decline after November's local elections, with failure to improve people's lives and persistent corruption allegations said to have cost the party dearly. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were dissatisfied with municipalities over issues including water and power cuts, potholes and uncollected rubbish.",
-      "source": "The Guardian",
-      "lean": "left",
-      "location_name": "South Africa",
-      "location": {
-        "name": "South Africa",
-        "latitude": -30.5595,
-        "longitude": 22.9375,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-      "published_at": "2026-12-31T06:00:44.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=6c6ba09829cecee726ed059e41b9859c",
-        "alt": "After 30 years, ANC domination of South African politics is fading",
-        "credit": "The Guardian"
-      }
-    },
-    {
-      "id": "world-4-iran-says-revenge-for-khamenei-killing-is-certain",
+      "id": "world-4-xi-renews-taiwan-reunification-push-as-questions-mount",
       "category": "world",
       "category_label": "International",
       "rank": 3,
       "role": "card",
-      "headline": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs further strikes",
-      "summary": "Iran's military leaders warned Thursday that revenge for the killing of former Supreme Leader Ali Khamenei is certain, and that resumed U.S. strikes on Iran would spark an unlimited regional war. President Donald Trump is reportedly weighing new strikes, and officials briefed on his Wednesday meeting with Cabinet and top national security advisers said the administration is preparing for potential combat operations. An official told Axios Trump had not made a decision, and Trump downplayed speculation that strikes were imminent.",
+      "headline": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
+      "summary": "Chinese President Xi Jinping renewed his call for Taiwan reunification as experts say his decision may hinge on Congress as much as the PLA's readiness.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Iran",
+      "location_name": "Beijing, China",
       "location": {
-        "name": "Iran",
-        "latitude": 32,
-        "longitude": 53,
-        "precision": "country",
-        "basis": "affected"
+        "name": "Beijing, China",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "precision": "city",
+        "basis": "institution"
       },
-      "url": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
-      "published_at": "2027-01-01T00:13:50.000Z",
+      "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
+      "published_at": "2027-01-01T10:00:05.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/931/523/donald-trump-ali-khamenei-1.jpg?ve=1&tl=1",
-        "alt": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs further strikes",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/trump-xi-china-fox-news.jpeg?ve=1&tl=1",
+        "alt": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-5-cuba-activates-nationwide-defense-system-vows-to-resist",
+      "id": "world-5-israeli-attacks-kill-14-palestinians-in-gaza-medics",
       "category": "world",
       "category_label": "International",
       "rank": 4,
       "role": "card",
-      "headline": "Cuba activates nationwide defense system, vows to resist after U.S. strike",
-      "summary": "Cuban President Miguel Díaz-Canel rallied senior defense officials in Havana on Wednesday, vowing to resist 'imperialist aggression' after activating the territorial defense system amid U.S. strikes on a naval shipyard and military facility in the harbor. The nationwide mobilization came ahead of U.S. F-35 jets striking the Port of Havana before dawn Monday. Díaz-Canel said provincial, municipal and zone defense councils remain activated. President Donald Trump said jets dropped 32 bombs to eliminate Cuba's offensive drone and missile program.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Havana, Cuba",
+      "headline": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "summary": "Fourteen Palestinians were killed by Israeli air strikes and artillery in Gaza as the new year began, according to medical sources and witnesses. Relatives and witnesses said seven members of one family, including two children and a woman, died in shelling on a Gaza City home minutes after 2027 began. Israel's military said it struck people it described as \"terrorists\" in al-Tuffah, Jabalia and Zawayda. Near-daily attacks have occurred since Prime Minister Gadi Eisenkot took office and has said he aims to end Hamas rule.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Gaza Strip",
       "location": {
-        "name": "Havana, Cuba",
-        "latitude": 23.13302,
-        "longitude": -82.38304,
-        "precision": "city",
+        "name": "Gaza Strip",
+        "latitude": 31.42,
+        "longitude": 34.35,
+        "precision": "region",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike",
-      "published_at": "2026-12-31T21:30:52.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T15:39:51.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-miguel-diaz-canel-havana.jpg?ve=1&tl=1",
-        "alt": "Cuba activates nationwide defense system, vows to resist after U.S. strike",
-        "credit": "Fox News"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+        "alt": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "world-6-tens-of-thousands-of-minority-arabs-flee-niger",
+      "id": "world-6-crans-montana-marks-one-year-since-swiss-ski",
       "category": "world",
       "category_label": "International",
       "rank": 5,
       "role": "card",
-      "headline": "Tens of thousands of minority Arabs flee Niger ahead of expulsion deadline",
-      "summary": "Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline to leave the country over alleged support for jihadists. Interior Minister Gen Mohamed Toumba announced the expulsion of the Mahamid Arabs in April, alleging that some supported armed groups operating in the Lake Chad basin. Rights groups say the ruling junta's order, which they describe as unlawful, could leave the Mahamid nomads stateless.",
-      "source": "The Guardian",
-      "lean": "left",
-      "location_name": "Niger",
+      "headline": "Crans-Montana marks one year since Swiss ski resort bar fire killed 41",
+      "summary": "Crans-Montana is remembering the 41 young people killed in a bar fire a year ago, while more than a hundred people with serious injuries continue rebuilding their lives. The fire began at 01:26 on 1 January 2026 at Le Constellation, a basement bar, after lit sparklers on champagne bottles were raised too close to flammable material on the ceiling. Seventeen people, including the bar owners and the town mayor, are being investigated over negligence-related charges, but no one has been formally charged.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Crans-Montana, Switzerland",
       "location": {
-        "name": "Niger",
-        "latitude": 18,
-        "longitude": 9,
-        "precision": "country",
-        "basis": "affected"
+        "name": "Crans-Montana, Switzerland",
+        "latitude": 46.31316,
+        "longitude": 7.47914,
+        "precision": "city",
+        "basis": "event"
       },
-      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-      "published_at": "2026-12-31T05:00:42.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T15:21:46.000Z",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/e5a02bbd981efb3341f5118a2a28c6c0ebc7fe54/531_0_4000_3200/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=9ff5e09236e50393c4161e5c73ad5625",
-        "alt": "Tens of thousands of minority Arabs flee Niger ahead of expulsion deadline",
-        "credit": "The Guardian"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3d90/live/c634cef0-05f6-11f2-b462-6bbda1ac84cb.jpg",
+        "alt": "Crans-Montana marks one year since Swiss ski resort bar fire killed 41",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "sports-1-men-s-footballers-who-could-move-in-the",
+      "id": "sports-1-pochettino-says-now-is-not-the-time-for",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Men's footballers who could move in the January transfer window",
-      "summary": "The January transfer window opens on 1 January, with several men's footballers potentially seeking moves. English top-flight clubs spent more than £397 million last winter, similar to £370 million in January 2025. Players discussed include those seeking regular competitive football, those hoping for a major move and other possible candidates. They include 22-year-old Argentine winger Alejandro Garnacho, whose loan from Chelsea to Aston Villa could become permanent for £43 million if certain criteria are met.",
+      "headline": "Pochettino says now is not the time for Shaw and Maguire contract talks",
+      "summary": "Manchester United head coach Mauricio Pochettino has praised Harry Maguire and Luke Shaw but said contract talks are not a priority. Both defenders' deals expire in the summer, although Maguire's includes an option for a further year that has not yet been activated. As a result, both can now talk to overseas clubs about pre-contract terms for 2027-28. Pochettino has used Maguire and Shaw as his central-defensive pair since the 2-1 defeat at Crystal Palace on 13 December.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "England, United Kingdom",
+      "location_name": "Manchester, England, United Kingdom",
       "location": {
-        "name": "England, United Kingdom",
-        "latitude": 52.8,
-        "longitude": -1.5,
-        "precision": "region",
-        "basis": "affected"
+        "name": "Manchester, England",
+        "latitude": 53.4808,
+        "longitude": -2.2426,
+        "precision": "city",
+        "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T19:07:30.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T15:44:39.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
-        "alt": "Men's footballers who could move in the January transfer window",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
+        "alt": "Pochettino says now is not the time for Shaw and Maguire contract talks",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-real-madrid-agree-to-sign-gabriel-16-on",
+      "id": "sports-2-cheltenham-s-new-year-s-day-meet-abandoned",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-      "summary": "Real Madrid have agreed to sign 16-year-old forward JJ Gabriel from Manchester United on a three-year contract. Gabriel, who has never played competitive senior football, left United in September and has been training alone in Spain after relocating with his family. He holds an EU passport through his mother, who is of Cypriot heritage, although United held his registration until the end of this season. A negotiated settlement leaves him free to join Real immediately.",
+      "headline": "Cheltenham's New Year's Day meet abandoned after rain and snow",
+      "summary": "Cheltenham's sold-out New Year's Day race meeting, which was expected to draw a record crowd of 46,000, has been abandoned because of waterlogging. An inspection at 09:30 GMT followed 25 millimetres of rainfall since 05:00 GMT, which later turned to snow and left significant areas of standing water on the track. Organisers said conditions were expected to deteriorate further and would not improve ahead of racing, and apologised to people who had planned to attend.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Madrid, Spain",
+      "location_name": "Cheltenham, United Kingdom",
       "location": {
-        "name": "Madrid, Spain",
-        "latitude": 40.4168,
-        "longitude": -3.7038,
+        "name": "Cheltenham, United Kingdom",
+        "latitude": 51.90006,
+        "longitude": -2.07972,
         "precision": "city",
-        "basis": "organization"
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T16:28:02.000Z",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T14:19:26.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
-        "alt": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e498/live/0cabaa60-05d0-11f2-8bbd-7fc3ccdec2af.jpg",
+        "alt": "Cheltenham's New Year's Day meet abandoned after rain and snow",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-3-ravens-bengals-locked-in-tight-contest",
+      "id": "sports-3-eight-players-ejected-after-missouri-baylor-fight-in",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
       "role": "card",
-      "headline": "Ravens, Bengals locked in tight contest",
-      "summary": "The Baltimore Ravens are playing the Cincinnati Bengals on Thursday night at Paycor Stadium in Cincinnati. Cincinnati entered the game with a 10-5 record and as 10.5-point favorites, while Baltimore was 4-9-1. A Bengals win would clinch the AFC North title and a playoff berth for Cincinnati.",
+      "headline": "Eight players ejected after Missouri-Baylor fight in Texas Bowl",
+      "summary": "Missouri defeated Baylor 31-28 in the Texas Bowl in Houston on Thursday night, and eight players were ejected after a fourth-quarter fight. It began after Baylor's Gavin Freeman tackled Missouri's Cayden Lee, who had taken a knee after recovering an onside kick; Missouri's Naeshaun Montgomery then shoved Freeman. Both benches cleared during the several-minute altercation, which moved from midfield to behind Baylor's end zone. Baylor's Micah Gifford appeared to kick a Missouri player in the head, and both schools apologized.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Cincinnati",
+      "location_name": "Houston, Texas, United States",
       "location": {
-        "name": "Cincinnati",
-        "latitude": 39.12711,
-        "longitude": -84.51439,
+        "name": "Houston, Texas",
+        "latitude": 29.7604,
+        "longitude": -95.3698,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
-      "published_at": "2027-01-01T03:32:28.000Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50935462/seven-ejected-missouri-baylor-brawl-texas-bowl",
+      "published_at": "2027-01-01T15:22:54.000Z",
       "image": null
     },
     {
-      "id": "sports-4-everton-to-open-talks-with-espanyol-striker-fernandez",
+      "id": "sports-4-patterson-white-can-handle-decider-says-atkinson",
       "category": "sports",
       "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "Everton to open talks with Espanyol striker Fernandez",
-      "summary": "Espanyol have given Everton permission to speak to Spain striker Roberto Fernandez about a January move after Everton committed to a bid triggering his £29m release clause. No formal offer has yet been submitted, but the commitment allows talks with the 24-year-old, who has also been a target for Manchester United and Tottenham. Fernandez won the first of his two Spain caps in October. A transfer is unlikely this weekend or before Everton visit Leeds on 1 January.",
+      "headline": "Patterson-White can handle decider, says Atkinson",
+      "summary": "Liam Patterson-White can handle making his Test debut in England's series decider against South Africa, according to Gus Atkinson. The Nottinghamshire spinner looks set to win his first cap in the third Test in Cape Town, beginning on Sunday. England are likely to include a specialist spinner for the first time since Ben Stokes retired in June, after using four seamers and Dan Lawrence's part-time off-breaks in their past five Tests. The change is needed on the Newlands pitch.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Liverpool, United Kingdom",
+      "location_name": "Cape Town, South Africa",
       "location": {
-        "name": "Liverpool, England",
-        "latitude": 53.4084,
-        "longitude": -2.9916,
+        "name": "Cape Town, South Africa",
+        "latitude": -33.92584,
+        "longitude": 18.42322,
         "precision": "city",
-        "basis": "organization"
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T20:03:49.000Z",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T12:36:19.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
-        "alt": "Everton to open talks with Espanyol striker Fernandez",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d86b/live/f1c924c0-05d9-11f2-8284-810c579fb08b.jpg",
+        "alt": "Patterson-White can handle decider, says Atkinson",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-5-sources-porzingis-expected-to-forgo-nearly-20-million",
+      "id": "sports-5-usc-s-luke-wafle-agrees-to-new-2",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Sources: Porzingis expected to forgo nearly $20 million in Wizards buyout; Green's future uncertain",
-      "summary": "Center Kristaps Porzingis is expected to relinquish nearly all of his $20 million salary in a buyout that the Washington Wizards are close to finalizing, according to league sources. Washington acquired Porzingis, Draymond Green, Moses Moody and an unprotected 2032 first-round pick from the Golden State Warriors for Anthony Davis in a trade that became official on Thursday. The Wizards waived Anthony Gill and Tristan Vukcevic. Green's future with Washington remains uncertain, while several contenders are monitoring his availability.",
+      "headline": "USC's Luke Wafle agrees to new 2-year deal through 2028, sources say",
+      "summary": "USC defensive end Luke Wafle has agreed to a new two-year deal with the Trojans, according to sources. The agreement replaces a previous two-year contract through 2027 and will keep him at USC through the 2028 season. He joins a group of young players signed through 2028 that includes Trent Mosley, Kayden Dixon-Wyatt, Mark Bowman and Jaimeon Winfield. Wafle did not travel for bowl practices in Las Vegas last week ahead of the Las Vegas Bowl against Ole Miss.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "Washington, D.C., United States",
+      "location_name": "Los Angeles, California, United States",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
+        "name": "Los Angeles, California",
+        "latitude": 34.0522,
+        "longitude": -118.2437,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-      "published_at": "2027-01-01T02:30:35.000Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50938113/sources-usc-wafle-agrees-new-2-year-deal-2028",
+      "published_at": "2027-01-01T15:22:54.000Z",
       "image": null
     },
     {
-      "id": "sports-6-49ers-expected-to-be-without-mccaffrey-against-eagles",
+      "id": "sports-6-maresca-discusses-succeeding-guardiola-after-conversation-with-moyes",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "49ers expected to be without McCaffrey against Eagles due to kidney issue, sources say",
-      "summary": "Christian McCaffrey is expected to sit out Sunday's game against the Philadelphia Eagles, sources told NFL Network's Ian Rapoport. The San Francisco 49ers running back did not participate in Thursday's practice because of what the team labeled a kidney issue on its injury report. Sources said McCaffrey is still undergoing tests, and the 49ers offered no further details Thursday afternoon on the extent of the issue. Rookie Kaelon Black was the lead back in Thursday's practice.",
-      "source": "ESPN",
+      "headline": "Maresca discusses succeeding Guardiola after conversation with Moyes",
+      "summary": "Manchester City manager Enzo Maresca says he spoke with Everton counterpart David Moyes about the challenge of succeeding a club legend. Maresca, appointed in the summer to replace Pep Guardiola after Guardiola's decade in charge and 20 trophies, said it is \"very difficult to do better\" than his predecessor. He also compared taking the job with the challenges faced by managers at rivals Manchester United and Arsenal.",
+      "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Santa Clara, California, United States",
+      "location_name": "Manchester, England, United Kingdom",
       "location": {
-        "name": "Santa Clara, California",
-        "latitude": 37.35411,
-        "longitude": -121.95524,
+        "name": "Manchester, England",
+        "latitude": 53.4808,
+        "longitude": -2.2426,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
-      "url": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
-      "published_at": "2027-01-01T02:30:35.000Z",
-      "image": null
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T12:50:54.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
+        "alt": "Maresca discusses succeeding Guardiola after conversation with Moyes",
+        "credit": "BBC Sport"
+      }
     },
     {
-      "id": "tech-1-a-spy-warning-trump-s-silence-and-the",
+      "id": "tech-1-disney-rings-in-the-new-year-with-full",
       "category": "tech",
       "category_label": "Tech",
       "rank": 0,
       "role": "card",
-      "headline": "A spy warning, Trump's silence and the fallout for Nvidia CEO Jensen Huang",
-      "summary": "Investigators closed in on Megaspeed executive Alice Huang, with whom Nvidia chief Jensen Huang was having an affair. The development set a fallout in motion for the Nvidia CEO.",
+      "headline": "Disney rings in the new year with full trailer for Ahsoka season 2",
+      "summary": "Disney+ has released a full trailer for the second season of Ahsoka to mark the new year, following a first teaser shown at last summer's D23 fan event. The new season will consist of eight episodes. Ahsoka, the Jedi Padawan of Anakin Skywalker, was introduced in the 2008 animated film Star Wars: The Clone Wars and later returned in Star Wars Rebels (2014–2018).",
+      "source": "Ars Technica",
+      "lean": "lean-left",
+      "location_name": "Hollywood, Los Angeles, California, United States",
+      "location": {
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "published_at": "2027-01-01T14:11:07.000Z",
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
+        "alt": "Disney rings in the new year with full trailer for Ahsoka season 2",
+        "credit": "Ars Technica"
+      }
+    },
+    {
+      "id": "tech-2-prehistoric-squid-identified-as-the-thickest-of-its",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 1,
+      "role": "card",
+      "headline": "Prehistoric squid identified as the thickest of its kind",
+      "summary": "Researchers are examining whether a soft-bodied animal that died millions of years ago can be recreated from a small piece of bone it left behind. The extinct squid ancestor Wyoteuthis linsterorum, a belemnite, had a cylindrical, slightly tapered internal skeleton known as a rostrum. That posterior structure has earned it the distinction of being the thickest squid ever.",
+      "source": "Ars Technica",
+      "lean": "lean-left",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "country-fallback"
+      },
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "published_at": "2027-01-01T13:00:00.000Z",
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
+        "alt": "Prehistoric squid identified as the thickest of its kind",
+        "credit": "Ars Technica"
+      }
+    },
+    {
+      "id": "tech-3-a-spy-warning-trump-s-silence-and-the",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 2,
+      "role": "card",
+      "headline": "Investigation involving Nvidia CEO Jensen Huang and Megaspeed executive",
+      "summary": "The report examines an investigation involving Megaspeed executive Alice Huang and her relationship with Nvidia CEO Jensen Huang. It also describes a related intelligence warning and President Trump's public response to the matter.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Santa Clara, California, United States",
@@ -759,15 +815,15 @@
       "published_at": "2026-12-31T02:43:03.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
-        "alt": "A spy warning, Trump's silence and the fallout for Nvidia CEO Jensen Huang",
+        "alt": "A spy warning, Trump's silence and the fallout involving Nvidia CEO Jensen Huang",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "tech-2-trump-signs-legislation-to-ban-chinese-cars-from",
+      "id": "tech-4-trump-signs-legislation-to-ban-chinese-cars-from",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 1,
+      "rank": 3,
       "role": "card",
       "headline": "Trump signs legislation to ban Chinese cars from US market",
       "summary": "US President Donald Trump has signed legislation banning Chinese cars from being sold in the United States until at least 2042, the White House said. Lawmakers raised concerns about national security and jobs, although high tariffs already effectively block Chinese cars from the US market. The measure allows the Commerce Department to extend the ban indefinitely. Trump also signed a proclamation imposing tariffs on copper imports, with refined copper and copper alloys subject to 15% from 1 January.",
@@ -790,39 +846,13 @@
       }
     },
     {
-      "id": "tech-3-amazon-s-indigenous-breads-thought-to-be-a",
+      "id": "tech-5-physical-ai-s-big-year-came-with-warning",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 2,
+      "rank": 4,
       "role": "card",
-      "headline": "Amazon's 'indigenous breads', thought to be a fungus, were actually bread",
-      "summary": "People living in the Amazon sometimes dig up dark, pale-centred lumps known locally as pães-de-índio, or 'indigenous breads', which some say can be sliced and fried. For decades, scientists thought the lumps were the growth of an underground fungus. Archaeologists led by Laura Pereira Furquim of the University of São Paulo analyzed 44 of them and confirmed they are breads. Some were made as early as the 13th century and were deliberately buried for storage.",
-      "source": "Ars Technica",
-      "lean": "lean-left",
-      "location_name": "Brazil",
-      "location": {
-        "name": "Brazil",
-        "latitude": -14.235,
-        "longitude": -51.9253,
-        "precision": "country",
-        "basis": "event"
-      },
-      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-      "published_at": "2026-12-31T13:00:55.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
-        "alt": "Amazon's 'indigenous breads', thought to be a fungus, were actually bread",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "tech-4-the-best-cars-driven-in-2026",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 3,
-      "role": "card",
-      "headline": "The best cars driven in 2026",
-      "summary": "A review of cars driven in 2026 says the year was not a banner year for the automobile in the United States. It says domestic automakers continue to pursue returns from big trucks and SUVs, and that measures taken by the Trump administration affecting electric vehicle adoption have largely worked, with EV market share yet to return to where it was at the start of 2024. It notes that quite a few new EVs were driven during the year, with plenty at the affordable end.",
+      "headline": "Physical AI expanded in 2026 amid questions about pace of growth",
+      "summary": "Robots and drones became more commonplace in 2026 through wider deployments, from wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods. Small numbers of humanoid robots also joined longer-established robots in warehouses and factories. Many of these systems became increasingly autonomous, using AI models to sense and respond to real-world conditions while handling tasks on land, at sea and in the air.",
       "source": "Ars Technica",
       "lean": "lean-left",
       "location_name": "United States",
@@ -833,19 +863,19 @@
         "precision": "country",
         "basis": "country-fallback"
       },
-      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-      "published_at": "2026-12-31T12:00:03.000Z",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "published_at": "2027-01-01T12:00:59.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg",
-        "alt": "The best cars driven in 2026",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+        "alt": "Physical AI's big year came with warning signs of a possible slowdown",
         "credit": "Ars Technica"
       }
     },
     {
-      "id": "tech-5-woolworths-says-cyber-attack-cost-australian-supermarket-chain",
+      "id": "tech-6-woolworths-says-cyber-attack-cost-australian-supermarket-chain",
       "category": "tech",
       "category_label": "Tech",
-      "rank": 4,
+      "rank": 5,
       "role": "card",
       "headline": "Woolworths says cyber-attack cost Australian supermarket chain $647m",
       "summary": "Woolworths reported A$1bn ($647m; £509m) in losses this month after a cyber-attack forced it to shut its online operations. Australia's largest supermarket chain said in early December that a database containing information on 14 million customers had been breached. It later shut the Woolworths and Big W websites and Milkrun after detecting further potential unauthorised activity. Woolworths said the worst impact between 8 and 30 December came in the week before Christmas, and about A$860m related to food sales in Australia.",
@@ -868,62 +898,62 @@
       }
     },
     {
-      "id": "tech-6-how-megaspeed-became-a-conduit-for-nvidia-chips",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 5,
-      "role": "card",
-      "headline": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-      "summary": "Internal documents show how Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Singapore",
-      "location": {
-        "name": "Singapore",
-        "latitude": 1.28967,
-        "longitude": 103.85007,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-      "published_at": "2026-12-30T10:17:27.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-        "alt": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-1-meta-a-i-chief-apologizes-to-colleagues-for",
+      "id": "business-1-federal-tax-credit-available-for-donations-to-new",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Meta A.I. chief apologizes to colleagues for comments about A.I. and human workers",
-      "summary": "Meta's A.I. chief, Alexandr Wang, has apologized to colleagues for comments about A.I. and human workers. At a private retreat this summer, Wang used unsparing terms and a slur while predicting that artificial intelligence would supplant human labor.",
+      "headline": "Federal tax credit available for donations to new scholarship groups",
+      "summary": "Donations to new scholarship groups can qualify for a federal tax credit. The groups are to distribute money to families to help pay for expenses such as tuition and tutoring, though a lawsuit claims private schools will benefit at the expense of public schools.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "Menlo Park, California, United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Menlo Park, California",
-        "latitude": 37.45383,
-        "longitude": -122.18219,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
-        "basis": "organization"
+        "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-      "published_at": "2027-01-01T01:39:05.000Z",
+      "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+      "published_at": "2027-01-01T14:00:05.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/31/multimedia/31SCI-WANG-MEMO-jlgf/31SCI-WANG-MEMO-jlgf-mediumSquareAt3X.jpg",
-        "alt": "Meta A.I. chief apologizes to colleagues for comments about A.I. and human workers",
+        "url": "https://static01.nyt.com/images/2027/01/02/business/01biz-adviser/01biz-adviser-mediumSquareAt3X.jpg",
+        "alt": "Federal tax credit available for donations to new scholarship groups",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-2-irs-business-mileage-deduction-increases-jan-1",
+      "id": "business-2-aid-experts-say-trump-s-ban-on-payments",
       "category": "business",
       "category_label": "Business",
       "rank": 1,
+      "role": "card",
+      "headline": "Aid experts say US ban on payments to Somalia could strengthen armed groups",
+      "summary": "Aid experts say the US ban on payments to Somalia may not weaken armed groups there. They say closing legal channels for money transfers could move transfers outside regulated systems, potentially strengthening those groups rather than weakening them.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Somalia",
+      "location": {
+        "name": "Somalia",
+        "latitude": 6,
+        "longitude": 48,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+      "published_at": "2027-01-01T10:02:01.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/31/multimedia/31BIZ-SOMALI-REMITTANCE-02-qkgb/31BIZ-SOMALI-REMITTANCE-02-qkgb-mediumSquareAt3X.jpg",
+        "alt": "Aid Experts Say Trump's Ban on Payments to Somalia Could Strengthen Terrorist Groups",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-3-irs-business-mileage-deduction-increases-jan-1",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 2,
       "role": "card",
       "headline": "IRS business mileage deduction increases Jan. 1",
       "summary": "The Internal Revenue Service announced Monday that its standard business mileage rate will increase to 76.5 cents per mile beginning Jan. 1, up half a cent from the second half of 2026. Americans who use their vehicles for eligible business activities could qualify for a larger tax deduction in 2027. Mileage rates for medical and certain moving expenses will decrease. The increase follows an unusual mid-year adjustment in July, when the IRS raised rates in response to rising fuel prices.",
@@ -946,13 +976,13 @@
       }
     },
     {
-      "id": "business-3-trump-signs-law-banning-chinese-cars-in-us",
+      "id": "business-4-trump-raises-us-auto-tariffs-on-canada",
       "category": "business",
       "category_label": "Business",
-      "rank": 2,
+      "rank": 3,
       "role": "card",
-      "headline": "Trump signs law banning Chinese cars in US until 2042",
-      "summary": "President Donald Trump has signed legislation banning the sale of Chinese cars in the United States until 2042. The ban covers the import, manufacture and sale of Chinese motor vehicles and related technology, and also applies to cars from North Korea, Iran and Russia. US lawmakers who campaigned for the measure argued domestic businesses needed protection from Chinese manufacturers such as BYD. The ban is largely symbolic because high tariffs have already effectively kept Chinese cars out of the US market.",
+      "headline": "Trump raises US auto tariffs on Canada",
+      "summary": "President Donald Trump has raised US tariffs on Canadian vehicles from 25% to 35%, signing a proclamation on Thursday that will take effect in a week. Canadian Prime Minister Mark Carney called the tariffs 'entirely unjustified'. Washington and Ottawa have both said a trade deal felt within reach, but some key issues remain unresolved. Experts say the levies could disrupt North America's automotive sector, the world's second-largest behind China's and deeply integrated between Canada, the United States and Mexico.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -963,19 +993,45 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T15:16:36.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T04:10:27.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
-        "alt": "Trump signs law banning Chinese cars in US until 2042",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+        "alt": "Trump raises US auto tariffs on Canada",
         "credit": "BBC News"
       }
     },
     {
-      "id": "business-4-fcc-approves-up-to-88-000-satellites-for",
+      "id": "business-5-movie-ticket-sales-hit-a-7-year-high",
       "category": "business",
       "category_label": "Business",
-      "rank": 3,
+      "rank": 4,
+      "role": "card",
+      "headline": "Movie ticket sales hit a 7-year high in 2026",
+      "summary": "North American movie ticket sales rose 20 percent in 2026 to $10.6 billion, reaching a seven-year high. The increase was driven by superhero sequels, successful original films and demand for premium screenings.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Hollywood, Los Angeles, California, United States",
+      "location": {
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+      "published_at": "2027-01-01T10:01:46.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/01/02/multimedia/02biz-box-office-mqgc/02biz-box-office-mqgc-mediumSquareAt3X.jpg",
+        "alt": "Movie ticket sales hit a 7-year high, but the celebration may be brief",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-6-fcc-approves-up-to-88-000-satellites-for",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 5,
       "role": "card",
       "headline": "FCC approves up to 88,000 satellites for second set of data centers in space",
       "summary": "The Federal Communications Commission (FCC) has approved a second set of up to 88,000 data centers to operate in space in low-Earth orbit. The commission's Space Bureau approved the application by Starcloud, a U.S.-based space technology company that designs and builds data centers for space, according to an FCC press release. The approval would authorize the company to operate a satellite constellation.",
@@ -994,58 +1050,6 @@
       "image": {
         "url": "https://thehill.com/wp-content/uploads/sites/2/2024/12/Closer-Earth_122468_AP_NASA.jpg?w=900",
         "alt": "FCC approves up to 88,000 satellites for second set of data centers in space",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "business-5-jump-in-oil-prices-serves-as-reminder-of",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
-      "role": "card",
-      "headline": "Jump in Oil Prices Serves as Reminder of Iran War's Economic Toll",
-      "summary": "Oil prices have jumped amid reports that President Trump is considering a resumption of attacks, which have jolted oil traders. The increase was described as a reminder of the economic toll of the Iran war.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Iran",
-      "location": {
-        "name": "Iran",
-        "latitude": 32,
-        "longitude": 53,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-      "published_at": "2026-12-31T21:06:10.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/31/multimedia/31Biz-oil-01-lhck/31Biz-oil-01-lhck-mediumSquareAt3X.jpg",
-        "alt": "Jump in Oil Prices Serves as Reminder of Iran War's Economic Toll",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-6-centcom-announces-nearly-475-million-in-iranian-cryptocurrency",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 5,
-      "role": "card",
-      "headline": "Centcom announces nearly $475 million in Iranian cryptocurrency seizures in 2026",
-      "summary": "U.S. Central Command (Centcom) announced on Thursday that it had seized nearly $475 million in digital currency assets linked to Iran in 2026. Centcom said the frozen assets would be distributed to American service members. The command said seizing the assets denies Iran resources for sponsoring terrorism and redirects the funds to American service members.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Iran",
-      "location": {
-        "name": "Iran",
-        "latitude": 32,
-        "longitude": 53,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://thehill.com/policy/defense/6310450-centcom-seized-iranian-crypto-assets/",
-      "published_at": "2026-12-31T19:18:38.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/05/AP26106496108834-e1778765073953.jpg?w=900",
-        "alt": "Centcom announces nearly $475 million in Iranian cryptocurrency seizures in 2026",
         "credit": "The Hill"
       }
     }

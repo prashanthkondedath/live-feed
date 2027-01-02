@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2027-01-01T16:00:53.174Z",
+  "generated_at": "2027-01-02T04:01:42.070Z",
   "edition_date": "2027-01-01",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2027-01-01T16:00:50.249Z",
+  "edition_as_of": "2027-01-02T04:01:00.473Z",
   "story_count": 36,
-  "lead_story_id": "top-1-republicans-in-congress-face-difficult-position-between-democrats",
+  "lead_story_id": "top-1-facing-a-new-political-order-trump-shows-that",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-energy-bills-rise-for-millions-as-new-price",
-        "top-3-most-retailers-open-on-new-year-s-day",
-        "top-4-caleb-williams-makes-pro-bowl-after-lions-fans",
-        "top-5-looking-back-at-a-year-of-change-at",
-        "top-6-incoming-democrats-health-care-plans-could-conflict-with"
+        "top-2-analysis-trump-reignites-iran-war-and-readies-for",
+        "top-3-white-house-declassifies-intelligence-documents-on-iran",
+        "top-4-u-s-drops-mother-of-all-bombs-on",
+        "top-5-cuba-shows-strike-damage-as-u-s-intelligence",
+        "top-6-trump-declassifies-sensitive-intelligence-on-iran"
       ]
     },
     {
@@ -68,11 +68,11 @@
       "story_count": 6,
       "story_ids": [
         "us-1-trump-says-us-working-to-get-stranded-americans",
-        "us-2-during-california-storm-altadena-tornado-flips-a-trailer",
-        "us-3-asra-nomani-why-anti-american-network-bans-saying",
-        "us-4-house-ethics-report-finds-nancy-mace-overcharged-thousands",
-        "us-5-louie-p-rez-co-founder-of-la-bamba",
-        "us-6-new-laws-on-diet-pills-pets-and-jet"
+        "us-2-stewart-brand-creator-of-the-whole-earth-catalog",
+        "us-3-vance-calls-u-s-troops-best-in-the",
+        "us-4-fetterman-backs-trump-s-iran-strikes-we-are",
+        "us-5-worrisome-intelligence-on-iran-s-alleged-fentanyl-weapons",
+        "us-6-mother-of-all-bombs-used-on-iran-for"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-dr-congo-agrees-one-month-humanitarian-ceasefire-with",
-        "world-2-slovenian-pm-who-lived-under-communist-rule-responds",
-        "world-3-news-of-kashmir-avalanche-did-not-reach-outside",
-        "world-4-xi-renews-taiwan-reunification-push-as-questions-mount",
-        "world-5-israeli-attacks-kill-14-palestinians-in-gaza-medics",
-        "world-6-crans-montana-marks-one-year-since-swiss-ski"
+        "world-1-news-of-kashmir-avalanche-did-not-reach-outside",
+        "world-2-iran-unleashes-ballistic-missile-waves-under-khamenei-war",
+        "world-3-dr-congo-agrees-one-month-humanitarian-ceasefire-with",
+        "world-4-asra-nomani-pro-cuba-protest-groups-pivot-to",
+        "world-5-cuba-says-drones-targeted-in-us-strikes-were",
+        "world-6-israeli-warplanes-target-iran-s-supreme-leader-mojtaba"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-pochettino-says-now-is-not-the-time-for",
-        "sports-2-cheltenham-s-new-year-s-day-meet-abandoned",
-        "sports-3-eight-players-ejected-after-missouri-baylor-fight-in",
-        "sports-4-patterson-white-can-handle-decider-says-atkinson",
-        "sports-5-usc-s-luke-wafle-agrees-to-new-2",
-        "sports-6-maresca-discusses-succeeding-guardiola-after-conversation-with-moyes"
+        "sports-1-everton-s-winless-run-reaches-nine-games-after",
+        "sports-2-calvert-lewin-says-family-received-death-threats-after",
+        "sports-3-georgia-beats-byu-as-college-football-playoff-quarterfinals",
+        "sports-4-littler-to-face-humphries-in-world-darts-championship",
+        "sports-5-dunleavy-porzingis-no-show-was-lowbrow-move-put",
+        "sports-6-rice-is-arsenal-s-thermostat-says-arteta"
       ]
     },
     {
@@ -106,11 +106,11 @@
       "label": "Tech",
       "story_count": 6,
       "story_ids": [
-        "tech-1-disney-rings-in-the-new-year-with-full",
-        "tech-2-prehistoric-squid-identified-as-the-thickest-of-its",
+        "tech-1-exotic-quantum-vortexes-can-be-modeled-with-soap",
+        "tech-2-bacterial-debris-can-reset-cells-internal-clocks",
         "tech-3-a-spy-warning-trump-s-silence-and-the",
         "tech-4-trump-signs-legislation-to-ban-chinese-cars-from",
-        "tech-5-physical-ai-s-big-year-came-with-warning",
+        "tech-5-queens-of-code-tells-stories-of-nsa-s",
         "tech-6-woolworths-says-cyber-attack-cost-australian-supermarket-chain"
       ]
     },
@@ -119,150 +119,150 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-federal-tax-credit-available-for-donations-to-new",
-        "business-2-aid-experts-say-trump-s-ban-on-payments",
-        "business-3-irs-business-mileage-deduction-increases-jan-1",
-        "business-4-trump-raises-us-auto-tariffs-on-canada",
-        "business-5-movie-ticket-sales-hit-a-7-year-high",
-        "business-6-fcc-approves-up-to-88-000-satellites-for"
+        "business-1-donations-to-a-new-scholarship-group-can-earn",
+        "business-2-energy-bills-rise-for-millions-as-new-price",
+        "business-3-aid-experts-say-trump-s-ban-on-payments",
+        "business-4-movie-ticket-sales-hit-a-7-year-high",
+        "business-5-irs-business-mileage-deduction-increases-jan-1",
+        "business-6-trump-raises-us-auto-tariffs-on-canada"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-republicans-in-congress-face-difficult-position-between-democrats",
+      "id": "top-1-facing-a-new-political-order-trump-shows-that",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Republicans in Congress balance Democratic proposals and possible presidential vetoes",
-      "summary": "Republican lawmakers in Congress are weighing proposals from Democrats alongside positions taken by the president. The president has proposed reaching agreements on some measures while indicating he may veto others, leaving lawmakers to decide how to proceed on cooperation.",
+      "headline": "Facing a new political order, Trump shows that he can still set the agenda",
+      "summary": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill. The timing raises questions about the balance of power in Washington over the next two years.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
+      "location_name": "Iran",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "affected"
       },
-      "url": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
-      "published_at": "2027-01-01T10:01:33.000Z",
+      "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+      "published_at": "2027-01-02T02:39:09.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/31/multimedia/31DC-Repubs-zbqv/31DC-Repubs-zbqv-mediumSquareAt3X.jpg",
-        "alt": "Republicans in Congress Face Difficult Position Between Democrats and President",
+        "url": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-trump-wqft/01dc-trump-wqft-mediumSquareAt3X.jpg",
+        "alt": "Facing a new political order, Trump shows that he can still set the agenda",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-energy-bills-rise-for-millions-as-new-price",
+      "id": "top-2-analysis-trump-reignites-iran-war-and-readies-for",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 1,
       "role": "card",
-      "headline": "Energy bills rise for millions as new price cap kicks in",
-      "summary": "Energy bills have risen for millions of households after regulator Ofgem's new price cap increased costs by 26% for customers on variable tariffs in England, Scotland and Wales. The increase reflects higher wholesale gas prices, caused primarily by the impact of the Iran war, and comes as temperatures fall. The government will begin one-off £100 payments to more than 20 million households from Monday. Charities have warned that people will struggle to pay and that debt and illness could rise.",
+      "headline": "Analysis: Trump resumes strikes on Iran ahead of new Congress",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
       "source": "BBC News",
       "lean": "center",
-      "location_name": "United Kingdom",
-      "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T10:43:50.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
-        "alt": "Energy bills rise for millions as new price cap kicks in",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "top-3-most-retailers-open-on-new-year-s-day",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 2,
-      "role": "card",
-      "headline": "Most retailers open on New Year's Day, but hours may vary",
-      "summary": "Schools, government offices and banks are closed on New Year's Day, while most major retailers across the United States will be open. Many retailers are offering discounts on older inventory to clear the way for newer products. Shoppers are advised to check local store hours before going, as schedules can differ by location, by calling ahead or checking specific schedules online for stores in their neighborhood.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "United States",
-      "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://thehill.com/homenews/state-watch/6311555-new-years-day-open-closed/",
-      "published_at": "2027-01-01T15:38:24.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/06/FEATURE_walmart-plus-membership-benefits-e1798817824681.jpg?w=900",
-        "alt": "Most retailers open on New Year's Day, but hours may vary",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "top-4-caleb-williams-makes-pro-bowl-after-lions-fans",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 3,
-      "role": "card",
-      "headline": "Caleb Williams makes Pro Bowl; selection could add $14 million in Bears costs",
-      "summary": "Chicago Bears quarterback Caleb Williams has received his first Pro Bowl selection. The selection followed a campaign by Detroit Lions fans and could increase the Bears' costs by an extra $14 million, according to the report.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Chicago, Illinois, United States",
-      "location": {
-        "name": "Chicago",
-        "latitude": 41.8781,
-        "longitude": -87.6298,
-        "precision": "city",
-        "basis": "affected"
-      },
-      "url": "https://www.foxnews.com/outkick-sports/caleb-williams-makes-pro-bowl-lions-fans-campaign-cost-bears-extra-14-million",
-      "published_at": "2027-01-01T15:34:25.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/caleb-williams-warming-up-buffalo-bills.jpg?ve=1&tl=1",
-        "alt": "Caleb Williams makes Pro Bowl after Lions fans campaign to cost the Bears an extra $14 million",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "top-5-looking-back-at-a-year-of-change-at",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 4,
-      "role": "card",
-      "headline": "Looking back at a year of change at the Kennedy Center",
-      "summary": "A year ago, the Kennedy Center was still hosting some performances, but as the year ends its main building sits dark with no renovation date in sight. The correspondent counts 30 separate reports this year on the center's closing, aside from dozens of brief radio pieces. Coverage ranged from court updates to an investigation into current staff plans to eventually move ticketing to Ticketmaster, drawing on current and former employees, other arts administrators and public records.",
-      "source": "NPR",
-      "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
       "location": {
         "name": "Washington, D.C.",
         "latitude": 38.8951,
         "longitude": -77.0364,
         "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T03:28:53.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+        "alt": "Analysis: Trump resumes strikes on Iran ahead of new Congress",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "top-3-white-house-declassifies-intelligence-documents-on-iran",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 2,
+      "role": "card",
+      "headline": "White House declassifies intelligence documents on Iran",
+      "summary": "The White House on Friday night released four pages of previously classified intelligence documents concerning the war with Iran. The release followed the launch by the Trump administration of a new wave of attacks against the Islamic Republic. Trump had said in the post announcing the renewed strikes that his administration would declassify some intelligence regarding Iran.",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://thehill.com/homenews/6312502-white-house-releases-iran-documents/",
+      "published_at": "2027-01-02T03:55:15.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP27001078310663-e1798861618641.jpg?w=900",
+        "alt": "White House declassifies intelligence documents on Iran",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "top-4-u-s-drops-mother-of-all-bombs-on",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 3,
+      "role": "card",
+      "headline": "U.S. drops 'mother of all bombs' on Iran as Trump says conflict is far from over",
+      "summary": "The U.S. dropped a Massive Ordnance Air Blast bomb, or MOAB, known as the 'mother of all bombs,' on an Iranian island during New Year's Day strikes. U.S. Central Command said it was dropped in the operation's first hour on an island used by Iran's Islamic Revolutionary Guard Corps to threaten neighbors and shipping in the Strait of Hormuz. President Donald Trump said Friday the campaign was 'not finished by a long shot.' A MOAB had not been used since Trump's first term.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Iran",
+      "location": {
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+      "published_at": "2027-01-02T03:29:27.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/MOAB-1970.jpg?ve=1&tl=1",
+        "alt": "U.S. drops 'mother of all bombs' on Iran as Trump says conflict is far from over",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "top-5-cuba-shows-strike-damage-as-u-s-intelligence",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 4,
+      "role": "card",
+      "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "summary": "Havana has shown journalists damage from U.S. strikes. U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened. It also acknowledges that it has limited insight into Cuba's drone program.",
+      "source": "NPR",
+      "lean": "lean-left",
+      "location_name": "Havana, Cuba",
+      "location": {
+        "name": "Havana, Cuba",
+        "latitude": 23.13302,
+        "longitude": -82.38304,
+        "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
-      "published_at": "2027-01-01T14:44:40.000Z",
+      "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+      "published_at": "2027-01-02T03:38:24.000Z",
       "image": null
     },
     {
-      "id": "top-6-incoming-democrats-health-care-plans-could-conflict-with",
+      "id": "top-6-trump-declassifies-sensitive-intelligence-on-iran",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 5,
       "role": "card",
-      "headline": "Incoming Democrats' Health Care Plans Could Conflict With Social Security",
-      "summary": "Incoming Democrats in Congress have proposed expanding health care coverage. The report says enacting those proposals could be difficult without affecting benefits for older Americans, creating tension with Social Security funding.",
+      "headline": "Trump declassifies sensitive intelligence on Iran",
+      "summary": "President Trump has declassified sensitive intelligence on Iran. The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -273,11 +273,11 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
-      "published_at": "2027-01-01T10:00:45.000Z",
+      "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+      "published_at": "2027-01-02T02:44:00.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2027/01/03/business/03entitlement-puzzle-illo/03entitlement-puzzle-illo-mediumSquareAt3X.jpg",
-        "alt": "Incoming Democrats' Health Care Plans Could Conflict With Social Security",
+        "url": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-intel-iran/01dc-intel-iran-mediumSquareAt3X.jpg",
+        "alt": "Trump declassifies sensitive intelligence on Iran",
         "credit": "The New York Times"
       }
     },
@@ -308,117 +308,13 @@
       }
     },
     {
-      "id": "us-2-during-california-storm-altadena-tornado-flips-a-trailer",
+      "id": "us-2-stewart-brand-creator-of-the-whole-earth-catalog",
       "category": "us",
       "category_label": "US",
       "rank": 1,
       "role": "card",
-      "headline": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
-      "summary": "A tornado in Altadena, part of a storm system affecting Southern California, lifted a trailer with its owner inside and moved it about 60 feet.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Altadena, California, United States",
-      "location": {
-        "name": "Altadena, California",
-        "latitude": 34.1897,
-        "longitude": -118.1313,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
-      "published_at": "2027-01-01T13:48:21.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-tornado-trailer-glkw/01nat-tornado-trailer-glkw-mediumSquareAt3X.jpg",
-        "alt": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "us-3-asra-nomani-why-anti-american-network-bans-saying",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Opinion: Asra Nomani questions fundraising guidance from National Network on Cuba",
-      "summary": "In an opinion piece, Asra Nomani writes that the National Network on Cuba and its allies tell donors not to mention Cuba on Venmo or GoFundMe as they raise $100,000 for a caravan of aid.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.foxnews.com/politics/asra-nomani-why-anti-american-network-bans-saying-cuba-fundraising-efforts",
-      "published_at": "2027-01-01T13:37:55.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/cuba-protest-us-airstrikes-capitol-scaled.jpg?ve=1&tl=1",
-        "alt": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "us-4-house-ethics-report-finds-nancy-mace-overcharged-thousands",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "House Ethics report finds Nancy Mace overcharged thousands in housing expenses",
-      "summary": "Rep. Nancy Mace likely violated congressional rules by overcharging thousands of dollars in reimbursements for expenses related to her Washington residence, according to a House Ethics Committee report released Thursday. The report focused on her use of a program intended to reimburse lawmakers' Washington housing costs and recommended she repay $11,000 in improperly paid lodging expenses. The expenses concerned a townhouse she co-owned with her ex-fiancé, Patrick Bryant, between 2023 and 2024, and Mace rejected the findings.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.washingtonexaminer.com/news/house/4849650/nancy-mace-overcharged-thousands-housing-expenses-ethics-report/",
-      "published_at": "2027-01-01T15:41:53.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2025/09/AP24327738462291.jpg?w=1024",
-        "alt": "House Ethics report finds Nancy Mace overcharged thousands in housing expenses",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-5-louie-p-rez-co-founder-of-la-bamba",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Louie Pérez, co-founder of Los Lobos, dies at 73",
-      "summary": "Louie Pérez, a co-founder of Los Lobos, has died at the age of 73, his bandmates said on Thursday. Pérez was an American songwriter, percussionist and guitarist and one of the group's founding members. Los Lobos topped the UK charts in 1987 with their cover of the Mexican folk song La Bamba. In a tribute, the band said they had shared more than five decades of music and friendship and that there were no words to express the depth of their loss.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Hollywood, Los Angeles, California, United States",
-      "location": {
-        "name": "Hollywood, Los Angeles, California",
-        "latitude": 34.0928,
-        "longitude": -118.3287,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T13:48:33.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a784/live/b840a050-05d6-11f2-8284-810c579fb08b.jpg",
-        "alt": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-6-new-laws-on-diet-pills-pets-and-jet",
-      "category": "us",
-      "category_label": "US",
-      "rank": 5,
-      "role": "card",
-      "headline": "New laws on diet pills, pets and jet skis take effect on Jan. 1",
-      "summary": "Hundreds of new laws took effect around the United States on Friday, Jan. 1, as the new year began. The laws include measures concerning diet pills, pets and jet skis.",
+      "headline": "Stewart Brand, Creator of the 'Whole Earth Catalog,' Has Died",
+      "summary": "Stewart Brand, creator of the 'Whole Earth Catalog,' has died at the age of 88. A counterculture figure, he produced a compendium for hippies that won a National Book Award. He also became an early champion of personal computers and the internet.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "United States",
@@ -429,74 +325,122 @@
         "precision": "country",
         "basis": "country-fallback"
       },
-      "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
-      "published_at": "2027-01-01T10:01:43.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg",
-        "alt": "New laws on diet pills, pets and jet skis take effect on Jan. 1",
-        "credit": "The New York Times"
-      }
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "published_at": "2027-01-02T03:38:48.000Z",
+      "image": null
     },
     {
-      "id": "world-1-dr-congo-agrees-one-month-humanitarian-ceasefire-with",
-      "category": "world",
-      "category_label": "International",
-      "rank": 0,
+      "id": "us-3-vance-calls-u-s-troops-best-in-the",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
       "role": "card",
-      "headline": "DR Congo agrees one-month humanitarian ceasefire with rebel groups",
-      "summary": "The Democratic Republic of the Congo government and the Front for the Refoundation of the Nation rebel alliance have agreed to a one-month ceasefire in the country's east. Described as a 'humanitarian pause,' the agreement came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. The conflict in the east has made it harder to contain an outbreak of Ebola.",
-      "source": "The Guardian",
-      "lean": "left",
-      "location_name": "Eastern Democratic Republic of the Congo",
+      "headline": "Vance calls U.S. troops best in the world in first comments since new strikes",
+      "summary": "Vice President JD Vance praised U.S. troops in his first comments since the United States and Israel renewed strikes against Iran. President Donald Trump first announced the resumption, citing what he described as imminent new threats to the U.S. from Iran. Vance spoke three hours later, after Secretary of War Pete Hegseth and White House Chief of Staff Stephen Miller but before Secretary of State Marco Rubio.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "Eastern Democratic Republic of the Congo",
-        "latitude": -2.5,
-        "longitude": 28.5,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-      "published_at": "2027-01-01T15:49:49.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=700&quality=85&auto=format&fit=max&s=bca86d65c6eded7f2eded022293adc1c",
-        "alt": "DR Congo agrees one-month 'humanitarian' ceasefire with rebel groups",
-        "credit": "The Guardian"
-      }
-    },
-    {
-      "id": "world-2-slovenian-pm-who-lived-under-communist-rule-responds",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
-      "role": "card",
-      "headline": "Slovenian PM who lived under communist rule responds to Macron and European critics of Trump's Cuba strikes",
-      "summary": "European leaders widely criticized President Donald Trump's military strikes against Cuba, and the EU urged restraint, but several officials from countries with experience of communist rule supported the operation or declined to condemn it. Slovenian Prime Minister Janez Janša said he had experienced the brutality of a communist regime, its secret police and its military justice system firsthand. Janša said he would never oppose an action that contributes to ending a totalitarian regime.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Ljubljana, Slovenia",
-      "location": {
-        "name": "Ljubljana, Slovenia",
-        "latitude": 46.0511,
-        "longitude": 14.5051,
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
-      "published_at": "2027-01-01T11:30:10.000Z",
+      "url": "https://www.washingtonexaminer.com/news/white-house/4850005/vance-calls-us-troops-best-in-the-world-in-first-comments-since-new-strikes/",
+      "published_at": "2027-01-02T03:45:52.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/janez-jansa-slovenia-pm.jpg?ve=1&tl=1",
-        "alt": "Slovenian PM who lived under communist rule responds to Macron and European critics of Trump's Cuba strikes",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26353737949561.jpg?w=1024",
+        "alt": "Vance calls U.S. troops best in the world in first comments since new strikes",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-4-fetterman-backs-trump-s-iran-strikes-we-are",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
+      "summary": "Democratic Sen. John Fetterman (Pa.) broke with his party on Friday by supporting the Trump administration’s latest strikes against Iran. Fetterman has repeatedly joined his Republican colleagues in the Senate to block Democrat-led war powers resolutions that would urge President Trump to wind down military operations against Iran. Expressing support for the latest strikes, Fetterman said, “We are the force of good.”",
+      "source": "The Hill",
+      "lean": "center",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/",
+      "published_at": "2027-01-02T03:51:54.000Z",
+      "image": {
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/fettermanjohn_121826gn01_w.jpg?w=900",
+        "alt": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
+        "credit": "The Hill"
+      }
+    },
+    {
+      "id": "us-5-worrisome-intelligence-on-iran-s-alleged-fentanyl-weapons",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "Intelligence on Iran's alleged fentanyl weapons plans preceded Trump's new strikes, officials say",
+      "summary": "Officials say intelligence on Iran's chemical weapons programme and orders to weaponize agents prompted President Donald Trump's renewed strikes, with no end date set, according to the report.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Iran",
+      "location": {
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+      "published_at": "2027-01-02T01:26:32.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-eisenkot-mar-a-lago.jpg?ve=1&tl=1",
+        "alt": "Intelligence on Iran's alleged fentanyl weapons plans preceded Trump's new strikes, officials say",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-3-news-of-kashmir-avalanche-did-not-reach-outside",
+      "id": "us-6-mother-of-all-bombs-used-on-iran-for",
+      "category": "us",
+      "category_label": "US",
+      "rank": 5,
+      "role": "card",
+      "headline": "'Mother of all bombs' used on Iran in New Year's Day strikes",
+      "summary": "The United States used a Massive Ordnance Air Blast bomb, known as the 'mother of all bombs,' on Iran's Farsi Island during the New Year's Day strikes, according to reports. The strikes targeted Iran's Islamic Revolutionary Guard Corps in the Strait of Hormuz area.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Iran",
+      "location": {
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.washingtonexaminer.com/policy/defense/4849940/us-mother-of-all-bombs-moab-iran-first-time/",
+      "published_at": "2027-01-02T02:56:22.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-9.38.26-PM-e1798857534495.png?w=1024",
+        "alt": "'Mother of all bombs' used on Iran in New Year's Day strikes",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "world-1-news-of-kashmir-avalanche-did-not-reach-outside",
       "category": "world",
       "category_label": "International",
-      "rank": 2,
+      "rank": 0,
       "role": "card",
-      "headline": "News of Kashmir avalanche did not reach outside world for days, locals say",
-      "summary": "Villagers say an avalanche on 27 December killed dozens in Indian-administered Kashmir, but news of the avalanche did not reach the outside world for days. Locals who were first to reach the scene spent four days searching through snow for survivors on their own. They said mobile networks were down and roads were blocked. The snow moved toward Hussangam in the Gurez Valley, near the Line of Control dividing Indian- and Pakistan-administered Kashmir.",
+      "headline": "News of Kashmir Avalanche Did Not Reach Outside World for Days, Locals Say",
+      "summary": "Villagers say an avalanche on 27 December killed dozens in Indian-administered Kashmir, but news of the disaster did not reach the outside world for days. Locals who were first to reach the scene spent four days searching through snow for survivors on their own. They said mobile networks were down and roads were blocked. The snow moved toward Hussangam in the Gurez Valley, near the Line of Control dividing Indian- and Pakistan-administered Kashmir.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Gurez Valley, Kashmir",
@@ -508,7 +452,7 @@
         "basis": "event"
       },
       "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T13:10:09.000Z",
+      "published_at": "2027-01-01T17:37:50.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
         "alt": "News of Kashmir Avalanche Did Not Reach Outside World for Days, Locals Say",
@@ -516,267 +460,67 @@
       }
     },
     {
-      "id": "world-4-xi-renews-taiwan-reunification-push-as-questions-mount",
+      "id": "world-2-iran-unleashes-ballistic-missile-waves-under-khamenei-war",
       "category": "world",
       "category_label": "International",
-      "rank": 3,
+      "rank": 1,
       "role": "card",
-      "headline": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
-      "summary": "Chinese President Xi Jinping renewed his call for Taiwan reunification as experts say his decision may hinge on Congress as much as the PLA's readiness.",
+      "headline": "Iran fires ballistic missiles under Khamenei war plan, officials say",
+      "summary": "Iran fired missiles and drones at U.S. and Israeli targets across the Middle East under Operation Fath al-Mubin, according to the report, with sirens reported in Israel and Kuwait.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "Beijing, China",
+      "location_name": "Iran",
       "location": {
-        "name": "Beijing, China",
-        "latitude": 39.9042,
-        "longitude": 116.4074,
-        "precision": "city",
-        "basis": "institution"
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
-      "published_at": "2027-01-01T10:00:05.000Z",
+      "url": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+      "published_at": "2027-01-02T03:00:56.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/trump-xi-china-fox-news.jpeg?ve=1&tl=1",
-        "alt": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/iran-missiles-strike-israel.jpg?ve=1&tl=1",
+        "alt": "Iran fires ballistic missiles under Khamenei war plan, officials say",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-5-israeli-attacks-kill-14-palestinians-in-gaza-medics",
+      "id": "world-3-dr-congo-agrees-one-month-humanitarian-ceasefire-with",
       "category": "world",
       "category_label": "International",
-      "rank": 4,
+      "rank": 2,
       "role": "card",
-      "headline": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-      "summary": "Fourteen Palestinians were killed by Israeli air strikes and artillery in Gaza as the new year began, according to medical sources and witnesses. Relatives and witnesses said seven members of one family, including two children and a woman, died in shelling on a Gaza City home minutes after 2027 began. Israel's military said it struck people it described as \"terrorists\" in al-Tuffah, Jabalia and Zawayda. Near-daily attacks have occurred since Prime Minister Gadi Eisenkot took office and has said he aims to end Hamas rule.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Gaza Strip",
+      "headline": "DR Congo agrees one-month humanitarian ceasefire with rebel groups",
+      "summary": "The Democratic Republic of the Congo government and the Front for the Refoundation of the Nation rebel alliance have agreed to a one-month ceasefire in the country's east. Described as a 'humanitarian pause,' the agreement came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. The conflict in the east has made it harder to contain an outbreak of Ebola.",
+      "source": "The Guardian",
+      "lean": "left",
+      "location_name": "Eastern DR Congo",
       "location": {
-        "name": "Gaza Strip",
-        "latitude": 31.42,
-        "longitude": 34.35,
+        "name": "Eastern DR Congo",
+        "latitude": -1.5,
+        "longitude": 28.9,
         "precision": "region",
         "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T15:39:51.000Z",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "published_at": "2027-01-01T15:49:49.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-        "alt": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-        "credit": "BBC News"
+        "url": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=700&quality=85&auto=format&fit=max&s=bca86d65c6eded7f2eded022293adc1c",
+        "alt": "DR Congo agrees one-month humanitarian ceasefire with rebel groups",
+        "credit": "The Guardian"
       }
     },
     {
-      "id": "world-6-crans-montana-marks-one-year-since-swiss-ski",
+      "id": "world-4-asra-nomani-pro-cuba-protest-groups-pivot-to",
       "category": "world",
       "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "Crans-Montana marks one year since Swiss ski resort bar fire killed 41",
-      "summary": "Crans-Montana is remembering the 41 young people killed in a bar fire a year ago, while more than a hundred people with serious injuries continue rebuilding their lives. The fire began at 01:26 on 1 January 2026 at Le Constellation, a basement bar, after lit sparklers on champagne bottles were raised too close to flammable material on the ceiling. Seventeen people, including the bar owners and the town mayor, are being investigated over negligence-related charges, but no one has been formally charged.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Crans-Montana, Switzerland",
-      "location": {
-        "name": "Crans-Montana, Switzerland",
-        "latitude": 46.31316,
-        "longitude": 7.47914,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T15:21:46.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3d90/live/c634cef0-05f6-11f2-b462-6bbda1ac84cb.jpg",
-        "alt": "Crans-Montana marks one year since Swiss ski resort bar fire killed 41",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "sports-1-pochettino-says-now-is-not-the-time-for",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 0,
-      "role": "card",
-      "headline": "Pochettino says now is not the time for Shaw and Maguire contract talks",
-      "summary": "Manchester United head coach Mauricio Pochettino has praised Harry Maguire and Luke Shaw but said contract talks are not a priority. Both defenders' deals expire in the summer, although Maguire's includes an option for a further year that has not yet been activated. As a result, both can now talk to overseas clubs about pre-contract terms for 2027-28. Pochettino has used Maguire and Shaw as his central-defensive pair since the 2-1 defeat at Crystal Palace on 13 December.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Manchester, England, United Kingdom",
-      "location": {
-        "name": "Manchester, England",
-        "latitude": 53.4808,
-        "longitude": -2.2426,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T15:44:39.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
-        "alt": "Pochettino says now is not the time for Shaw and Maguire contract talks",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-2-cheltenham-s-new-year-s-day-meet-abandoned",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 1,
-      "role": "card",
-      "headline": "Cheltenham's New Year's Day meet abandoned after rain and snow",
-      "summary": "Cheltenham's sold-out New Year's Day race meeting, which was expected to draw a record crowd of 46,000, has been abandoned because of waterlogging. An inspection at 09:30 GMT followed 25 millimetres of rainfall since 05:00 GMT, which later turned to snow and left significant areas of standing water on the track. Organisers said conditions were expected to deteriorate further and would not improve ahead of racing, and apologised to people who had planned to attend.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Cheltenham, United Kingdom",
-      "location": {
-        "name": "Cheltenham, United Kingdom",
-        "latitude": 51.90006,
-        "longitude": -2.07972,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T14:19:26.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e498/live/0cabaa60-05d0-11f2-8bbd-7fc3ccdec2af.jpg",
-        "alt": "Cheltenham's New Year's Day meet abandoned after rain and snow",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-3-eight-players-ejected-after-missouri-baylor-fight-in",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 2,
-      "role": "card",
-      "headline": "Eight players ejected after Missouri-Baylor fight in Texas Bowl",
-      "summary": "Missouri defeated Baylor 31-28 in the Texas Bowl in Houston on Thursday night, and eight players were ejected after a fourth-quarter fight. It began after Baylor's Gavin Freeman tackled Missouri's Cayden Lee, who had taken a knee after recovering an onside kick; Missouri's Naeshaun Montgomery then shoved Freeman. Both benches cleared during the several-minute altercation, which moved from midfield to behind Baylor's end zone. Baylor's Micah Gifford appeared to kick a Missouri player in the head, and both schools apologized.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Houston, Texas, United States",
-      "location": {
-        "name": "Houston, Texas",
-        "latitude": 29.7604,
-        "longitude": -95.3698,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.espn.com/college-football/story/_/id/50935462/seven-ejected-missouri-baylor-brawl-texas-bowl",
-      "published_at": "2027-01-01T15:22:54.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-4-patterson-white-can-handle-decider-says-atkinson",
-      "category": "sports",
-      "category_label": "Sports",
       "rank": 3,
       "role": "card",
-      "headline": "Patterson-White can handle decider, says Atkinson",
-      "summary": "Liam Patterson-White can handle making his Test debut in England's series decider against South Africa, according to Gus Atkinson. The Nottinghamshire spinner looks set to win his first cap in the third Test in Cape Town, beginning on Sunday. England are likely to include a specialist spinner for the first time since Ben Stokes retired in June, after using four seamers and Dan Lawrence's part-time off-breaks in their past five Tests. The change is needed on the Newlands pitch.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Cape Town, South Africa",
-      "location": {
-        "name": "Cape Town, South Africa",
-        "latitude": -33.92584,
-        "longitude": 18.42322,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T12:36:19.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d86b/live/f1c924c0-05d9-11f2-8284-810c579fb08b.jpg",
-        "alt": "Patterson-White can handle decider, says Atkinson",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-5-usc-s-luke-wafle-agrees-to-new-2",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 4,
-      "role": "card",
-      "headline": "USC's Luke Wafle agrees to new 2-year deal through 2028, sources say",
-      "summary": "USC defensive end Luke Wafle has agreed to a new two-year deal with the Trojans, according to sources. The agreement replaces a previous two-year contract through 2027 and will keep him at USC through the 2028 season. He joins a group of young players signed through 2028 that includes Trent Mosley, Kayden Dixon-Wyatt, Mark Bowman and Jaimeon Winfield. Wafle did not travel for bowl practices in Las Vegas last week ahead of the Las Vegas Bowl against Ole Miss.",
-      "source": "ESPN",
-      "lean": "center",
-      "location_name": "Los Angeles, California, United States",
-      "location": {
-        "name": "Los Angeles, California",
-        "latitude": 34.0522,
-        "longitude": -118.2437,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.espn.com/college-football/story/_/id/50938113/sources-usc-wafle-agrees-new-2-year-deal-2028",
-      "published_at": "2027-01-01T15:22:54.000Z",
-      "image": null
-    },
-    {
-      "id": "sports-6-maresca-discusses-succeeding-guardiola-after-conversation-with-moyes",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 5,
-      "role": "card",
-      "headline": "Maresca discusses succeeding Guardiola after conversation with Moyes",
-      "summary": "Manchester City manager Enzo Maresca says he spoke with Everton counterpart David Moyes about the challenge of succeeding a club legend. Maresca, appointed in the summer to replace Pep Guardiola after Guardiola's decade in charge and 20 trophies, said it is \"very difficult to do better\" than his predecessor. He also compared taking the job with the challenges faced by managers at rivals Manchester United and Arsenal.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "Manchester, England, United Kingdom",
-      "location": {
-        "name": "Manchester, England",
-        "latitude": 53.4808,
-        "longitude": -2.2426,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T12:50:54.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
-        "alt": "Maresca discusses succeeding Guardiola after conversation with Moyes",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "tech-1-disney-rings-in-the-new-year-with-full",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 0,
-      "role": "card",
-      "headline": "Disney rings in the new year with full trailer for Ahsoka season 2",
-      "summary": "Disney+ has released a full trailer for the second season of Ahsoka to mark the new year, following a first teaser shown at last summer's D23 fan event. The new season will consist of eight episodes. Ahsoka, the Jedi Padawan of Anakin Skywalker, was introduced in the 2008 animated film Star Wars: The Clone Wars and later returned in Star Wars Rebels (2014–2018).",
-      "source": "Ars Technica",
-      "lean": "lean-left",
-      "location_name": "Hollywood, Los Angeles, California, United States",
-      "location": {
-        "name": "Hollywood, Los Angeles, California",
-        "latitude": 34.0928,
-        "longitude": -118.3287,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
-      "published_at": "2027-01-01T14:11:07.000Z",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
-        "alt": "Disney rings in the new year with full trailer for Ahsoka season 2",
-        "credit": "Ars Technica"
-      }
-    },
-    {
-      "id": "tech-2-prehistoric-squid-identified-as-the-thickest-of-its",
-      "category": "tech",
-      "category_label": "Tech",
-      "rank": 1,
-      "role": "card",
-      "headline": "Prehistoric squid identified as the thickest of its kind",
-      "summary": "Researchers are examining whether a soft-bodied animal that died millions of years ago can be recreated from a small piece of bone it left behind. The extinct squid ancestor Wyoteuthis linsterorum, a belemnite, had a cylindrical, slightly tapered internal skeleton known as a rostrum. That posterior structure has earned it the distinction of being the thickest squid ever.",
-      "source": "Ars Technica",
-      "lean": "lean-left",
+      "headline": "Opinion: Pro-Cuba protest groups pivot to Iran after new air strikes, writer says",
+      "summary": "Writer Asra Nomani says protest groups switched from 'Hands Off Cuba' to 'Hands Off Iran' messages nine minutes after President Donald Trump announced new U.S. strikes on Iran, according to her account.",
+      "source": "Fox News",
+      "lean": "right",
       "location_name": "United States",
       "location": {
         "name": "United States",
@@ -785,11 +529,263 @@
         "precision": "country",
         "basis": "country-fallback"
       },
-      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-      "published_at": "2027-01-01T13:00:00.000Z",
+      "url": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
+      "published_at": "2027-01-02T02:54:48.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
-        "alt": "Prehistoric squid identified as the thickest of its kind",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/iran-strikes-israel-01.jpg?ve=1&tl=1",
+        "alt": "Opinion: Pro-Cuba protest groups pivot to Iran after new air strikes, writer says",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-5-cuba-says-drones-targeted-in-us-strikes-were",
+      "category": "world",
+      "category_label": "International",
+      "rank": 4,
+      "role": "card",
+      "headline": "Cuba says drones targeted in US strikes were for defensive use",
+      "summary": "Cuba has defended its drone programme, saying drones made at a military site bombed by the US were intended only for defensive purposes. During a media tour of Havana's Granma military-industrial complex on Friday, Captain Lazaro Hernandez Gomez said it had housed up to 30 aerial and 50 naval drones, which could not be offensive. US intelligence officials have released documents detailing Cuba's programme and warning of a potential threat to US interests.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Havana, Cuba",
+      "location": {
+        "name": "Havana",
+        "latitude": 23.13302,
+        "longitude": -82.38304,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T18:18:02.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+        "alt": "Cuba says drones targeted in US strikes were for defensive use",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-6-israeli-warplanes-target-iran-s-supreme-leader-mojtaba",
+      "category": "world",
+      "category_label": "International",
+      "rank": 5,
+      "role": "card",
+      "headline": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker and other senior officials, report says",
+      "summary": "Operation True Alliance opened with a reported strike targeting Mojtaba Khamenei in Mashhad, according to the report, and his status was not immediately known.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Mashhad, Iran",
+      "location": {
+        "name": "Mashhad",
+        "latitude": 36.2605,
+        "longitude": 59.6168,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+      "published_at": "2027-01-02T01:11:40.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/mojtaba-khamenei-donald-trump.jpg?ve=1&tl=1",
+        "alt": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker and other senior officials, report says",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "sports-1-everton-s-winless-run-reaches-nine-games-after",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 0,
+      "role": "card",
+      "headline": "Everton's winless run reaches nine games after defeat to Leeds United",
+      "summary": "Everton lost to Leeds United on Friday, extending their winless run in the Premier League to nine games. At Elland Road, Everton were 3-0 down before managing a first shot on target in the 73rd minute, and a late goal from Charly Alcaraz only reduced the margin of defeat. Manager David Moyes had earlier warned fans to be careful what they wished for after they voiced frustration at the club's recent form. Everton's last longer winless streak was 13 games three years ago.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "Leeds, United Kingdom",
+      "location": {
+        "name": "Leeds",
+        "latitude": 53.79648,
+        "longitude": -1.54785,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T23:51:39.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
+        "alt": "Everton's winless run reaches nine games after defeat to Leeds United",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-2-calvert-lewin-says-family-received-death-threats-after",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 1,
+      "role": "card",
+      "headline": "Calvert-Lewin says family received death threats after he left Everton",
+      "summary": "Leeds United striker Dominic Calvert-Lewin said his family received death threats after he left Everton in 2025. He said his wife received a lot of backlash after posting on Instagram in support of him, and described scoring against his former club as about \"more than football\". The 29-year-old scored his 12th Premier League goal of the season in Leeds' 3-1 win over Everton, having scored 71 times for Everton before joining Leeds on a free transfer.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "Leeds, United Kingdom",
+      "location": {
+        "name": "Leeds, England",
+        "latitude": 53.79648,
+        "longitude": -1.54785,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T23:00:55.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
+        "alt": "Calvert-Lewin says family received death threats after he left Everton",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-3-georgia-beats-byu-as-college-football-playoff-quarterfinals",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 2,
+      "role": "card",
+      "headline": "Georgia beats BYU as College Football Playoff quarterfinals continue",
+      "summary": "Georgia beat BYU 31-15 in the Chick-fil-A Peach Bowl on Friday evening to qualify for the Capital One Orange Bowl on January 14. No. 2 Utah and No. 3 Notre Dame will meet in the Allstate Sugar Bowl on January 15 after quarterfinal wins over Miami and Iowa, respectively. Three of the four College Football Playoff semifinal spots have now been claimed. The Rose Bowl between Wake Forest and Texas was postponed until Saturday.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "Atlanta, Georgia, United States",
+      "location": {
+        "name": "Atlanta, Georgia",
+        "latitude": 33.749,
+        "longitude": -84.388,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
+      "published_at": "2027-01-02T01:44:42.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-4-littler-to-face-humphries-in-world-darts-championship",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
+      "role": "card",
+      "headline": "Littler to face Humphries in World Darts Championship semi-final",
+      "summary": "Luke Littler will play Luke Humphries in the World Darts Championship semi-finals after both won their quarter-finals on Friday night. Humphries beat Andrew Gilding 5-1 at Alexandra Palace, while Littler defeated Rob Cross 5-3. The semi-final will be the 40th meeting between Littler and Humphries, with Littler aiming to become only the second player after Phil Taylor to win three consecutive world titles. Ross Smith will face Ryan Joyce in the other semi-final, a first for both players.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "London, United Kingdom",
+      "location": {
+        "name": "London",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T00:03:42.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
+        "alt": "Littler to face Humphries in World Darts Championship semi-final",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-5-dunleavy-porzingis-no-show-was-lowbrow-move-put",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 4,
+      "role": "card",
+      "headline": "Dunleavy criticizes Porzingis' preseason absence, says it put Warriors in difficult position",
+      "summary": "Warriors general manager Mike Dunleavy criticized center Kristaps Porzingis' preseason absence, saying it put the Warriors in a difficult position.",
+      "source": "ESPN",
+      "lean": "center",
+      "location_name": "San Francisco, California, United States",
+      "location": {
+        "name": "San Francisco",
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
+      "published_at": "2027-01-02T03:31:30.000Z",
+      "image": null
+    },
+    {
+      "id": "sports-6-rice-is-arsenal-s-thermostat-says-arteta",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 5,
+      "role": "card",
+      "headline": "Rice is Arsenal's 'thermostat', says Arteta",
+      "summary": "Arsenal manager Mikel Arteta described midfielder Declan Rice as the team's 'thermostat' after Rice played a key role in Wednesday's 2-1 Premier League win over Fulham. The victory moved Arsenal six points clear at the top of the league. Rice, 27, appeared fatigued late in the match and was replaced by Martin Zubimendi in the 84th minute. Arteta, who values availability, said he regularly reminds Rice about his body language, even when the midfielder is tired.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "London, United Kingdom",
+      "location": {
+        "name": "London, United Kingdom",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T23:17:56.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
+        "alt": "Rice is Arsenal's 'thermostat', says Arteta",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "tech-1-exotic-quantum-vortexes-can-be-modeled-with-soap",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 0,
+      "role": "card",
+      "headline": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "summary": "Yu Zhao and Haitao Xu at Tsinghua University in Beijing recreated waves similar to those in quantum fluids using a film of water and dish soap between two nylon wires. The soap ripples had the same distinctive shape as waves in quantum fluids because, for small waves, both obey nearly the same mathematics. The authors say this inexpensive tabletop setup could indicate what to seek in harder-to-study systems.",
+      "source": "Ars Technica",
+      "lean": "lean-left",
+      "location_name": "Beijing, China",
+      "location": {
+        "name": "Beijing, China",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "published_at": "2027-01-01T19:01:50.000Z",
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+        "alt": "Exotic quantum vortexes can be modeled with soap bubbles",
+        "credit": "Ars Technica"
+      }
+    },
+    {
+      "id": "tech-2-bacterial-debris-can-reset-cells-internal-clocks",
+      "category": "tech",
+      "category_label": "Tech",
+      "rank": 1,
+      "role": "card",
+      "headline": "Bacterial debris can reset cells' internal clocks",
+      "summary": "A team led by Priya Crosby and Jacqueline Kimmey at the University of Edinburgh and the University of California, Santa Cruz, found that bacteria can set cellular clocks. In lab dishes, exposure to bacteria shifted mouse cells' clocks by as much as 12 hours, even when the bacteria were dead. Human cells, plants and algae also responded, though less dramatically. The team suggests microbes may be another largely unrecognized timekeeping signal for cells' roughly 24-hour internal cycles.",
+      "source": "Ars Technica",
+      "lean": "lean-left",
+      "location_name": "Edinburgh, United Kingdom",
+      "location": {
+        "name": "Edinburgh, United Kingdom",
+        "latitude": 55.9533,
+        "longitude": -3.1883,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "published_at": "2027-01-01T17:01:02.000Z",
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+        "alt": "Bacterial debris can reset cells' internal clocks",
         "credit": "Ars Technica"
       }
     },
@@ -799,8 +795,8 @@
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "Investigation involving Nvidia CEO Jensen Huang and Megaspeed executive",
-      "summary": "The report examines an investigation involving Megaspeed executive Alice Huang and her relationship with Nvidia CEO Jensen Huang. It also describes a related intelligence warning and President Trump's public response to the matter.",
+      "headline": "A spy warning, Trump's silence and Nvidia CEO Jensen Huang",
+      "summary": "Investigators examined Megaspeed executive Alice Huang, who was in a relationship with Nvidia CEO Jensen Huang, according to the report. The report links the investigation to a spy warning and to President Donald Trump's public silence on the matter.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Santa Clara, California, United States",
@@ -815,7 +811,7 @@
       "published_at": "2026-12-31T02:43:03.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
-        "alt": "A spy warning, Trump's silence and the fallout involving Nvidia CEO Jensen Huang",
+        "alt": "A spy warning, Trump's silence and Nvidia CEO Jensen Huang",
         "credit": "The New York Times"
       }
     },
@@ -846,28 +842,28 @@
       }
     },
     {
-      "id": "tech-5-physical-ai-s-big-year-came-with-warning",
+      "id": "tech-5-queens-of-code-tells-stories-of-nsa-s",
       "category": "tech",
       "category_label": "Tech",
       "rank": 4,
       "role": "card",
-      "headline": "Physical AI expanded in 2026 amid questions about pace of growth",
-      "summary": "Robots and drones became more commonplace in 2026 through wider deployments, from wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods. Small numbers of humanoid robots also joined longer-established robots in warehouses and factories. Many of these systems became increasingly autonomous, using AI models to sense and respond to real-world conditions while handling tasks on land, at sea and in the air.",
+      "headline": "'Queens of Code' tells stories of NSA's computing women from the 1960s to the 1980s",
+      "summary": "Eileen Buckholtz's recent book, Queens of Code: Inspiring True Stories from NSA's Computing Women, profiles women who worked as computer programmers for the US National Security Agency in the 1960s, 1970s and 1980s. Those featured include Dottie Toplitzky Blum, Virginia Jenkins Riley and Nancy Welker. Buckholtz, who has published more than 40 books, spent 30 years working as a computer scientist for the NSA.",
       "source": "Ars Technica",
       "lean": "lean-left",
-      "location_name": "United States",
+      "location_name": "Washington, D.C., United States",
       "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
       },
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "published_at": "2027-01-01T12:00:59.000Z",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "published_at": "2027-01-01T16:21:15.000Z",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
-        "alt": "Physical AI's big year came with warning signs of a possible slowdown",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+        "alt": "'Queens of Code' tells stories of NSA's computing women from the 1960s to the 1980s",
         "credit": "Ars Technica"
       }
     },
@@ -898,13 +894,13 @@
       }
     },
     {
-      "id": "business-1-federal-tax-credit-available-for-donations-to-new",
+      "id": "business-1-donations-to-a-new-scholarship-group-can-earn",
       "category": "business",
       "category_label": "Business",
       "rank": 0,
       "role": "card",
-      "headline": "Federal tax credit available for donations to new scholarship groups",
-      "summary": "Donations to new scholarship groups can qualify for a federal tax credit. The groups are to distribute money to families to help pay for expenses such as tuition and tutoring, though a lawsuit claims private schools will benefit at the expense of public schools.",
+      "headline": "Donations to a new scholarship group can earn a federal tax credit",
+      "summary": "New scholarship groups are to distribute money to families to help pay for expenses such as tuition and tutoring, with donations linked to a federal tax credit. A lawsuit claims private schools will benefit at the expense of public schools.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Washington, D.C., United States",
@@ -919,18 +915,44 @@
       "published_at": "2027-01-01T14:00:05.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2027/01/02/business/01biz-adviser/01biz-adviser-mediumSquareAt3X.jpg",
-        "alt": "Federal tax credit available for donations to new scholarship groups",
+        "alt": "Donations to a new scholarship group can earn a federal tax credit",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-2-aid-experts-say-trump-s-ban-on-payments",
+      "id": "business-2-energy-bills-rise-for-millions-as-new-price",
       "category": "business",
       "category_label": "Business",
       "rank": 1,
       "role": "card",
-      "headline": "Aid experts say US ban on payments to Somalia could strengthen armed groups",
-      "summary": "Aid experts say the US ban on payments to Somalia may not weaken armed groups there. They say closing legal channels for money transfers could move transfers outside regulated systems, potentially strengthening those groups rather than weakening them.",
+      "headline": "Energy bills rise for millions as new price cap kicks in",
+      "summary": "Energy bills have risen for millions of households after regulator Ofgem's new price cap increased costs by 26% for customers on variable tariffs in England, Scotland and Wales. The increase reflects higher wholesale gas prices, caused primarily by the impact of the Iran war, and comes as temperatures fall. The government will begin one-off £100 payments to more than 20 million households from Monday. Charities have warned that people will struggle to pay and that debt and illness could rise.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "United Kingdom",
+      "location": {
+        "name": "United Kingdom",
+        "latitude": 54,
+        "longitude": -2.5,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T10:43:50.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
+        "alt": "Energy bills rise for millions as new price cap kicks in",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "business-3-aid-experts-say-trump-s-ban-on-payments",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 2,
+      "role": "card",
+      "headline": "Aid experts say Trump's ban on payments to Somalia could have unintended effects",
+      "summary": "Aid experts say closing legal channels for payments to Somalia will drive money transfers underground. They warn this could strengthen armed groups rather than weaken them.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Somalia",
@@ -942,18 +964,44 @@
         "basis": "affected"
       },
       "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
-      "published_at": "2027-01-01T10:02:01.000Z",
+      "published_at": "2027-01-01T10:02:02.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2026/12/31/multimedia/31BIZ-SOMALI-REMITTANCE-02-qkgb/31BIZ-SOMALI-REMITTANCE-02-qkgb-mediumSquareAt3X.jpg",
-        "alt": "Aid Experts Say Trump's Ban on Payments to Somalia Could Strengthen Terrorist Groups",
+        "alt": "Aid experts say Trump's ban on payments to Somalia could have unintended effects",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-3-irs-business-mileage-deduction-increases-jan-1",
+      "id": "business-4-movie-ticket-sales-hit-a-7-year-high",
       "category": "business",
       "category_label": "Business",
-      "rank": 2,
+      "rank": 3,
+      "role": "card",
+      "headline": "Movie ticket sales hit a 7-year high in 2026",
+      "summary": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Hollywood, Los Angeles, California, United States",
+      "location": {
+        "name": "Hollywood, Los Angeles, California",
+        "latitude": 34.0928,
+        "longitude": -118.3287,
+        "precision": "city",
+        "basis": "organization"
+      },
+      "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+      "published_at": "2027-01-01T21:45:26.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/01/02/multimedia/02biz-box-office-mqgc/02biz-box-office-mqgc-mediumSquareAt3X.jpg",
+        "alt": "Movie ticket sales hit a 7-year high in 2026",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-5-irs-business-mileage-deduction-increases-jan-1",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 4,
       "role": "card",
       "headline": "IRS business mileage deduction increases Jan. 1",
       "summary": "The Internal Revenue Service announced Monday that its standard business mileage rate will increase to 76.5 cents per mile beginning Jan. 1, up half a cent from the second half of 2026. Americans who use their vehicles for eligible business activities could qualify for a larger tax deduction in 2027. Mileage rates for medical and certain moving expenses will decrease. The increase follows an unusual mid-year adjustment in July, when the IRS raised rates in response to rising fuel prices.",
@@ -976,10 +1024,10 @@
       }
     },
     {
-      "id": "business-4-trump-raises-us-auto-tariffs-on-canada",
+      "id": "business-6-trump-raises-us-auto-tariffs-on-canada",
       "category": "business",
       "category_label": "Business",
-      "rank": 3,
+      "rank": 5,
       "role": "card",
       "headline": "Trump raises US auto tariffs on Canada",
       "summary": "President Donald Trump has raised US tariffs on Canadian vehicles from 25% to 35%, signing a proclamation on Thursday that will take effect in a week. Canadian Prime Minister Mark Carney called the tariffs 'entirely unjustified'. Washington and Ottawa have both said a trade deal felt within reach, but some key issues remain unresolved. Experts say the levies could disrupt North America's automotive sector, the world's second-largest behind China's and deeply integrated between Canada, the United States and Mexico.",
@@ -999,58 +1047,6 @@
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
         "alt": "Trump raises US auto tariffs on Canada",
         "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-5-movie-ticket-sales-hit-a-7-year-high",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 4,
-      "role": "card",
-      "headline": "Movie ticket sales hit a 7-year high in 2026",
-      "summary": "North American movie ticket sales rose 20 percent in 2026 to $10.6 billion, reaching a seven-year high. The increase was driven by superhero sequels, successful original films and demand for premium screenings.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Hollywood, Los Angeles, California, United States",
-      "location": {
-        "name": "Hollywood, Los Angeles, California",
-        "latitude": 34.0928,
-        "longitude": -118.3287,
-        "precision": "city",
-        "basis": "organization"
-      },
-      "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
-      "published_at": "2027-01-01T10:01:46.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/01/02/multimedia/02biz-box-office-mqgc/02biz-box-office-mqgc-mediumSquareAt3X.jpg",
-        "alt": "Movie ticket sales hit a 7-year high, but the celebration may be brief",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-6-fcc-approves-up-to-88-000-satellites-for",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 5,
-      "role": "card",
-      "headline": "FCC approves up to 88,000 satellites for second set of data centers in space",
-      "summary": "The Federal Communications Commission (FCC) has approved a second set of up to 88,000 data centers to operate in space in low-Earth orbit. The commission's Space Bureau approved the application by Starcloud, a U.S.-based space technology company that designs and builds data centers for space, according to an FCC press release. The approval would authorize the company to operate a satellite constellation.",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/",
-      "published_at": "2026-12-31T19:31:21.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2024/12/Closer-Earth_122468_AP_NASA.jpg?w=900",
-        "alt": "FCC approves up to 88,000 satellites for second set of data centers in space",
-        "credit": "The Hill"
       }
     }
   ],

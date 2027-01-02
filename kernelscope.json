@@ -1,9 +1,9 @@
 {
  "schema": "kernelscope/v1",
- "generated_at": "2027-01-01T16:41:02Z",
- "edition_date": "2027-01-01",
+ "generated_at": "2027-01-02T16:41:04Z",
+ "edition_date": "2027-01-02",
  "timezone": "America/Los_Angeles",
- "as_of": "2027-01-01T16:41:02Z",
+ "as_of": "2027-01-02T16:41:04Z",
  "meta": {
   "name": "Kernelscope",
   "description": "All the data needed to populate the Kernelscope Linux kernel dashboard: live releases, contribution heatmap, companies and contributors, fundamental shifts, component explorer, how-it-works and get-started roadmap. Data only; rendering instructions live in CODEX-KERNELSCOPE.md.",
@@ -133,7 +133,7 @@
   ]
  },
  "live": {
-  "fetched_at": "2027-01-01T16:41:02Z",
+  "fetched_at": "2027-01-02T16:41:04Z",
   "releases": [
    {
     "moniker": "mainline",
@@ -783,13 +783,13 @@
    },
    {
     "week_epoch": 1784419200,
-    "total": 1829,
+    "total": 1828,
     "days": [
      98,
      271,
      336,
      307,
-     383,
+     382,
      363,
      71
     ]
@@ -809,14 +809,14 @@
    },
    {
     "week_epoch": 1785628800,
-    "total": 1913,
+    "total": 1912,
     "days": [
      115,
      427,
      232,
      290,
      348,
-     360,
+     359,
      141
     ]
    },
@@ -835,7 +835,7 @@
    },
    {
     "week_epoch": 1786838400,
-    "total": 1416,
+    "total": 1415,
     "days": [
      82,
      210,
@@ -843,7 +843,7 @@
      194,
      219,
      395,
-     86
+     85
     ]
    },
    {
@@ -861,13 +861,13 @@
    },
    {
     "week_epoch": 1788048000,
-    "total": 2491,
+    "total": 2490,
     "days": [
      146,
      385,
      452,
      365,
-     410,
+     409,
      582,
      151
     ]
@@ -887,20 +887,20 @@
    },
    {
     "week_epoch": 1789257600,
-    "total": 2320,
+    "total": 2318,
     "days": [
      116,
      293,
      491,
-     575,
+     574,
      376,
-     380,
+     379,
      89
     ]
    },
    {
     "week_epoch": 1789862400,
-    "total": 2259,
+    "total": 2258,
     "days": [
      166,
      524,
@@ -908,7 +908,7 @@
      353,
      342,
      396,
-     156
+     155
     ]
    },
    {
@@ -926,10 +926,10 @@
    },
    {
     "week_epoch": 1791072000,
-    "total": 1712,
+    "total": 1711,
     "days": [
      103,
-     265,
+     264,
      255,
      337,
      276,
@@ -939,14 +939,14 @@
    },
    {
     "week_epoch": 1791676800,
-    "total": 1870,
+    "total": 1869,
     "days": [
      190,
      224,
      468,
      304,
      307,
-     264,
+     263,
      113
     ]
    },
@@ -1017,10 +1017,10 @@
    },
    {
     "week_epoch": 1795305600,
-    "total": 1689,
+    "total": 1688,
     "days": [
      114,
-     326,
+     325,
      297,
      248,
      267,

@@ -1,11 +1,11 @@
 {
   "schema": "today/v1",
-  "generated_at": "2027-01-02T04:01:42.070Z",
-  "edition_date": "2027-01-01",
+  "generated_at": "2027-01-02T16:01:36.938Z",
+  "edition_date": "2027-01-02",
   "timezone": "America/Los_Angeles",
-  "edition_as_of": "2027-01-02T04:01:00.473Z",
+  "edition_as_of": "2027-01-02T16:00:59.471Z",
   "story_count": 36,
-  "lead_story_id": "top-1-facing-a-new-political-order-trump-shows-that",
+  "lead_story_id": "top-1-jeremy-bowen-successful-wars-have-clear-strategic-objectives",
   "refresh": {
     "cadence": "Checked every 3 hours; manual refresh any time in the source dashboard.",
     "published_url": "https://raw.githubusercontent.com/prashanthkondedath/live-feed/main/today.json",
@@ -55,11 +55,11 @@
       "label": "Top & Breaking",
       "story_count": 5,
       "story_ids": [
-        "top-2-analysis-trump-reignites-iran-war-and-readies-for",
-        "top-3-white-house-declassifies-intelligence-documents-on-iran",
-        "top-4-u-s-drops-mother-of-all-bombs-on",
-        "top-5-cuba-shows-strike-damage-as-u-s-intelligence",
-        "top-6-trump-declassifies-sensitive-intelligence-on-iran"
+        "top-2-facing-a-new-political-order-trump-shows-that",
+        "top-3-rubio-criticizes-iran-war-critics-as-vance-is",
+        "top-4-israel-prepares-for-prolonged-iran-war-but-rules",
+        "top-5-photos-show-aftermath-of-u-s-israel-strikes",
+        "top-6-in-iran-airstrikes-bring-a-familiar-sense-of"
       ]
     },
     {
@@ -67,12 +67,12 @@
       "label": "US",
       "story_count": 6,
       "story_ids": [
-        "us-1-trump-says-us-working-to-get-stranded-americans",
-        "us-2-stewart-brand-creator-of-the-whole-earth-catalog",
-        "us-3-vance-calls-u-s-troops-best-in-the",
-        "us-4-fetterman-backs-trump-s-iran-strikes-we-are",
-        "us-5-worrisome-intelligence-on-iran-s-alleged-fentanyl-weapons",
-        "us-6-mother-of-all-bombs-used-on-iran-for"
+        "us-1-trump-tried-to-limit-voting-by-mail-but",
+        "us-2-analysis-trump-renews-iran-war-and-prepares-for",
+        "us-3-trump-accuses-dems-of-giving-iran-its-single",
+        "us-4-us-military-suspends-shipping-protection-operations-in-strait",
+        "us-5-what-we-know-about-us-and-israel-s",
+        "us-6-trump-accounts-have-parents-balancing-their-wallets-and"
       ]
     },
     {
@@ -80,12 +80,12 @@
       "label": "International",
       "story_count": 6,
       "story_ids": [
-        "world-1-news-of-kashmir-avalanche-did-not-reach-outside",
-        "world-2-iran-unleashes-ballistic-missile-waves-under-khamenei-war",
-        "world-3-dr-congo-agrees-one-month-humanitarian-ceasefire-with",
-        "world-4-asra-nomani-pro-cuba-protest-groups-pivot-to",
-        "world-5-cuba-says-drones-targeted-in-us-strikes-were",
-        "world-6-israeli-warplanes-target-iran-s-supreme-leader-mojtaba"
+        "world-1-dr-congo-agrees-one-month-humanitarian-ceasefire-with",
+        "world-2-rescuers-brave-freezing-cold-in-third-day-of",
+        "world-3-us-strikes-iran-s-farsi-island-with-mother",
+        "world-4-key-khamenei-adviser-saeed-jalili-killed-in-surgical",
+        "world-5-iran-launches-ballistic-missile-waves-under-khamenei-war",
+        "world-6-cuba-says-drones-targeted-in-us-strikes-were"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Sports",
       "story_count": 6,
       "story_ids": [
-        "sports-1-everton-s-winless-run-reaches-nine-games-after",
-        "sports-2-calvert-lewin-says-family-received-death-threats-after",
-        "sports-3-georgia-beats-byu-as-college-football-playoff-quarterfinals",
-        "sports-4-littler-to-face-humphries-in-world-darts-championship",
-        "sports-5-dunleavy-porzingis-no-show-was-lowbrow-move-put",
-        "sports-6-rice-is-arsenal-s-thermostat-says-arteta"
+        "sports-1-brook-is-not-scared-of-high-pace-says",
+        "sports-2-benitez-appointed-as-ipswich-boss",
+        "sports-3-who-shone-on-landmark-day-and-who-was",
+        "sports-4-georgia-beats-byu-as-college-football-playoff-quarterfinals",
+        "sports-5-first-look-at-the-cfp-semifinals-previewing-notre",
+        "sports-6-raducanu-helps-gb-win-on-her-return-from"
       ]
     },
     {
@@ -111,7 +111,7 @@
         "tech-3-a-spy-warning-trump-s-silence-and-the",
         "tech-4-trump-signs-legislation-to-ban-chinese-cars-from",
         "tech-5-queens-of-code-tells-stories-of-nsa-s",
-        "tech-6-woolworths-says-cyber-attack-cost-australian-supermarket-chain"
+        "tech-6-disney-releases-full-trailer-for-ahsoka-season-2"
       ]
     },
     {
@@ -119,24 +119,50 @@
       "label": "Business",
       "story_count": 6,
       "story_ids": [
-        "business-1-donations-to-a-new-scholarship-group-can-earn",
-        "business-2-energy-bills-rise-for-millions-as-new-price",
-        "business-3-aid-experts-say-trump-s-ban-on-payments",
-        "business-4-movie-ticket-sales-hit-a-7-year-high",
-        "business-5-irs-business-mileage-deduction-increases-jan-1",
-        "business-6-trump-raises-us-auto-tariffs-on-canada"
+        "business-1-oil-prices-expected-to-jump-when-trading-resumes",
+        "business-2-middle-east-conflict-could-tip-world-closer-to",
+        "business-3-debt-ceiling-fight-ahead-as-democrats-prepare-to",
+        "business-4-turkish-investment-funds-collapse-creates-challenge-for-erdogan",
+        "business-5-how-pepsi-lost-ground-in-the-soda-wars",
+        "business-6-why-some-seoul-nightclubs-won-t-let-you"
       ]
     }
   ],
   "items": [
     {
-      "id": "top-1-facing-a-new-political-order-trump-shows-that",
+      "id": "top-1-jeremy-bowen-successful-wars-have-clear-strategic-objectives",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 0,
       "role": "lead",
-      "headline": "Facing a new political order, Trump shows that he can still set the agenda",
-      "summary": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill. The timing raises questions about the balance of power in Washington over the next two years.",
+      "headline": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "summary": "The United States and Israel have resumed their war against Iran with an assault that began with an attempt to kill Supreme Leader Mojtaba Khamenei, whose fate was unknown on the first morning. Iran said the raid killed Saeed Jalili, his wife and son. The war begun on 28 February last year killed Ayatollah Ali Khamenei and most of his closest associates. Jeremy Bowen questions the conflict's strategic objective despite such tactical victories.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Iran",
+      "location": {
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T13:33:15.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6ab9/live/476bd020-06b2-11f2-b462-6bbda1ac84cb.jpg",
+        "alt": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "top-2-facing-a-new-political-order-trump-shows-that",
+      "category": "top",
+      "category_label": "Top & Breaking",
+      "rank": 1,
+      "role": "card",
+      "headline": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+      "summary": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill. The timing sets the stage for a clash over who is in charge in Washington for the next two years.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Iran",
@@ -145,50 +171,24 @@
         "latitude": 32,
         "longitude": 53,
         "precision": "country",
-        "basis": "affected"
+        "basis": "event"
       },
       "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
-      "published_at": "2027-01-02T02:39:09.000Z",
+      "published_at": "2027-01-02T02:39:10.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-trump-wqft/01dc-trump-wqft-mediumSquareAt3X.jpg",
-        "alt": "Facing a new political order, Trump shows that he can still set the agenda",
+        "alt": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "top-2-analysis-trump-reignites-iran-war-and-readies-for",
-      "category": "top",
-      "category_label": "Top & Breaking",
-      "rank": 1,
-      "role": "card",
-      "headline": "Analysis: Trump resumes strikes on Iran ahead of new Congress",
-      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T03:28:53.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
-        "alt": "Analysis: Trump resumes strikes on Iran ahead of new Congress",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "top-3-white-house-declassifies-intelligence-documents-on-iran",
+      "id": "top-3-rubio-criticizes-iran-war-critics-as-vance-is",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 2,
       "role": "card",
-      "headline": "White House declassifies intelligence documents on Iran",
-      "summary": "The White House on Friday night released four pages of previously classified intelligence documents concerning the war with Iran. The release followed the launch by the Trump administration of a new wave of attacks against the Islamic Republic. Trump had said in the post announcing the renewed strikes that his administration would declassify some intelligence regarding Iran.",
+      "headline": "Rubio criticizes Iran war critics as Vance is absent",
+      "summary": "Secretary of State Marco Rubio on Saturday criticized opponents of the Iran war, saying they were \"lying\" about the severity of the threat from Iran. Rubio appeared with President Trump, Defense Secretary Pete Hegseth and Chairman of the Joint Chiefs of Staff Dan Caine, among others, to explain renewed strikes on Iran. The remarks were among Rubio's strongest in support of the war since it began, while Vance was absent.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -199,22 +199,22 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/homenews/6312502-white-house-releases-iran-documents/",
-      "published_at": "2027-01-02T03:55:15.000Z",
+      "url": "https://thehill.com/policy/defense/6312843-rubio-defends-iran-strikes/",
+      "published_at": "2027-01-02T15:57:56.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP27001078310663-e1798861618641.jpg?w=900",
-        "alt": "White House declassifies intelligence documents on Iran",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP27002530099394-e1798901275162.jpg?w=900",
+        "alt": "Rubio criticizes Iran war critics as Vance is absent",
         "credit": "The Hill"
       }
     },
     {
-      "id": "top-4-u-s-drops-mother-of-all-bombs-on",
+      "id": "top-4-israel-prepares-for-prolonged-iran-war-but-rules",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 3,
       "role": "card",
-      "headline": "U.S. drops 'mother of all bombs' on Iran as Trump says conflict is far from over",
-      "summary": "The U.S. dropped a Massive Ordnance Air Blast bomb, or MOAB, known as the 'mother of all bombs,' on an Iranian island during New Year's Day strikes. U.S. Central Command said it was dropped in the operation's first hour on an island used by Iran's Islamic Revolutionary Guard Corps to threaten neighbors and shipping in the Strait of Hormuz. President Donald Trump said Friday the campaign was 'not finished by a long shot.' A MOAB had not been used since Trump's first term.",
+      "headline": "Israel Prepares for Prolonged Iran War but Rules Out Regime Change as Military Objective",
+      "summary": "Israel is preparing for a potentially prolonged military campaign against Iran alongside the United States, according to an Israeli military official who briefed reporters on Friday. The official said the offensive is designed to significantly weaken Iran's military capabilities, including new nuclear sites, but that overthrowing its government is not a military objective. Prime Minister Gadi Eisenkot said the joint operation was intended to eliminate a grave threat and enable long-term strategic and diplomatic achievements in the Middle East.",
       "source": "Fox News",
       "lean": "right",
       "location_name": "Iran",
@@ -225,96 +225,70 @@
         "precision": "country",
         "basis": "affected"
       },
-      "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
-      "published_at": "2027-01-02T03:29:27.000Z",
+      "url": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+      "published_at": "2027-01-02T17:01:14.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/MOAB-1970.jpg?ve=1&tl=1",
-        "alt": "U.S. drops 'mother of all bombs' on Iran as Trump says conflict is far from over",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Gadi-Eisenkot-cabinet.png.jpeg?ve=1&tl=1",
+        "alt": "Israel Prepares for Prolonged Iran War but Rules Out Regime Change as Military Objective",
         "credit": "Fox News"
       }
     },
     {
-      "id": "top-5-cuba-shows-strike-damage-as-u-s-intelligence",
+      "id": "top-5-photos-show-aftermath-of-u-s-israel-strikes",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 4,
       "role": "card",
-      "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
-      "summary": "Havana has shown journalists damage from U.S. strikes. U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened. It also acknowledges that it has limited insight into Cuba's drone program.",
+      "headline": "Photos show aftermath of U.S.-Israel strikes",
+      "summary": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad. Photographs show the aftermath of the U.S.-Israel strikes.",
       "source": "NPR",
       "lean": "lean-left",
-      "location_name": "Havana, Cuba",
+      "location_name": "Mashhad, Iran",
       "location": {
-        "name": "Havana, Cuba",
-        "latitude": 23.13302,
-        "longitude": -82.38304,
+        "name": "Mashhad, Iran",
+        "latitude": 36.29807,
+        "longitude": 59.60567,
         "precision": "city",
         "basis": "event"
       },
-      "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
-      "published_at": "2027-01-02T03:38:24.000Z",
+      "url": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+      "published_at": "2027-01-02T15:07:59.000Z",
       "image": null
     },
     {
-      "id": "top-6-trump-declassifies-sensitive-intelligence-on-iran",
+      "id": "top-6-in-iran-airstrikes-bring-a-familiar-sense-of",
       "category": "top",
       "category_label": "Top & Breaking",
       "rank": 5,
       "role": "card",
-      "headline": "Trump declassifies sensitive intelligence on Iran",
-      "summary": "President Trump has declassified sensitive intelligence on Iran. The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.",
+      "headline": "In Iran, airstrikes prompt fear among residents",
+      "summary": "Residents in Iran reported explosions in the early hours of Saturday as sites across the country were attacked by the United States and Israel. The strikes renewed concerns among civilians who experienced similar attacks during the earlier phase of the war.",
       "source": "The New York Times",
       "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
+      "location_name": "Iran",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "affected"
       },
-      "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
-      "published_at": "2027-01-02T02:44:00.000Z",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+      "published_at": "2027-01-02T14:03:39.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-intel-iran/01dc-intel-iran-mediumSquareAt3X.jpg",
-        "alt": "Trump declassifies sensitive intelligence on Iran",
+        "url": "https://static01.nyt.com/images/2027/01/02/multimedia/02int-iran-mood-top-kczv/02int-iran-mood-top-kczv-mediumSquareAt3X-v3.jpg",
+        "alt": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "us-1-trump-says-us-working-to-get-stranded-americans",
+      "id": "us-1-trump-tried-to-limit-voting-by-mail-but",
       "category": "us",
       "category_label": "US",
       "rank": 0,
       "role": "card",
-      "headline": "Trump says US working to get stranded Americans out of Cuba",
-      "summary": "President Donald Trump said his administration is working to get stranded Americans out of Cuba after the United States launched a military strike there earlier this week. Trump said the \"precision strike\" targeted Cuban drones and missiles posing a threat to the United States, which Cuba has denied. He said he was briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate in Florida. Former Israeli Prime Minister Benjamin Netanyahu denied knowledge of the threat or speaking to Trump about it.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Cuba",
-      "location": {
-        "name": "Cuba",
-        "latitude": 22,
-        "longitude": -79.5,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T10:41:37.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
-        "alt": "Trump says US working to get stranded Americans out of Cuba",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "us-2-stewart-brand-creator-of-the-whole-earth-catalog",
-      "category": "us",
-      "category_label": "US",
-      "rank": 1,
-      "role": "card",
-      "headline": "Stewart Brand, Creator of the 'Whole Earth Catalog,' Has Died",
-      "summary": "Stewart Brand, creator of the 'Whole Earth Catalog,' has died at the age of 88. A counterculture figure, he produced a compendium for hippies that won a National Book Award. He also became an early champion of personal computers and the internet.",
+      "headline": "Voting by mail remained near 2022 levels in 2026 midterms",
+      "summary": "About 35 million voters returned an absentee ballot in the 2026 midterm elections. That total was on pace with the totals from 2022, despite efforts by President Trump to limit voting by mail.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "United States",
@@ -323,100 +297,26 @@
         "latitude": 39.8283,
         "longitude": -98.5795,
         "precision": "country",
-        "basis": "country-fallback"
-      },
-      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-      "published_at": "2027-01-02T03:38:48.000Z",
-      "image": null
-    },
-    {
-      "id": "us-3-vance-calls-u-s-troops-best-in-the",
-      "category": "us",
-      "category_label": "US",
-      "rank": 2,
-      "role": "card",
-      "headline": "Vance calls U.S. troops best in the world in first comments since new strikes",
-      "summary": "Vice President JD Vance praised U.S. troops in his first comments since the United States and Israel renewed strikes against Iran. President Donald Trump first announced the resumption, citing what he described as imminent new threats to the U.S. from Iran. Vance spoke three hours later, after Secretary of War Pete Hegseth and White House Chief of Staff Stephen Miller but before Secretary of State Marco Rubio.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.washingtonexaminer.com/news/white-house/4850005/vance-calls-us-troops-best-in-the-world-in-first-comments-since-new-strikes/",
-      "published_at": "2027-01-02T03:45:52.000Z",
-      "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26353737949561.jpg?w=1024",
-        "alt": "Vance calls U.S. troops best in the world in first comments since new strikes",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "us-4-fetterman-backs-trump-s-iran-strikes-we-are",
-      "category": "us",
-      "category_label": "US",
-      "rank": 3,
-      "role": "card",
-      "headline": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
-      "summary": "Democratic Sen. John Fetterman (Pa.) broke with his party on Friday by supporting the Trump administration’s latest strikes against Iran. Fetterman has repeatedly joined his Republican colleagues in the Senate to block Democrat-led war powers resolutions that would urge President Trump to wind down military operations against Iran. Expressing support for the latest strikes, Fetterman said, “We are the force of good.”",
-      "source": "The Hill",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/",
-      "published_at": "2027-01-02T03:51:54.000Z",
-      "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/fettermanjohn_121826gn01_w.jpg?w=900",
-        "alt": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
-        "credit": "The Hill"
-      }
-    },
-    {
-      "id": "us-5-worrisome-intelligence-on-iran-s-alleged-fentanyl-weapons",
-      "category": "us",
-      "category_label": "US",
-      "rank": 4,
-      "role": "card",
-      "headline": "Intelligence on Iran's alleged fentanyl weapons plans preceded Trump's new strikes, officials say",
-      "summary": "Officials say intelligence on Iran's chemical weapons programme and orders to weaponize agents prompted President Donald Trump's renewed strikes, with no end date set, according to the report.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Iran",
-      "location": {
-        "name": "Iran",
-        "latitude": 32,
-        "longitude": 53,
-        "precision": "country",
         "basis": "affected"
       },
-      "url": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
-      "published_at": "2027-01-02T01:26:32.000Z",
+      "url": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
+      "published_at": "2027-01-02T10:01:30.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-eisenkot-mar-a-lago.jpg?ve=1&tl=1",
-        "alt": "Intelligence on Iran's alleged fentanyl weapons plans preceded Trump's new strikes, officials say",
-        "credit": "Fox News"
+        "url": "https://static01.nyt.com/images/2026/01/02/multimedia/02pol-mail-voting-zjpk/02pol-mail-voting-zjpk-mediumSquareAt3X.jpg",
+        "alt": "Trump tried to limit voting by mail, but voters did not seem to care",
+        "credit": "The New York Times"
       }
     },
     {
-      "id": "us-6-mother-of-all-bombs-used-on-iran-for",
+      "id": "us-2-analysis-trump-renews-iran-war-and-prepares-for",
       "category": "us",
       "category_label": "US",
-      "rank": 5,
+      "rank": 1,
       "role": "card",
-      "headline": "'Mother of all bombs' used on Iran in New Year's Day strikes",
-      "summary": "The United States used a Massive Ordnance Air Blast bomb, known as the 'mother of all bombs,' on Iran's Farsi Island during the New Year's Day strikes, according to reports. The strikes targeted Iran's Islamic Revolutionary Guard Corps in the Strait of Hormuz area.",
-      "source": "Washington Examiner",
-      "lean": "lean-right",
+      "headline": "Analysis: Trump renews Iran war ahead of Democratic Congress",
+      "summary": "President Donald Trump has launched major military actions in Cuba and Iran just days before Democrats take control of Congress. After November's midterm elections, polls indicated that the economic costs of the Iran war, namely rising fuel prices, were a major reason voters opposed his Republican Party. Trump then told CBS he was not looking to escalate the conflict, but he appears to have recently changed course after a series of meetings with top military advisers.",
+      "source": "BBC News",
+      "lean": "center",
       "location_name": "Iran",
       "location": {
         "name": "Iran",
@@ -425,50 +325,76 @@
         "precision": "country",
         "basis": "event"
       },
-      "url": "https://www.washingtonexaminer.com/policy/defense/4849940/us-mother-of-all-bombs-moab-iran-first-time/",
-      "published_at": "2027-01-02T02:56:22.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T03:28:53.000Z",
       "image": {
-        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-9.38.26-PM-e1798857534495.png?w=1024",
-        "alt": "'Mother of all bombs' used on Iran in New Year's Day strikes",
-        "credit": "Washington Examiner"
-      }
-    },
-    {
-      "id": "world-1-news-of-kashmir-avalanche-did-not-reach-outside",
-      "category": "world",
-      "category_label": "International",
-      "rank": 0,
-      "role": "card",
-      "headline": "News of Kashmir Avalanche Did Not Reach Outside World for Days, Locals Say",
-      "summary": "Villagers say an avalanche on 27 December killed dozens in Indian-administered Kashmir, but news of the disaster did not reach the outside world for days. Locals who were first to reach the scene spent four days searching through snow for survivors on their own. They said mobile networks were down and roads were blocked. The snow moved toward Hussangam in the Gurez Valley, near the Line of Control dividing Indian- and Pakistan-administered Kashmir.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Gurez Valley, Kashmir",
-      "location": {
-        "name": "Gurez Valley, Kashmir",
-        "latitude": 34.63271,
-        "longitude": 74.80548,
-        "precision": "region",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T17:37:50.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
-        "alt": "News of Kashmir Avalanche Did Not Reach Outside World for Days, Locals Say",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+        "alt": "Analysis: Trump renews Iran war and prepares for fight with Congress",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-2-iran-unleashes-ballistic-missile-waves-under-khamenei-war",
-      "category": "world",
-      "category_label": "International",
-      "rank": 1,
+      "id": "us-3-trump-accuses-dems-of-giving-iran-its-single",
+      "category": "us",
+      "category_label": "US",
+      "rank": 2,
       "role": "card",
-      "headline": "Iran fires ballistic missiles under Khamenei war plan, officials say",
-      "summary": "Iran fired missiles and drones at U.S. and Israeli targets across the Middle East under Operation Fath al-Mubin, according to the report, with sirens reported in Israel and Kuwait.",
+      "headline": "Trump criticizes Democrats over Iran after new strikes",
+      "summary": "President Donald Trump said Democrats give Iran hope, calling it, in his words, the government's single greatest weapon, and criticized discussion of impeachment at Mar-a-Lago.",
       "source": "Fox News",
       "lean": "right",
+      "location_name": "Palm Beach, Florida, United States",
+      "location": {
+        "name": "Palm Beach, Florida, United States",
+        "latitude": 26.7056,
+        "longitude": -80.0364,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.foxnews.com/politics/trump-accuses-dems-giving-iran-single-greatest-weapon-massive-new-strikes",
+      "published_at": "2027-01-02T15:49:12.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/trump-mal-presser-saturday-iranian-strike_001.jpg?ve=1&tl=1",
+        "alt": "Trump accuses Dems of giving Iran its ‘single greatest weapon’ after massive new strikes",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "us-4-us-military-suspends-shipping-protection-operations-in-strait",
+      "category": "us",
+      "category_label": "US",
+      "rank": 3,
+      "role": "card",
+      "headline": "US military suspends shipping protection operations in Strait of Hormuz",
+      "summary": "The U.S. military has suspended protection for ships transiting the Strait of Hormuz following new joint U.S.-Israel strikes on Iran. Iranian forces threatened to attack oil tankers and ports across the Middle East, and the Islamic Revolutionary Guard Corps announced a ban, starting Saturday, on oil tankers docking in the Persian Gulf and the Gulf of Oman. Tehran warned that loading facilities defying the directive would face force. The U.S. Navy said operations would resume once the regional security situation became clearer.",
+      "source": "Washington Examiner",
+      "lean": "lean-right",
+      "location_name": "Strait of Hormuz",
+      "location": {
+        "name": "Strait of Hormuz",
+        "latitude": 26.57,
+        "longitude": 56.25,
+        "precision": "region",
+        "basis": "event"
+      },
+      "url": "https://www.washingtonexaminer.com/policy/defense/4850152/us-military-suspend-shipping-protection-operation-strait-of-hormuz/",
+      "published_at": "2027-01-02T15:49:27.000Z",
+      "image": {
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2027/01/AP26357387902432.jpg?w=1024",
+        "alt": "US military suspends shipping protection operations in Strait of Hormuz",
+        "credit": "Washington Examiner"
+      }
+    },
+    {
+      "id": "us-5-what-we-know-about-us-and-israel-s",
+      "category": "us",
+      "category_label": "US",
+      "rank": 4,
+      "role": "card",
+      "headline": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "The US and Israel have launched strikes on Iran, resuming the war that began in February, and Tehran has responded by attacking countries across the Middle East. The strikes targeted Iranian military sites and Supreme Leader Mojtaba Khamenei, whose condition remains unknown, and the US said it dropped the 'Mother of All Bombs', reportedly its most powerful non-nuclear munition. President Trump said Iran was planning to assassinate US officials and rapidly developing chemical weapons, while Iranian leaders said they would respond.",
+      "source": "BBC News",
+      "lean": "center",
       "location_name": "Iran",
       "location": {
         "name": "Iran",
@@ -477,21 +403,47 @@
         "precision": "country",
         "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
-      "published_at": "2027-01-02T03:00:56.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T14:05:09.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/iran-missiles-strike-israel.jpg?ve=1&tl=1",
-        "alt": "Iran fires ballistic missiles under Khamenei war plan, officials say",
-        "credit": "Fox News"
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+        "alt": "What we know about US and Israel's latest strikes on Iran",
+        "credit": "BBC News"
       }
     },
     {
-      "id": "world-3-dr-congo-agrees-one-month-humanitarian-ceasefire-with",
+      "id": "us-6-trump-accounts-have-parents-balancing-their-wallets-and",
+      "category": "us",
+      "category_label": "US",
+      "rank": 5,
+      "role": "card",
+      "headline": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+      "summary": "Millions of Trump accounts remain unclaimed, even though they already contain funds.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Washington, D.C., United States",
+      "location": {
+        "name": "Washington, D.C.",
+        "latitude": 38.8951,
+        "longitude": -77.0364,
+        "precision": "city",
+        "basis": "institution"
+      },
+      "url": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html",
+      "published_at": "2027-01-02T10:01:20.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/01/02/multimedia/02nat-trump-accounts-1-bklt/02nat-trump-accounts-1-bklt-mediumSquareAt3X.jpg",
+        "alt": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "world-1-dr-congo-agrees-one-month-humanitarian-ceasefire-with",
       "category": "world",
       "category_label": "International",
-      "rank": 2,
+      "rank": 0,
       "role": "card",
-      "headline": "DR Congo agrees one-month humanitarian ceasefire with rebel groups",
+      "headline": "DR Congo agrees one-month 'humanitarian' ceasefire with rebel groups",
       "summary": "The Democratic Republic of the Congo government and the Front for the Refoundation of the Nation rebel alliance have agreed to a one-month ceasefire in the country's east. Described as a 'humanitarian pause,' the agreement came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. The conflict in the east has made it harder to contain an outbreak of Ebola.",
       "source": "The Guardian",
       "lean": "left",
@@ -507,49 +459,127 @@
       "published_at": "2027-01-01T15:49:49.000Z",
       "image": {
         "url": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=700&quality=85&auto=format&fit=max&s=bca86d65c6eded7f2eded022293adc1c",
-        "alt": "DR Congo agrees one-month humanitarian ceasefire with rebel groups",
+        "alt": "DR Congo agrees one-month 'humanitarian' ceasefire with rebel groups",
         "credit": "The Guardian"
       }
     },
     {
-      "id": "world-4-asra-nomani-pro-cuba-protest-groups-pivot-to",
+      "id": "world-2-rescuers-brave-freezing-cold-in-third-day-of",
       "category": "world",
       "category_label": "International",
-      "rank": 3,
+      "rank": 1,
       "role": "card",
-      "headline": "Opinion: Pro-Cuba protest groups pivot to Iran after new air strikes, writer says",
-      "summary": "Writer Asra Nomani says protest groups switched from 'Hands Off Cuba' to 'Hands Off Iran' messages nine minutes after President Donald Trump announced new U.S. strikes on Iran, according to her account.",
+      "headline": "Search continues in freezing conditions after Kashmir avalanches kill 72",
+      "summary": "Police, army troops and Indian Air Force crews searched for a third straight day, in deep snow and freezing conditions, for survivors and victims after avalanches across several villages in Indian-controlled Kashmir's remote Gurez Valley. At least 72 people have been killed in the avalanches, which began last weekend, according to police. Rescuers took four days to learn of the deadliest avalanche, which hit GG Sheikh village last Sunday, because survivors had to reach cellphone coverage to call for help.",
       "source": "Fox News",
       "lean": "right",
-      "location_name": "United States",
+      "location_name": "Gurez Valley, Kashmir",
       "location": {
-        "name": "United States",
-        "latitude": 39.8283,
-        "longitude": -98.5795,
-        "precision": "country",
-        "basis": "country-fallback"
+        "name": "Gurez Valley, Kashmir",
+        "latitude": 34.63271,
+        "longitude": 74.80548,
+        "precision": "region",
+        "basis": "event"
       },
-      "url": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
-      "published_at": "2027-01-02T02:54:48.000Z",
+      "url": "https://www.foxnews.com/world/rescuers-brave-freezing-cold-third-day-searching-after-kashmir-avalanches-kill-72",
+      "published_at": "2027-01-02T13:17:12.000Z",
       "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/iran-strikes-israel-01.jpg?ve=1&tl=1",
-        "alt": "Opinion: Pro-Cuba protest groups pivot to Iran after new air strikes, writer says",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/helicopter-rescue-kashmir-avalanche.jpg?ve=1&tl=1",
+        "alt": "Rescuers brave freezing cold in third day of searching after Kashmir avalanches kill 72",
         "credit": "Fox News"
       }
     },
     {
-      "id": "world-5-cuba-says-drones-targeted-in-us-strikes-were",
+      "id": "world-3-us-strikes-iran-s-farsi-island-with-mother",
+      "category": "world",
+      "category_label": "International",
+      "rank": 2,
+      "role": "card",
+      "headline": "US strikes Iran's Farsi Island with 'Mother of All Bombs'",
+      "summary": "The US said it struck Iran's Farsi Island in the Gulf during strikes this weekend using the Mother of All Bombs, or Moab. The GBU-43 Massive Ordnance Air Blast is thought to be one of the most powerful non-nuclear munitions in the US arsenal. It had never been used on Iran, and US forces are known to have used it once before, against an Islamic State tunnel complex in an Afghan province. The strikes resumed a war that began last February.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Iran",
+      "location": {
+        "name": "Iran",
+        "latitude": 32,
+        "longitude": 53,
+        "precision": "country",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T15:20:32.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg",
+        "alt": "US strikes Iran's Farsi Island with 'Mother of All Bombs'",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "world-4-key-khamenei-adviser-saeed-jalili-killed-in-surgical",
+      "category": "world",
+      "category_label": "International",
+      "rank": 3,
+      "role": "card",
+      "headline": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+      "summary": "Saeed Jalili, Iran's former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Tehran, Iran",
+      "location": {
+        "name": "Tehran",
+        "latitude": 35.6892,
+        "longitude": 51.389,
+        "precision": "city",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+      "published_at": "2027-01-02T04:16:13.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/Jalili-Iran.jpeg?ve=1&tl=1",
+        "alt": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-5-iran-launches-ballistic-missile-waves-under-khamenei-war",
       "category": "world",
       "category_label": "International",
       "rank": 4,
       "role": "card",
-      "headline": "Cuba says drones targeted in US strikes were for defensive use",
+      "headline": "Iran Launches Ballistic Missile Waves Under Khamenei War Plan",
+      "summary": "Iran launched a wave of ballistic missiles and drones late Friday against U.S. and Israeli targets across the Middle East under a pre-approved war plan called Operation Fath al-Mubin. The attacks followed renewed joint U.S.-Israeli airstrikes inside Iran and triggered air raid sirens in Israel and Kuwait. A U.S. official said Iran also fired missiles at the United Arab Emirates, Qatar, Bahrain and Kuwait. Saudi Arabia's Defense Ministry said it intercepted and destroyed five ballistic missiles launched from Iran toward the Al-Kharj governorate.",
+      "source": "Fox News",
+      "lean": "right",
+      "location_name": "Middle East",
+      "location": {
+        "name": "Middle East",
+        "latitude": 29.0,
+        "longitude": 48.0,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+      "published_at": "2027-01-02T03:00:56.000Z",
+      "image": {
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/iran-missiles-strike-israel.jpg?ve=1&tl=1",
+        "alt": "Iran Launches Ballistic Missile Waves Under Khamenei War Plan",
+        "credit": "Fox News"
+      }
+    },
+    {
+      "id": "world-6-cuba-says-drones-targeted-in-us-strikes-were",
+      "category": "world",
+      "category_label": "International",
+      "rank": 5,
+      "role": "card",
+      "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "summary": "Cuba has defended its drone programme, saying drones made at a military site bombed by the US were intended only for defensive purposes. During a media tour of Havana's Granma military-industrial complex on Friday, Captain Lazaro Hernandez Gomez said it had housed up to 30 aerial and 50 naval drones, which could not be offensive. US intelligence officials have released documents detailing Cuba's programme and warning of a potential threat to US interests.",
       "source": "BBC News",
       "lean": "center",
       "location_name": "Havana, Cuba",
       "location": {
-        "name": "Havana",
+        "name": "Havana, Cuba",
         "latitude": 23.13302,
         "longitude": -82.38304,
         "precision": "city",
@@ -559,93 +589,93 @@
       "published_at": "2027-01-01T18:18:02.000Z",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
-        "alt": "Cuba says drones targeted in US strikes were for defensive use",
+        "alt": "Cuba says drones targeted in US strikes were for 'defensive' use",
         "credit": "BBC News"
       }
     },
     {
-      "id": "world-6-israeli-warplanes-target-iran-s-supreme-leader-mojtaba",
-      "category": "world",
-      "category_label": "International",
-      "rank": 5,
-      "role": "card",
-      "headline": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker and other senior officials, report says",
-      "summary": "Operation True Alliance opened with a reported strike targeting Mojtaba Khamenei in Mashhad, according to the report, and his status was not immediately known.",
-      "source": "Fox News",
-      "lean": "right",
-      "location_name": "Mashhad, Iran",
-      "location": {
-        "name": "Mashhad",
-        "latitude": 36.2605,
-        "longitude": 59.6168,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
-      "published_at": "2027-01-02T01:11:40.000Z",
-      "image": {
-        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/mojtaba-khamenei-donald-trump.jpg?ve=1&tl=1",
-        "alt": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker and other senior officials, report says",
-        "credit": "Fox News"
-      }
-    },
-    {
-      "id": "sports-1-everton-s-winless-run-reaches-nine-games-after",
+      "id": "sports-1-brook-is-not-scared-of-high-pace-says",
       "category": "sports",
       "category_label": "Sports",
       "rank": 0,
       "role": "card",
-      "headline": "Everton's winless run reaches nine games after defeat to Leeds United",
-      "summary": "Everton lost to Leeds United on Friday, extending their winless run in the Premier League to nine games. At Elland Road, Everton were 3-0 down before managing a first shot on target in the 73rd minute, and a late goal from Charly Alcaraz only reduced the margin of defeat. Manager David Moyes had earlier warned fans to be careful what they wished for after they voiced frustration at the club's recent form. Everton's last longer winless streak was 13 games three years ago.",
+      "headline": "Root responds to Smith comments on Brook",
+      "summary": "Joe Root responded after former South Africa captain Graeme Smith said England batter Harry Brook was \"scared\" of fast bowling.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Leeds, United Kingdom",
+      "location_name": "London, United Kingdom",
       "location": {
-        "name": "Leeds",
-        "latitude": 53.79648,
-        "longitude": -1.54785,
+        "name": "London, United Kingdom",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
         "precision": "city",
-        "basis": "event"
+        "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T23:51:39.000Z",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T15:47:06.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
-        "alt": "Everton's winless run reaches nine games after defeat to Leeds United",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b404/live/ea393fc0-06be-11f2-bcdd-2d50b06c43b3.jpg",
+        "alt": "Brook is not scared of high pace, says Root",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-2-calvert-lewin-says-family-received-death-threats-after",
+      "id": "sports-2-benitez-appointed-as-ipswich-boss",
       "category": "sports",
       "category_label": "Sports",
       "rank": 1,
       "role": "card",
-      "headline": "Calvert-Lewin says family received death threats after he left Everton",
-      "summary": "Leeds United striker Dominic Calvert-Lewin said his family received death threats after he left Everton in 2025. He said his wife received a lot of backlash after posting on Instagram in support of him, and described scoring against his former club as about \"more than football\". The 29-year-old scored his 12th Premier League goal of the season in Leeds' 3-1 win over Everton, having scored 71 times for Everton before joining Leeds on a free transfer.",
+      "headline": "Benitez appointed as Ipswich boss",
+      "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "Leeds, United Kingdom",
+      "location_name": "Ipswich, England, United Kingdom",
       "location": {
-        "name": "Leeds, England",
-        "latitude": 53.79648,
-        "longitude": -1.54785,
+        "name": "Ipswich, England, United Kingdom",
+        "latitude": 52.0567,
+        "longitude": 1.1482,
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T23:00:55.000Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T12:48:39.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
-        "alt": "Calvert-Lewin says family received death threats after he left Everton",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/058c/live/b6ead7a0-06c3-11f2-bcdd-2d50b06c43b3.jpg",
+        "alt": "Benitez appointed as Ipswich boss",
         "credit": "BBC Sport"
       }
     },
     {
-      "id": "sports-3-georgia-beats-byu-as-college-football-playoff-quarterfinals",
+      "id": "sports-3-who-shone-on-landmark-day-and-who-was",
       "category": "sports",
       "category_label": "Sports",
       "rank": 2,
+      "role": "card",
+      "headline": "Brighton v Man Utd player ratings",
+      "summary": "Brighton continued their Champions League push with a win over Manchester United at the Amex, with player ratings for both teams.",
+      "source": "BBC Sport",
+      "lean": "center",
+      "location_name": "Brighton, England, United Kingdom",
+      "location": {
+        "name": "Brighton, England, United Kingdom",
+        "latitude": 50.8225,
+        "longitude": -0.1372,
+        "precision": "city",
+        "basis": "event"
+      },
+      "url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T14:28:09.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ce11/live/f2c9ad50-06b4-11f2-857b-116d6e26972c.jpg",
+        "alt": "Who shone on landmark day and who was rusty? Brighton v Man Utd ratings",
+        "credit": "BBC Sport"
+      }
+    },
+    {
+      "id": "sports-4-georgia-beats-byu-as-college-football-playoff-quarterfinals",
+      "category": "sports",
+      "category_label": "Sports",
+      "rank": 3,
       "role": "card",
       "headline": "Georgia beats BYU as College Football Playoff quarterfinals continue",
       "summary": "Georgia beat BYU 31-15 in the Chick-fil-A Peach Bowl on Friday evening to qualify for the Capital One Orange Bowl on January 14. No. 2 Utah and No. 3 Notre Dame will meet in the Allstate Sugar Bowl on January 15 after quarterfinal wins over Miami and Iowa, respectively. Three of the four College Football Playoff semifinal spots have now been claimed. The Rose Bowl between Wake Forest and Texas was postponed until Saturday.",
@@ -660,80 +690,54 @@
         "basis": "event"
       },
       "url": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
-      "published_at": "2027-01-02T01:44:42.000Z",
+      "published_at": "2027-01-02T13:56:01.000Z",
       "image": null
     },
     {
-      "id": "sports-4-littler-to-face-humphries-in-world-darts-championship",
-      "category": "sports",
-      "category_label": "Sports",
-      "rank": 3,
-      "role": "card",
-      "headline": "Littler to face Humphries in World Darts Championship semi-final",
-      "summary": "Luke Littler will play Luke Humphries in the World Darts Championship semi-finals after both won their quarter-finals on Friday night. Humphries beat Andrew Gilding 5-1 at Alexandra Palace, while Littler defeated Rob Cross 5-3. The semi-final will be the 40th meeting between Littler and Humphries, with Littler aiming to become only the second player after Phil Taylor to win three consecutive world titles. Ross Smith will face Ryan Joyce in the other semi-final, a first for both players.",
-      "source": "BBC Sport",
-      "lean": "center",
-      "location_name": "London, United Kingdom",
-      "location": {
-        "name": "London",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
-        "precision": "city",
-        "basis": "event"
-      },
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T00:03:42.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
-        "alt": "Littler to face Humphries in World Darts Championship semi-final",
-        "credit": "BBC Sport"
-      }
-    },
-    {
-      "id": "sports-5-dunleavy-porzingis-no-show-was-lowbrow-move-put",
+      "id": "sports-5-first-look-at-the-cfp-semifinals-previewing-notre",
       "category": "sports",
       "category_label": "Sports",
       "rank": 4,
       "role": "card",
-      "headline": "Dunleavy criticizes Porzingis' preseason absence, says it put Warriors in difficult position",
-      "summary": "Warriors general manager Mike Dunleavy criticized center Kristaps Porzingis' preseason absence, saying it put the Warriors in a difficult position.",
+      "headline": "First look at the CFP semifinals: Previewing Notre Dame-Utah",
+      "summary": "An early look at each semifinal matchup and how each team can advance to the national championship.",
       "source": "ESPN",
       "lean": "center",
-      "location_name": "San Francisco, California, United States",
+      "location_name": "Utah, United States",
       "location": {
-        "name": "San Francisco",
-        "latitude": 37.7749,
-        "longitude": -122.4194,
-        "precision": "city",
+        "name": "Utah",
+        "latitude": 39.31,
+        "longitude": -111.67,
+        "precision": "region",
         "basis": "organization"
       },
-      "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
-      "published_at": "2027-01-02T03:31:30.000Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50938931/cfp-playoff-semifinal-first-look-preview",
+      "published_at": "2027-01-02T13:56:01.000Z",
       "image": null
     },
     {
-      "id": "sports-6-rice-is-arsenal-s-thermostat-says-arteta",
+      "id": "sports-6-raducanu-helps-gb-win-on-her-return-from",
       "category": "sports",
       "category_label": "Sports",
       "rank": 5,
       "role": "card",
-      "headline": "Rice is Arsenal's 'thermostat', says Arteta",
-      "summary": "Arsenal manager Mikel Arteta described midfielder Declan Rice as the team's 'thermostat' after Rice played a key role in Wednesday's 2-1 Premier League win over Fulham. The victory moved Arsenal six points clear at the top of the league. Rice, 27, appeared fatigued late in the match and was replaced by Martin Zubimendi in the 84th minute. Arteta, who values availability, said he regularly reminds Rice about his body language, even when the midfielder is tired.",
+      "headline": "Raducanu helps GB win on her return from injury",
+      "summary": "Emma Raducanu returned after almost seven months out with a stress fracture in her lower right leg to beat France's Diane Parry 7-5 6-4 at the United Cup in Sydney. The 24-year-old had not played since losing the Queen's final to Donna Vekic in June. Arthur Fery then beat Geoffrey Blancaneaux 6-0 6-0, and Olivia Nicholls and Neal Skupski won the doubles 6-1 6-4 to complete Great Britain's 3-0 clean sweep against France.",
       "source": "BBC Sport",
       "lean": "center",
-      "location_name": "London, United Kingdom",
+      "location_name": "Sydney, Australia",
       "location": {
-        "name": "London, United Kingdom",
-        "latitude": 51.5074,
-        "longitude": -0.1278,
+        "name": "Sydney, Australia",
+        "latitude": -33.8688,
+        "longitude": 151.2093,
         "precision": "city",
-        "basis": "organization"
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T23:17:56.000Z",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:59:27.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
-        "alt": "Rice is Arsenal's 'thermostat', says Arteta",
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8c41/live/a444c110-06a0-11f2-857b-116d6e26972c.jpg",
+        "alt": "Raducanu helps GB win on her return from injury",
         "credit": "BBC Sport"
       }
     },
@@ -795,8 +799,8 @@
       "category_label": "Tech",
       "rank": 2,
       "role": "card",
-      "headline": "A spy warning, Trump's silence and Nvidia CEO Jensen Huang",
-      "summary": "Investigators examined Megaspeed executive Alice Huang, who was in a relationship with Nvidia CEO Jensen Huang, according to the report. The report links the investigation to a spy warning and to President Donald Trump's public silence on the matter.",
+      "headline": "Intelligence warning and Nvidia executive draw scrutiny",
+      "summary": "Investigators focused on Megaspeed executive Alice Huang, who was in a relationship with Nvidia CEO Jensen Huang, according to the report. Their actions were followed by scrutiny linked to an intelligence warning and President Trump's public silence on the matter.",
       "source": "The New York Times",
       "lean": "lean-left",
       "location_name": "Santa Clara, California, United States",
@@ -811,7 +815,7 @@
       "published_at": "2026-12-31T02:43:03.000Z",
       "image": {
         "url": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
-        "alt": "A spy warning, Trump's silence and Nvidia CEO Jensen Huang",
+        "alt": "A spy warning, Trump's silence and the fallout involving Nvidia CEO Jensen Huang",
         "credit": "The New York Times"
       }
     },
@@ -868,118 +872,14 @@
       }
     },
     {
-      "id": "tech-6-woolworths-says-cyber-attack-cost-australian-supermarket-chain",
+      "id": "tech-6-disney-releases-full-trailer-for-ahsoka-season-2",
       "category": "tech",
       "category_label": "Tech",
       "rank": 5,
       "role": "card",
-      "headline": "Woolworths says cyber-attack cost Australian supermarket chain $647m",
-      "summary": "Woolworths reported A$1bn ($647m; £509m) in losses this month after a cyber-attack forced it to shut its online operations. Australia's largest supermarket chain said in early December that a database containing information on 14 million customers had been breached. It later shut the Woolworths and Big W websites and Milkrun after detecting further potential unauthorised activity. Woolworths said the worst impact between 8 and 30 December came in the week before Christmas, and about A$860m related to food sales in Australia.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Australia",
-      "location": {
-        "name": "Australia",
-        "latitude": -25.2744,
-        "longitude": 133.7751,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T01:52:39.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-        "alt": "Woolworths says cyber-attack cost Australian supermarket chain $647m",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-1-donations-to-a-new-scholarship-group-can-earn",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 0,
-      "role": "card",
-      "headline": "Donations to a new scholarship group can earn a federal tax credit",
-      "summary": "New scholarship groups are to distribute money to families to help pay for expenses such as tuition and tutoring, with donations linked to a federal tax credit. A lawsuit claims private schools will benefit at the expense of public schools.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Washington, D.C., United States",
-      "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
-        "precision": "city",
-        "basis": "institution"
-      },
-      "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
-      "published_at": "2027-01-01T14:00:05.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2027/01/02/business/01biz-adviser/01biz-adviser-mediumSquareAt3X.jpg",
-        "alt": "Donations to a new scholarship group can earn a federal tax credit",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-2-energy-bills-rise-for-millions-as-new-price",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 1,
-      "role": "card",
-      "headline": "Energy bills rise for millions as new price cap kicks in",
-      "summary": "Energy bills have risen for millions of households after regulator Ofgem's new price cap increased costs by 26% for customers on variable tariffs in England, Scotland and Wales. The increase reflects higher wholesale gas prices, caused primarily by the impact of the Iran war, and comes as temperatures fall. The government will begin one-off £100 payments to more than 20 million households from Monday. Charities have warned that people will struggle to pay and that debt and illness could rise.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "United Kingdom",
-      "location": {
-        "name": "United Kingdom",
-        "latitude": 54,
-        "longitude": -2.5,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T10:43:50.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
-        "alt": "Energy bills rise for millions as new price cap kicks in",
-        "credit": "BBC News"
-      }
-    },
-    {
-      "id": "business-3-aid-experts-say-trump-s-ban-on-payments",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 2,
-      "role": "card",
-      "headline": "Aid experts say Trump's ban on payments to Somalia could have unintended effects",
-      "summary": "Aid experts say closing legal channels for payments to Somalia will drive money transfers underground. They warn this could strengthen armed groups rather than weaken them.",
-      "source": "The New York Times",
-      "lean": "lean-left",
-      "location_name": "Somalia",
-      "location": {
-        "name": "Somalia",
-        "latitude": 6,
-        "longitude": 48,
-        "precision": "country",
-        "basis": "affected"
-      },
-      "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
-      "published_at": "2027-01-01T10:02:02.000Z",
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/31/multimedia/31BIZ-SOMALI-REMITTANCE-02-qkgb/31BIZ-SOMALI-REMITTANCE-02-qkgb-mediumSquareAt3X.jpg",
-        "alt": "Aid experts say Trump's ban on payments to Somalia could have unintended effects",
-        "credit": "The New York Times"
-      }
-    },
-    {
-      "id": "business-4-movie-ticket-sales-hit-a-7-year-high",
-      "category": "business",
-      "category_label": "Business",
-      "rank": 3,
-      "role": "card",
-      "headline": "Movie ticket sales hit a 7-year high in 2026",
-      "summary": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
-      "source": "The New York Times",
+      "headline": "Disney releases full trailer for Ahsoka season 2",
+      "summary": "Disney+ has released a full trailer for the eight-episode second season of Ahsoka, the first substantial look at the season since a teaser at last summer's D23 fan event. The trailer suggests the new season will be action-focused. Ahsoka, the Jedi Padawan of Anakin Skywalker, was introduced in the 2008 animated film Star Wars: The Clone Wars and its subsequent animated series, and later returned in Star Wars Rebels (2014-2018) as a member of the Rebel Alliance.",
+      "source": "Ars Technica",
       "lean": "lean-left",
       "location_name": "Hollywood, Los Angeles, California, United States",
       "location": {
@@ -989,22 +889,74 @@
         "precision": "city",
         "basis": "organization"
       },
-      "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
-      "published_at": "2027-01-01T21:45:26.000Z",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "published_at": "2027-01-01T14:11:07.000Z",
       "image": {
-        "url": "https://static01.nyt.com/images/2026/01/02/multimedia/02biz-box-office-mqgc/02biz-box-office-mqgc-mediumSquareAt3X.jpg",
-        "alt": "Movie ticket sales hit a 7-year high in 2026",
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
+        "alt": "Disney releases full trailer for Ahsoka season 2",
+        "credit": "Ars Technica"
+      }
+    },
+    {
+      "id": "business-1-oil-prices-expected-to-jump-when-trading-resumes",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 0,
+      "role": "card",
+      "headline": "Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes",
+      "summary": "Oil prices are expected to jump when trading resumes after the latest Iran strikes. Since the start of the war, Iran has regularly attacked tankers in the Persian Gulf, disrupting energy flows.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "New York City, New York, United States",
+      "location": {
+        "name": "New York City, New York, United States",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "precision": "city",
+        "basis": "market"
+      },
+      "url": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+      "published_at": "2027-01-02T13:33:32.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-energy-jzlb/02iran-blog-energy-jzlb-mediumSquareAt3X.jpg",
+        "alt": "Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes",
         "credit": "The New York Times"
       }
     },
     {
-      "id": "business-5-irs-business-mileage-deduction-increases-jan-1",
+      "id": "business-2-middle-east-conflict-could-tip-world-closer-to",
       "category": "business",
       "category_label": "Business",
-      "rank": 4,
+      "rank": 1,
       "role": "card",
-      "headline": "IRS business mileage deduction increases Jan. 1",
-      "summary": "The Internal Revenue Service announced Monday that its standard business mileage rate will increase to 76.5 cents per mile beginning Jan. 1, up half a cent from the second half of 2026. Americans who use their vehicles for eligible business activities could qualify for a larger tax deduction in 2027. Mileage rates for medical and certain moving expenses will decrease. The increase follows an unusual mid-year adjustment in July, when the IRS raised rates in response to rising fuel prices.",
+      "headline": "Middle East conflict could tip world closer to recession, economist warns",
+      "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "Middle East",
+      "location": {
+        "name": "Middle East",
+        "latitude": 29.0,
+        "longitude": 48.0,
+        "precision": "region",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T10:51:56.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
+        "alt": "Middle East conflict could tip world closer to recession, economist warns",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "business-3-debt-ceiling-fight-ahead-as-democrats-prepare-to",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 2,
+      "role": "card",
+      "headline": "Debt ceiling dispute ahead as Democrats prepare to take control of Congress",
+      "summary": "Democrats are preparing to take control of Congress next week and face an approaching debt ceiling dispute. The issue has drawn attention to the federal deficit and adds to lawmakers' list of pending issues. It also puts the spotlight on the national debt, which passed the $40 trillion threshold in August.",
       "source": "The Hill",
       "lean": "center",
       "location_name": "Washington, D.C., United States",
@@ -1015,39 +967,87 @@
         "precision": "city",
         "basis": "institution"
       },
-      "url": "https://thehill.com/business/6310307-irs-mileage-deduction-2027-irs-increases/",
-      "published_at": "2026-12-31T20:39:11.000Z",
+      "url": "https://thehill.com/business/6296867-democrats-face-impending-debt-ceiling/",
+      "published_at": "2027-01-02T11:00:00.000Z",
       "image": {
-        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/GettyImages-2166802759-e1798743196567.jpg?w=900",
-        "alt": "IRS business mileage deduction increases Jan. 1",
+        "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/GettyImages-2290685141-e1797951549688.jpg?w=900",
+        "alt": "Debt ceiling fight ahead as Democrats prepare to take control of Congress",
         "credit": "The Hill"
       }
     },
     {
-      "id": "business-6-trump-raises-us-auto-tariffs-on-canada",
+      "id": "business-4-turkish-investment-funds-collapse-creates-challenge-for-erdogan",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 3,
+      "role": "card",
+      "headline": "Turkish Investment Funds Collapse Creates Challenge for Erdogan",
+      "summary": "Investors lost $18 billion in the collapse of Turkish investment funds, in what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and members of the governing party.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Turkey",
+      "location": {
+        "name": "Turkey",
+        "latitude": 38.9637,
+        "longitude": 35.2433,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.nytimes.com/2027/01/02/world/europe/turkey-investment-funds-tera-erdogan.html",
+      "published_at": "2027-01-02T10:00:50.000Z",
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/24/multimedia/24turkey-invest-01-qmcf/24turkey-invest-01-qmcf-mediumSquareAt3X.jpg",
+        "alt": "Turkish Investment Funds Collapse Creates Challenge for Erdogan",
+        "credit": "The New York Times"
+      }
+    },
+    {
+      "id": "business-5-how-pepsi-lost-ground-in-the-soda-wars",
+      "category": "business",
+      "category_label": "Business",
+      "rank": 4,
+      "role": "card",
+      "headline": "Pepsi loses KFC contract in the United States",
+      "summary": "Pepsi's North American business has been performing poorly, and the brand will no longer be on tap at KFC's 3,700 American outlets from January after losing its place to Coca-Cola. Analysts say the 128-year-old brand faces the loss of major contracts, changing consumer habits linked to weight-loss drugs, and household cost-of-living pressures. Pepsi has long trailed its rival in the United States, where many soft-drink fans have a strong cola preference.",
+      "source": "BBC News",
+      "lean": "center",
+      "location_name": "United States",
+      "location": {
+        "name": "United States",
+        "latitude": 39.8283,
+        "longitude": -98.5795,
+        "precision": "country",
+        "basis": "affected"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T01:07:52.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6be6/live/4f572b90-de0d-11f1-9280-b9d73c0698f5.jpg",
+        "alt": "How Pepsi lost ground in the soda wars",
+        "credit": "BBC News"
+      }
+    },
+    {
+      "id": "business-6-why-some-seoul-nightclubs-won-t-let-you",
       "category": "business",
       "category_label": "Business",
       "rank": 5,
       "role": "card",
-      "headline": "Trump raises US auto tariffs on Canada",
-      "summary": "President Donald Trump has raised US tariffs on Canadian vehicles from 25% to 35%, signing a proclamation on Thursday that will take effect in a week. Canadian Prime Minister Mark Carney called the tariffs 'entirely unjustified'. Washington and Ottawa have both said a trade deal felt within reach, but some key issues remain unresolved. Experts say the levies could disrupt North America's automotive sector, the world's second-largest behind China's and deeply integrated between Canada, the United States and Mexico.",
-      "source": "BBC News",
-      "lean": "center",
-      "location_name": "Washington, D.C., United States",
+      "headline": "Why Some Seoul Nightclubs Won’t Let You In If You’re Over 29",
+      "summary": "Some nightclubs in Seoul have unofficial restrictions that keep out people over 29, catering to Generation Z revelers while excluding millennials. The restrictions reflect gentrification and South Korean social norms.",
+      "source": "The New York Times",
+      "lean": "lean-left",
+      "location_name": "Seoul, South Korea",
       "location": {
-        "name": "Washington, D.C.",
-        "latitude": 38.8951,
-        "longitude": -77.0364,
+        "name": "Seoul, South Korea",
+        "latitude": 37.5665,
+        "longitude": 126.978,
         "precision": "city",
-        "basis": "institution"
+        "basis": "event"
       },
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T04:10:27.000Z",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-        "alt": "Trump raises US auto tariffs on Canada",
-        "credit": "BBC News"
-      }
+      "url": "https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html",
+      "published_at": "2027-01-02T13:06:19.000Z",
+      "image": null
     }
   ],
   "sources": [
